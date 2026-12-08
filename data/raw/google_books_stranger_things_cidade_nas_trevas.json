@@ -1,0 +1,808 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 9,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "j2nNDwAAQBAJ",
+      "etag": "gdSr+Aqmhps",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/j2nNDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Stranger things: Cidade nas trevas",
+        "subtitle": "Volume 2",
+        "authors": [
+          "Adam Christopher"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2020-02-14",
+        "description": "Em nova história oficial do universo de Stranger Things, Eleven descobre segredos perturbadores do passado de Jim Hopper A terceira temporada de Stranger Things causou grande comoção, e o último episódio deixou os fãs perplexos e ansiosos por respostas. As pistas estão lançadas em Cidade nas trevas, segundo livro oficial da série, que explora o passado de um dos personagens mais queridos do público: o chefe de polícia Jim Hopper. Em Hawkins, durante o Natal de 1984, ele mal consegue conter a alegria. É sua primeira comemoração familiar com Eleven, sua chance de aproveitar momentos de tranquilidade com a filha adotiva. Mas a menina tem outros planos. Contra a vontade de Hopper, ela vasculha uma caixa em que está escrito “Nova York”. É aí que começam as perguntas. Por que Hopper foi embora de Hawkins anos atrás? Por que nunca contou sobre Nova York? O que ele está escondendo? Embora prefira enfrentar uma horda de demogorgons a mergulhar em seu passado, Hopper sabe que não pode mais esconder a verdade. Por isso, ele conta a Eleven os detalhes de um dos casos mais avassaladores de sua carreira, o último antes de tudo mudar... Em 1977, após retornar da Guerra do Vietnã, ele se muda com a esposa e a filha para Nova York e passa a atuar na divisão de homicídios. A cada dia, se depara com inúmeras tragédias, mas nenhuma se compara a uma série de assassinatos brutais e incompreensíveis. Quando agentes federais assumem o caso, Hopper e sua irreverente parceira, Rosario Delgado, decidem agir por conta própria, e logo o detetive se vê infiltrado entre as perigosas gangues da cidade. No momento em que está prestes a desvendar quem — ou o quê — está por trás dos assassinatos, um apagão lança a cidade nas trevas, e Hopper fica frente a frente com uma escuridão que mudará sua vida para sempre.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551006306"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8551006304"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 393,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.20.16.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=j2nNDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=j2nNDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=j2nNDwAAQBAJ&printsec=frontcover&dq=intitle:Stranger+things:+cidade+nas+trevas+inauthor:Adam+Christopher&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=j2nNDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=j2nNDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=j2nNDwAAQBAJ&rdid=book-j2nNDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Stranger_things_Cidade_nas_trevas-sample-epub.acsm?id=j2nNDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Stranger_things_Cidade_nas_trevas-sample-pdf.acsm?id=j2nNDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=j2nNDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em nova história oficial do universo de Stranger Things, Eleven descobre segredos perturbadores do passado de Jim Hopper A terceira temporada de Stranger Things causou grande comoção, e o último episódio deixou os fãs perplexos e ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "j2nNDwAAQBAJ",
+      "etag": "M/7F16PJjig",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/j2nNDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Stranger things: Cidade nas trevas",
+        "subtitle": "Volume 2",
+        "authors": [
+          "Adam Christopher"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2020-02-14",
+        "description": "Em nova história oficial do universo de Stranger Things, Eleven descobre segredos perturbadores do passado de Jim Hopper A terceira temporada de Stranger Things causou grande comoção, e o último episódio deixou os fãs perplexos e ansiosos por respostas. As pistas estão lançadas em Cidade nas trevas, segundo livro oficial da série, que explora o passado de um dos personagens mais queridos do público: o chefe de polícia Jim Hopper. Em Hawkins, durante o Natal de 1984, ele mal consegue conter a alegria. É sua primeira comemoração familiar com Eleven, sua chance de aproveitar momentos de tranquilidade com a filha adotiva. Mas a menina tem outros planos. Contra a vontade de Hopper, ela vasculha uma caixa em que está escrito “Nova York”. É aí que começam as perguntas. Por que Hopper foi embora de Hawkins anos atrás? Por que nunca contou sobre Nova York? O que ele está escondendo? Embora prefira enfrentar uma horda de demogorgons a mergulhar em seu passado, Hopper sabe que não pode mais esconder a verdade. Por isso, ele conta a Eleven os detalhes de um dos casos mais avassaladores de sua carreira, o último antes de tudo mudar... Em 1977, após retornar da Guerra do Vietnã, ele se muda com a esposa e a filha para Nova York e passa a atuar na divisão de homicídios. A cada dia, se depara com inúmeras tragédias, mas nenhuma se compara a uma série de assassinatos brutais e incompreensíveis. Quando agentes federais assumem o caso, Hopper e sua irreverente parceira, Rosario Delgado, decidem agir por conta própria, e logo o detetive se vê infiltrado entre as perigosas gangues da cidade. No momento em que está prestes a desvendar quem — ou o quê — está por trás dos assassinatos, um apagão lança a cidade nas trevas, e Hopper fica frente a frente com uma escuridão que mudará sua vida para sempre.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551006306"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8551006304"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 393,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.20.16.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=j2nNDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=j2nNDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=j2nNDwAAQBAJ&pg=PT145&dq=intitle:Stranger+things:+cidade+nas+trevas+inauthor:Adam+Christopher&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=j2nNDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=j2nNDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=j2nNDwAAQBAJ&rdid=book-j2nNDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Stranger_things_Cidade_nas_trevas-sample-epub.acsm?id=j2nNDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Stranger_things_Cidade_nas_trevas-sample-pdf.acsm?id=j2nNDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=j2nNDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Volume 2 Adam \u003cb\u003eChristopher\u003c/b\u003e. Delgado ficou na ponta dos pés e deu uma olhada na prateleira de cima. Ali, em vez de uma fileira de lombadas uniformes, os livros formavam uma coleção apinhada de livros didáticos: Psiquiatria moderna: quinta&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "6y-gDwAAQBAJ",
+      "etag": "qe9mWoi+56I",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6y-gDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Stranger Things - Nova Iorque sob Trevas",
+        "authors": [
+          "Adam Christopher"
+        ],
+        "publisher": "Gailivro",
+        "publishedDate": "2019-07-01",
+        "description": "Descobre mais do que a série conta! Apagam-se as luzes na cidade que nunca dorme. Se pensa que conhece toda a história do Chefe Jim Hopper, está enganado. Prepare-se para as revelações há muito aguardadas da sua vida de detetive na Polícia de Nova Iorque e para o confronto entre o passado e o presente, nesta prequela da série de sucesso da Netflix, Stranger Things. «NO VERÃO DE 1977, ALGO MUITO ESTRANHO ACONTECEU...»",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789892345673"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9892345673"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 413,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=6y-gDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=6y-gDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=6y-gDwAAQBAJ&pg=PT243&dq=intitle:Stranger+things:+cidade+nas+trevas+inauthor:Adam+Christopher&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=6y-gDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=6y-gDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 16.37,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=6y-gDwAAQBAJ&rdid=book-6y-gDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 16370000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Stranger_Things_Nova_Iorque_sob_Trevas-sample-epub.acsm?id=6y-gDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Stranger_Things_Nova_Iorque_sob_Trevas-sample-pdf.acsm?id=6y-gDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6y-gDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003ecidade nas\u003c/b\u003e últimas semanas. Lisa franziu os lábios. – Bem, este não é um grupo de apoio, e os participantes são selecionados pelos serviços sociais. Nunca o vi ou ouvi o nome dele antes. - Okay . Conhece um Jonathan Schnetzer ou um Sam."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "uD92DwAAQBAJ",
+      "etag": "kUNdc1mqg2M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/uD92DwAAQBAJ",
+      "volumeInfo": {
+        "title": "Stranger Things: Darkness on the Edge of Town",
+        "subtitle": "An Official Stranger Things Novel",
+        "authors": [
+          "Adam Christopher"
+        ],
+        "publisher": "Random House Worlds",
+        "publishedDate": "2019-05-28",
+        "description": "Chief Jim Hopper reveals long-awaited secrets to Eleven about his old life as a police detective in New York City, confronting his past before the events of the hit show Stranger Things. Christmas, Hawkins, 1984. All Chief Jim Hopper wants is to enjoy a quiet first Christmas with Eleven, but his adopted daughter has other plans. Over Hopper’s protests, she pulls a cardboard box marked “New York” out of the basement—and the tough questions begin. Why did Hopper leave Hawkins all those years ago? What does “Vietnam” mean? And why has he never talked about New York? Although he’d rather face a horde of demogorgons than talk about his own past, Hopper knows that he can’t deny the truth any longer. And so begins the story of the incident in New York—the last big case before everything changed. . . . Summer, New York City, 1977. Hopper is starting over after returning home from Vietnam. A young daughter, a caring wife, and a new beat as an NYPD detective make it easy to slip back into life as a civilian. But after shadowy federal agents suddenly show up and seize the files about a series of brutal, unsolved murders, Hopper takes matters into his own hands, risking everything to discover the truth. Soon Hopper is undercover among New York’s notorious street gangs. But just as he’s about to crack the case, a blackout rolls across the boroughs, plunging Hopper into a darkness deeper than any he’s faced before.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781984819079"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1984819070"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 392,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.6.5.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=uD92DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=uD92DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=uD92DwAAQBAJ&printsec=frontcover&dq=intitle:Stranger+things:+cidade+nas+trevas+inauthor:Adam+Christopher&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=uD92DwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=uD92DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 12.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 12.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=uD92DwAAQBAJ&rdid=book-uD92DwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 12990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 12990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Stranger_Things_Darkness_on_the_Edge_of-sample-epub.acsm?id=uD92DwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=uD92DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Although he’d rather face a horde of demogorgons than talk about his own past, Hopper knows that he can’t deny the truth any longer. And so begins the story of the incident in New York—the last big case before everything changed. . ."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "mkkkwwEACAAJ",
+      "etag": "hOc/kAWcQtA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mkkkwwEACAAJ",
+      "volumeInfo": {
+        "title": "Stranger Things: Darkness on the Edge of Town",
+        "subtitle": "The Second Official Novel",
+        "authors": [
+          "Adam Christopher"
+        ],
+        "publisher": "Century",
+        "publishedDate": "2019-05-28",
+        "description": "Chief Jim Hopper reveals long-awaited secrets to Eleven about his old life as a police detective in New York City, confronting his past before the events of the hit show Stranger Things. Christmas, Hawkins, 1984.All Chief Jim Hopper wants is to enjoy a quiet first Christmas with Eleven, but his adopted daughter has other plans. Over Hopper's protests, she pulls a cardboard box marked \"New York\" out of the basement-and the tough questions begin. Why did Hopper leave Hawkins all those years ago? What does \"Vietnam\" mean? And why has he never talked about New York? Although he'd rather face a horde of demogorgons than talk about his own past, Hopper knows that he can't deny the truth any longer. And so begins the story of the incident in New York-the last big case before everything changed... Summer, New York City, 1977. Hopper is starting over after returning home from Vietnam. A young daughter, a caring wife, and a new beat as an NYPD detective make it easy to slip back into life as a civilian. But after shadowy federal agents suddenly show and seize the files about a series of brutal, unsolved murders, Hopper takes matters into his own hands, risking everything to discover the truth. Soon Hopper is undercover among New York's notorious street gangs. But just as he's about to crack the case, a blackout rolls across the boroughs, plunging Hopper into a darkness deeper than any he's faced before.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1780899998"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781780899992"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 288,
+        "printType": "BOOK",
+        "categories": [
+          "Family secrets"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=mkkkwwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=mkkkwwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=mkkkwwEACAAJ&dq=intitle:Stranger+things:+cidade+nas+trevas+inauthor:Adam+Christopher&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=mkkkwwEACAAJ&dq=intitle:Stranger+things:+cidade+nas+trevas+inauthor:Adam+Christopher&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Stranger_Things_Darkness_on_the_Edge_of.html?hl=&id=mkkkwwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mkkkwwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Although he&#39;d rather face a horde of demogorgons than talk about his own past, Hopper knows that he can&#39;t deny the truth any longer. And so begins the story of the incident in New York-the last big case before everything changed."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "6y-gDwAAQBAJ",
+      "etag": "m8MkkDWYdMg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6y-gDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Stranger Things - Nova Iorque sob Trevas",
+        "authors": [
+          "Adam Christopher"
+        ],
+        "publisher": "Gailivro",
+        "publishedDate": "2019-07-01",
+        "description": "Descobre mais do que a série conta! Apagam-se as luzes na cidade que nunca dorme. Se pensa que conhece toda a história do Chefe Jim Hopper, está enganado. Prepare-se para as revelações há muito aguardadas da sua vida de detetive na Polícia de Nova Iorque e para o confronto entre o passado e o presente, nesta prequela da série de sucesso da Netflix, Stranger Things. «NO VERÃO DE 1977, ALGO MUITO ESTRANHO ACONTECEU...»",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789892345673"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9892345673"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 413,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=6y-gDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=6y-gDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=6y-gDwAAQBAJ&printsec=frontcover&dq=intitle:Stranger+things:+cidade+nas+trevas+inauthor:Adam+Christopher&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=6y-gDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=6y-gDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 16.37,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=6y-gDwAAQBAJ&rdid=book-6y-gDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 16370000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Stranger_Things_Nova_Iorque_sob_Trevas-sample-epub.acsm?id=6y-gDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Stranger_Things_Nova_Iorque_sob_Trevas-sample-pdf.acsm?id=6y-gDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6y-gDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Descobre mais do que a série conta!"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Y-uUDwAAQBAJ",
+      "etag": "yGrpVlQUj50",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Y-uUDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Stranger Things - Darkness on the Edge of Town",
+        "authors": [
+          "Adam Christopher"
+        ],
+        "publisher": "Lumen",
+        "publishedDate": "2019-06-06",
+        "description": "La préquelle de la série événement, exclusivement en roman ! Fêtes de fin d'année, Hawkins, 1984. Le shérif Jim Hopper n'a qu'une envie : profiter tranquillement de son premier Noël en compagnie de celle qui est désormais sa fille adoptive. Mais la jeune Onze a d'autres projets. Malgré les protestations de Hopper, elle remonte un carton étiqueté \" New York \" de la cave, et l'assaille de questions : pourquoi le shérif a-t-il quitté Hawkins toutes ces années avant ? Pourquoi ne parle-t-il jamais de cette période de sa vie ? Et malgré ses réticences, Hopper entame l'histoire de la nuit à New York où, pour lui, tout a changé... Été, New York 1977. Le jeune policier commence une nouvelle vie après plusieurs années passées au Vietnam. Une vie de famille harmonieuse avec sa femme et sa petite fille, un tout nouveau poste d'enquêteur au NYPD... Tout semble aller à merveille jusqu'à une série de meurtres étranges, très ritualisés, qui lui sont en plus aussitôt retirés par le FBI. Furieux, le jeune homme décide d'enquêter quand même, et infiltre sous couverture un gang des rues. Mais bientôt, une immense panne de courant plonge la ville entière dans le noir... des ténèbres bien plus profondes que ce qu'aurait pu imaginer Hopper. Stranger Things – Darkness on the Edge of Town lève le voile sur les événements qui précèdent la célèbre série des frères Duffer, et suit les aventures de l'un des personnages favoris des fans de la série, le shérif Jim Hopper, confronté au célèbre black-out de 1977 à New York.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9782371022140"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "2371022144"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 395,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Y-uUDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Y-uUDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=Y-uUDwAAQBAJ&dq=intitle:Stranger+things:+cidade+nas+trevas+inauthor:Adam+Christopher&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Y-uUDwAAQBAJ&dq=intitle:Stranger+things:+cidade+nas+trevas+inauthor:Adam+Christopher&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Stranger_Things_Darkness_on_the_Edge_of.html?hl=&id=Y-uUDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Y-uUDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Stranger Things – Darkness on the Edge of Town lève le voile sur les événements qui précèdent la célèbre série des frères Duffer, et suit les aventures de l&#39;un des personnages favoris des fans de la série, le shérif Jim Hopper, ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "QjSh0QEACAAJ",
+      "etag": "QE5jSQBGIPM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/QjSh0QEACAAJ",
+      "volumeInfo": {
+        "title": "Stranger Things",
+        "subtitle": "The Collection",
+        "authors": [
+          "Adam Christopher",
+          "Cailtlin Schneiderhan"
+        ],
+        "publishedDate": "2025",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798217083855"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=QjSh0QEACAAJ&dq=intitle:Stranger+things:+cidade+nas+trevas+inauthor:Adam+Christopher&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=QjSh0QEACAAJ&dq=intitle:Stranger+things:+cidade+nas+trevas+inauthor:Adam+Christopher&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Stranger_Things.html?hl=&id=QjSh0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=QjSh0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "mKqWDwAAQBAJ",
+      "etag": "jNjWYz+X3Fw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mKqWDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Stranger Things: A oscuras en la ciudad",
+        "subtitle": "Una novela oficial de Stranger Things",
+        "authors": [
+          "Adam Christopher"
+        ],
+        "publisher": "PLAZA & JANÉS",
+        "publishedDate": "2019-06-20",
+        "description": "El jefe Jim Hopper revela a Once unos ansiados secretos sobre su pasado como inspector de policía en Nueva York, arrojando luz sobre su vida antes de los acontecimientos de la serie de televisión Stranger Things. La segunda precuela de la serie de Netflix más exitosa de todos los tiempos. Hawkins, Navidad de 1984. Lo único que anhela el jefe Jim Hopper es disfrutar de una primera Nochebuena tranquila junto a Once, pero su hija adoptiva tiene otros planes. Acaba de rescatar del sótano una caja de cartón con las palabras «Nueva York» y es entonces cuando empiezan las preguntas complicadas. ¿Por qué se marchó Hopper de Hawkins hace ya tantos años? ¿Qué significa «Vietnam»? Y ¿por qué nunca había hablado de Nueva York? Aunque Hopper preferiría enfrentarse a una horda de Demogorgones que hablar de su pasado, sabe que no puede seguir escondiendo la verdad. Y así comienza la historia del incidente de Nueva York, el último gran caso antes de que todo cambiara. Nueva York, verano de 1977. Hopper inicia una nueva vida a su regreso de Vietnam. Su hija pequeña, su cariñosa esposa y un nuevo empleo como inspector de la policía de Nueva York le facilitan la incorporación a la vida de civil. Pero cuando los agentes federales le arrebatan el caso sin resolver de una serie de brutales asesinatos, Hopper decide actuar por su cuenta y arriesgarlo todo para desvelar la verdad. Tardará poco en infiltrarse en las bandas callejeras más infames de Nueva York. Pero cuando está a punto de resolver el caso, un apagón se apodera de la ciudad y precipita a Hopper en la oscuridad más profunda a la que se haya enfrentado jamás.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788401023279"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8401023270"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 479,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.8.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=mKqWDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=mKqWDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=mKqWDwAAQBAJ&printsec=frontcover&dq=intitle:Stranger+things:+cidade+nas+trevas+inauthor:Adam+Christopher&hl=&cd=9&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=mKqWDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=mKqWDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=mKqWDwAAQBAJ&rdid=book-mKqWDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Stranger_Things_A_oscuras_en_la_ciudad-sample-epub.acsm?id=mKqWDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Stranger_Things_A_oscuras_en_la_ciudad-sample-pdf.acsm?id=mKqWDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mKqWDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "El jefe Jim Hopper revela a Once unos ansiados secretos sobre su pasado como inspector de policía en Nueva York, arrojando luz sobre su vida antes de los acontecimientos de la serie de televisión Stranger Things."
+      }
+    }
+  ]
+}

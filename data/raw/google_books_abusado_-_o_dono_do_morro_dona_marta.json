@@ -1,0 +1,73 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "pJbsAAAAIAAJ",
+      "etag": "gzCRpE9QG/w",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/pJbsAAAAIAAJ",
+      "volumeInfo": {
+        "title": "Abusado",
+        "subtitle": "o dono do Morro Dona Marta",
+        "authors": [
+          "Caco Barcellos"
+        ],
+        "publishedDate": "2003",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105112871806"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 592,
+        "printType": "BOOK",
+        "categories": [
+          "True Crime"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 4,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.7.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=pJbsAAAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=pJbsAAAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=pJbsAAAAIAAJ&q=intitle:Abusado+-+O+dono+do+morro+Dona+Marta+inauthor:Caco+Barcellos&dq=intitle:Abusado+-+O+dono+do+morro+Dona+Marta+inauthor:Caco+Barcellos&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=pJbsAAAAIAAJ&dq=intitle:Abusado+-+O+dono+do+morro+Dona+Marta+inauthor:Caco+Barcellos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Abusado.html?hl=&id=pJbsAAAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=pJbsAAAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

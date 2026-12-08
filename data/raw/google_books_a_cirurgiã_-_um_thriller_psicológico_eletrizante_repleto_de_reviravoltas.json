@@ -1,0 +1,550 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 6,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "0HUVEQAAQBAJ",
+      "etag": "fP6te7uXK/A",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0HUVEQAAQBAJ",
+      "volumeInfo": {
+        "title": "A cirurgiã",
+        "subtitle": "Um thriller psicológico eletrizante, repleto de reviravoltas.",
+        "authors": [
+          "Leslie Wolfe"
+        ],
+        "publisher": "Faro Editorial",
+        "publishedDate": "2024-06-20",
+        "description": "Cirurgiã renomada, esposa amorosa e... assassina? Antes de seu mundo desabar, a doutora Anne Wiley tinha uma vida perfeita. A carreira de sucesso que sempre almejou conquistar, uma bela casa onde poderia descansar confortavelmente após um longo dia de trabalho e um marido extremamente dedicado e cuidadoso, cujo sorriso sempre a manteve segura. Até aquele momento, ela nunca tinha perdido um paciente. Mas também nunca havia operado alguém que odiava. No minuto seguinte em que declarou o óbito, toda a equipe médica na sala de operações a observou em silêncio, confusos e preocupados. O olhar de Anne transmitia medo, o coração batia acelerado e as mãos tremiam e suavam dentro das luvas. Seus doze anos de experiência são colocados sob suspeita quando é descoberto quem era o paciente que faleceu em suas mãos. Empenhada em acusar a doutora de assassinato, a promotora criminal Paula Fuselier começa a investigar. No entanto, tanto Anne quanto a promotora têm algo muito particular em comum – um relacionamento com Derreck, marido de Anne, que é candidato a prefeito, e qualquer escândalo pode prejudicar sua carreira na vida pública. Um suspense psicológico totalmente envolvente que fará você correr pelas páginas até o final.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559575978"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6559575977"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 377,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=0HUVEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=0HUVEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=0HUVEQAAQBAJ&printsec=frontcover&dq=intitle:A+cirurgi%C3%A3+-+Um+thriller+psicol%C3%B3gico+eletrizante,+repleto+de+reviravoltas.+inauthor:Leslie+Wolfe&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=0HUVEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=0HUVEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=0HUVEQAAQBAJ&rdid=book-0HUVEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_cirurgi%C3%A3-sample-epub.acsm?id=0HUVEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_cirurgi%C3%A3-sample-pdf.acsm?id=0HUVEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0HUVEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Cirurgiã renomada, esposa amorosa e... assassina?"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "0HUVEQAAQBAJ",
+      "etag": "uZHsbIgE+Eo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0HUVEQAAQBAJ",
+      "volumeInfo": {
+        "title": "A cirurgiã",
+        "subtitle": "Um thriller psicológico eletrizante, repleto de reviravoltas.",
+        "authors": [
+          "Leslie Wolfe"
+        ],
+        "publisher": "Faro Editorial",
+        "publishedDate": "2024-06-20",
+        "description": "Cirurgiã renomada, esposa amorosa e... assassina? Antes de seu mundo desabar, a doutora Anne Wiley tinha uma vida perfeita. A carreira de sucesso que sempre almejou conquistar, uma bela casa onde poderia descansar confortavelmente após um longo dia de trabalho e um marido extremamente dedicado e cuidadoso, cujo sorriso sempre a manteve segura. Até aquele momento, ela nunca tinha perdido um paciente. Mas também nunca havia operado alguém que odiava. No minuto seguinte em que declarou o óbito, toda a equipe médica na sala de operações a observou em silêncio, confusos e preocupados. O olhar de Anne transmitia medo, o coração batia acelerado e as mãos tremiam e suavam dentro das luvas. Seus doze anos de experiência são colocados sob suspeita quando é descoberto quem era o paciente que faleceu em suas mãos. Empenhada em acusar a doutora de assassinato, a promotora criminal Paula Fuselier começa a investigar. No entanto, tanto Anne quanto a promotora têm algo muito particular em comum – um relacionamento com Derreck, marido de Anne, que é candidato a prefeito, e qualquer escândalo pode prejudicar sua carreira na vida pública. Um suspense psicológico totalmente envolvente que fará você correr pelas páginas até o final.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559575978"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6559575977"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 377,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=0HUVEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=0HUVEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=0HUVEQAAQBAJ&pg=PT187&dq=intitle:A+cirurgi%C3%A3+-+Um+thriller+psicol%C3%B3gico+eletrizante,+repleto+de+reviravoltas.+inauthor:Leslie+Wolfe&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=0HUVEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=0HUVEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=0HUVEQAAQBAJ&rdid=book-0HUVEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_cirurgi%C3%A3-sample-epub.acsm?id=0HUVEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_cirurgi%C3%A3-sample-pdf.acsm?id=0HUVEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0HUVEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Um \u003cb\u003ethriller psicológico eletrizante\u003c/b\u003e, \u003cb\u003erepleto de reviravoltas\u003c/b\u003e. Leslie \u003cb\u003eWolfe\u003c/b\u003e. — Dedos da mão e do pé. Me ligue assim que tiver notícias. Cancelei todos os meus compromissos da tarde. Quando desligo, a sala é preenchida por um silêncio&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-TC_EQAAQBAJ",
+      "etag": "eAfCDvsVJ38",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-TC_EQAAQBAJ",
+      "volumeInfo": {
+        "title": "Um casal perfeito – Novo thriller da autora do Best-seller, A Cirurgiã",
+        "authors": [
+          "Leslie Wolfe"
+        ],
+        "publisher": "Faro Editorial",
+        "publishedDate": "2026-03-09",
+        "description": "Seu marido matou alguém. Ela é a única testemunha. Amanda Davis tem tudo com que sempre sonhou: uma casa dos sonhos, uma carreira brilhante e um marido encantador, Paul Davis, o rosto carismático do telejornal noturno. Até que, numa noite chuvosa e fatídica, Paul atropela e mata uma pessoa. Amanda, a única testemunha, vê seu mundo perfeito desmoronar em instantes. Envolvida numa teia de mentiras, manipulações e segredos sombrios, ela se torna cúmplice involuntária. Sob pressão crescente, Amanda descobre um lado de Paul que nunca imaginou: o homem charmoso que amava revela-se frio, controlador e perigosamente imprevisível — disposto a qualquer coisa para proteger sua imagem e o segredo. A investigação da polícia começa a se aproximar deles. Eventos estranhos também começam cercá-la. Paul fica cada vez mais agressivo. Isolada e sufocada, Amanda percebe que não está apenas encobrindo um crime: virou prisioneira da vida que parecia perfeita. Com a sanidade e a própria segurança em risco, ela precisa tomar decisões rápidas para escapar dessa armadilha mortal. Neste thriller psicológico cheio de reviravoltas implacáveis, a best-seller Leslie Wolfe entrega uma trama angustiante sobre engano, lealdade tóxica e os limites extremos que enfrentamos para preservar as aparências. Perfeito para fãs de Freida McFadden, Lisa Jewell e Jeneva Rose.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559579303"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6559579301"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 484,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-TC_EQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-TC_EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=-TC_EQAAQBAJ&printsec=frontcover&dq=intitle:A+cirurgi%C3%A3+-+Um+thriller+psicol%C3%B3gico+eletrizante,+repleto+de+reviravoltas.+inauthor:Leslie+Wolfe&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=-TC_EQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=-TC_EQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=-TC_EQAAQBAJ&rdid=book--TC_EQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_casal_perfeito_Novo_thriller_da_autor-sample-epub.acsm?id=-TC_EQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_casal_perfeito_Novo_thriller_da_autor-sample-pdf.acsm?id=-TC_EQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-TC_EQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Neste thriller psicológico cheio de reviravoltas implacáveis, a best-seller Leslie Wolfe entrega uma trama angustiante sobre engano, lealdade tóxica e os limites extremos que enfrentamos para preservar as aparências."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ZVRQEQAAQBAJ",
+      "etag": "fLMhuizgDtQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZVRQEQAAQBAJ",
+      "volumeInfo": {
+        "title": "O hospital",
+        "subtitle": "Leslie Wolfe",
+        "authors": [
+          "Leslie Wolfe"
+        ],
+        "publisher": "Faro Editorial",
+        "publishedDate": "2025-04-07",
+        "description": "A autora best-seller de A Cirurgiã retorna com uma trama repleta de suspense, como você nunca viu. No momento em que Emma Duncan toma consciência, ela sabe de apenas quatro coisas: seu nome; está em um hospital; perdeu a visão; foi vítima de uma tentativa de assassinato, embora não consiga recordar quem tentou ou como ocorreu. A última lembrança que lhe vem à mente é a cena em que estava correndo, fugindo de alguém que tentava matá-la. Agora, ela deveria se sentir protegida no hospital, porém Emma se concentra na sensação de estar aprisionada, e num esforço contínuo para lembrar como era sua vida até ali. Fragmentos de memórias surgem em sua mente, fazendo Emma acreditar que estava vivendo bem, que estava com uma carreira consolidada como atriz e casada com Steve Wellington, diretor de cinema, e que, juntos, alcançaram muitas conquistas. Entretanto, à medida que os dias se passam, a expectativa desmorona ao perceber que muitos desses acontecimentos eram do passado. A única forma de garantir sua segurança e identificar o assassino é descobrir as respostas enterradas profundamente em sua mente. Mas durante as visitas — conversando com médicos, enfermeiros, amigos e familiares —, Emma começa a notar as mentiras que se contradizem em relação às lembranças que ela tem de sua vida. Encarcerada em seus próprios pensamentos, ela se recusa a confiar em qualquer pessoa que cruze o seu caminho no hospital.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559578054"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6559578054"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 429,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ZVRQEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ZVRQEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ZVRQEQAAQBAJ&printsec=frontcover&dq=intitle:A+cirurgi%C3%A3+-+Um+thriller+psicol%C3%B3gico+eletrizante,+repleto+de+reviravoltas.+inauthor:Leslie+Wolfe&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=ZVRQEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ZVRQEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=ZVRQEQAAQBAJ&rdid=book-ZVRQEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_hospital-sample-epub.acsm?id=ZVRQEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_hospital-sample-pdf.acsm?id=ZVRQEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZVRQEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Encarcerada em seus próprios pensamentos, ela se recusa a confiar em qualquer pessoa que cruze o seu caminho no hospital."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "r8oNEQAAQBAJ",
+      "etag": "4yo+zNo8Tkc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/r8oNEQAAQBAJ",
+      "volumeInfo": {
+        "title": "O Caçador",
+        "authors": [
+          "Leslie Wolfe"
+        ],
+        "publisher": "Alma dos Livros",
+        "publishedDate": "2024-02-22",
+        "description": "Enquanto me esquivo para não responder às perguntas que o agente da polícia me faz sobre o meu cativeiro, certos pensamentos sombrios agitam-se na minha mente. Não os posso deixar descobrir quem matou o meu marido. Não lhes posso contar tudo aquilo que sofri. Além disso, há uma coisa que tenho absolutamente de fazer. Tenho de regressar, antes que seja demasiado tarde. DA AUTORA BESTSELLER N.o1 EM PORTUGAL SURGE UM THRILLER PSICOLÓGICO INTENSO E BRILHANTE Emaranhada na enigmática teia de um caso invulgar, a agente especial Tess Winnett encontra-se numa verdadeira corrida contra o tempo. Um possível assassino em série anda à solta nas profundezas florestais dos Everglades. Várias mulheres desapareceram da zona costeira de Miami sem deixar rasto. Pistas sobre o destino daquelas mulheres? Possivelmente encerradas na mente torturada da única sobrevivente. Conseguirá ela lembrar-se do suficiente para ajudar a polícia a encontrar o responsável? Terá ela a chave para as salvar? Ou será somente a peça final de um puzzle perfeitamente aterrador? O CAÇADOR, DE LESLIE WOLFE, É UM THRILLER FANTÁSTICO QUE NOS FAZ VIRAR AS PÁGINAS AVIDAMENTE E QUE NÃO SE CONSEGUE LARGAR ATÉ CHEGAR AO FINAL.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789895702169"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9895702167"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 289,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=r8oNEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=r8oNEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=r8oNEQAAQBAJ&printsec=frontcover&dq=intitle:A+cirurgi%C3%A3+-+Um+thriller+psicol%C3%B3gico+eletrizante,+repleto+de+reviravoltas.+inauthor:Leslie+Wolfe&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=r8oNEQAAQBAJ&dq=intitle:A+cirurgi%C3%A3+-+Um+thriller+psicol%C3%B3gico+eletrizante,+repleto+de+reviravoltas.+inauthor:Leslie+Wolfe&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_Ca%C3%A7ador.html?hl=&id=r8oNEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_Ca%C3%A7ador-sample-epub.acsm?id=r8oNEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_Ca%C3%A7ador-sample-pdf.acsm?id=r8oNEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=r8oNEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Ou será somente a peça final de um puzzle perfeitamente aterrador? O CAÇADOR, DE LESLIE WOLFE, É UM THRILLER FANTÁSTICO QUE NOS FAZ VIRAR AS PÁGINAS AVIDAMENTE E QUE NÃO SE CONSEGUE LARGAR ATÉ CHEGAR AO FINAL."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "pcO10AEACAAJ",
+      "etag": "nEqnJWvBTQw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/pcO10AEACAAJ",
+      "volumeInfo": {
+        "title": "The Hospital",
+        "subtitle": "A Completely Unputdownable Psychological Thriller with a Breathtaking Twist",
+        "authors": [
+          "Leslie Wolfe"
+        ],
+        "publisher": "Bookouture",
+        "publishedDate": "2024-05-24",
+        "description": "When I wake up, I know three things. My name is Emma. Someone tried to kill me. And I can't remember who. When I blink, my eyelashes brush against scratchy cloth. My fingers twitch, numb and distant. In the distance, sirens wail. I'm in the hospital. I should be safe here, but I know I'm not. The last thing I remember is running, seeing an arm raised to strike... Why would anyone want to kill me? Desperately, I piece together my scattered memories. I'm standing with my husband on sugar-white sand, our rings glinting in the sunlight. I'll get better, and I'll go home to him, and he will protect me. But when he visits, his new girlfriend is on his arm. He tells me we got divorced three years ago, and my world falls apart. What else have I forgotten? The only way I can keep myself safe is to uncover the answers buried deep in my mind. But as I talk to my visitors-listening to the gentle tones of the doctors and nurses, grateful for the care of my friends and family-I start to see the lies that contradict what I remember of my life. They say it's just my broken memory. But I know the shocking truth: I can't trust a word anyone says... From the no.1 bestselling author of The Surgeon, a completely gripping thriller that will have you glued to the pages and leave your jaw on the floor at each mind-blowing twist. Fans of Freida McFadden, Lisa Jewell and Shari Lapena won't be able to put it down! See what readers are saying about Leslie Wolfe: \"Wow!!!... absolutely page-turning psychological thriller!!!!... will shock you over and over again!!... absolutely addictive.\" Bookworm86, ⭐⭐⭐⭐⭐ \"I was clinging to it word for word!... suspense, intrigue, action, murder, mystery, betrayal, and some crazy twists and turns!... kept me glued to my Kindle!... Definitely don't miss out on this one!\" NetGalley reviewer, ⭐⭐⭐⭐⭐ \"As I write this review, I'm secretly giggling and giddy! I have never read such a fantastic thriller in my life!!!! I was constantly in suspense, holding my breath, and keeping an eye on my page count because I absolutely could not wait to see how the book ended!!!!... If I could, this book would be 10 stars!\" Goodreads reviewer, ⭐⭐⭐⭐⭐ \"A riveting, fast-paced thriller.... hooks you from the start, taking you on a wild and twisted journey... I was able to read this one in like 9 hours because I refused to do anything else!... incredibly suspenseful, absolutely addictive page-turner by this amazing author!\" @rubie_reads, ⭐⭐⭐⭐⭐ \"WOW!... Never did I anticipate I would be closing the book at 3am... This book was insane!... gripping... so darn good!\" Goodreads reviewer, ⭐⭐⭐⭐⭐",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1835256406"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781835256404"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=pcO10AEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=pcO10AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=pcO10AEACAAJ&dq=intitle:A+cirurgi%C3%A3+-+Um+thriller+psicol%C3%B3gico+eletrizante,+repleto+de+reviravoltas.+inauthor:Leslie+Wolfe&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=pcO10AEACAAJ&dq=intitle:A+cirurgi%C3%A3+-+Um+thriller+psicol%C3%B3gico+eletrizante,+repleto+de+reviravoltas.+inauthor:Leslie+Wolfe&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Hospital.html?hl=&id=pcO10AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=pcO10AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "I was constantly in suspense, holding my breath, and keeping an eye on my page count because I absolutely could not wait to see how the book ended!!!!... If I could, this book would be 10 stars!"
+      }
+    }
+  ]
+}

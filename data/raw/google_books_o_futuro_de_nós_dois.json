@@ -1,0 +1,158 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "WHTMQEs6dQcC",
+      "etag": "ccw7Vdc+14U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WHTMQEs6dQcC",
+      "volumeInfo": {
+        "title": "O futuro de nós dois",
+        "authors": [
+          "Carolyn Asher",
+          "Jay Mackler"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2013-04-17",
+        "description": "O primeiro romance de Jay Asher, Thirteen reasons why, é um best seller do New York Times traduzido para mais de 30 países e com milhões de exemplares vendidos nos EUA. O autor chega ao Brasil com O futuro de nós dois, livro que já teve os direitos de adaptação comprados pela Warner Bros. É 1996, e Josh e Emma foram vizinhos por toda sua vida. Eles foram melhores amigos por quase todo esse tempo também — pelo menos até novembro do ano passado, quando Josh fez algo que mudou tudo. Tudo vem sendo estranho entre eles desde então, mas quando a família de Josh conseguem um AOL CD, sua mãe pede que ele faça Emma instalá-lo em seu novo computador. Quando iniciam o programa, eles automaticamente são logados em suas páginas do Facebook. Mas Facebook ainda não foi inventado. E eles estão olhando quinze anos a frente. Ao atualizarem suas páginas, eles aprendem que o que eles decidem agora afetará o resultado de suas vidas depois. E enquanto lidam com os altos e baixos de seus futuros, eles são forçados a confrontar o que estão fazendo certo — e errado — no presente.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501403346"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501403342"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 378,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.13.12.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=WHTMQEs6dQcC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=WHTMQEs6dQcC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=WHTMQEs6dQcC&pg=PT2&dq=intitle:O+futuro+de+n%C3%B3s+dois+inauthor:Jay+Asher%3B+Carolyn+Mackler%3B+Ana+Ban&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=WHTMQEs6dQcC&dq=intitle:O+futuro+de+n%C3%B3s+dois+inauthor:Jay+Asher%3B+Carolyn+Mackler%3B+Ana+Ban&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_futuro_de_n%C3%B3s_dois.html?hl=&id=WHTMQEs6dQcC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_futuro_de_n%C3%B3s_dois-sample-epub.acsm?id=WHTMQEs6dQcC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_futuro_de_n%C3%B3s_dois-sample-pdf.acsm?id=WHTMQEs6dQcC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WHTMQEs6dQcC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "\u003cb\u003eCarolyn Asher\u003c/b\u003e, Jay \u003cb\u003eMackler\u003c/b\u003e. CIP-BRASIL. CATALOGAÇÃO NA FONTE SINDICATO NACIONAL DOS EDITORES \u003cb\u003eDE\u003c/b\u003e LIVROS, RJ \u003cb\u003eAsher\u003c/b\u003e, Jay, 1975- A161f O \u003cb\u003efuturo de nós dois\u003c/b\u003e [recurso eletrônico] / Jay \u003cb\u003eAsher\u003c/b\u003e ; tradução \u003cb\u003ede Ana Ban\u003c/b\u003e. - Rio \u003cb\u003ede\u003c/b\u003e Janeiro : Galera&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "WHTMQEs6dQcC",
+      "etag": "uwbCnj+onZ4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WHTMQEs6dQcC",
+      "volumeInfo": {
+        "title": "O futuro de nós dois",
+        "authors": [
+          "Carolyn Asher",
+          "Jay Mackler"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2013-04-17",
+        "description": "O primeiro romance de Jay Asher, Thirteen reasons why, é um best seller do New York Times traduzido para mais de 30 países e com milhões de exemplares vendidos nos EUA. O autor chega ao Brasil com O futuro de nós dois, livro que já teve os direitos de adaptação comprados pela Warner Bros. É 1996, e Josh e Emma foram vizinhos por toda sua vida. Eles foram melhores amigos por quase todo esse tempo também — pelo menos até novembro do ano passado, quando Josh fez algo que mudou tudo. Tudo vem sendo estranho entre eles desde então, mas quando a família de Josh conseguem um AOL CD, sua mãe pede que ele faça Emma instalá-lo em seu novo computador. Quando iniciam o programa, eles automaticamente são logados em suas páginas do Facebook. Mas Facebook ainda não foi inventado. E eles estão olhando quinze anos a frente. Ao atualizarem suas páginas, eles aprendem que o que eles decidem agora afetará o resultado de suas vidas depois. E enquanto lidam com os altos e baixos de seus futuros, eles são forçados a confrontar o que estão fazendo certo — e errado — no presente.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501403346"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501403342"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 378,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.13.12.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=WHTMQEs6dQcC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=WHTMQEs6dQcC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=WHTMQEs6dQcC&printsec=frontcover&dq=intitle:O+futuro+de+n%C3%B3s+dois+inauthor:Jay+Asher%3B+Carolyn+Mackler%3B+Ana+Ban&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=WHTMQEs6dQcC&dq=intitle:O+futuro+de+n%C3%B3s+dois+inauthor:Jay+Asher%3B+Carolyn+Mackler%3B+Ana+Ban&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_futuro_de_n%C3%B3s_dois.html?hl=&id=WHTMQEs6dQcC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_futuro_de_n%C3%B3s_dois-sample-epub.acsm?id=WHTMQEs6dQcC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_futuro_de_n%C3%B3s_dois-sample-pdf.acsm?id=WHTMQEs6dQcC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WHTMQEs6dQcC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O autor chega ao Brasil com O futuro de nós dois, livro que já teve os direitos de adaptação comprados pela Warner Bros. É 1996, e Josh e Emma foram vizinhos por toda sua vida."
+      }
+    }
+  ]
+}

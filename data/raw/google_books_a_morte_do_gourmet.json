@@ -1,0 +1,297 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "UbKAEAAAQBAJ",
+      "etag": "+CrpfiVDuvA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UbKAEAAAQBAJ",
+      "volumeInfo": {
+        "title": "A morte do gourmet",
+        "authors": [
+          "Muriel Barbery"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2022-08-10",
+        "description": "No romance de estreia de Muriel Barbery, autora do best-seller A elegância do ouriço, o maior crítico de gastronomia da França é desenganado pelos médicos e decide perscrutar a memória em busca do gosto perfeito. Em seu leito de morte, o grande crítico gastronômico Pierre Arthens é tomado pela última obsessão: lembrar-se do sabor que mais o enfeitiçara. A viagem aos meandros do paladar começa na infância do protagonista, quando as artes culinárias da avó desabrocharam seu talento, e termina na consagração do profissional que celebrava deliciando uma simples sardinha frita ou um inesquecível sorbet de laranja. No caminho, ele descreve a descoberta dos sashimis; a sensualidade dos tomates amorosamente colhidos na horta da casa de sua tia; o primeiro gole de uísque; o aveludado erótico da ostra. Sabores e odores misturam-se na memória do agonizante. Em contraponto às suas recordações surgem as vozes das vítimas de seu cinismo e egoísmo: a mulher e os filhos, a amante, o aluno, o gato de estimação e até mesmo a concierge Renée, que os leitores de Muriel Barbery conheceram em A elegância do ouriço. Para idealizar certos cardápios e receitas de A morte do gourmet, romance traduzido em doze línguas, a autora contou com a colaboração de Pierre Gagnaire, um dos mais conceituados chefs da França, agraciado com três estrelas no Guia Michelin.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788563397102"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8563397109"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 136,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=UbKAEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=UbKAEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=UbKAEAAAQBAJ&pg=PT1&dq=intitle:A+morte+do+gourmet+inauthor:Muriel+Barbery%3B+Rosa+Freire+Daguiar&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=UbKAEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=UbKAEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.15,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=UbKAEAAAQBAJ&rdid=book-UbKAEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6150000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_morte_do_gourmet-sample-epub.acsm?id=UbKAEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UbKAEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Muriel \u003cb\u003eBarbery\u003c/b\u003e. MURIEL \u003cb\u003eBARBERY\u003c/b\u003e A \u003cb\u003emorte do gourmet\u003c/b\u003e Tradução \u003cb\u003eRosa Freire d&#39;Aguiar\u003c/b\u003e COMPANHIA DAS LETRAS Sumário O sabor (Renée) O proprietário (Laura) A carne (Georges)"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "UbKAEAAAQBAJ",
+      "etag": "46QrxZ6QXPM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UbKAEAAAQBAJ",
+      "volumeInfo": {
+        "title": "A morte do gourmet",
+        "authors": [
+          "Muriel Barbery"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2022-08-10",
+        "description": "No romance de estreia de Muriel Barbery, autora do best-seller A elegância do ouriço, o maior crítico de gastronomia da França é desenganado pelos médicos e decide perscrutar a memória em busca do gosto perfeito. Em seu leito de morte, o grande crítico gastronômico Pierre Arthens é tomado pela última obsessão: lembrar-se do sabor que mais o enfeitiçara. A viagem aos meandros do paladar começa na infância do protagonista, quando as artes culinárias da avó desabrocharam seu talento, e termina na consagração do profissional que celebrava deliciando uma simples sardinha frita ou um inesquecível sorbet de laranja. No caminho, ele descreve a descoberta dos sashimis; a sensualidade dos tomates amorosamente colhidos na horta da casa de sua tia; o primeiro gole de uísque; o aveludado erótico da ostra. Sabores e odores misturam-se na memória do agonizante. Em contraponto às suas recordações surgem as vozes das vítimas de seu cinismo e egoísmo: a mulher e os filhos, a amante, o aluno, o gato de estimação e até mesmo a concierge Renée, que os leitores de Muriel Barbery conheceram em A elegância do ouriço. Para idealizar certos cardápios e receitas de A morte do gourmet, romance traduzido em doze línguas, a autora contou com a colaboração de Pierre Gagnaire, um dos mais conceituados chefs da França, agraciado com três estrelas no Guia Michelin.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788563397102"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8563397109"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 136,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=UbKAEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=UbKAEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=UbKAEAAAQBAJ&printsec=frontcover&dq=intitle:A+morte+do+gourmet+inauthor:Muriel+Barbery%3B+Rosa+Freire+Daguiar&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=UbKAEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=UbKAEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.15,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=UbKAEAAAQBAJ&rdid=book-UbKAEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6150000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_morte_do_gourmet-sample-epub.acsm?id=UbKAEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UbKAEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Para idealizar certos cardápios e receitas de A morte do gourmet, romance traduzido em doze línguas, a autora contou com a colaboração de Pierre Gagnaire, um dos mais conceituados chefs da França, agraciado com três estrelas no Guia ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_6ViEAAAQBAJ",
+      "etag": "syU7dx6qTOA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_6ViEAAAQBAJ",
+      "volumeInfo": {
+        "title": "A elegância do ouriço",
+        "authors": [
+          "Muriel Barbery"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2022-03-04",
+        "description": "Um prédio elegante no centro de Paris; uma desconfiada zeladora de meia-idade, fã de Tolstoi e do Oriente; uma garota cáustica, às turras com a família; um senhor japonês sorridente e misterioso. Com esses ingredientes díspares, Muriel Barbery fez do romance A elegância do ouriço a boa surpresa literária de 2006 na França, onde vendeu mais de 850 mil exemplares. À primeira vista, não se nota grande movimento no número 7 da Rue de Grenelle: o endereço é chique, e os moradores são gente rica e tradicional. Para ingressar no prédio e poder conhecer seus personagens, com suas manias e segredos, será preciso infiltrar um agente ou uma agente ou - por que não? - duas agentes. É justamente o que faz Muriel Barbery em A elegância do ouriço, seu segundo romance. Para começar, dando voz a Renée, que parece ser a zeladora por excelência: baixota, ranzinza e sempre pronta a bater a porta na cara de alguém. Na verdade, uma observadora refinada, ora terna, ora ácida, e um personagem complexo, que apaga as pegadas para que ninguém adivinhe o que guarda na toca: um amor extremado às letras e às artes, sem as nódoas de classe e de esnobismo que mancham o perfil dos seus muitos patrões. E ainda há Paloma, a caçula da família Josse. O pai é um figurão da política, a mãe dondoca tem doutorado em letras, a irmã mais velha jura que é filósofa, mas Paloma conhece bem demais o verso e o reverso da vida familiar para engolir a história oficial. Tanto que se impõe um desafio terrível: ou descobre algum sentido para a vida, ou comete suicídio (seguido de incêndio) no seu aniversário de treze anos. Enquanto a data não chega, mantém duas séries de anotações pessoais e filosóficas: os Pensamentos profundos e o Diário do movimento do mundo, crônicas de suas experiências íntimas e também da vida no prédio. As vozes da garota e da zeladora, primeiro paralelas, depois entrelaçadas, vão desenhando uma espiral em que se misturam argumentos filosóficos, instantes de revelação estética, birras de classe e maldades adolescentes, poemas orientais e filmes blockbuster. As duas filósofas, Renée e Paloma, estão inteiramente entregues a esse ímpeto satírico e devastador, quando chega de mudança o bem-humorado Kakuro Ozu, senhor japonês com nome de cineasta que, sem alarde, saberá salvá-las tanto da mediocridade geral como dos próprios espinhos.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557824399"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557824392"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 356,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=_6ViEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=_6ViEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=_6ViEAAAQBAJ&printsec=frontcover&dq=intitle:A+morte+do+gourmet+inauthor:Muriel+Barbery%3B+Rosa+Freire+Daguiar&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=_6ViEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=_6ViEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.15,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=_6ViEAAAQBAJ&rdid=book-_6ViEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6150000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_eleg%C3%A2ncia_do_ouri%C3%A7o-sample-epub.acsm?id=_6ViEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_6ViEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Com esses ingredientes díspares, Muriel Barbery fez do romance A elegância do ouriço a boa surpresa literária de 2006 na França, onde vendeu mais de 850 mil exemplares. À primeira vista, não se nota grande movimento no número 7 da ..."
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "7BCoBAAAQBAJ",
+      "etag": "Rqw4gUG0cME",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7BCoBAAAQBAJ",
+      "volumeInfo": {
+        "title": "Barreira",
+        "authors": [
+          "Amilcar Bettega"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2013-08-06",
+        "description": "Filha de um imigrante turco estabelecido no sul do Brasil, Fátima - uma jovem fotógrafa - vai viver na Turquia. Lá se envolve com um artista performático de intenções duvidosas e com um autor de guia de viagens francês, divorciado, com uma história emocional difícil e acidentada. Paralelamente a isso, o pai de Fátima retorna pela primeira vez ao seu país natal para reencontrar a filha - mas não a encontra. Empreende então uma busca infrutífera pelas ruas da grande metrópole turca. A procura não rende frutos. E a busca pela filha se torna, aos poucos, a busca pela própria identidade de um homem encerrado entre passado e presente. O sumiço de Fátima encerra outros mistérios, e não só para o pai dela. O inexplicável e o não dito são habilidosamente trabalhados nesta estreia em romance de um dos mais talentosos contistas brasileiros contemporâneos. Barreira é mais um título da coleção Amores Expressos, em que alguns dos melhores autores brasileiros escrevem histórias de amor em ambientes como Dublin, Tóquio, Lisboa e São Petersburgo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580867602"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580867606"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 211,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.12.13.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=7BCoBAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=7BCoBAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=7BCoBAAAQBAJ&dq=intitle:Barreira+inauthor:Amilcar+Bettega&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=7BCoBAAAQBAJ&dq=intitle:Barreira+inauthor:Amilcar+Bettega&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Barreira.html?hl=&id=7BCoBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7BCoBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Barreira é mais um título da coleção Amores Expressos, em que alguns dos melhores autores brasileiros escrevem histórias de amor em ambientes como Dublin, Tóquio, Lisboa e São Petersburgo."
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "dLtRWQM5WjkC",
+      "etag": "hLFXGnfsUK0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/dLtRWQM5WjkC",
+      "volumeInfo": {
+        "title": "Big Jato",
+        "authors": [
+          "Xico Sá"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2012-10-16",
+        "description": "Da boleia do caminhão Big Jato, o escritor, jornalista e cronista Xico Sá traça um retrato ficcional de sua juventude no Cariri, com a entrada na vida adulta, as mudanças afetivas, a descoberta do rock e do amor. Vale do Cariri, início da década de 1970. Um caminhão, apelidado carinhosamente de Big Jato, é destinado a esvaziar as fossas das casas sem encanamento do Crato. No parachoque, a frase \"DIRIGIDO POR MIM, GUIADO POR DEUS\". O garoto ao lado do motorista pensa: \"Não sou um nem o outro\". O caminhão faz parte da vida do garoto. Com seu pai, percorre as ruas da cidade lidando com o dejeto alheio, enquanto acompanha um mundo em transformação. Assim como sua própria infância, algo ali parece estar chegando ao fim, e as mudanças não passam despercebidas aos dois. Em Big Jato, o escritor e cronista Xico Sá cria, a partir de suas memórias, um retrato afetivo de uma juventude passada no Cariri. Estão lá os primeiros encontros com o amor e o rock. As paisagens e as pessoas que ele encontrou. As mudanças nas relações familiares. Um delicado mosaico das descobertas do garoto que enfrenta todas as dificuldades da entrada na vida adulta. Leitores familiarizados com as crônicas e participações televisivas do autor podem se deparar aqui com o mesmo olhar lírico e frequentemente hilariante que Xico costuma dedicar aos relacionamentos e ao futebol. Mas irão se surpreender com a ficção do autor. O que emerge de Big Jato é uma prosa madura, uma novela capaz de encapsular um tempo e um espaço onde humor e drama ocorrem nos pequenos momentos do dia a dia. E na boleia do Big Jato, com os Beatles tocando no rádio.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580864663"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580864666"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 161,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.16.17.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=dLtRWQM5WjkC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=dLtRWQM5WjkC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=dLtRWQM5WjkC&dq=intitle:Big+jato+inauthor:Xico+S%C3%A1&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=dLtRWQM5WjkC&dq=intitle:Big+jato+inauthor:Xico+S%C3%A1&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Big_Jato.html?hl=&id=dLtRWQM5WjkC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=dLtRWQM5WjkC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O que emerge de Big Jato é uma prosa madura, uma novela capaz de encapsular um tempo e um espaço onde humor e drama ocorrem nos pequenos momentos do dia a dia. E na boleia do Big Jato, com os Beatles tocando no rádio."
+      }
+    }
+  ]
+}

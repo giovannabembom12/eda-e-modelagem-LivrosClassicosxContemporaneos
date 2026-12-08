@@ -1,0 +1,299 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "2UjJEAAAQBAJ",
+      "etag": "uqbhTljUoBI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2UjJEAAAQBAJ",
+      "volumeInfo": {
+        "title": "As pequenas chances",
+        "authors": [
+          "Natalia Timerman"
+        ],
+        "publisher": "Todavia",
+        "publishedDate": "2023-08-08",
+        "description": "Da autora de COPO VAZIO, um romance autobiográfico sobre o luto e a memória. Enquanto aguarda um voo, Natalia encontra o médico de cuidados paliativos que atendeu seu pai, Artur. A conversa desperta nela toda a experiência da perda, ainda próxima e repleta de cicatrizes. Artur era médico, então a notícia da volta do câncer vem seguida da certeza da finitude. A morte vira um assunto de família, e acompanhamos com rara delicadeza não apenas o seu declínio físico, mas seus efeitos na vida dos filhos, da esposa e dos netos. À narradora cabe reconstruir todo esse caminho que, embora dramático, vem carregado pela ternura da memória. AS PEQUENAS CHANCES é um romance de extraordinária beleza, uma indagação cortante sobre família, lembrança, judaísmo, vida e morte.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556924694"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556924695"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 197,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.6.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=2UjJEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=2UjJEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=2UjJEAAAQBAJ&printsec=frontcover&dq=intitle:As+pequenas+chances+inauthor:Timerman+Natalia&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=2UjJEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=2UjJEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=2UjJEAAAQBAJ&rdid=book-2UjJEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/As_pequenas_chances-sample-epub.acsm?id=2UjJEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/As_pequenas_chances-sample-pdf.acsm?id=2UjJEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2UjJEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "AS PEQUENAS CHANCES é um romance de extraordinária beleza, uma indagação cortante sobre família, lembrança, judaísmo, vida e morte."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "2UjJEAAAQBAJ",
+      "etag": "f/uXldXsCx0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2UjJEAAAQBAJ",
+      "volumeInfo": {
+        "title": "As pequenas chances",
+        "authors": [
+          "Natalia Timerman"
+        ],
+        "publisher": "Todavia",
+        "publishedDate": "2023-08-08",
+        "description": "Da autora de COPO VAZIO, um romance autobiográfico sobre o luto e a memória. Enquanto aguarda um voo, Natalia encontra o médico de cuidados paliativos que atendeu seu pai, Artur. A conversa desperta nela toda a experiência da perda, ainda próxima e repleta de cicatrizes. Artur era médico, então a notícia da volta do câncer vem seguida da certeza da finitude. A morte vira um assunto de família, e acompanhamos com rara delicadeza não apenas o seu declínio físico, mas seus efeitos na vida dos filhos, da esposa e dos netos. À narradora cabe reconstruir todo esse caminho que, embora dramático, vem carregado pela ternura da memória. AS PEQUENAS CHANCES é um romance de extraordinária beleza, uma indagação cortante sobre família, lembrança, judaísmo, vida e morte.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556924694"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556924695"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 197,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.6.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=2UjJEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=2UjJEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=2UjJEAAAQBAJ&pg=PP11&dq=intitle:As+pequenas+chances+inauthor:Timerman+Natalia&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=2UjJEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=2UjJEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=2UjJEAAAQBAJ&rdid=book-2UjJEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/As_pequenas_chances-sample-epub.acsm?id=2UjJEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/As_pequenas_chances-sample-pdf.acsm?id=2UjJEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2UjJEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "\u003cb\u003eNatalia\u003c/b\u003e Timerman. esvaíra do seu corpo. Ao lado do meu pai até o último instante — Gabi estava com ele quando o coração parou de bater; foi ela quem, de pé junto do leito, enquanto uma enfermeira lhe dava banho, percebeu que ele havia&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "HIfQEQAAQBAJ",
+      "etag": "VvNSMVBY7Rw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/HIfQEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Antes que apague",
+        "authors": [
+          "Natalia Timerman"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2026-05-26",
+        "description": "Ao descrever uma relação entre mãe e filha marcada por um passado doloroso, a autora de Copo vazio e As pequenas chances constrói uma história poderosa sobre os vínculos afetivos. Diagnosticada com Alzheimer, a mãe da narradora perde, em velocidade assombrosa, os traços que definem sua identidade. No luto antecipado desse apagamento, vêm à tona revelações inesperadas sobre o passado materno. Este livro — uma investigação sobre a força da memória e dos laços familiares — atesta o poder da literatura contra o esquecimento. \"Natalia Timerman escreve sobre o que é importante. A mãe é um universo inteiro e, no entanto, é absolutamente humana. Esta verdade não a faz perder o seu milagre. Humanizar a mãe é a maturidade suprema, embora exija tanta dor — ou talvez o seja justamente por isso.\" — JOSÉ LUÍS PEIXOTO \"Enquanto uma memória se perde, a outra se aguça, se transforma, se angustia, se comove, se apazigua. A literatura aqui não é maior nem menor do que a vida, faz-se de sua exata medida. E nós, leitores, contemplamos a força e a ousadia dessa escrita.\" — JULIÁN FUKS \"Um retrato comovente e terno da relação entre uma filha e sua mãe idosa, em meio às memórias que já vão se apagando. Natalia Timerman escreve com sensibilidade singular sobre o poder e a necessidade de lembrar, apesar de tudo.\" — BRUNA DANTAS LOBATO",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535947236"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "853594723X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 180,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=HIfQEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=HIfQEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=HIfQEQAAQBAJ&printsec=frontcover&dq=intitle:As+pequenas+chances+inauthor:Timerman+Natalia&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=HIfQEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=HIfQEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.38,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=HIfQEQAAQBAJ&rdid=book-HIfQEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5380000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Antes_que_apague-sample-epub.acsm?id=HIfQEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=HIfQEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Natalia Timerman escreve com sensibilidade singular sobre o poder e a necessidade de lembrar, apesar de tudo.&quot; — BRUNA DANTAS LOBATO"
+      }
+    }
+  ]
+}

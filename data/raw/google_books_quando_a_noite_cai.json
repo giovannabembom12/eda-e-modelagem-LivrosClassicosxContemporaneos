@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "E1UmDwAAQBAJ",
+      "etag": "yJhovSI+k30",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/E1UmDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Quando a noite cai",
+        "authors": [
+          "Carina Rissi"
+        ],
+        "publisher": "Verus Editora",
+        "publishedDate": "2017-06-01",
+        "description": "Um romance repleto de fantasia, da autora da série Perdida. Briana Pinheiro sabe que não é a pessoa mais sortuda do mundo. Sempre que ela está por perto algo vai mal, especialmente no trabalho. Por isso é tão difícil manter um emprego. E a garota realmente precisa de grana, já que a pensão da família não anda nada bem. Mas esse não é o único motivo pelo qual Briana anda perdendo o sono. Quando a noite cai e o sono vem, ela é transportada para terras distantes: um mundo com espadas, castelos e um guerreiro irlandês que teima em lhe roubar os sonhos... e o coração. Depois de ser demitida — pela terceira vez no mês! —, Briana reúne coragem e esperanças e sai em busca de um novo trabalho. É quando Gael O'Connor cruza seu caminho. O irlandês de olhar misterioso e poucas palavras lhe oferece uma vaga em uma de suas empresas. Só tem um probleminha: seu novo chefe é exatamente igual ao guerreiro dos seus sonhos. Enquanto tenta manter a má sorte longe do escritório, Briana acaba por misturar realidade e fantasia e se apaixona pelo belo, irresistível e enigmático Gael. Em uma viagem à Irlanda, a paixão explode e, com ela, o mundo de Briana, pois a garota vai descobrir que seu conto de fadas está em risco — e que talvez nem mesmo o amor verdadeiro seja capaz de triunfar...",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788576866138"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8576866137"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 637,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.34.31.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=E1UmDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=E1UmDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=E1UmDwAAQBAJ&dq=intitle:Quando+a+noite+cai+inauthor:Carina+Rissi&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=E1UmDwAAQBAJ&dq=intitle:Quando+a+noite+cai+inauthor:Carina+Rissi&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Quando_a_noite_cai.html?hl=&id=E1UmDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=E1UmDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Quando a noite cai e o sono vem, ela é transportada para terras distantes: um mundo com espadas, castelos e um guerreiro irlandês que teima em lhe roubar os sonhos... e o coração."
+      }
+    }
+  ]
+}

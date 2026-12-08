@@ -1,0 +1,68 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "1dweAQAAIAAJ",
+      "etag": "1dUoZA219YU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1dweAQAAIAAJ",
+      "volumeInfo": {
+        "title": "Canalha!",
+        "subtitle": "retrato poético e divertido do homem contemporâneo : crônicas",
+        "authors": [
+          "Carpinejar"
+        ],
+        "publishedDate": "2007",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105132806410"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 336,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=1dweAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=1dweAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=1dweAQAAIAAJ&dq=intitle:Canalha!+inauthor:Carpinejar&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=1dweAQAAIAAJ&dq=intitle:Canalha!+inauthor:Carpinejar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Canalha.html?hl=&id=1dweAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1dweAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

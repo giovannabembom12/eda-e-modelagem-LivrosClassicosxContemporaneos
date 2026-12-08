@@ -1,0 +1,346 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 5,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "r5-TEAAAQBAJ",
+      "etag": "EQKuJaoeYBc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/r5-TEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Os ratos",
+        "authors": [
+          "Dyonelio Machado"
+        ],
+        "publisher": "Todavia",
+        "publishedDate": "2022-11-07",
+        "description": "Obra literária obrigatória para o vestibular FUVEST 2025. Em 28 capítulos curtos, escritos numa prosa descarnada, acompanhamos a perambulação do pobre homem por uma então provinciana Porto Alegre. De bonde ou a pé, Naziazeno atravessa ruas mergulhado em um estado de angústia existencial. Uma série de desencontros e rejeições reforça o cenário de vulnerabilidades, tanto sociais quanto psicológicas, que servem de motor para o romance. Publicado em 1935, Os ratos só foi instigar a crítica algumas décadas depois.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556923673"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556923672"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 188,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=r5-TEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=r5-TEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=r5-TEAAAQBAJ&printsec=frontcover&dq=intitle:Os+ratos+inauthor:Dyonelio+Machado&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=r5-TEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=r5-TEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=r5-TEAAAQBAJ&rdid=book-r5-TEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_ratos-sample-epub.acsm?id=r5-TEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_ratos-sample-pdf.acsm?id=r5-TEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=r5-TEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Uma série de desencontros e rejeições reforça o cenário de vulnerabilidades, tanto sociais quanto psicológicas, que servem de motor para o romance. Publicado em 1935, Os ratos só foi instigar a crítica algumas décadas depois."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "N5gsAQAAMAAJ",
+      "etag": "CiDT6Kj0leo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/N5gsAQAAMAAJ",
+      "volumeInfo": {
+        "title": "Os ratos",
+        "subtitle": "romance",
+        "authors": [
+          "Dyonelio Machado"
+        ],
+        "publishedDate": "1984",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "NWU:35556019383645"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 164,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=N5gsAQAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=N5gsAQAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=N5gsAQAAMAAJ&q=intitle:Os+ratos+inauthor:Dyonelio+Machado&dq=intitle:Os+ratos+inauthor:Dyonelio+Machado&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=N5gsAQAAMAAJ&dq=intitle:Os+ratos+inauthor:Dyonelio+Machado&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Os_ratos.html?hl=&id=N5gsAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=N5gsAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "52rVZwEACAAJ",
+      "etag": "MHTfGKb2vfA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/52rVZwEACAAJ",
+      "volumeInfo": {
+        "title": "Os Ratos. 5.ed",
+        "authors": [
+          "Dyonelio Machado"
+        ],
+        "publishedDate": "1974",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:683388219"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 161,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=52rVZwEACAAJ&dq=intitle:Os+ratos+inauthor:Dyonelio+Machado&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=52rVZwEACAAJ&dq=intitle:Os+ratos+inauthor:Dyonelio+Machado&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Os_Ratos_5_ed.html?hl=&id=52rVZwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=52rVZwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "0QstAAAAIAAJ",
+      "etag": "Fk2YL4l/rpQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0QstAAAAIAAJ",
+      "volumeInfo": {
+        "title": "O louco do Catí",
+        "subtitle": "aventura",
+        "authors": [
+          "Dyonelio Machado"
+        ],
+        "publishedDate": "1942",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UCAL:B3792102"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 304,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.10.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=0QstAAAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=0QstAAAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=0QstAAAAIAAJ&q=intitle:Os+ratos+inauthor:Dyonelio+Machado&dq=intitle:Os+ratos+inauthor:Dyonelio+Machado&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=0QstAAAAIAAJ&dq=intitle:Os+ratos+inauthor:Dyonelio+Machado&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_louco_do_Cat%C3%AD.html?hl=&id=0QstAAAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0QstAAAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "o7buAAAAMAAJ",
+      "etag": "aV1HUtvCPas",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/o7buAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Dyonelio Machado",
+        "subtitle": "o homem, a obra",
+        "authors": [
+          "Enedy Rodrigues Till"
+        ],
+        "publishedDate": "1995",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "IND:30000056197407"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 260,
+        "printType": "BOOK",
+        "categories": [
+          "Authors, Brazilian"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=o7buAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=o7buAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=o7buAAAAMAAJ&q=intitle:Os+ratos+inauthor:Dyonelio+Machado&dq=intitle:Os+ratos+inauthor:Dyonelio+Machado&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=o7buAAAAMAAJ&dq=intitle:Os+ratos+inauthor:Dyonelio+Machado&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Dyonelio_Machado.html?hl=&id=o7buAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=o7buAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

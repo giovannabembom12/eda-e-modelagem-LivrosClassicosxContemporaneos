@@ -1,0 +1,206 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "94wwDwAAQBAJ",
+      "etag": "em3/ZOxYjwg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/94wwDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Tartarugas até lá embaixo",
+        "authors": [
+          "John Green"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2017-10-10",
+        "description": "Depois de seis anos, milhões de livros vendidos, dois filmes de sucesso e uma legião de fãs apaixonados ao redor do mundo, John Green, o autor do inesquecível A culpa é das estrelas, lança o mais pessoal de todos os seus livros: Tartarugas até lá embaixo. A história acompanha a jornada de Aza Holmes, uma menina de 16 anos que sai em busca de um bilionário misteriosamente desaparecido – quem encontrá-lo receberá uma polpuda recompensa em dinheiro – enquanto tenta lidar com o próprio transtorno obsessivo-compulsivo (TOC). Repleto de referências da vida do autor – entre elas, a tão marcada paixão pela cultura pop e o TOC, distúrbio mental que o afeta desde a infância –, Tartarugas até lá embaixo tem tudo o que fez de John Green um dos mais queridos autores contemporâneos. Um livro incrível, recheado de frases sublinháveis, que fala de amizades duradouras e reencontros inesperados, fan-fics de Star Wars e – por que não? – peculiares répteis neozelandeses.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551002032"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8551002031"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 267,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 3,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.16.15.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=94wwDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=94wwDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=94wwDwAAQBAJ&pg=PT1&dq=intitle:Tartarugas+at%C3%A9+l%C3%A1+embaixo+inauthor:John+Green%3B+Ana+Rodrigues&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=94wwDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=94wwDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=94wwDwAAQBAJ&rdid=book-94wwDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Tartarugas_at%C3%A9_l%C3%A1_embaixo-sample-epub.acsm?id=94wwDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Tartarugas_at%C3%A9_l%C3%A1_embaixo-sample-pdf.acsm?id=94wwDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=94wwDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... complexas e observações verdadeiras e devastadoras . &quot; SCHOOL LIBRARY JOURNAL &quot; O ESTILO DE \u003cb\u003eGREEN\u003c/b\u003e é esplèndido , uma voz que combina PERFEITAMENTE com sua obra . &quot; BOOKLIST TARTARUGAS \u003cb\u003eATÉ LA EMBAIXO\u003c/b\u003e JOHN \u003cb\u003eGREEN\u003c/b\u003e Tradução de \u003cb\u003eAna Rodrigues\u003c/b\u003e."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "94wwDwAAQBAJ",
+      "etag": "Gr2wyiJK+Ho",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/94wwDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Tartarugas até lá embaixo",
+        "authors": [
+          "John Green"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2017-10-10",
+        "description": "Depois de seis anos, milhões de livros vendidos, dois filmes de sucesso e uma legião de fãs apaixonados ao redor do mundo, John Green, o autor do inesquecível A culpa é das estrelas, lança o mais pessoal de todos os seus livros: Tartarugas até lá embaixo. A história acompanha a jornada de Aza Holmes, uma menina de 16 anos que sai em busca de um bilionário misteriosamente desaparecido – quem encontrá-lo receberá uma polpuda recompensa em dinheiro – enquanto tenta lidar com o próprio transtorno obsessivo-compulsivo (TOC). Repleto de referências da vida do autor – entre elas, a tão marcada paixão pela cultura pop e o TOC, distúrbio mental que o afeta desde a infância –, Tartarugas até lá embaixo tem tudo o que fez de John Green um dos mais queridos autores contemporâneos. Um livro incrível, recheado de frases sublinháveis, que fala de amizades duradouras e reencontros inesperados, fan-fics de Star Wars e – por que não? – peculiares répteis neozelandeses.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551002032"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8551002031"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 267,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 3,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.16.15.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=94wwDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=94wwDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=94wwDwAAQBAJ&printsec=frontcover&dq=intitle:Tartarugas+at%C3%A9+l%C3%A1+embaixo+inauthor:John+Green%3B+Ana+Rodrigues&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=94wwDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=94wwDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=94wwDwAAQBAJ&rdid=book-94wwDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Tartarugas_at%C3%A9_l%C3%A1_embaixo-sample-epub.acsm?id=94wwDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Tartarugas_at%C3%A9_l%C3%A1_embaixo-sample-pdf.acsm?id=94wwDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=94wwDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Depois de seis anos, milhões de livros vendidos, dois filmes de sucesso e uma legião de fãs apaixonados ao redor do mundo, John Green, o autor do inesquecível A culpa é das estrelas, lança o mais pessoal de todos os seus livros: ..."
+      }
+    }
+  ]
+}

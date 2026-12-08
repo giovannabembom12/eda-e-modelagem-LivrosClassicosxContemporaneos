@@ -1,0 +1,202 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "KyIaEQAAQBAJ",
+      "etag": "pgRQMUoY8EU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/KyIaEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Pequena Coreografia do Adeus",
+        "authors": [
+          "Aline Bei"
+        ],
+        "publisher": "Infinito Particular",
+        "publishedDate": "2023-07-13",
+        "description": "Com o talento capaz de conjugar numa única frase opostos como beleza e feiura, sofrimento e afeto, leveza e violência, Aline Bei conquistou uma legião de fãs com O Peso do Pássaro Morto, surgindo como uma das grandes revelações da literatura brasileira contemporânea. Neste novo romance, a autora consolida o seu estilo único — que explora habilmente ritmo, imagens e forma narrativa — e constrói uma trama inesquecível sobre autodescoberta, amor e trauma. A protagonista é Julia, uma jovem que chegou à vida adulta tentando juntar os cacos de um relacionamento destroçado: a sua mãe não suporta a ideia de ter sido abandonada pelo marido, enquanto o pai não suporta a ideia de ter sido casado. Ela cresceu sufocada por uma atmosfera de brigas constantes e falta de afeto e, pouco a pouco, tenta desvencilhar-se da bagagem emocional familiar. Entre lembranças da infância e da adolescência — que moldaram quem ela é — e sonhos para o futuro — que podem ajudá-la a tornar-se quem ela quer ser —, Julia ensaia a sua própria coreografia, numa sequência de movimentos de aproximação e afastamento dos seus pais que lhe traz marcas indeléveis. Ao longo desse processo, ora consolador ora angustiante, ela encontra uma série de personagens que a ajudam a enfrentar a solidão e dar sentido à sua história: uma dona de pensão, um pugilista aposentado, uma proprietária de um café e um misterioso escritor. Com a sensibilidade poética que captura a beleza, até mesmo dos sentimentos mais dolorosos, Pequena Coreografia do Adeus é um romance emocionante que examina o poder devastador das relações humanas — e das possibilidades de encontrar ternura onde menos se espera.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789899150409"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9899150401"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 218,
+        "printType": "BOOK",
+        "categories": [
+          "Poetry"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=KyIaEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=KyIaEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=KyIaEQAAQBAJ&printsec=frontcover&dq=intitle:Pequena+coreografia+do+adeus+inauthor:Aline+Bei&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=KyIaEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=KyIaEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=KyIaEQAAQBAJ&rdid=book-KyIaEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Pequena_Coreografia_do_Adeus-sample-epub.acsm?id=KyIaEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Pequena_Coreografia_do_Adeus-sample-pdf.acsm?id=KyIaEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=KyIaEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Com a sensibilidade poética que captura a beleza, até mesmo dos sentimentos mais dolorosos, Pequena Coreografia do Adeus é um romance emocionante que examina o poder devastador das relações humanas — e das possibilidades de encontrar ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "KyIaEQAAQBAJ",
+      "etag": "32t2jAc5mJ4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/KyIaEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Pequena Coreografia do Adeus",
+        "authors": [
+          "Aline Bei"
+        ],
+        "publisher": "Infinito Particular",
+        "publishedDate": "2023-07-13",
+        "description": "Com o talento capaz de conjugar numa única frase opostos como beleza e feiura, sofrimento e afeto, leveza e violência, Aline Bei conquistou uma legião de fãs com O Peso do Pássaro Morto, surgindo como uma das grandes revelações da literatura brasileira contemporânea. Neste novo romance, a autora consolida o seu estilo único — que explora habilmente ritmo, imagens e forma narrativa — e constrói uma trama inesquecível sobre autodescoberta, amor e trauma. A protagonista é Julia, uma jovem que chegou à vida adulta tentando juntar os cacos de um relacionamento destroçado: a sua mãe não suporta a ideia de ter sido abandonada pelo marido, enquanto o pai não suporta a ideia de ter sido casado. Ela cresceu sufocada por uma atmosfera de brigas constantes e falta de afeto e, pouco a pouco, tenta desvencilhar-se da bagagem emocional familiar. Entre lembranças da infância e da adolescência — que moldaram quem ela é — e sonhos para o futuro — que podem ajudá-la a tornar-se quem ela quer ser —, Julia ensaia a sua própria coreografia, numa sequência de movimentos de aproximação e afastamento dos seus pais que lhe traz marcas indeléveis. Ao longo desse processo, ora consolador ora angustiante, ela encontra uma série de personagens que a ajudam a enfrentar a solidão e dar sentido à sua história: uma dona de pensão, um pugilista aposentado, uma proprietária de um café e um misterioso escritor. Com a sensibilidade poética que captura a beleza, até mesmo dos sentimentos mais dolorosos, Pequena Coreografia do Adeus é um romance emocionante que examina o poder devastador das relações humanas — e das possibilidades de encontrar ternura onde menos se espera.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789899150409"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9899150401"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 218,
+        "printType": "BOOK",
+        "categories": [
+          "Poetry"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=KyIaEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=KyIaEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=KyIaEQAAQBAJ&pg=PT117&dq=intitle:Pequena+coreografia+do+adeus+inauthor:Aline+Bei&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=KyIaEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=KyIaEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=KyIaEQAAQBAJ&rdid=book-KyIaEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Pequena_Coreografia_do_Adeus-sample-epub.acsm?id=KyIaEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Pequena_Coreografia_do_Adeus-sample-pdf.acsm?id=KyIaEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=KyIaEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Aline \u003cb\u003eBei\u003c/b\u003e. Terra vivo neste quarto de pensão e porque já estou aqui há algum tempo sinto - o como uma continuação do meu corpo . chego da rua abro a porta e é como se o meu espírito pudesse voar por essas paredes sem que eu morra por ele&nbsp;..."
+      }
+    }
+  ]
+}

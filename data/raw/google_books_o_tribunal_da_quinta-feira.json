@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "oLpHDQAAQBAJ",
+      "etag": "g7hFwOSFpKg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/oLpHDQAAQBAJ",
+      "volumeInfo": {
+        "title": "O tribunal da quinta-feira",
+        "authors": [
+          "Michel Laub"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2016-11-11",
+        "description": "O mais novo e explosivo romance do premiado autor de Diário da queda. Um publicitário faz confissões por e-mail ao melhor amigo. Os textos falam de sexo e amor, casamento e traição, usando termos e piadas ofensivas que contam a história de uma longa crise pessoal. Quando a ex-mulher do protagonista faz cópias das mensagens e as distribui, tem início o escândalo que é o centro deste romance explosivo. O fio condutor da história, que une o destino dos personagens diante de um tribunal inusitado, são os reflexos tardios e ainda hoje incômodos da epidemia da aids, e o que está em jogo são os limites do que entendemos por tolerância — mas para chegarmos a eles é preciso ir além do que seria uma literatura \"correta\" ao tratar de homofobia, assédio, violência, empatia, liberdade e solidariedade.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543808017"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8543808014"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 170,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.5.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=oLpHDQAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=oLpHDQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=oLpHDQAAQBAJ&dq=intitle:O+tribunal+da+quinta-feira+inauthor:Michel+Laub&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=oLpHDQAAQBAJ&dq=intitle:O+tribunal+da+quinta-feira+inauthor:Michel+Laub&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_tribunal_da_quinta_feira.html?hl=&id=oLpHDQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=oLpHDQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O mais novo e explosivo romance do premiado autor de Diário da queda."
+      }
+    }
+  ]
+}

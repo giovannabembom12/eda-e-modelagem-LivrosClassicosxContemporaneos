@@ -1,0 +1,336 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 4,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "t4PgEAAAQBAJ",
+      "etag": "9JqV+9GUrXY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/t4PgEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Princesa das águas",
+        "authors": [
+          "Paula Pimenta"
+        ],
+        "publisher": "Galera",
+        "publishedDate": "2023-10-31",
+        "description": "Uma releitura da história da Pequena Sereia, com a marca de Paula Pimenta, uma das mais importantes autoras brasileiras da atualidade. Em Princesa das águas Arielle Botrel é uma nadadora famosa, prestes a viver o maior desafio de sua vida: participar das Olimpíadas pela primeira vez. Porém, ao contrário do que todos pensam, ela não possui tudo que deseja. Por ser a filha caçula de uma grande família, a garota é muito protegida e, apesar das medalhas e dos troféus, sonha com uma vida diferente, onde possa ser livre. Até que um dia um acidente faz tudo mudar. Arielle é apresentada a um mundo diferente... E nele existe alguém que vira sua vida de cabeça para baixo. Porém, para conquistá-lo, ela terá que abrir mão de sua voz. Será que Arielle vai conseguir conquistar esse príncipe sem palavras? E se no coração dele já existir outra princesa?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559813841"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6559813843"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 298,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=t4PgEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=t4PgEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=t4PgEAAAQBAJ&printsec=frontcover&dq=intitle:Princesa+das+%C3%A1guas+inauthor:Paula+Pimenta&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=t4PgEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=t4PgEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=t4PgEAAAQBAJ&rdid=book-t4PgEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Princesa_das_%C3%A1guas-sample-epub.acsm?id=t4PgEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Princesa_das_%C3%A1guas-sample-pdf.acsm?id=t4PgEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=t4PgEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em Princesa das águas Arielle Botrel é uma nadadora famosa, prestes a viver o maior desafio de sua vida: participar das Olimpíadas pela primeira vez. Porém, ao contrário do que todos pensam, ela não possui tudo que deseja."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "t4PgEAAAQBAJ",
+      "etag": "VEpTM1MFGso",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/t4PgEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Princesa das águas",
+        "authors": [
+          "Paula Pimenta"
+        ],
+        "publisher": "Galera",
+        "publishedDate": "2023-10-31",
+        "description": "Uma releitura da história da Pequena Sereia, com a marca de Paula Pimenta, uma das mais importantes autoras brasileiras da atualidade. Em Princesa das águas Arielle Botrel é uma nadadora famosa, prestes a viver o maior desafio de sua vida: participar das Olimpíadas pela primeira vez. Porém, ao contrário do que todos pensam, ela não possui tudo que deseja. Por ser a filha caçula de uma grande família, a garota é muito protegida e, apesar das medalhas e dos troféus, sonha com uma vida diferente, onde possa ser livre. Até que um dia um acidente faz tudo mudar. Arielle é apresentada a um mundo diferente... E nele existe alguém que vira sua vida de cabeça para baixo. Porém, para conquistá-lo, ela terá que abrir mão de sua voz. Será que Arielle vai conseguir conquistar esse príncipe sem palavras? E se no coração dele já existir outra princesa?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559813841"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6559813843"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 298,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=t4PgEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=t4PgEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=t4PgEAAAQBAJ&pg=PT2&dq=intitle:Princesa+das+%C3%A1guas+inauthor:Paula+Pimenta&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=t4PgEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=t4PgEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=t4PgEAAAQBAJ&rdid=book-t4PgEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Princesa_das_%C3%A1guas-sample-epub.acsm?id=t4PgEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Princesa_das_%C3%A1guas-sample-pdf.acsm?id=t4PgEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=t4PgEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Paula \u003cb\u003ePimenta\u003c/b\u003e. Paula \u003cb\u003ePimenta\u003c/b\u003e Princesa das \u003cb\u003eAguas\u003c/b\u003e 1a edição Galera | RIO DE JANEIRO 2016 CIP-BRASIL. CATALOGAÇÃO NA PUBLICAÇÃO SINDICATO NACIONAL DOS EDITORES DE LIVROS,"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "1Lw7jwEACAAJ",
+      "etag": "eifr7zCrh5U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1Lw7jwEACAAJ",
+      "volumeInfo": {
+        "title": "Princesa Adormecida",
+        "publishedDate": "2014",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8501034207"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501034205"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 189,
+        "printType": "BOOK",
+        "averageRating": 5,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=1Lw7jwEACAAJ&dq=intitle:Princesa+das+%C3%A1guas+inauthor:Paula+Pimenta&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=1Lw7jwEACAAJ&dq=intitle:Princesa+das+%C3%A1guas+inauthor:Paula+Pimenta&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Princesa_Adormecida.html?hl=&id=1Lw7jwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1Lw7jwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "idgmAAAAQBAJ",
+      "etag": "unauURA/9pw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/idgmAAAAQBAJ",
+      "volumeInfo": {
+        "title": "O Livro das Princesas",
+        "authors": [
+          "Meg Cabot",
+          "Lauren Kate",
+          "Paula Pimenta",
+          "Patrícia Barboza"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2013-07-23",
+        "description": "As mais populares autoras contemporâneas norte-americanas, Meg Cabot (\"Diário Da Princesa\" e \"A Mediadora\") e Lauren Kate (\"Fallen\"), se unem às brasileiras e igualmente bem-sucedidas Paula Pimenta (\"Fazendo Meu Filme\") e Patricia Barboza (\"As Mais\") em uma coletânea que reinventa contos de fadas clássicos.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501404657"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501404659"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 241,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.5.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=idgmAAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=idgmAAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=idgmAAAAQBAJ&dq=intitle:Princesa+das+%C3%A1guas+inauthor:Paula+Pimenta&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=idgmAAAAQBAJ&dq=intitle:Princesa+das+%C3%A1guas+inauthor:Paula+Pimenta&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_Livro_das_Princesas.html?hl=&id=idgmAAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=idgmAAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "As mais populares autoras contemporâneas norte-americanas, Meg Cabot (&quot;Diário Da Princesa&quot; e &quot;A Mediadora&quot;) e Lauren Kate (&quot;Fallen&quot;), se unem às brasileiras e igualmente bem-sucedidas Paula Pimenta (&quot;Fazendo Meu Filme&quot;) e Patricia ..."
+      }
+    }
+  ]
+}

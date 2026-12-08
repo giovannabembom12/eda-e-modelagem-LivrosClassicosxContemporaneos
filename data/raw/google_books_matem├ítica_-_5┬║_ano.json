@@ -1,0 +1,254 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "mcdEDwAAQBAJ",
+      "etag": "qMg4eyX+OFE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mcdEDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Almanaque do Estudante Extra",
+        "subtitle": "Edição 19 - Matemática",
+        "authors": [
+          "Almanaque do Estudante",
+          "Matemática",
+          "Educação",
+          "On Line Editora"
+        ],
+        "publisher": "On Line Editora",
+        "publishedDate": "2017-12-29",
+        "description": "O almanaque que você tem em mãos, lançando mão de textos objetivos, diagramas, gráficos, demonstrações e exercícios, o guiará através de todos os desafiadores caminhos da Matemática, da álgebra à trigonometria, passando pelas geometrias plana, espacial e analítica. O conhecimento está à sua espera. Venha conosco.",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 112,
+        "printType": "BOOK",
+        "categories": [
+          "Reference"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=mcdEDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=mcdEDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=mcdEDwAAQBAJ&printsec=frontcover&dq=intitle:Matem%C3%A1tica+-+5%C2%BA+ano+inauthor:Matem%C3%A1tica+-+5%C2%BA+ano&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=mcdEDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=mcdEDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 3.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=mcdEDwAAQBAJ&rdid=book-mcdEDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 3990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Almanaque_do_Estudante_Extra-sample-epub.acsm?id=mcdEDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Almanaque_do_Estudante_Extra-sample-pdf.acsm?id=mcdEDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mcdEDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O almanaque que você tem em mãos, lançando mão de textos objetivos, diagramas, gráficos, demonstrações e exercícios, o guiará através de todos os desafiadores caminhos da Matemática, da álgebra à trigonometria, passando pelas ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ICs2DwAAQBAJ",
+      "etag": "hnzTbKnEhbw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ICs2DwAAQBAJ",
+      "volumeInfo": {
+        "title": "Almanaque do Estudante Extra",
+        "subtitle": "Edição 26 - Matemática",
+        "authors": [
+          "Almanaque do Estudante",
+          "Matemática",
+          "Educação",
+          "On Line Editora"
+        ],
+        "publisher": "On Line Editora",
+        "publishedDate": "2017-09-18",
+        "description": "O almanaque que você tem em mãos, lançando mão de textos objetivos, diagramas, gráficos, demonstrações e exercícios, o guiará através de todos os desafiadores caminhos da Matemática, da álgebra à trigonometria, passando pelas geometrias plana, espacial e analítica. O conhecimento está à sua espera. Venha conosco.",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 112,
+        "printType": "BOOK",
+        "categories": [
+          "Reference"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ICs2DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ICs2DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ICs2DwAAQBAJ&printsec=frontcover&dq=intitle:Matem%C3%A1tica+-+5%C2%BA+ano+inauthor:Matem%C3%A1tica+-+5%C2%BA+ano&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=ICs2DwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ICs2DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 3.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=ICs2DwAAQBAJ&rdid=book-ICs2DwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 3990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Almanaque_do_Estudante_Extra-sample-epub.acsm?id=ICs2DwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Almanaque_do_Estudante_Extra-sample-pdf.acsm?id=ICs2DwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ICs2DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O almanaque que você tem em mãos, lançando mão de textos objetivos, diagramas, gráficos, demonstrações e exercícios, o guiará através de todos os desafiadores caminhos da Matemática, da álgebra à trigonometria, passando pelas ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "jipdAAAAMAAJ",
+      "etag": "/WBSjKXzfxE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/jipdAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Pós-graduação em matemática e estatística matemática",
+        "authors": [
+          "Instituto de Matemática Pura e Aplicada (Brazil)"
+        ],
+        "publishedDate": "1976",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173023339411"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 100,
+        "printType": "BOOK",
+        "categories": [
+          "Mathematics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=jipdAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=jipdAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=jipdAAAAMAAJ&q=intitle:Matem%C3%A1tica+-+5%C2%BA+ano+inauthor:Matem%C3%A1tica+-+5%C2%BA+ano&dq=intitle:Matem%C3%A1tica+-+5%C2%BA+ano+inauthor:Matem%C3%A1tica+-+5%C2%BA+ano&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=jipdAAAAMAAJ&dq=intitle:Matem%C3%A1tica+-+5%C2%BA+ano+inauthor:Matem%C3%A1tica+-+5%C2%BA+ano&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/P%C3%B3s_gradua%C3%A7%C3%A3o_em_matem%C3%A1tica_e_estat.html?hl=&id=jipdAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=jipdAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

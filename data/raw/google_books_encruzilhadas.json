@@ -1,0 +1,200 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "UXyzEAAAQBAJ",
+      "etag": "ZuAKr21MQLg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UXyzEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Encruzilhadas",
+        "authors": [
+          "Jonathan Franzen"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2023-05-12",
+        "description": "Neste romance cuja ação se desenrola praticamente em um único dia, Jonathan Franzen constrói a história de uma família do Meio-Oeste em um momento de crise moral e religiosa. É 23 de dezembro de 1971 e a previsão é de um inverno rigoroso em Chicago. Russ Hildebrandt, pastor associado de uma igreja protestante suburbana, está prestes a se libertar de um casamento infeliz — a menos que sua esposa, Marion, decida ser mais rápida que ele. O filho mais velho do casal, Clem, decidiu largar os estudos e se alistar para lutar na Guerra do Vietnã. A irmã de Clem, Becky, uma das garotas populares da escola, está flertando com a contracultura, enquanto o irmão dela, Perry, vende drogas para alunos da sétima série, mas decidiu que quer ser uma pessoa melhor. Cada um desses personagens busca uma liberdade que os outros põem em xeque. Os romances de Jonathan Franzen são aclamados pela construção de personagens e por seu olhar atento às questões americanas. Em Encruzilhadas, o autor de Pureza e As correções joga luz sobre duas gerações imersas em um mundo marcado por mudanças e contradições — e que dialoga diretamente com o presente. \"Com seu estilo extraordinário e atenção incansável às maquinações de uma família, Encruzilhadas tem a marca de Franzen, mas com uma nítida evolução. Uma análise eletrizante das complexidades de uma vida ética.\" — The Washington Post",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559215980"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6559215989"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 819,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.5.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=UXyzEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=UXyzEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=UXyzEAAAQBAJ&printsec=frontcover&dq=intitle:Encruzilhadas+inauthor:Jonathan+Franzen&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=UXyzEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=UXyzEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=UXyzEAAAQBAJ&rdid=book-UXyzEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Encruzilhadas-sample-epub.acsm?id=UXyzEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UXyzEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em Encruzilhadas, o autor de Pureza e As correções joga luz sobre duas gerações imersas em um mundo marcado por mudanças e contradições — e que dialoga diretamente com o presente."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "UXyzEAAAQBAJ",
+      "etag": "O9V6CNOKMGk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UXyzEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Encruzilhadas",
+        "authors": [
+          "Jonathan Franzen"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2023-05-12",
+        "description": "Neste romance cuja ação se desenrola praticamente em um único dia, Jonathan Franzen constrói a história de uma família do Meio-Oeste em um momento de crise moral e religiosa. É 23 de dezembro de 1971 e a previsão é de um inverno rigoroso em Chicago. Russ Hildebrandt, pastor associado de uma igreja protestante suburbana, está prestes a se libertar de um casamento infeliz — a menos que sua esposa, Marion, decida ser mais rápida que ele. O filho mais velho do casal, Clem, decidiu largar os estudos e se alistar para lutar na Guerra do Vietnã. A irmã de Clem, Becky, uma das garotas populares da escola, está flertando com a contracultura, enquanto o irmão dela, Perry, vende drogas para alunos da sétima série, mas decidiu que quer ser uma pessoa melhor. Cada um desses personagens busca uma liberdade que os outros põem em xeque. Os romances de Jonathan Franzen são aclamados pela construção de personagens e por seu olhar atento às questões americanas. Em Encruzilhadas, o autor de Pureza e As correções joga luz sobre duas gerações imersas em um mundo marcado por mudanças e contradições — e que dialoga diretamente com o presente. \"Com seu estilo extraordinário e atenção incansável às maquinações de uma família, Encruzilhadas tem a marca de Franzen, mas com uma nítida evolução. Uma análise eletrizante das complexidades de uma vida ética.\" — The Washington Post",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559215980"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6559215989"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 819,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.5.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=UXyzEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=UXyzEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=UXyzEAAAQBAJ&pg=PT107&dq=intitle:Encruzilhadas+inauthor:Jonathan+Franzen&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=UXyzEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=UXyzEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=UXyzEAAAQBAJ&rdid=book-UXyzEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Encruzilhadas-sample-epub.acsm?id=UXyzEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UXyzEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Jonathan \u003cb\u003eFranzen\u003c/b\u003e. própria . Estou um pouco preocupado com o que desencadeamos . Com o que eu desencadeei . Estou preocupado que , se não acabar nos levando de volta a Deus , isso não passe de um tipo intenso de experimento psicológico&nbsp;..."
+      }
+    }
+  ]
+}

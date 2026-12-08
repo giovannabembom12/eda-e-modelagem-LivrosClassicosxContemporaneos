@@ -1,0 +1,48 @@
+User-agent: *
+
+Disallow: /services/
+Disallow: /refactoring/
+Disallow: /novo-cart
+Disallow: /lista-de-desejos
+Disallow: /listas
+Disallow: /api/minicart
+Disallow: /api/zipcode/geolocate
+Disallow: /api/zipcode//eligible
+Disallow: /api/zipcode/eligible
+Disallow: /api/events/
+Disallow: /api/v1/events/
+Disallow: /api/daily-offer
+Disallow: /intake/v2/rum/
+Disallow: /nav-api/api/wishlist/all
+Disallow: /nav-api/api/wishlist/
+
+User-agent: Mediapartners-Google
+User-agent: AdsBot-Google
+User-agent: Googlebot
+User-agent: Googlebot-Image
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: Gemini-Deep-Research
+User-Agent: PerplexityBot
+User-Agent: Perplexity-User
+User-agent: meta-externalagent
+User-agent: Google-NotebookLM
+User-agent: Copilot
+User-agent: DuckAssistBot
+User-agent: CCBot
+Allow: /
+
+User-agent: EtaoSpider
+User-agent: Scrapy
+User-agent: PetalBot
+User-agent: Devin
+User-agent: omgili
+User-agent: AI2Bot
+User-agent: PanguBot
+User-agent: MistralAI-User
+User-agent: Diffbot
+User-agent: Sidetrade indexer bot
+User-agent: Ai2Bot-Dolma
+User-agent: ClaudeBot
+User-agent: Claude-User
+Disallow: /

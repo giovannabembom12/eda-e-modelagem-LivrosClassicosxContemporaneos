@@ -1,0 +1,149 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "n6TRHAeCsUEC",
+      "etag": "X22xC1AnE+o",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/n6TRHAeCsUEC",
+      "volumeInfo": {
+        "title": "A menina que brincava com fogo",
+        "authors": [
+          "Stieg Larsson"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2009-04-13",
+        "description": "\"Não há inocentes. Apenas diferentes graus de responsabilidade\", raciocina Lisbeth Salander, protagonista de A menina que brincava com fogo, de Stieg Larsson. O autor - um jornalista sueco especializado em desmascarar organizações de extrema direita em seu país - morreu sem presenciar o sucesso de sua premiada saga policial, que, somente na Europa, já vendeu mais de 6,5 milhões de exemplares. Nada é o que parece ser nas histórias de Larsson. A própria Lisbeth parece uma garota frágil, mas é uma mulher determinada, ardilosa, perita tanto nas artimanhas da ciberpirataria quanto nas táticas do pugilismo, que sabe atacar com precisão quando se vê acuada. Mikael Blomkvist pode parecer apenas um jornalista em busca de um furo, mas no fundo é um investigador obstinado em desenterrar os crimes obscuros da sociedade sueca, sejam os cometidos por repórteres sensacionalistas, sejam os praticados por magistrados corruptos ou ainda aqueles perpetrados por lobos em pele de cordeiro. Um destes, o tutor de Lisbeth, foi morto a tiros. Na mesma noite, contudo, dois cordeiros também foram assassinados: um jornalista e uma criminologista que estavam prestes a denunciar uma rede de tráfico de mulheres. A arma usada nos crimes - um Colt 45 Magnum - não só foi a mesma como nela foram encontradas as impressões digitais de Lisbeth. Procurada por triplo homicídio, a moça desaparece. Mikael sabe que ela apenas está esperando o momento certo para provar que não é culpada e fazer justiça - a seu modo. Mas ele também sabe que precisa encontrá-la o mais rapidamente possível, pois mesmo uma jovem tão talentosa pode deparar-se com inimigos muito mais formidáveis - e que, se a polícia ou os bandidos a acharem primeiro, o resultado pode ser funesto, para ambos os lados. A menina que brincava com fogo segue as regras clássicas dos melhores thrillers, aplicando-as a elementos contemporâneos, como as novas tecnologias e os ícones da cultura pop. O resultado é um romance ao mesmo tempo movimentado e sangrento, intrigante e impossível de ser deixado de lado.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788563397133"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8563397133"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 633,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.18.18.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=n6TRHAeCsUEC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=n6TRHAeCsUEC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=n6TRHAeCsUEC&dq=intitle:A+menina+que+brincava+com+fogo+inauthor:Stieg+Larsson%3B+Dorothee+de+Bruchard&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=n6TRHAeCsUEC&dq=intitle:A+menina+que+brincava+com+fogo+inauthor:Stieg+Larsson%3B+Dorothee+de+Bruchard&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_menina_que_brincava_com_fogo.html?hl=&id=n6TRHAeCsUEC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=n6TRHAeCsUEC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Não há inocentes. Apenas diferentes graus de responsabilidade&quot;, raciocina Lisbeth Salander, protagonista de A menina que brincava com fogo, de Stieg Larsson."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "CQSe0AEACAAJ",
+      "etag": "jLV1x+nSMyQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/CQSe0AEACAAJ",
+      "volumeInfo": {
+        "title": "The girl with the dragon tattoo [Korean]",
+        "authors": [
+          "Stieg Larsson"
+        ],
+        "publishedDate": "2008",
+        "description": "\"Forty years ago, Harriet Vanger disappeared off the secluded island owned and inhabited by the powerful Vanger family. There was no corpse, no witnesses, no evidence. But her uncle, Henrik, is convinced that she was murdered by someone in her own family - the deeply dysfunctional Vanger clan. Disgraced journalist Mikael Blomqvist is hired to investigate, but when he links Harriet's disappearance to a string of gruesome murders from forty years ago, he needs a competent assistant - and he gets one: computer hacker Lisbeth Salander - a tattoed, truculent, angry girl who rides a motorbike like a Hell's Angel and handles makeshift weapons with the skill born of remorseless rage. This unlikely pair form a fragile bond as they delve into the sinister past of this island-bound, tightly-knit family. But the Vangers are a secretive lot, and Mikael and Lisbeth are about to find out just how far they're prepared to go to protect themselves - and each other.\"--Fantastic Fiction website.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8993345015"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788993345018"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Cold cases (Criminal investigation)"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "ko",
+        "previewLink": "http://books.google.com/books?id=CQSe0AEACAAJ&dq=intitle:A+menina+que+brincava+com+fogo+inauthor:Stieg+Larsson%3B+Dorothee+de+Bruchard&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=CQSe0AEACAAJ&dq=intitle:A+menina+que+brincava+com+fogo+inauthor:Stieg+Larsson%3B+Dorothee+de+Bruchard&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_girl_with_the_dragon_tattoo_Korean.html?hl=&id=CQSe0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=CQSe0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Forty years ago, Harriet Vanger disappeared off the secluded island owned and inhabited by the powerful Vanger family."
+      }
+    }
+  ]
+}

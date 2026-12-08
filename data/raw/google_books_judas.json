@@ -1,0 +1,202 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "8u5UBQAAQBAJ",
+      "etag": "2Ui1pWrJrrM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8u5UBQAAQBAJ",
+      "volumeInfo": {
+        "title": "Judas",
+        "authors": [
+          "Amós Oz"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2014-11-07",
+        "description": "Amós Oz é o mais importante escritor israelense da atualidade. Candidato constante ao prêmio Nobel, fez de sua obra uma reflexão profunda sobre o destino do povo judeu. Quais cicatrizes a história turbulenta do país deixou sobre seus habitantes? Que marcas imprime no indivíduo uma vida atravessada pela guerra? Há solução possível para um conflito que remonta a tempos imemoriais? Judas é exemplo claro da densidade de sua obra. O protagonista é Shmuel Asch, um estudante que se vê em apuros no inverno de 1959: sua namorada o deixou, seus pais faliram e ele foi obrigado a abandonar os estudos na universidade e interromper sua pesquisa - um tratado sobre a figura de Jesus sob a ótica dos judeus. Passado o desespero inicial, ele encontra morada e emprego numa antiga casa de pedra, situada num extremo de Jerusalém. Durante algumas horas diárias, sua função é servir de interlocutor para um velho inválido e perspicaz. Na mesma casa, vive uma mulher bonita e sensual chamada Atalia Abravanel, com quase o dobro de sua idade. Shmuel é atraído por ela, até que a curiosidade e o desejo transformam-se numa paixão sem futuro. Neste romance cheio de lirismo, Amós Oz retorna ao cenário de alguns de seus livros mais apreciados, entre eles Meu Michel e De amor e trevas: a Jerusalém dividida em meados do século XX. Ao lado de seus personagens, Oz é corajoso o bastante para questionar o estabelecimento de um estado para os judeus, com suas consequentes guerras, e se pergunta se seria possível eleger um caminho histórico diferente. Como lembra o ensaísta Alberto Manguel, neste livro Amós Oz revolve, com profunda inteligência e paixão, o coração da tragédia palestina.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543802114"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8543802113"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 306,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.15.15.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=8u5UBQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=8u5UBQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=8u5UBQAAQBAJ&printsec=frontcover&dq=intitle:Judas+inauthor:Am%C3%B3s+Oz&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=8u5UBQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=8u5UBQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.15,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=8u5UBQAAQBAJ&rdid=book-8u5UBQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6150000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Judas-sample-epub.acsm?id=8u5UBQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Judas-sample-pdf.acsm?id=8u5UBQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8u5UBQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Amós Oz é o mais importante escritor israelense da atualidade."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8u5UBQAAQBAJ",
+      "etag": "8Xfx0s/kF2I",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8u5UBQAAQBAJ",
+      "volumeInfo": {
+        "title": "Judas",
+        "authors": [
+          "Amós Oz"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2014-11-07",
+        "description": "Amós Oz é o mais importante escritor israelense da atualidade. Candidato constante ao prêmio Nobel, fez de sua obra uma reflexão profunda sobre o destino do povo judeu. Quais cicatrizes a história turbulenta do país deixou sobre seus habitantes? Que marcas imprime no indivíduo uma vida atravessada pela guerra? Há solução possível para um conflito que remonta a tempos imemoriais? Judas é exemplo claro da densidade de sua obra. O protagonista é Shmuel Asch, um estudante que se vê em apuros no inverno de 1959: sua namorada o deixou, seus pais faliram e ele foi obrigado a abandonar os estudos na universidade e interromper sua pesquisa - um tratado sobre a figura de Jesus sob a ótica dos judeus. Passado o desespero inicial, ele encontra morada e emprego numa antiga casa de pedra, situada num extremo de Jerusalém. Durante algumas horas diárias, sua função é servir de interlocutor para um velho inválido e perspicaz. Na mesma casa, vive uma mulher bonita e sensual chamada Atalia Abravanel, com quase o dobro de sua idade. Shmuel é atraído por ela, até que a curiosidade e o desejo transformam-se numa paixão sem futuro. Neste romance cheio de lirismo, Amós Oz retorna ao cenário de alguns de seus livros mais apreciados, entre eles Meu Michel e De amor e trevas: a Jerusalém dividida em meados do século XX. Ao lado de seus personagens, Oz é corajoso o bastante para questionar o estabelecimento de um estado para os judeus, com suas consequentes guerras, e se pergunta se seria possível eleger um caminho histórico diferente. Como lembra o ensaísta Alberto Manguel, neste livro Amós Oz revolve, com profunda inteligência e paixão, o coração da tragédia palestina.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543802114"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8543802113"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 306,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.15.15.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=8u5UBQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=8u5UBQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=8u5UBQAAQBAJ&pg=PT7&dq=intitle:Judas+inauthor:Am%C3%B3s+Oz&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=8u5UBQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=8u5UBQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.15,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=8u5UBQAAQBAJ&rdid=book-8u5UBQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6150000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Judas-sample-epub.acsm?id=8u5UBQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Judas-sample-pdf.acsm?id=8u5UBQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8u5UBQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Amós \u003cb\u003eOz\u003c/b\u003e. fechar os olhos e deixar pender a cabeça desgrenhada para o peito estofado. Também gostava de proferir para Iardena todo tipo de discurso veemente, demolir preconceitos e abalar convenções, tirar conclusões de uma hipótese e&nbsp;..."
+      }
+    }
+  ]
+}

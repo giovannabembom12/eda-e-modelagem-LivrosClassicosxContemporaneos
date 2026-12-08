@@ -1,0 +1,151 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "zPHguhjQYF8C",
+      "etag": "sxfaXur3dGA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zPHguhjQYF8C",
+      "volumeInfo": {
+        "title": "A lua da verdade",
+        "authors": [
+          "Isaias Pessotti"
+        ],
+        "publisher": "Editora 34",
+        "publishedDate": "1997",
+        "description": "Terceiro romance de Isaias Pessotti - o aclamado autor de Aqueles cães malditos de Arquelau e O manuscrito de Mediavilla, A lua da verdade narra a jornada do jovem escritor Eugênio, que embarca em um navio rumo a Europa, pesquisando material para um livro sobre a Inquisição portuguesa. Na viagem, conhece um interessante grupo de passageiros, que inclui um padre jesuíta e uma insinuante jornalista, e passa a investigar os relatos de um estranho processo do Santo Ofício, de 1620, onde a ré, Anna de Praga, acusada de defender a tese de que a Terra não é o centro do universo, desaparece misteriosamente do convento em que estava presa em Évora.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8573260807"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788573260809"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 296,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.10.7.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=zPHguhjQYF8C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=zPHguhjQYF8C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=zPHguhjQYF8C&pg=PA4&dq=intitle:A+lua+da+verdade+inauthor:Isaias+Pessotti&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=zPHguhjQYF8C&dq=intitle:A+lua+da+verdade+inauthor:Isaias+Pessotti&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_lua_da_verdade.html?hl=&id=zPHguhjQYF8C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_lua_da_verdade-sample-pdf.acsm?id=zPHguhjQYF8C&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zPHguhjQYF8C&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Isaias \u003cb\u003ePessotti\u003c/b\u003e. EDITORA 34 Editora 34 Ltda . Rua Hungria , 592 Jardim Europa CEP 01455-000 São Paulo - SP Brasil Tel / Fax ( 011 ) 816-6777 Copyright Editora 34 Ltda . , 1997 A \u003cb\u003eLUA DA VERDADE\u003c/b\u003e A \u003cb\u003eLUA DA VERDADE\u003c/b\u003e 9 I. A \u003cb\u003elua da verdade\u003c/b\u003e ©&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "zPHguhjQYF8C",
+      "etag": "9hbZoef0LAg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zPHguhjQYF8C",
+      "volumeInfo": {
+        "title": "A lua da verdade",
+        "authors": [
+          "Isaias Pessotti"
+        ],
+        "publisher": "Editora 34",
+        "publishedDate": "1997",
+        "description": "Terceiro romance de Isaias Pessotti - o aclamado autor de Aqueles cães malditos de Arquelau e O manuscrito de Mediavilla, A lua da verdade narra a jornada do jovem escritor Eugênio, que embarca em um navio rumo a Europa, pesquisando material para um livro sobre a Inquisição portuguesa. Na viagem, conhece um interessante grupo de passageiros, que inclui um padre jesuíta e uma insinuante jornalista, e passa a investigar os relatos de um estranho processo do Santo Ofício, de 1620, onde a ré, Anna de Praga, acusada de defender a tese de que a Terra não é o centro do universo, desaparece misteriosamente do convento em que estava presa em Évora.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8573260807"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788573260809"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 296,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.10.7.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=zPHguhjQYF8C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=zPHguhjQYF8C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=zPHguhjQYF8C&printsec=frontcover&dq=intitle:A+lua+da+verdade+inauthor:Isaias+Pessotti&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=zPHguhjQYF8C&dq=intitle:A+lua+da+verdade+inauthor:Isaias+Pessotti&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_lua_da_verdade.html?hl=&id=zPHguhjQYF8C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_lua_da_verdade-sample-pdf.acsm?id=zPHguhjQYF8C&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zPHguhjQYF8C&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

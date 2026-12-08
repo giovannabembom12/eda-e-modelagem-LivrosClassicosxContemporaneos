@@ -1,0 +1,67 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "stg9YgEACAAJ",
+      "etag": "k2idv1FtWO8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/stg9YgEACAAJ",
+      "volumeInfo": {
+        "title": "COMO SER SOLTEIRA",
+        "authors": [
+          "LIZ TUCCILLO",
+          "ALDA LIMA"
+        ],
+        "description": "Depois de alguns drinques e uma péssima noite com as amigas, Julie Jenson chega à conclusão de que elas estão fazendo algo errado. Por que elas sempre se desapontam com os relacionamentos e não conseguem encontrar um único homem legal? Num rompante, Julie pede demissão e pega a estrada. De Paris ao Rio, passando por Sidney, Bali, Pequim, ela viaja pelo mundo para descobrir se alguém tem uma maneira melhor de lidar com a solteirice. Julie se apaixona, tem o coração partido, conhece o mundo e aprende mais do que achava possível em uma viagem.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8501087939"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501087935"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 434,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=stg9YgEACAAJ&dq=intitle:Como+ser+solteira+inauthor:Liz+Tuccillo%3B+Alda+Lima&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=stg9YgEACAAJ&dq=intitle:Como+ser+solteira+inauthor:Liz+Tuccillo%3B+Alda+Lima&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/COMO_SER_SOLTEIRA.html?hl=&id=stg9YgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=stg9YgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "On a brisk October morning in New York, Julie Jenson, a single thirty-eight-year-old book publicist, is on her way to work when she gets a hysterical phone call from her friend Georgia."
+      }
+    }
+  ]
+}

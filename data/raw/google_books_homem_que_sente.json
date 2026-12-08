@@ -1,0 +1,202 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "2tFJDwAAQBAJ",
+      "etag": "JDQDy9zZGkw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2tFJDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Homem que sente",
+        "authors": [
+          "Matheus Jacob"
+        ],
+        "publisher": "Buzz Editora LTDA",
+        "publishedDate": "2018-01-29",
+        "description": "Homens sentem. Não se engane com tolos preconceitos. Sentimos todos. É o ser humano. É o ser do homem. Neste livro, entrego todo o meu sentir. O amor. A felicidade. A vida. Entrego também algumas tristezas. São fragmentos realistas e sinceros. Alguns olham para dentro. São confissões. Outros observam o mundo e os seus desvios. São reflexões. Razão e sensibilidade, agora reunidas. Não espere palavras superficiais. São as minhas mais profundas verdades. Afinal, entre os homens, já existem suficientes mentiras.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788593156137"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8593156134"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 146,
+        "printType": "BOOK",
+        "categories": [
+          "Self-Help"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.6.7.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=2tFJDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=2tFJDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=2tFJDwAAQBAJ&printsec=frontcover&dq=intitle:Homem+que+sente+inauthor:Matheus+Jacob&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=2tFJDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=2tFJDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=2tFJDwAAQBAJ&rdid=book-2tFJDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Homem_que_sente-sample-epub.acsm?id=2tFJDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Homem_que_sente-sample-pdf.acsm?id=2tFJDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2tFJDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Homens sentem."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "2tFJDwAAQBAJ",
+      "etag": "fF5XINx4Fjg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2tFJDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Homem que sente",
+        "authors": [
+          "Matheus Jacob"
+        ],
+        "publisher": "Buzz Editora LTDA",
+        "publishedDate": "2018-01-29",
+        "description": "Homens sentem. Não se engane com tolos preconceitos. Sentimos todos. É o ser humano. É o ser do homem. Neste livro, entrego todo o meu sentir. O amor. A felicidade. A vida. Entrego também algumas tristezas. São fragmentos realistas e sinceros. Alguns olham para dentro. São confissões. Outros observam o mundo e os seus desvios. São reflexões. Razão e sensibilidade, agora reunidas. Não espere palavras superficiais. São as minhas mais profundas verdades. Afinal, entre os homens, já existem suficientes mentiras.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788593156137"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8593156134"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 146,
+        "printType": "BOOK",
+        "categories": [
+          "Self-Help"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.6.7.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=2tFJDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=2tFJDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=2tFJDwAAQBAJ&pg=PT132&dq=intitle:Homem+que+sente+inauthor:Matheus+Jacob&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=2tFJDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=2tFJDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=2tFJDwAAQBAJ&rdid=book-2tFJDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Homem_que_sente-sample-epub.acsm?id=2tFJDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Homem_que_sente-sample-pdf.acsm?id=2tFJDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2tFJDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Matheus \u003cb\u003eJacob\u003c/b\u003e. meu quanto dela. O primeiro ensaio de nossas vidas. Afinal, cada uma destas linhas traz a nossa história. Cada uma destas linhas traz hoje a sua vida. A escrita foi a mais sincera forma de mantê-la ao meu lado. O&nbsp;..."
+      }
+    }
+  ]
+}

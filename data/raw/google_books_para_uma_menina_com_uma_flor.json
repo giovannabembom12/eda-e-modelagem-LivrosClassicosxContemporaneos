@@ -1,0 +1,669 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 11,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "xMYmygAACAAJ",
+      "etag": "6kSoNNL85pQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xMYmygAACAAJ",
+      "volumeInfo": {
+        "title": "Para uma menina com uma flor",
+        "subtitle": "1966",
+        "authors": [
+          "Vinícius de Moraes"
+        ],
+        "publishedDate": "2009",
+        "description": "Os textos de 'Para uma menina com uma flor' foram selecionados pelo próprio autor entre aqueles que publicara em jornais e revistas ao longo de 25 anos, tendo 1941 como data inicial. O leitor descobrirá aqui algumas das marcas de seus poemas - lirismo, emoção, ironia, apego à paisagem e ao fato cotidiano, bem como uma inequívoca capacidade de compreensão das dores e alegrias humanas. Além da fixação dos textos, um caderno de imagens situa o livro em seu tempo e ilustra a biografia do autor. Às crônicas, seguem-se um posfácio e a transcrição de dois textos que valem como documentos - uma entrevista com Vinicius de Moraes e um poema no qual o poeta homenageia sua musa, Nelita.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8535915087"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535915082"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 205,
+        "printType": "BOOK",
+        "categories": [
+          "Brazilian literature"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=xMYmygAACAAJ&dq=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=xMYmygAACAAJ&dq=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Para_uma_menina_com_uma_flor.html?hl=&id=xMYmygAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xMYmygAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "JJ0tAAAAYAAJ",
+      "etag": "ZrLE3i5UCdM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/JJ0tAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Para uma menina com uma flor",
+        "subtitle": "crônicas",
+        "authors": [
+          "Vinícius de Moraes"
+        ],
+        "publishedDate": "1966",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173022863719"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 200,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.10.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=JJ0tAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=JJ0tAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=JJ0tAAAAYAAJ&q=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&dq=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=JJ0tAAAAYAAJ&dq=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Para_uma_menina_com_uma_flor.html?hl=&id=JJ0tAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=JJ0tAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "crônicas Vinícius de \u003cb\u003eMoraes\u003c/b\u003e. - hora O do ataque - a hora comum para todos os povo subjugados do mundo sôbre os punhos do nazismo Em vão . Desgarrada de seu próprio segrêdo a notícia corre , chega ao Brasil três horas antes de acontecer&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "X5wtAAAAYAAJ",
+      "etag": "CUleIttiRUI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/X5wtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Para uma menina con uma flor",
+        "authors": [
+          "Vinícius de Moraes"
+        ],
+        "publishedDate": "1973",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173022859880"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 200,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=X5wtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=X5wtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=X5wtAAAAYAAJ&q=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&dq=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=X5wtAAAAYAAJ&dq=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Para_uma_menina_con_uma_flor.html?hl=&id=X5wtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=X5wtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Vinícius de \u003cb\u003eMoraes\u003c/b\u003e. é dízima - infinita , todas louras , lindas e dentifrícias . Nun- ca verás moringa na janela ; pano de mesa antigo ; qua- dradinhos de jornal no prego da parede da &quot; casinha &quot; ; empregada no portão ; moça de rua&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "1jFxmQEACAAJ",
+      "etag": "m9VJjXiHUkU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1jFxmQEACAAJ",
+      "volumeInfo": {
+        "title": "Para uma menina com uma flor",
+        "authors": [
+          "Vinícius de Moraes"
+        ],
+        "publishedDate": "1983",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:658082480"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 175,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=1jFxmQEACAAJ&dq=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=1jFxmQEACAAJ&dq=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Para_uma_menina_com_uma_flor.html?hl=&id=1jFxmQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1jFxmQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "UpM0nwEACAAJ",
+      "etag": "istAvI9QfJU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UpM0nwEACAAJ",
+      "volumeInfo": {
+        "title": "Para uma menina com uma flor",
+        "authors": [
+          "Marcus Vinícius de Moraes"
+        ],
+        "publishedDate": "1977",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:5068031"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 175,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=UpM0nwEACAAJ&dq=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=UpM0nwEACAAJ&dq=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Para_uma_menina_com_uma_flor.html?hl=&id=UpM0nwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UpM0nwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "i5wtAAAAYAAJ",
+      "etag": "IX8EIP9WCRY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/i5wtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Para viver um grande amor",
+        "authors": [
+          "Vinícius de Moraes"
+        ],
+        "publishedDate": "1976",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173004453759"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 204,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=i5wtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=i5wtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=i5wtAAAAYAAJ&q=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&dq=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=i5wtAAAAYAAJ&dq=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Para_viver_um_grande_amor.html?hl=&id=i5wtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=i5wtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Vinícius de \u003cb\u003eMoraes\u003c/b\u003e. VINICIUS DE \u003cb\u003eMORAES\u003c/b\u003e PARA UMA MENINA SEXTA EDIÇÃO VINICIUS DE \u003cb\u003eMORAES\u003c/b\u003e PARA UMA \u003cb\u003eMENINA COM UMA FLOR\u003c/b\u003e VINICIUS DEMORAES LIVRO leia de BEVINICIUS 6 EDIÇÃO VINICIUS 1 Este livro foi confeccionado nas oficinas gráficas da&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FAotAAAAIAAJ",
+      "etag": "ukUqET7XOxs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FAotAAAAIAAJ",
+      "volumeInfo": {
+        "title": "Para uma menina con uma flor",
+        "authors": [
+          "Vinícius de Moraes"
+        ],
+        "publishedDate": "1973",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UCAL:B3792228"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 196,
+        "printType": "BOOK",
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.10.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=FAotAAAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=FAotAAAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=FAotAAAAIAAJ&q=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&dq=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=FAotAAAAIAAJ&dq=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Para_uma_menina_con_uma_flor.html?hl=&id=FAotAAAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FAotAAAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "aZ4qAQAAIAAJ",
+      "etag": "HSF8s7NSz+k",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/aZ4qAQAAIAAJ",
+      "volumeInfo": {
+        "title": "O caminho para a distancia, 1933",
+        "authors": [
+          "Vinícius de Moraes"
+        ],
+        "publishedDate": "2008",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105132928214"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 132,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.9.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=aZ4qAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=aZ4qAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=aZ4qAQAAIAAJ&pg=RA1-PA100&dq=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=aZ4qAQAAIAAJ&dq=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_caminho_para_a_distancia_1933.html?hl=&id=aZ4qAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=aZ4qAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "JJ0tAAAAYAAJ",
+      "etag": "OIwoPA1Qib0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/JJ0tAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Para uma menina com uma flor",
+        "subtitle": "crônicas",
+        "authors": [
+          "Vinícius de Moraes"
+        ],
+        "publishedDate": "1966",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173022863719"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 200,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.10.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=JJ0tAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=JJ0tAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=JJ0tAAAAYAAJ&q=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&dq=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=JJ0tAAAAYAAJ&dq=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Para_uma_menina_com_uma_flor.html?hl=&id=JJ0tAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=JJ0tAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "I8a4tgAACAAJ",
+      "etag": "PSxjPbIt1cM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/I8a4tgAACAAJ",
+      "volumeInfo": {
+        "title": "Poemas de Vinicius de Moraes",
+        "authors": [
+          "Vinícius de Moraes",
+          "Renata Pallottini"
+        ],
+        "publishedDate": "1984",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:223899572"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 148,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=I8a4tgAACAAJ&dq=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=I8a4tgAACAAJ&dq=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Poemas_de_Vinicius_de_Moraes.html?hl=&id=I8a4tgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=I8a4tgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "250tAAAAYAAJ",
+      "etag": "zHhF7exfy2o",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/250tAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Vinícius de Moraes",
+        "subtitle": "poesia",
+        "authors": [
+          "Vinícius de Moraes"
+        ],
+        "publishedDate": "1983",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173022863730"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 168,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.6.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=250tAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=250tAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=250tAAAAYAAJ&q=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&dq=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=250tAAAAYAAJ&dq=intitle:Para+uma+menina+com+uma+flor+inauthor:Vin%C3%ADcius+de+Moraes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Vin%C3%ADcius_de_Moraes.html?hl=&id=250tAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=250tAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

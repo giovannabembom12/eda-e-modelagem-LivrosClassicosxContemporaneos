@@ -1,0 +1,459 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 6,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "MAGj10-NuK8C",
+      "etag": "+4EPBv+DER0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/MAGj10-NuK8C",
+      "volumeInfo": {
+        "title": "Garota exemplar",
+        "authors": [
+          "Gillian Flynn"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2013-03-04",
+        "description": "Desde sua publicação, em 2012, Garota exemplar tornou-se sucesso de público e crítica, alcançando o topo das mais prestigiadas listas de mais vendidos ao redor do mundo e consagrando sua autora, Gillian Flynn, como a mais aclamada escritora de suspense da atualidade. Agora, a trama sobre o casamento que sai tragicamente dos eixos chega aos cinemas, numa superprodução da Twentieth Century Fox dirigida por David Fincher (A rede social e Clube da luta) e estrelada por Ben Affleck e Rosamund Pike. O roteiro é assinado pela própria Gillian Flynn. O livro começa no dia do quinto aniversário de casamento de Nick e Amy Dunne, quando a linda e inteligente esposa de Nick desaparece da casa deles às margens do rio Mississippi. Sinais indicam que se trata de um sequestro violento e Nick rapidamente se torna o principal suspeito. Sob pressão da polícia, da mídia e dos ferozmente amorosos pais de Amy, Nick desfia uma série interminável de mentiras, meias verdades e comportamento inapropriado. Ele é evasivo e amargo — mas seria um assassino? Ao mesmo tempo, passagens do diário de Amy revelam um casamento tumultuado — mas ela estaria contando toda a história? Alternando entre os pontos de vista de Nick e Amy, Flynn cria uma aura de dúvidas em que o cenário muda a cada capítulo. À medida que as revelações surgem, fica claro que, se existe alguma verdade nos discursos de Nick e Amy, ela é mais sombria, distorcida e assustadora do que podemos imaginar. Magistralmente bem construído do início ao fim, Garota exemplar é um daqueles livros impossíveis de largar e sobre o qual se quer debater assim que a leitura termina. “Um thriller envolvente, o retrato magistral do desenrolar de um casamento.” The New Yorker Best-seller da Veja",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580572896"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580572894"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 546,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.28.28.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=MAGj10-NuK8C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=MAGj10-NuK8C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=MAGj10-NuK8C&printsec=frontcover&dq=intitle:Garota+Exemplar+inauthor:Gillian+Flynn&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=MAGj10-NuK8C&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=MAGj10-NuK8C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=MAGj10-NuK8C&rdid=book-MAGj10-NuK8C&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Garota_exemplar-sample-epub.acsm?id=MAGj10-NuK8C&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Garota_exemplar-sample-pdf.acsm?id=MAGj10-NuK8C&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=MAGj10-NuK8C&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Desde sua publicação, em 2012, Garota exemplar tornou-se sucesso de público e crítica, alcançando o topo das mais prestigiadas listas de mais vendidos ao redor do mundo e consagrando sua autora, Gillian Flynn, como a mais aclamada ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "MAGj10-NuK8C",
+      "etag": "3fg9USZ9hYw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/MAGj10-NuK8C",
+      "volumeInfo": {
+        "title": "Garota exemplar",
+        "authors": [
+          "Gillian Flynn"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2013-03-04",
+        "description": "Desde sua publicação, em 2012, Garota exemplar tornou-se sucesso de público e crítica, alcançando o topo das mais prestigiadas listas de mais vendidos ao redor do mundo e consagrando sua autora, Gillian Flynn, como a mais aclamada escritora de suspense da atualidade. Agora, a trama sobre o casamento que sai tragicamente dos eixos chega aos cinemas, numa superprodução da Twentieth Century Fox dirigida por David Fincher (A rede social e Clube da luta) e estrelada por Ben Affleck e Rosamund Pike. O roteiro é assinado pela própria Gillian Flynn. O livro começa no dia do quinto aniversário de casamento de Nick e Amy Dunne, quando a linda e inteligente esposa de Nick desaparece da casa deles às margens do rio Mississippi. Sinais indicam que se trata de um sequestro violento e Nick rapidamente se torna o principal suspeito. Sob pressão da polícia, da mídia e dos ferozmente amorosos pais de Amy, Nick desfia uma série interminável de mentiras, meias verdades e comportamento inapropriado. Ele é evasivo e amargo — mas seria um assassino? Ao mesmo tempo, passagens do diário de Amy revelam um casamento tumultuado — mas ela estaria contando toda a história? Alternando entre os pontos de vista de Nick e Amy, Flynn cria uma aura de dúvidas em que o cenário muda a cada capítulo. À medida que as revelações surgem, fica claro que, se existe alguma verdade nos discursos de Nick e Amy, ela é mais sombria, distorcida e assustadora do que podemos imaginar. Magistralmente bem construído do início ao fim, Garota exemplar é um daqueles livros impossíveis de largar e sobre o qual se quer debater assim que a leitura termina. “Um thriller envolvente, o retrato magistral do desenrolar de um casamento.” The New Yorker Best-seller da Veja",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580572896"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580572894"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 546,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.28.28.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=MAGj10-NuK8C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=MAGj10-NuK8C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=MAGj10-NuK8C&pg=PT393&dq=intitle:Garota+Exemplar+inauthor:Gillian+Flynn&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=MAGj10-NuK8C&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=MAGj10-NuK8C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=MAGj10-NuK8C&rdid=book-MAGj10-NuK8C&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Garota_exemplar-sample-epub.acsm?id=MAGj10-NuK8C&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Garota_exemplar-sample-pdf.acsm?id=MAGj10-NuK8C&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=MAGj10-NuK8C&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Gillian \u003cb\u003eFlynn\u003c/b\u003e. — Foda-se Ellen Abbott — disse minha nova amiga. — Ela é uma perversão do sistema judiciário e uma odiadora de homens encarnada em uma mulher que anda e fala. Ela ergueu seu copo novamente. — Qual é o seu nome? — Outro&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "K_ABrgEACAAJ",
+      "etag": "aGz2GZSrcsA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/K_ABrgEACAAJ",
+      "volumeInfo": {
+        "title": "Garota exemplar",
+        "authors": [
+          "Gillian Flynn",
+          "Alexandre Martins"
+        ],
+        "publishedDate": "2014",
+        "description": "On a warm summer morning in North Carthage, Missouri, it is Nick and Amy's fifth wedding anniversary. Presents are being wrapped and reservations made when Nick's clever and beautiful wife disappears from their rented McMansion on the Mississippi River. Husband-of-the-year Nick isn't doing himself any favors with cringe-worthy daydreams about the slope and shape of his wife's head, but passages from Amy's diary reveal the alpha-girl perfectionist could have put anyone dangerously on edge. Under mounting pressure from police and the media -- as well as Amy's fiercely doting parents -- the town golden boy parades an endless series of lies, deceits, and inappropriate behavior. Nick is oddly evasive, and he's definitely bitter -- but is he really a killer? As the cops close in, every couple in town is soon wondering how well they really know the one they love.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8580576059"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580576054"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 448,
+        "printType": "BOOK",
+        "categories": [
+          "Detective and mystery stories"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=K_ABrgEACAAJ&dq=intitle:Garota+Exemplar+inauthor:Gillian+Flynn&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=K_ABrgEACAAJ&dq=intitle:Garota+Exemplar+inauthor:Gillian+Flynn&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Garota_exemplar.html?hl=&id=K_ABrgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=K_ABrgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "On a warm summer morning in North Carthage, Missouri, it is Nick and Amy&#39;s fifth wedding anniversary."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "HixjywEACAAJ",
+      "etag": "wRxoPr2V0Q4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/HixjywEACAAJ",
+      "volumeInfo": {
+        "title": "Gone Girl (Film Tie-In).",
+        "authors": [
+          "Gillian Flynn"
+        ],
+        "publishedDate": "2014",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0553419080"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780553419085"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=HixjywEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=HixjywEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=HixjywEACAAJ&dq=intitle:Garota+Exemplar+inauthor:Gillian+Flynn&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=HixjywEACAAJ&dq=intitle:Garota+Exemplar+inauthor:Gillian+Flynn&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Gone_Girl_Film_Tie_In.html?hl=&id=HixjywEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=HixjywEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "j3_ClgEACAAJ",
+      "etag": "Jyc9qWNRw+Q",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/j3_ClgEACAAJ",
+      "volumeInfo": {
+        "title": "GAROTA EXEMPLAR",
+        "authors": [
+          "GILLIAN FLYNN",
+          "ALEXANDRE MARTINS"
+        ],
+        "publishedDate": "2013-03-08",
+        "description": "Na manhã de seu quinto aniversário de casamento, Amy, a linda e inteligente esposa de Nick Dunne, desaparece de sua casa às margens do Rio Mississippi. Aparentemente trata-se de um crime violento, e passagens do diário de Amy revelam uma garota perfeccionista que seria capaz de levar qualquer um ao limite. Pressionado pela polícia e pela opinião pública - e também pelos ferozmente amorosos pais de Amy -, Nick desfia uma série interminável de mentiras, meias verdades e comportamentos inapropriados. Sim, ele parece estranhamente evasivo, e sem dúvida amargo, mas seria um assassino? Com sua irmã gêmea Margo a seu lado, Nick afirma inocência. O problema é; se não foi Nick, onde está Amy? E por que todas as pistas apontam para ele?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8580572908"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580572902"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 448,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=j3_ClgEACAAJ&dq=intitle:Garota+Exemplar+inauthor:Gillian+Flynn&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=j3_ClgEACAAJ&dq=intitle:Garota+Exemplar+inauthor:Gillian+Flynn&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/GAROTA_EXEMPLAR.html?hl=&id=j3_ClgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=j3_ClgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "On a warm summer morning in North Carthage, Missouri, it is Nick and Amy&#39;s fifth wedding anniversary."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_R_ZjwEACAAJ",
+      "etag": "TmUYHTKrI8U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_R_ZjwEACAAJ",
+      "volumeInfo": {
+        "title": "Gone Girl",
+        "publishedDate": "2013",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9174991094"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789174991093"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 555,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "sv",
+        "previewLink": "http://books.google.com/books?id=_R_ZjwEACAAJ&dq=intitle:Garota+Exemplar+inauthor:Gillian+Flynn&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=_R_ZjwEACAAJ&dq=intitle:Garota+Exemplar+inauthor:Gillian+Flynn&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Gone_Girl.html?hl=&id=_R_ZjwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_R_ZjwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

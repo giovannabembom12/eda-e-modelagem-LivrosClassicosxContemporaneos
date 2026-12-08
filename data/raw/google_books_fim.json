@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "2htiDwAAQBAJ",
+      "etag": "yR+IzajKHdw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2htiDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Fim",
+        "authors": [
+          "Fernanda Torres"
+        ],
+        "publisher": "COMPANHIA DAS LETRAS",
+        "publishedDate": "2018-06-27",
+        "description": "«Uma vez, li que a morte era o momento mais significativo da vida, e é mesmo. A minha foi boa, está sendo, não por muito mais.» Cinco amigos cariocas, velhos, jarretas, vêem o fim aproximar-se a passos largos. Quase a cortar a meta da vida, recordam paixões e traições antigas, cobardias e vergonhas, manias e inibições. No Rio de Janeiro dos anos 60, onde se conheceram, uniu-os a folia, as festas de álcool, mulheres e droga. Pelo meio, aconteceu a vida: casamentos, separações, filhos, contas por pagar, sonhos por cumprir. Além de um passado de excessos e de um presente de frustrações, pouco têm em comum. Álvaro vive sozinho, passa o tempo de médico em médico e não suporta a ex-mulher. Sílvio é um drogado que não larga os vícios nem na velhice. Ribeiro é um rabo-de-saia atlético que ganhou nova vida ao descobrir o Viagra. Neto é o chato da turma, marido fiel até ao último dia. E Ciro, o Don Juan invejado por todos - mas oprimeiro a cair. À volta destes cavaleiros cariocas, movem-se as mulheres - esposas, amantes, filhas e mães - amargas, neuróticas, ternurentas, sedutoras, enganadas e resignadas. Juntos compõem um mosaico do Rio de antes e de agora. Há graça, sexo, sol e praia nas páginas de Fim. Mas elas são também cheias de melancolia. Sobre Fim: «Uma estreia extraordinária na difícil arte do romance. (...) Fim é um espanto. Porque ele revela uma romancista pronta e de proa. O livro parte da agonia de cinco pobres diabos para flagrar o acafajestamento derradeiro da fauna de um bairro, Copacabana. (...) Que Fim seja o seu começo.» Mario Sergio Conti - O Globo «É raro, muito raro, raro, que um primeiro livro revele um ficcionista já pronto e acabado, que espreite o mundo com um olhar humano e ao mesmo tempo exclusivo e que tenha uma dicção adequada para traduzir em palavras o que percebe com a agudeza de todos os sentidos. Não é algo fácil de ser alcançado, mas Fernanda Torres demonstra sobejamente ter conseguido. (...) Um caloroso aplauso.» Luiz Paulo Faccioli - Rascunho «Fim é um romance sobre a corrida agónica contra o tempo, mas também sobre a ressaca terminal de quem tentou fugir, em descompasso, da 'vida besta' de que falava Drummond.» Manuel da Costa Pinto - Folha de S. Paulo «Alternando técnicas narrativas, com destaque para magistrais instâncias de fluxo de consciência, Fim captura brilhantemente a dramática oscilação de tristezas e ilusões, grossuras e sutilezas, pequenos afazeres e grandes esperanças cujo entrecruzamento compõe as tragédias e as comédias humanas de nossos dias.» Antonio Cicero «O título é Fim, mas o livro trata mesmo é da vida - plena, forte, caliente e safada.» João Moreira Salles «Mostra a perspicácia da autora para observar a vida e retratá-la de maneira exuberante e franca em situações em que o humor sempre vem acompanhado de uma certa melancolia e desencanto.» Veja",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789896654740"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9896654743"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=2htiDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=2htiDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=2htiDwAAQBAJ&dq=intitle:Fim+inauthor:Fernanda+Torres&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=2htiDwAAQBAJ&dq=intitle:Fim+inauthor:Fernanda+Torres&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fim.html?hl=&id=2htiDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2htiDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Há graça, sexo, sol e praia nas páginas de Fim. Mas elas são também cheias de melancolia. Sobre Fim: «Uma estreia extraordinária na difícil arte do romance. (...) Fim é um espanto. Porque ele revela uma romancista pronta e de proa."
+      }
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "cC_tDwAAQBAJ",
+      "etag": "fzm7sAMbcfE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/cC_tDwAAQBAJ",
+      "volumeInfo": {
+        "title": "O avesso da pele – Vencedor Jabuti 2021",
+        "authors": [
+          "Jeferson Tenório"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2020-08-10",
+        "description": "Um romance sobre identidade e as complexas relações raciais, sobre violência e negritude, O avesso da pele é uma obra contundente no panorama da nova ficção literária brasileira. Vencedor do Prêmio Jabuti na categoria \"Romance Literário\". O avesso da pele é a história de Pedro, que, após a morte do pai, sai em busca de resgatar o passado da família e refazer os caminhos paternos. Com uma narrativa sensível e por vezes brutal, Jeferson Tenório traz à superfície um país marcado pelo racismo e por um sistema educacional falido, e um denso relato sobre as relações entre pais e filhos. O que está em jogo é a vida de um homem abalado pelas inevitáveis fraturas existenciais da sua condição de negro em um país racista, um processo de dor, de acerto de contas, mas também de redenção, superação e liberdade. Com habilidade incomum para conceber e estruturar personagens e de lidar com as complexidades e pequenas tragédias das relações familiares, Jeferson Tenório se consolida como uma das vozes mais potentes e estilisticamente corajosas da literatura brasileira contemporânea. \"Não é de graça que Tenório, além de autor premiado, é tão bem acolhido pelo público e pela crítica. Ele não faz turismo, safári social, na desgraça geral do país, não faz da crítica à desigualdade um truque, um atalho apelativo e barato, panfletário, para ter mais aceitação, reconhecimento. Estamos diante de um escritor que, correndo todos os riscos, sabe arquitetar uma boa trama e encantar o leitor. Por muitas vezes durante a leitura eu disse para mim mesmo: como ele consegue construir personagens tão reais e fáceis de serem amados? Eu agradeço, a literatura brasileira agradece.\" — Paulo Scott \"Através de um profundo mergulho em seus personagens, O avesso da pele consegue abordar as questões centrais da sociedade brasileira. E o mais potente nisso tudo é que, aqui, o real e as reflexões partem sempre de dentro pra fora.\" — Geovani Martins * Leitura obrigatória dos vestibulares do ITA e UFRGS.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788554517793"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8554517792"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 181,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.6.6.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=cC_tDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=cC_tDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=cC_tDwAAQBAJ&printsec=frontcover&dq=intitle:O+avesso+da+pele+%E2%80%93+Vencedor+Jabuti+2021+inauthor:Jeferson+Ten%C3%B3rio&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=cC_tDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=cC_tDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.38,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=cC_tDwAAQBAJ&rdid=book-cC_tDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5380000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_avesso_da_pele_Vencedor_Jabuti_2021-sample-epub.acsm?id=cC_tDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=cC_tDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Com uma narrativa sensível e por vezes brutal, Jeferson Tenório traz à superfície um país marcado pelo racismo e por um sistema educacional falido, e um denso relato sobre as relações entre pais e filhos."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "cC_tDwAAQBAJ",
+      "etag": "qu6STyM0gck",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/cC_tDwAAQBAJ",
+      "volumeInfo": {
+        "title": "O avesso da pele – Vencedor Jabuti 2021",
+        "authors": [
+          "Jeferson Tenório"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2020-08-10",
+        "description": "Um romance sobre identidade e as complexas relações raciais, sobre violência e negritude, O avesso da pele é uma obra contundente no panorama da nova ficção literária brasileira. Vencedor do Prêmio Jabuti na categoria \"Romance Literário\". O avesso da pele é a história de Pedro, que, após a morte do pai, sai em busca de resgatar o passado da família e refazer os caminhos paternos. Com uma narrativa sensível e por vezes brutal, Jeferson Tenório traz à superfície um país marcado pelo racismo e por um sistema educacional falido, e um denso relato sobre as relações entre pais e filhos. O que está em jogo é a vida de um homem abalado pelas inevitáveis fraturas existenciais da sua condição de negro em um país racista, um processo de dor, de acerto de contas, mas também de redenção, superação e liberdade. Com habilidade incomum para conceber e estruturar personagens e de lidar com as complexidades e pequenas tragédias das relações familiares, Jeferson Tenório se consolida como uma das vozes mais potentes e estilisticamente corajosas da literatura brasileira contemporânea. \"Não é de graça que Tenório, além de autor premiado, é tão bem acolhido pelo público e pela crítica. Ele não faz turismo, safári social, na desgraça geral do país, não faz da crítica à desigualdade um truque, um atalho apelativo e barato, panfletário, para ter mais aceitação, reconhecimento. Estamos diante de um escritor que, correndo todos os riscos, sabe arquitetar uma boa trama e encantar o leitor. Por muitas vezes durante a leitura eu disse para mim mesmo: como ele consegue construir personagens tão reais e fáceis de serem amados? Eu agradeço, a literatura brasileira agradece.\" — Paulo Scott \"Através de um profundo mergulho em seus personagens, O avesso da pele consegue abordar as questões centrais da sociedade brasileira. E o mais potente nisso tudo é que, aqui, o real e as reflexões partem sempre de dentro pra fora.\" — Geovani Martins * Leitura obrigatória dos vestibulares do ITA e UFRGS.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788554517793"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8554517792"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 181,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.6.6.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=cC_tDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=cC_tDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=cC_tDwAAQBAJ&pg=PP1&dq=intitle:O+avesso+da+pele+%E2%80%93+Vencedor+Jabuti+2021+inauthor:Jeferson+Ten%C3%B3rio&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=cC_tDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=cC_tDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.38,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=cC_tDwAAQBAJ&rdid=book-cC_tDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5380000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_avesso_da_pele_Vencedor_Jabuti_2021-sample-epub.acsm?id=cC_tDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=cC_tDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Jeferson \u003cb\u003eTenório\u003c/b\u003e. COMPANHIA DAS LETRAS O \u003cb\u003eAVESSO DA PELE\u003c/b\u003e JEFERSON \u003cb\u003eTENÓRIO\u003c/b\u003e. Front Cover."
+      }
+    }
+  ]
+}

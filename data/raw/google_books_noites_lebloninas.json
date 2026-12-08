@@ -1,0 +1,193 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "5DcqDwAAQBAJ",
+      "etag": "ctbw6TxmkK0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5DcqDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Noites lebloninas",
+        "authors": [
+          "João Ubaldo Ribeiro"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2014-10-22",
+        "description": "João Ubaldo Ribeiro consagrou-se como um dos maiores romancistas da literatura brasileira, capaz de compor livros envolventes, como Sargento Getúlio, satíricos, como A casa dos budas ditosos, e grandes romances de formação da identidade nacional, como Viva o povo brasileiro. Ele era também preciso na narrativa curta, e \"Noites lebloninas\" é um ótimo exemplo dessa sua outra faceta. Este projeto, inacabado, seria composto por uma série de textos sobre a boemia carioca, mas o escritor terminou apenas dois dos contos antes de nos deixar. Eles mostram, no entanto, como João Ubaldo era, acima de tudo, um mestre na arte de contar uma boa história. Festas intermináveis, porres quase fatais. Botequins e bebedores singulares. Os cenários e os personagens do Baixo Leblon ganham vida nestes dois contos saborosos, narrados por um porteiro que tudo vê e tudo escuta.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788579623493"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8579623499"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 79,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=5DcqDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=5DcqDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=5DcqDwAAQBAJ&dq=intitle:Noites+lebloninas+inauthor:Jo%C3%A3o+Ubaldo+Ribeiro&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=5DcqDwAAQBAJ&dq=intitle:Noites+lebloninas+inauthor:Jo%C3%A3o+Ubaldo+Ribeiro&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Noites_lebloninas.html?hl=&id=5DcqDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5DcqDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "João Ubaldo Ribeiro consagrou-se como um dos maiores romancistas da literatura brasileira, capaz de compor livros envolventes, como Sargento Getúlio, satíricos, como A casa dos budas ditosos, e grandes romances de formação da ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "CWeX0QEACAAJ",
+      "etag": "Ll+093JVNgQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/CWeX0QEACAAJ",
+      "volumeInfo": {
+        "title": "Vila Real",
+        "authors": [
+          "João Ubaldo Ribeiro"
+        ],
+        "publishedDate": "1979",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "LCCN:lc79101105"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=CWeX0QEACAAJ&dq=intitle:Noites+lebloninas+inauthor:Jo%C3%A3o+Ubaldo+Ribeiro&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=CWeX0QEACAAJ&dq=intitle:Noites+lebloninas+inauthor:Jo%C3%A3o+Ubaldo+Ribeiro&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Vila_Real.html?hl=&id=CWeX0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=CWeX0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Bl02PwAACAAJ",
+      "etag": "5EtUfLKEpK0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Bl02PwAACAAJ",
+      "volumeInfo": {
+        "title": "Vencecavalo e outro povo",
+        "authors": [
+          "João Ubaldo Ribeiro"
+        ],
+        "publishedDate": "1998",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8501159174"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501159175"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 133,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Bl02PwAACAAJ&dq=intitle:Noites+lebloninas+inauthor:Jo%C3%A3o+Ubaldo+Ribeiro&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Bl02PwAACAAJ&dq=intitle:Noites+lebloninas+inauthor:Jo%C3%A3o+Ubaldo+Ribeiro&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Vencecavalo_e_outro_povo.html?hl=&id=Bl02PwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Bl02PwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

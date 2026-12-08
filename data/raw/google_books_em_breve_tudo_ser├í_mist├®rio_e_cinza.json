@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "pRGoBAAAQBAJ",
+      "etag": "H3f4wvguwus",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/pRGoBAAAQBAJ",
+      "volumeInfo": {
+        "title": "Em breve tudo será mistério e cinza",
+        "authors": [
+          "Alberto A. Reis"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2013-08-22",
+        "description": "Neste notável romance de estreia, um narrador irônico e politicamente incorreto conta a história dos Dumont, casal de franceses que se muda para os grotões do Brasil a fim de enriquecer com a extração de pedras preciosas. No outono de 1825, o jovem joalheiro François Dumont e sua mulher Honorée abandonam o conforto da vida em Paris para embarcar numa viagem incerta rumo à Demarcação Diamantina, em Minas Gerais. Com o intuito de escapar das sombrias ameaças que pairam sobre sua família e alcançar uma prosperidade impossível em seu país de origem, François planeja enriquecer com a mineração de diamantes. Na jornada até o sertão mineiro, os imigrantes franceses deparam com uma bizarra sequência de presságios e encontros singulares. Avisados pelas autoridades locais de que a autorização para extrair diamantes nunca seria concedida a estrangeiros, os Dumont vão em busca do ouro mineiro, sem imaginar que as escaramuças da infame política local, dominada pelas famílias Silveira e Caldeira Brant, poderiam arruinar seus sonhos. A aventura dos franceses ainda se entrelaça à jornada de um casal de escravos, Marcos e Rosa. O jovem negro, seguido de sua fiel companheira, enfrenta as mais adversas condições para honrar um juramento feito em seu nome. Neste surpreendente romance de estreia, um narrador politicamente incorreto conduz o leitor aos grotões do Brasil, apresentando personagens e cenários numa prosa bem calibrada entre ficção e realidade. Transitando pela narrativa irônica, burlesca, trágica e solene, Alberto A. Reis traça um panorama bem-humorado da sociedade mineradora do sertão de Minas Gerais no início do século XIX.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580867701"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580867703"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 465,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.12.12.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=pRGoBAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=pRGoBAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=pRGoBAAAQBAJ&dq=intitle:Em+breve+tudo+ser%C3%A1+mist%C3%A9rio+e+cinza+inauthor:Alberto+A.+Reis&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=pRGoBAAAQBAJ&dq=intitle:Em+breve+tudo+ser%C3%A1+mist%C3%A9rio+e+cinza+inauthor:Alberto+A.+Reis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Em_breve_tudo_ser%C3%A1_mist%C3%A9rio_e_cinza.html?hl=&id=pRGoBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=pRGoBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Transitando pela narrativa irônica, burlesca, trágica e solene, Alberto A. Reis traça um panorama bem-humorado da sociedade mineradora do sertão de Minas Gerais no início do século XIX."
+      }
+    }
+  ]
+}

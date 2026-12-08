@@ -1,0 +1,200 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "iy_KEQAAQBAJ",
+      "etag": "y+ZwgjcUJBU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/iy_KEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Bom dia, inverno",
+        "authors": [
+          "Tamara Klink"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2026-05-05",
+        "description": "Durante oito meses, Tamara Klink viveu sozinha num pequeno veleiro preso no mar congelado do Ártico Groenlandês. Depois de uma longa preparação e de atravessar o oceano desviando de icebergs, ela ancorou em um fiorde escuro sem saber se estava pronta para o que iria encontrar. O que acontece quando ficamos sozinhos, sem ter para quem sorrir? Quando passamos longos dias sem ver o Sol? Quando somos o ser vivo menos apto a sobreviver no lugar onde estamos? Depois de se tornar a pessoa mais jovem da América Latina a cruzar o Atlântico em solitário, a navegadora e escritora Tamara Klink se lançou numa nova navegação: em vez de atravessar o espaço, dessa vez atravessaria o tempo. Isolada em um fiorde na Groenlândia na época mais fria do ano, ela pôde observar o inverno polar transformar o mar em terra e os dias em noites infinitas. Em Bom dia, inverno, os leitores são convidados a conhecer de perto os perigos e as alegrias dessa viagem extremamente arriscada. Nessa experiência de isolamento radical, em meio a auroras boreais e visitas inesperadas de raposas, focas e outros animais selvagens, o silêncio se torna palco para reflexões profundas sobre a liberdade, a cultura, o futuro do planeta e o modo como escolhemos viver.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535946529"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8535946527"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 255,
+        "printType": "BOOK",
+        "categories": [
+          "Travel"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=iy_KEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=iy_KEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=iy_KEQAAQBAJ&pg=PP1&dq=intitle:Bom+dia,+inverno+inauthor:Tamara+Klink&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=iy_KEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=iy_KEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.38,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=iy_KEQAAQBAJ&rdid=book-iy_KEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5380000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Bom_dia_inverno-sample-epub.acsm?id=iy_KEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=iy_KEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Tamara \u003cb\u003eKlink\u003c/b\u003e. TAMARA \u003cb\u003eKLINK\u003c/b\u003e BOM \u003cb\u003eDIA\u003c/b\u003e , \u003cb\u003eINVERNO\u003c/b\u003e COMPANHIA DAS LETRAS TAMARA \u003cb\u003eKLINK\u003c/b\u003e BOM \u003cb\u003eDIA\u003c/b\u003e , \u003cb\u003eINVERNO\u003c/b\u003e 大 COMPANHIA DAS LETRAS. Front Cover."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "iy_KEQAAQBAJ",
+      "etag": "tLO5AltMMD0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/iy_KEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Bom dia, inverno",
+        "authors": [
+          "Tamara Klink"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2026-05-05",
+        "description": "Durante oito meses, Tamara Klink viveu sozinha num pequeno veleiro preso no mar congelado do Ártico Groenlandês. Depois de uma longa preparação e de atravessar o oceano desviando de icebergs, ela ancorou em um fiorde escuro sem saber se estava pronta para o que iria encontrar. O que acontece quando ficamos sozinhos, sem ter para quem sorrir? Quando passamos longos dias sem ver o Sol? Quando somos o ser vivo menos apto a sobreviver no lugar onde estamos? Depois de se tornar a pessoa mais jovem da América Latina a cruzar o Atlântico em solitário, a navegadora e escritora Tamara Klink se lançou numa nova navegação: em vez de atravessar o espaço, dessa vez atravessaria o tempo. Isolada em um fiorde na Groenlândia na época mais fria do ano, ela pôde observar o inverno polar transformar o mar em terra e os dias em noites infinitas. Em Bom dia, inverno, os leitores são convidados a conhecer de perto os perigos e as alegrias dessa viagem extremamente arriscada. Nessa experiência de isolamento radical, em meio a auroras boreais e visitas inesperadas de raposas, focas e outros animais selvagens, o silêncio se torna palco para reflexões profundas sobre a liberdade, a cultura, o futuro do planeta e o modo como escolhemos viver.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535946529"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8535946527"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 255,
+        "printType": "BOOK",
+        "categories": [
+          "Travel"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=iy_KEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=iy_KEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=iy_KEQAAQBAJ&printsec=frontcover&dq=intitle:Bom+dia,+inverno+inauthor:Tamara+Klink&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=iy_KEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=iy_KEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.38,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=iy_KEQAAQBAJ&rdid=book-iy_KEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5380000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Bom_dia_inverno-sample-epub.acsm?id=iy_KEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=iy_KEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Durante oito meses, Tamara Klink viveu sozinha num pequeno veleiro preso no mar congelado do Ártico Groenlandês."
+      }
+    }
+  ]
+}

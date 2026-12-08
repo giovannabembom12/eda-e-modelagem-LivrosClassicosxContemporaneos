@@ -1,0 +1,1446 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "YwElS8SbutoC",
+      "etag": "FSSmP6fjINY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/YwElS8SbutoC",
+      "volumeInfo": {
+        "title": "Emma",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publisher": "Harper Collins",
+        "publishedDate": "2011-09-20",
+        "description": "Jane Austen’s unforgettable comedy of manners and matchmaking, now in a stunning deluxe package from Harper Perennial Modern Classics. “Emma Woodhouse, handsome, clever, and rich.” Also, rather spoiled, and overly-confident in her matchmaking abilities with the residents of her village in Highbury. Though convinced that she herself will never marry, Emma sets out to find an eligible match for her new friend, Harriet Smith. But matters of the heart are never simple. Emma’s obsession with finding Harriet the perfect partner leads her into a complex tangle of intrigues, misunderstandings, and conflicts of the heart after several new admirers come to the fore . . . admirers whose sights are set upon the wrong woman. Jane Austen’s charming novel of love, friendship, and social grace is a timeless classic—as poignant and riveting today as it has been for generations of readers since its initial publication.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780062130044"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0062130048"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 484,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 3.5,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "4.10.6.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=YwElS8SbutoC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=YwElS8SbutoC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=YwElS8SbutoC&printsec=frontcover&dq=intitle:Emma+inauthor:Jane+Austen&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=YwElS8SbutoC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=YwElS8SbutoC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=YwElS8SbutoC&rdid=book-YwElS8SbutoC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Emma-sample-epub.acsm?id=YwElS8SbutoC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=YwElS8SbutoC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Emma Woodhouse, handsome, clever, and rich… Emma is also overly confident in her abilities as a matchmaker for the residents of Highbury in Jane Austen’s widely beloved classic novel."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "eEVKAo9MdfoC",
+      "etag": "hMsF9Sp2Ob0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/eEVKAo9MdfoC",
+      "volumeInfo": {
+        "title": "Emma",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publisher": "Wordsworth Editions",
+        "publishedDate": "1994",
+        "description": "Emma Woodhouse imagines that she dominates those around her in the small town of Highbury, but her inept matchmaking creates problems for herself and others.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1853260282"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781853260285"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 388,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4.5,
+        "ratingsCount": 7,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.5.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=eEVKAo9MdfoC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=eEVKAo9MdfoC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=eEVKAo9MdfoC&printsec=frontcover&dq=intitle:Emma+inauthor:Jane+Austen&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=eEVKAo9MdfoC&dq=intitle:Emma+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Emma.html?hl=&id=eEVKAo9MdfoC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Emma-sample-pdf.acsm?id=eEVKAo9MdfoC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=eEVKAo9MdfoC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Emma was first published in 1816, the year before Jane Austen died. Austen herself thought that Emma was someone &quot;no one but myself will much like&quot;."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "gc_avgEACAAJ",
+      "etag": "cqDI8MANBKQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/gc_avgEACAAJ",
+      "volumeInfo": {
+        "title": "Emma",
+        "subtitle": "Emma Jane Austen",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "2018-11-17",
+        "description": "Emma, by Jane Austen, is a novel about youthful hubris and the perils of misconstrued romance. The story takes place in the fictional village of Highbury and the surrounding estates of Hartfield, Randalls, and Donwell Abbey and involves the relationships among individuals in those locations consisting of \"3 or 4 families in a country village\". The novel was first published in December 1815 while the author was alive, with its title page listing a publication date of 1816. As in her other novels, Austen explores the concerns and difficulties of genteel women living in Georgian-Regency England; she also creates a lively comedy of manners among her characters and depicts issues of marriage, gender, age, and social status.Before she began the novel, Austen wrote, \"I am going to take a heroine whom no one but myself will much like.\" In the first sentence, she introduces the title character as \"Emma Woodhouse, handsome, clever, and rich.\"[4] Emma is spoiled, headstrong, and self-satisfied; she greatly overestimates her own matchmaking abilities; she is blind to the dangers of meddling in other people's lives; and her imagination and perceptions often lead her astray.Emma, written after Austen's move to Chawton, was the last novel to be completed and published during her life, as Persuasion, the last novel Austen wrote, was published posthumously.This novel has been adapted for several films, many television programmes, and a long list of stage plays. It is also the inspiration for several novels.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1731474024"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781731474025"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 275,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=gc_avgEACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=gc_avgEACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Emma.html?hl=&id=gc_avgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=gc_avgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot; In the first sentence, she introduces the title character as &quot;Emma Woodhouse, handsome, clever, and rich.&quot;[4] Emma is spoiled, headstrong, and self-satisfied; she greatly overestimates her own matchmaking abilities; she is blind to the ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "b7MXAAAAYAAJ",
+      "etag": "baD97YieOfw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/b7MXAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Emma",
+        "subtitle": "A Novel",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "1886",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "HARVARD:HN1DEG"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 442,
+        "printType": "BOOK",
+        "averageRating": 4,
+        "ratingsCount": 151,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.10.0.full.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=b7MXAAAAYAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=b7MXAAAAYAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=b7MXAAAAYAAJ&printsec=frontcover&dq=intitle:Emma+inauthor:Jane+Austen&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=b7MXAAAAYAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=b7MXAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=b7MXAAAAYAAJ&rdid=book-b7MXAAAAYAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "downloadLink": "http://books.google.com/books/download/Emma.epub?id=b7MXAAAAYAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "downloadLink": "http://books.google.com/books/download/Emma.pdf?id=b7MXAAAAYAAJ&hl=&output=pdf&sig=ACfU3U0eQwgUUtptQ6OX4iUW-SjcnrZN7Q&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=b7MXAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "IthKzQEACAAJ",
+      "etag": "Z/ErzwUG55k",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/IthKzQEACAAJ",
+      "volumeInfo": {
+        "title": "Emma by Jane Austen",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "2019-12-04",
+        "description": "Jane Austen's Emma is her masterpiece, mixing the sparkle of her early books with a deep sensibility. -Robert McCrum ; The Guardian Emma, by Jane Austen, is a novel about youthful hubris and the perils of misconstrued romance. The story takes place in the fictional village of Highbury and the surrounding estates of Hartfield, Randalls, and Donwell Abbey and involves the relationships among individuals in those locations consisting of \"3 or 4 families in a country village\". As in her other novels, Austen explores the concerns and difficulties of genteel women living in Georgian-Regency England; she also creates a lively comedy of manners among her characters and depicts issues of marriage, gender, age, and social status. Before she began the novel, Austen wrote, \"I am going to take a heroine whom no one but myself will much like.\" In the first sentence, she introduces the title character as \"Emma Woodhouse, handsome, clever, and rich.\" Emma is spoiled, headstrong, and self-satisfied; she greatly overestimates her own matchmaking abilities; she is blind to the dangers of meddling in other people's lives; and her imagination and perceptions often lead her astray. This novel has been adapted for several films, many television programmes, and a long list of stage plays. It is also the inspiration for several novels. A True Classic that Belongs on Every Bookshelf!",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1711761419"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781711761411"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 354,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=IthKzQEACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=IthKzQEACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Emma_by_Jane_Austen.html?hl=&id=IthKzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=IthKzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This novel has been adapted for several films, many television programmes, and a long list of stage plays. It is also the inspiration for several novels. A True Classic that Belongs on Every Bookshelf!"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "kGIDtAEACAAJ",
+      "etag": "MbLRv/uV+zk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kGIDtAEACAAJ",
+      "volumeInfo": {
+        "title": "Emma",
+        "subtitle": "By Jane Austen - Illustrated",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "2017-12-17",
+        "description": "Why buy our paperbacks? Expedited shipping High Quality Paper Made in USA Standard Font size of 10 for all books 30 Days Money Back Guarantee BEWARE of Low-quality sellers Don't buy cheap paperbacks just to save a few dollars. Most of them use low-quality papers & binding. Their pages fall off easily. Some of them even use very small font size of 6 or less to increase their profit margin. It makes their books completely unreadable. How is this book unique? Unabridged (100% Original content) Font adjustments & biography included Illustrated Emma by Jane Austen Emma, by Jane Austen, is a novel about youthful hubris and the perils of misconstrued romance. The novel was first published in December 1815. As in her other novels, Austen explores the concerns and difficulties of genteel women living in Georgian-Regency England; she also creates a lively comedy of manners among her characters. Before she began the novel, Austen wrote, \"I am going to take a heroine whom no one but myself will much like.\" In the first sentence she introduces the title character as \"Emma Woodhouse, handsome, clever, and rich.\" Emma is spoiled, headstrong, and self-satisfied; she greatly overestimates her own matchmaking abilities; she is blind to the dangers of meddling in other people's lives; and her imagination and perceptions often lead her astray. This novel has been adapted for several films, many television programs, and a long list of stage plays.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1975765583"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781975765583"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 348,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=kGIDtAEACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=kGIDtAEACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Emma.html?hl=&id=kGIDtAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kGIDtAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "How is this book unique? Unabridged (100% Original content) Font adjustments &amp; biography included Illustrated Emma by Jane Austen Emma, by Jane Austen, is a novel about youthful hubris and the perils of misconstrued romance."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "zddYl48HcusC",
+      "etag": "iI962Prsnp4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zddYl48HcusC",
+      "volumeInfo": {
+        "title": "Emma (Collins Classics)",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publisher": "HarperCollins UK",
+        "publishedDate": "2010-06-03",
+        "description": "HarperCollins is proud to present its range of best-loved, essential classics.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780007382446"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0007382448"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 44,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "4.9.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=zddYl48HcusC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=zddYl48HcusC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=zddYl48HcusC&printsec=frontcover&dq=intitle:Emma+inauthor:Jane+Austen&hl=&cd=7&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=zddYl48HcusC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=zddYl48HcusC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=zddYl48HcusC&rdid=book-zddYl48HcusC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Emma_Collins_Classics-sample-epub.acsm?id=zddYl48HcusC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zddYl48HcusC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "HarperCollins is proud to present our range of timeless literary classics."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_3myoQEACAAJ",
+      "etag": "HgFbCFIg7as",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_3myoQEACAAJ",
+      "volumeInfo": {
+        "title": "Emma",
+        "subtitle": "(Jane Austen Classics Collection)",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "2014-08-23",
+        "description": "Emma Woodhouse is a congenial young lady who delights in meddling in other people's affairs. She is perpetually trying to unite men and women who are utterly wrong for each other. Despite her interest in romance, Emma is clueless about her own feelings, and her relationship with gentle Mr. Knightly.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "150093612X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781500936129"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 336,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=_3myoQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=_3myoQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=_3myoQEACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=_3myoQEACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Emma.html?hl=&id=_3myoQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_3myoQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Emma Woodhouse is a congenial young lady who delights in meddling in other people&#39;s affairs."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ts2XzgEACAAJ",
+      "etag": "41G/Hoaa0j4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ts2XzgEACAAJ",
+      "volumeInfo": {
+        "title": "Emma (Jane Austen Classic Novel 1815)",
+        "subtitle": "Full Edition",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "2021-06-09",
+        "description": "Virginia Woolf called Jane Austen \"the most perfect artist among women,\" and Emma Woodhouse is arguably her most perfect creation. Though Austen found her heroine to be a person whom \"no one but myself will much like,\" Emma is her most cleverly woven, a riotously comedic, and pleasing novel of manners. Emma Woodhouse is a wealthy, exquisite, and thoroughly self-deluded young woman who has \"lived in the world with very little to distress or vex her.\" Jane Austen exercises her taste for cutting social observation and her talent for investing seemingly trivial events with profound moral significance as Emma traverses a gentle satire of provincial balls and drawing rooms, along the way encountering the sweet Harriet Smith, the chatty and tedious Miss Bates, and her absurd father Mr. Woodhouse-a memorable gallery of Austens finest personages. Thinking of herself as impervious to a romance of any kind, Emma tries to arrange a wealthy marriage for poor Harriet but refuses to recognize her own feelings for the gallant Mr. Knightley. What ensues is a delightful series of scheming escapades in which every social machination and a bit of \"tittle-tattle\" is steeped in Austen's delicious irony. Ultimately, Emma discovers that \"Perfect happiness, even in memory, is not common.\"",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798517917140"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 296,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=ts2XzgEACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ts2XzgEACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Emma_Jane_Austen_Classic_Novel_1815.html?hl=&id=ts2XzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ts2XzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Virginia Woolf called Jane Austen &quot;the most perfect artist among women,&quot; and Emma Woodhouse is arguably her most perfect creation."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Kh7DjwEACAAJ",
+      "etag": "Biy36vkCjQo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Kh7DjwEACAAJ",
+      "volumeInfo": {
+        "title": "Emma",
+        "subtitle": "By Jane Austen : Illustrated and Unabridged",
+        "authors": [
+          "Jane Jane Austen"
+        ],
+        "publishedDate": "2016-04-05",
+        "description": "Why buy our paperbacks? Unabridged (100% Original content) Printed in USA on High Quality Paper 30 Days Money Back Guarantee Standard Font size of 10 for all books Fulfilled by Amazon Expedited shipping BEWARE OF LOW-QUALITY SELLERS Don't buy cheap paperbacks just to save a few dollars. Most of them use low-quality papers & binding. Their pages fall off easily. Some of them even use very small font size of 6 or less to increase their profit margin. It makes their books completely unreadable. About Emma by Jane Austen Emma, by Jane Austen, is a novel about youthful hubris and the perils of misconstrued romance. The novel was first published in December 1815. As in her other novels, Austen explores the concerns and difficulties of genteel women living in Georgian-Regency England; she also creates a lively comedy of manners among her characters. Before she began the novel, Austen wrote, \"I am going to take a heroine whom no one but myself will much like.\" In the first sentence she introduces the title character as \"Emma Woodhouse, handsome, clever, and rich.\" Emma is spoiled, headstrong, and self-satisfied; she greatly overestimates her own matchmaking abilities; she is blind to the dangers of meddling in other people's lives; and her imagination and perceptions often lead her astray. This novel has been adapted for several films, many television programs, and a long list of stage plays.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1530905397"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781530905393"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 350,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=Kh7DjwEACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Kh7DjwEACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Emma.html?hl=&id=Kh7DjwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Kh7DjwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "It makes their books completely unreadable. About Emma by Jane Austen Emma, by Jane Austen, is a novel about youthful hubris and the perils of misconstrued romance. The novel was first published in December 1815."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "GJaPyAEACAAJ",
+      "etag": "76i8DxiSGmY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/GJaPyAEACAAJ",
+      "volumeInfo": {
+        "title": "Emma (Jane Austen)",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "2018-09-06",
+        "description": "Emma is a comic novel by Jane Austen, first published in December 1815, about the perils of misconstrued romance. The main character, Emma Woodhouse, is described in the opening paragraph as \"handsome, clever, and rich\" but is also rather spoiled. Prior to starting the novel, Austen wrote, \"I am going to take a heroine whom no-one but myself will much like.\"",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1794291695"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781794291690"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 371,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=GJaPyAEACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=GJaPyAEACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Emma_Jane_Austen.html?hl=&id=GJaPyAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=GJaPyAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Prior to starting the novel, Austen wrote, &quot;I am going to take a heroine whom no-one but myself will much like.&quot;"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FevYCwAAQBAJ",
+      "etag": "h/nDT9mKS/E",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FevYCwAAQBAJ",
+      "volumeInfo": {
+        "title": "Emma",
+        "subtitle": "200th-Anniversary Annotated Edition (Penguin Classics Deluxe Edition)",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publisher": "Penguin Classics",
+        "publishedDate": "2015-09-29",
+        "description": "The culmination of Jane Austen’s genius, a sparkling comedy of love and marriage—now in a stunning 200th-anniversary Penguin Classics Deluxe Edition Now a major motion picture starring Anya Taylor-Joy Beautiful, clever, rich—and single—Emma Woodhouse is perfectly content with her life and sees no need for either love or marriage. Nothing, however, delights her more than interfering in the romantic lives of others. But when she ignores the warnings of her good friend Mr. Knightley and attempts to arrange a suitable match for her protégée, Harriet Smith, her carefully laid plans soon unravel and have consequences that she never expected. With its imperfect but charming heroine and its witty and subtle exploration of relationships, Emma is often seen as Jane Austen’s most flawless work. This Penguin Classics Deluxe Edition celebrates two hundred years of Austen’s beloved novel. With a beautiful cover designed by illustrator Dadu Shin and comprehensive notes drawing specially from the Jane Austen Collection at Goucher College, this is an edition to be treasured by students and collectors alike. For more than sixty-five years, Penguin has been the leading publisher of classic literature in the English-speaking world. With more than 1,500 titles, Penguin Classics represents a global bookshelf of the best works throughout history and across genres and disciplines. Readers trust the series to provide authoritative texts enhanced by introductions and notes by distinguished scholars and contemporary authors, as well as up-to-date translations by award-winning translators.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780143107712"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0143107712"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 498,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=FevYCwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=FevYCwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=FevYCwAAQBAJ&printsec=frontcover&dq=intitle:Emma+inauthor:Jane+Austen&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=FevYCwAAQBAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Emma.html?hl=&id=FevYCwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FevYCwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "With a beautiful cover designed by illustrator Dadu Shin and comprehensive notes drawing specially from the Jane Austen Collection at Goucher College, this is an edition to be treasured by students and collectors alike."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "DRtkzgEACAAJ",
+      "etag": "+34ocvH9EWI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/DRtkzgEACAAJ",
+      "volumeInfo": {
+        "title": "Emma",
+        "subtitle": "Jane Austen (Classic American Literature, Romance, ) [Annotated]",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "2021-04-11",
+        "description": "Emma Woodhouse is perfectly content with her life and sees no need for either love or marriage. Nothing, however, delights her more than interfering in the romantic lives of others. But when she ignores the warnings of her good friend Mr Knightley and attempts to arrange a suitable match for her protegee Harriet Smith, her carefully laid plans soon unravel and have consequences that she never expected. With its imperfect but charming heroine and its witty and subtle exploration of relationships, Emma is often seen as Jane Austen's most flawless work.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798736234981"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 642,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=DRtkzgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=DRtkzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=DRtkzgEACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=DRtkzgEACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Emma.html?hl=&id=DRtkzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=DRtkzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "With its imperfect but charming heroine and its witty and subtle exploration of relationships, Emma is often seen as Jane Austen&#39;s most flawless work."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ULpTtgEACAAJ",
+      "etag": "cot14lWWfGI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ULpTtgEACAAJ",
+      "volumeInfo": {
+        "title": "Emma (illustrated)",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "2018-03-13",
+        "description": "Emma (illustrated)Emma is a comic novel by Jane Austen, first published in December 1815, about the perils of misconstrued romance. The main character, Emma Woodhouse, is described in the opening paragraph as \"handsome, clever, and rich\" but is also rather spoiled. Prior to starting the novel, Austen wrote, \"I am going to take a heroine whom no-one but myself will much like.\"Emma eBook / by Jane Austen / Emma kindle Book / emma jane austen / emma jameson kindle books",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1980540586"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781980540588"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 345,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=ULpTtgEACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ULpTtgEACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Emma_illustrated.html?hl=&id=ULpTtgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ULpTtgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Prior to starting the novel, Austen wrote, &quot;I am going to take a heroine whom no-one but myself will much like.&quot;Emma eBook / by Jane Austen / Emma kindle Book / emma jane austen / emma jameson kindle books"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "zqX2SQAACAAJ",
+      "etag": "p6TCUHkBwGc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zqX2SQAACAAJ",
+      "volumeInfo": {
+        "title": "Emma",
+        "authors": [
+          "Jane Austen",
+          "Anna-Juliana Clare"
+        ],
+        "publishedDate": "1997-02",
+        "description": "'The real evils, indeed, of Emma's situation were the power of having rather too much her own way, and a disposition to think a little too well of herself.\" --\"Emma,\" Jane Austen Emma is young, rich and independent. She has decided not to get married and instead spends her time organising her acquaintances' love affairs. Her plans for the matrimonial success of her new friend Harriet, however, lead her into complications that ultimately test her own detachment from the world of romance. - All of Austen's six major novels rejacketed in beautiful new series style by hipster illustrator Leanne Shapton - With a new introduction by Andrew Motion",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1901297039"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781901297034"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=zqX2SQAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=zqX2SQAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=zqX2SQAACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=zqX2SQAACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Emma.html?hl=&id=zqX2SQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zqX2SQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&#39;The real evils, indeed, of Emma&#39;s situation were the power of having rather too much her own way, and a disposition to think a little too well of herself.&quot; --&quot;Emma,&quot; Jane Austen Emma is young, rich and independent."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "298yvgEACAAJ",
+      "etag": "4cWRStXJCUI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/298yvgEACAAJ",
+      "volumeInfo": {
+        "title": "Emma: Large Print",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "2018-10-10",
+        "description": "Emma: Large Printby Jane AustenEmma Woodhouse is the lovely, lively, willful, and fallible heroine of Jane Austen's fourth published novel. Confident that she knows best, Emma schemes to find a suitable husband for her pliant friend Harriet, only to discover that she understands the feelings of others as little as she does her own heart. As Emma puzzles and blunders her way through the mysteries of her social world, Austen evokes for her readers a cast of unforgettable characters and a detailed portrait of a small town undergoing historical transition. Written with matchless wit and irony, judged by many to be her finest novel, Emma has been adapted many times for film and television. This new edition contains lively notes and an introduction that shows how Austen brilliantly turns the mundane into the exceptional.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1727711505"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781727711509"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 420,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=298yvgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=298yvgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=298yvgEACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=298yvgEACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Emma_Large_Print.html?hl=&id=298yvgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=298yvgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This new edition contains lively notes and an introduction that shows how Austen brilliantly turns the mundane into the exceptional."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "9JuEDwAAQBAJ",
+      "etag": "L4em58udcz8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9JuEDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Jane Austen's Emma",
+        "authors": [
+          "Katy Birchall",
+          "Jane Austen"
+        ],
+        "publisher": "Hodder Children's Books",
+        "publishedDate": "2019-10-17",
+        "description": "A fresh, funny and accessible retelling of Jane Austen's classic story, with witty black and white illustrations throughout. Emma Woodhouse is pretty, clever and rich, and sees no reason why she would ever need to get married. But she loves matchmaking for her neighbours, despite the advice of her friend Mr Knightley, who warns her against meddling. Her latest success - the wedding of her governess - makes her certain that she can find the right match for anyone. Can Emma's lucky streak continue? Or will best laid plans unravel... as they always seem to do? Katy Birchall is the author of the IT Girl and Secrets of a Teenage Heiress series. An Austen obsessive, she's incredibly excited to introduce Emma Woodhouse to a whole new raft of readers. Églantine Ceulemans captures all of Austen's satire and wit, bringing her colourful casts to life with warm and funny black and white illustrations. Illustrated and retold editions are also available for: Pride and Prejudice, Persuasion, Sense and Sensibility, Mansfield Park and Northanger Abbey. The perfect way to discover Austen for the first time, this bright and bold collection features some of the most inspiring and famous heroines in English literature. For readers aged eight and up.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781444950663"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1444950665"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 125,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=9JuEDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=9JuEDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=9JuEDwAAQBAJ&printsec=frontcover&dq=intitle:Emma+inauthor:Jane+Austen&hl=&cd=17&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=9JuEDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=9JuEDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=9JuEDwAAQBAJ&rdid=book-9JuEDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Jane_Austen_s_Emma-sample-epub.acsm?id=9JuEDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9JuEDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A fresh, funny and accessible retelling of Jane Austen&#39;s classic story, with witty black and white illustrations throughout."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "XWz6QwAACAAJ",
+      "etag": "1jzupC1fYgI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/XWz6QwAACAAJ",
+      "volumeInfo": {
+        "title": "Emma",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publisher": "Ulverscroft Large Print Books",
+        "publishedDate": "1985",
+        "description": "As daughter of the richest, most important man in the small provincial village of Highbury, Emma Woodhouse is firmly convinced that it is her right--perhaps even her \"duty\"--to arrange the lives of others. Considered by most critics to be Austen's most technically brilliant achievement, \"Emma\" sparkles with ironic insights into self-deception, self-discovery, and the interplay of love and power.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0708982581"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780708982587"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 547,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=XWz6QwAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=XWz6QwAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=XWz6QwAACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=XWz6QwAACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Emma.html?hl=&id=XWz6QwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=XWz6QwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Considered by most critics to be Austen&#39;s most technically brilliant achievement, &quot;Emma&quot; sparkles with ironic insights into self-deception, self-discovery, and the interplay of love and power."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "nKTJxwEACAAJ",
+      "etag": "vEwGKl9M8e8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nKTJxwEACAAJ",
+      "volumeInfo": {
+        "title": "Emma",
+        "subtitle": "[Annotated]",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "2019-07-20",
+        "description": "*Emma Jane Austen*This book includes Study guide, summary, Character list etc., for better reading experience.*We hope you enjoy and love reading this book.Emma, by Jane Austen, is a novel about youthful hubris and the perils of misconstrued romance. The story takes place in the fictional village of Highbury and the surrounding estates of Hartfield, Randalls, and Donwell Abbey and involves the relationships among individuals in those locations consisting of \"3 or 4 families in a country village\".The novel was first published in December 1815 while the author was alive, with its title page listing a publication date of 1816. As in her other novels, Austen explores the concerns and difficulties of genteel women living in Georgian-Regency England; she also creates a lively comedy of manners among her characters and depicts issues of marriage, gender, age, and social status.Before she began the novel, Austen wrote, \"I am going to take a heroine whom no one but myself will much like.\"In the first sentence, she introduces the title character as \"Emma Woodhouse, handsome, clever, and rich.\" Emma is spoiled, headstrong, and self-satisfied; she greatly overestimates her own matchmaking abilities; she is blind to the dangers of meddling in other people's lives; and her imagination and perceptions often lead her astray.Emma, written after Austen's move to Chawton, was the last novel to be completed and published during her life, as Persuasion, the last novel Austen wrote, was published posthumously.This novel has been adapted for several films, many television programmes, and a long list of stage plays. It is also the inspiration for several nove",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1081667494"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781081667498"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 398,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=nKTJxwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=nKTJxwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=nKTJxwEACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=nKTJxwEACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Emma.html?hl=&id=nKTJxwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nKTJxwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "*Emma Jane Austen*This book includes Study guide, summary, Character list etc., for better reading experience.*We hope you enjoy and love reading this book.Emma, by Jane Austen, is a novel about youthful hubris and the perils of ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "mdKfzgEACAAJ",
+      "etag": "1/NzojNmrUo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mdKfzgEACAAJ",
+      "volumeInfo": {
+        "title": "Emma",
+        "subtitle": "Collector's Edition - Jane Austen",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "2021-07-16",
+        "description": "Emma Woodhouse's friend and former governess, Miss Taylor, has just married Mr. Weston. Having introduced them, Emma takes credit for their marriage and decides that she likes matchmaking. After returning home to Hartfield with her father, Emma forges ahead with her new interest against the advice of her sister's brother-in-law, Mr. Knightley. She attempts to match her new friend Harriet Smith to Mr. Elton, the local vicar. Emma persuades Harriet to refuse a marriage proposal from Robert Martin, a respectable, educated, and well-spoken young farmer, though Harriet likes him. Mr. Elton, a social climber, mistakenly believes Emma is in love with him and proposes to her. When Emma reveals she believed him attached to Harriet, he is outraged, considering Harriet socially inferior. After Emma rejects him, Mr. Elton goes to Bath and returns with a pretentious, nouveau-riche wife, as Mr. Knightley expected he would do. Harriet is heartbroken, and Emma feels ashamed about misleading her. Frank Churchill, Mr. Weston's son, arrives for a two-week visit and makes many friends. Frank was adopted by his wealthy and domineering aunt, and has had few opportunities to visit before. Mr. Knightley tells Emma that, while Frank is intelligent and engaging, he has a shallow character. Jane Fairfax also arrives to visit her aunt, Miss Bates, and grandmother, Mrs. Bates, for a few months, before starting a governess position due to her family's financial situation. She is the same age as Emma and has received an excellent education by her father's friend, Colonel Campbell. Emma has remained somewhat aloof with her because she envies Jane's talent and is annoyed by everyone, including Mrs. Weston and Mr. Knightley, praising her. The patronizing Mrs. Elton takes Jane under her wing and announces that she will find her the ideal governess post before it is wanted. Emma feels some sympathy for Jane's predicament.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798538671144"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 156,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=mdKfzgEACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=mdKfzgEACAAJ&dq=intitle:Emma+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Emma.html?hl=&id=mdKfzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mdKfzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Emma Woodhouse&#39;s friend and former governess, Miss Taylor, has just married Mr. Weston. Having introduced them, Emma takes credit for their marriage and decides that she likes matchmaking."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1466 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "0KeTEAAAQBAJ",
+      "etag": "q6BYMZOx0OM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0KeTEAAAQBAJ",
+      "volumeInfo": {
+        "title": "O Meu Pé de Laranja Lima",
+        "authors": [
+          "José Mauro de Vasconcelos"
+        ],
+        "publisher": "FÁBULA",
+        "publishedDate": "2022-09-16",
+        "description": "O Meu Pé de Laranja Lima é a obra maior de José Mauro de Vasconcelos, um dos grandes nomes da literatura brasileira. Esta é a história comovente de Zezé, um menino de seis anos nascido no seio de uma família muito pobre. Zezé é inteligente, sensível e criativo, mas muito endiabrado. Carente de afeto que não encontra junto do pai e da mãe, mais preocupados em sobreviver a cada dia, o menino perde-se nas ruas, onde só lhe dá para inventar travessuras. Tendo aprendido demasiado cedo a dor e a tristeza, Zezé acaba por usar o mundo da sua imaginação para fugir da realidade da vida: toma por confidente um pé de laranja lima, a que chama Xururuca e ao qual revela os seus sonhos e desejos. Será nesta fantasia que Zezé vai encontrar a alegria de viver e a força para vencer as adversidades.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789896236656"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9896236658"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 148,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.6.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=0KeTEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=0KeTEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=0KeTEAAAQBAJ&printsec=frontcover&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=0KeTEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=0KeTEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=0KeTEAAAQBAJ&rdid=book-0KeTEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_Meu_P%C3%A9_de_Laranja_Lima-sample-epub.acsm?id=0KeTEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_Meu_P%C3%A9_de_Laranja_Lima-sample-pdf.acsm?id=0KeTEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0KeTEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O Meu Pé de Laranja Lima é a obra maior de José Mauro de Vasconcelos, um dos grandes nomes da literatura brasileira. Esta é a história comovente de Zezé, um menino de seis anos nascido no seio de uma família muito pobre."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "clmLkgEACAAJ",
+      "etag": "hpqILKiC/Wg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/clmLkgEACAAJ",
+      "volumeInfo": {
+        "title": "O meu pé de laranja lima",
+        "authors": [
+          "José Mauro de Vasconcelos"
+        ],
+        "publishedDate": "2008",
+        "description": "Na obra juvenil mais conhecida de José Mauro, a pobreza, a solidão e o desajuste social vistos pelos olhos ingênuos de uma criança de seis anos. Nascido em uma família pobre e numerosa, Zezé é um menino especial, que envolve o leitor ao revelar seus sonho",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8506042062"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788506042069"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 190,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=clmLkgEACAAJ&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=clmLkgEACAAJ&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_meu_p%C3%A9_de_laranja_lima.html?hl=&id=clmLkgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=clmLkgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8AOIYOdyt1wC",
+      "etag": "raDDCC6Hq4A",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8AOIYOdyt1wC",
+      "volumeInfo": {
+        "title": "O meu pé de laranja lima – Edição histórica",
+        "authors": [
+          "José Mauro de Vasconcelos"
+        ],
+        "publisher": "Editora Melhoramentos",
+        "publishedDate": "2013-03-25",
+        "description": "O menino Zezé, filho de uma família muito pobre, cria um mundo de fantasia para se refugiar de sua dura realidade, conferindo alma a animais e árvores. Assim, um pé de laranja lima se torna seu confidente, a quem o menino conta suas travessuras e suas tristezas. No hostil mundo adulto, ele encontra amparo e afeto em algumas pessoas, sobretudo em Manuel Valadares, o Portuga, que substitui a figura do pai. A vida, porém, lhe ensina tudo cedo demais. A ingenuidade da infância perde-se no precoce aprendizado da dor e da saudade. O clássico imperdível da literatura infantojuvenil em edição histórica, fac-similar à original de 1968, com o curioso autógrafo do autor, dedicando o exemplar ao seu editor e amigo. Veja também a continuação da história de Zezé em Vamos aquecer o sol e Doidão.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788506071328"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8506071321"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 194,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.9.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=8AOIYOdyt1wC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=8AOIYOdyt1wC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=8AOIYOdyt1wC&pg=PA113&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=8AOIYOdyt1wC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=8AOIYOdyt1wC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=8AOIYOdyt1wC&rdid=book-8AOIYOdyt1wC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_meu_p%C3%A9_de_laranja_lima_Edi%C3%A7%C3%A3o_hist-sample-epub.acsm?id=8AOIYOdyt1wC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_meu_p%C3%A9_de_laranja_lima_Edi%C3%A7%C3%A3o_hist-sample-pdf.acsm?id=8AOIYOdyt1wC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8AOIYOdyt1wC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "José \u003cb\u003eMauro de Vasconcelos\u003c/b\u003e. nos . Sentei meio sem jeito e dessa vez Deus me ajudou . Ela me olhou e viu que eu estava de cabeça baixa . Resol- veu não dizer nada porque eu estava de castigo . Fiquei com os olhos cheios d&#39;água e funguei&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "6Mo9zAEACAAJ",
+      "etag": "EEDWUO6qrHI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6Mo9zAEACAAJ",
+      "volumeInfo": {
+        "title": "O meu pé de laranja lima",
+        "authors": [
+          "José Mauro de Vasconcelos"
+        ],
+        "publishedDate": "1989",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1128940514"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 192,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=6Mo9zAEACAAJ&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=6Mo9zAEACAAJ&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_meu_p%C3%A9_de_laranja_lima.html?hl=&id=6Mo9zAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6Mo9zAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "LJPexgEACAAJ",
+      "etag": "LcESZoz34gY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/LJPexgEACAAJ",
+      "volumeInfo": {
+        "title": "O meu pé de laranja lima ... 11a. edição",
+        "authors": [
+          "José Mauro de Vasconcelos"
+        ],
+        "publishedDate": "1969",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1106071264"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 195,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=LJPexgEACAAJ&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=LJPexgEACAAJ&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_meu_p%C3%A9_de_laranja_lima_11a_edi%C3%A7%C3%A3o.html?hl=&id=LJPexgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=LJPexgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "X4RVAAAAMAAJ",
+      "etag": "3eRtrtGebYo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/X4RVAAAAMAAJ",
+      "volumeInfo": {
+        "title": "O meu pé de laranja lima",
+        "subtitle": "Il. de Jayme Cortez",
+        "authors": [
+          "José Mauro de Vasconcelos"
+        ],
+        "publishedDate": "1968",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173023439290"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 208,
+        "printType": "BOOK",
+        "categories": [
+          "Brazil"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 3,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.6.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=X4RVAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=X4RVAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=X4RVAAAAMAAJ&q=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=X4RVAAAAMAAJ&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_meu_p%C3%A9_de_laranja_lima.html?hl=&id=X4RVAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=X4RVAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... pé de laranja lima . CATALOGUER ee RETURN BOOK TO la CARE IN TRIM : FOLD . MATTER ] STUB FOR : T.-P. AND I. ] LACKING NOS . SPECIAL BOOKPLATE [ ] CATALOGUE DEPT . BINDING INST . OSÉ \u003cb\u003eMAURO de VASCONCELOS\u003c/b\u003e A \u003cb\u003eMEU PE LARANJA LIMA\u003c/b\u003e."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "X4RVAAAAMAAJ",
+      "etag": "Nn5fMIgOCRw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/X4RVAAAAMAAJ",
+      "volumeInfo": {
+        "title": "O meu pé de laranja lima",
+        "subtitle": "Il. de Jayme Cortez",
+        "authors": [
+          "José Mauro de Vasconcelos"
+        ],
+        "publishedDate": "1968",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173023439290"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 208,
+        "printType": "BOOK",
+        "categories": [
+          "Brazil"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 3,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.6.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=X4RVAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=X4RVAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=X4RVAAAAMAAJ&q=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=X4RVAAAAMAAJ&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_meu_p%C3%A9_de_laranja_lima.html?hl=&id=X4RVAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=X4RVAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ls6VswEACAAJ",
+      "etag": "V9Z6LB/i0J8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ls6VswEACAAJ",
+      "volumeInfo": {
+        "title": "O Meu Pé de Laranja Lima. My Sweet-orange Tree. Translated ... by Edgar H. Miller, Etc",
+        "authors": [
+          "José Mauro de Vasconcelos"
+        ],
+        "publishedDate": "1971",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0718108779"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780718108779"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 213,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=ls6VswEACAAJ&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ls6VswEACAAJ&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_Meu_P%C3%A9_de_Laranja_Lima_My_Sweet_orang.html?hl=&id=ls6VswEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ls6VswEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "wvRWnQEACAAJ",
+      "etag": "l0uRgNenc5M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wvRWnQEACAAJ",
+      "volumeInfo": {
+        "title": "Meu Pe De Laranja Lima",
+        "authors": [
+          "José Mauro de Vasconcelos"
+        ],
+        "publishedDate": "1982",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:37214272"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=wvRWnQEACAAJ&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=wvRWnQEACAAJ&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Meu_Pe_De_Laranja_Lima.html?hl=&id=wvRWnQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wvRWnQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "wu3pAAAAMAAJ",
+      "etag": "DszKzlpQas8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wu3pAAAAMAAJ",
+      "volumeInfo": {
+        "title": "O meu pé de laranja lima. Il. de Jayme Cortez",
+        "authors": [
+          "José Mauro de Vasconcelos"
+        ],
+        "publishedDate": "1973",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "PSU:000000441285"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 200,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.9.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=wu3pAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=wu3pAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=wu3pAAAAMAAJ&q=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=wu3pAAAAMAAJ&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_meu_p%C3%A9_de_laranja_lima_Il_de_Jayme_Co.html?hl=&id=wu3pAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wu3pAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "José \u003cb\u003eMauro de Vasconcelos\u003c/b\u003e. panos . Sentei meio sem jeito e dessa vez Deus me aju- dou . Ela me olhou e viu que eu estava de cabeça baixa . Resolveu não dizer nada porque eu estava de castigo . Fiquei com os olhos cheios d&#39;água e funguei&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "mMzIDisii58C",
+      "etag": "7pf0Cjttojk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mMzIDisii58C",
+      "volumeInfo": {
+        "title": "O Veleiro de Cristal",
+        "authors": [
+          "José Mauro de Vasconcelos"
+        ],
+        "publisher": "Editora Melhoramentos",
+        "publishedDate": "2013-03-26",
+        "description": "O livro é um convite ao leitor para uma viagem a bordo do “Veleiro de Cristal”, uma casa de praia que Edu, garoto de treze anos, transforma em um mágico navio. Antes de sofrer uma delicada cirurgia, o menino de cabeça grande, aleijado e esquecido pelos familiares luta para superar as dificuldades, velejando nos mares da fantasia, do sonho e da imaginação com a querida tia Anna e os amigos: o tigre Gabriel, a coruja Mintaka e o sapo Bolitrô. História sensível, repleta de poesia que resgata o encontro das coisas mais singelas da vida.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788506071144"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8506071143"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 100,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=mMzIDisii58C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=mMzIDisii58C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=mMzIDisii58C&pg=PT96&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=mMzIDisii58C&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_Veleiro_de_Cristal.html?hl=&id=mMzIDisii58C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_Veleiro_de_Cristal-sample-epub.acsm?id=mMzIDisii58C&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_Veleiro_de_Cristal-sample-pdf.acsm?id=mMzIDisii58C&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mMzIDisii58C&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "José \u003cb\u003eMauro de Vasconcelos\u003c/b\u003e. alcançaria maior reconhecimento do público viria seis anos depois , sob o título O \u003cb\u003eMeu Pé de Laranja Lima\u003c/b\u003e . Relato autobiográfico , o livro conta a história de uma criança pobre que , incompreendida , foge do&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "4G7pDwAAQBAJ",
+      "etag": "yLf6dfCkZLY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/4G7pDwAAQBAJ",
+      "volumeInfo": {
+        "title": "O garanhão das praias",
+        "authors": [
+          "José Mauro de Vasconcelos"
+        ],
+        "publisher": "Editora Melhoramentos",
+        "publishedDate": "2020-06-20",
+        "description": "Forte carga dramática e erótica perpassa O garanhão das praias. No cenário da natureza pujante e indomável do Araguaia se defrontam diferentes destinos, credos, raças e culturas — o branco, o negro e o indígena. No vai e vem de suas viagens conduzindo o gado pelo sertão, Canário — belo e sedutor vaqueiro, de passado e identidade enigmáticos —, desperta várias paixões no aldeamento tutelado pelo Serviço de Proteção ao Índio. Após uma temporada de chuvas intensas, uma misteriosa epidemia assola a aldeia, dizimando indígenas. Canário sobrevive graças à força de seu vigor físico e segue sua vida pelos sertões, agora fisicamente abatido e angustiado pela consciência da finitude da vida.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555390315"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "655539031X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 271,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=4G7pDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=4G7pDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=4G7pDwAAQBAJ&pg=PT257&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&cd=12&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=4G7pDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=4G7pDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=4G7pDwAAQBAJ&rdid=book-4G7pDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_garanh%C3%A3o_das_praias-sample-epub.acsm?id=4G7pDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_garanh%C3%A3o_das_praias-sample-pdf.acsm?id=4G7pDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=4G7pDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eMeu Pé de Laranja Lima\u003c/b\u003e. Relato autobiográfico, o livro conta a história de uma criança pobre que, incompreendida ... \u003cb\u003eMauro\u003c/b\u003e. “Quando a história está inteiramente feita na imaginação é que começo a escrever. Só trabalho quando tenho&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "kAGqDwAAQBAJ",
+      "etag": "/RtMfOWZ75c",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kAGqDwAAQBAJ",
+      "volumeInfo": {
+        "title": "O palácio japonês",
+        "authors": [
+          "José Mauro de Vasconcelos"
+        ],
+        "publisher": "Editora Melhoramentos",
+        "publishedDate": "2019-08-28",
+        "description": "Uma história mágica, que demonstra que a vida sem magia fica sem graça. Mas, poderia ser também uma brincadeira. Um faz de conta que existe um palácio que somente aparece para quem possui algo precioso, oculto — ou talvez esquecido — dentro de si. Por isso, assim, do nada e de repente, num logradouro público de uma gigantesca metrópole, surge um palácio japonês. Poucos escolhidos o veem. Em O palácio japonês, José Mauro de Vasconcelos resgata a criança de Pedro de sua adulta realidade. Nesta fábula, um adulto ganha de volta a capacidade de criar mundos (que as crianças dominam). De sair para a eternidade de mãos dadas com o menino que lhe devolvera a capacidade de amar a vida. Nova edição com suplemento de leitura de Luiz Antonio Aguiar.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788506054581"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8506054583"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 97,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=kAGqDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=kAGqDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=kAGqDwAAQBAJ&pg=PT80&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&cd=13&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=kAGqDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=kAGqDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=kAGqDwAAQBAJ&rdid=book-kAGqDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_pal%C3%A1cio_japon%C3%AAs-sample-epub.acsm?id=kAGqDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_pal%C3%A1cio_japon%C3%AAs-sample-pdf.acsm?id=kAGqDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kAGqDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eMauro de Vasconcelos\u003c/b\u003e, com frequência é a criança que desperta a imaginação no mundo. Sem ela, tudo é somente cotidiano. Já em seu maior sucesso, O \u003cb\u003eMeu Pé de Laranja Lima\u003c/b\u003e, encontramos elementos como essas visões de uma outra realidade&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "XPuPDwAAQBAJ",
+      "etag": "opQP0sWs6Zk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/XPuPDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Vamos aquecer o sol",
+        "authors": [
+          "José Mauro de Vasconcelos"
+        ],
+        "publisher": "Editora Melhoramentos",
+        "publishedDate": "2019-04-01",
+        "description": "Sequência de O meu pé de laranja lima, este romance é igualmente autobiográfico. Na década de 1930, o menino Zezé, com dez anos, vive com os pais adotivos em Natal, Rio Grande do Norte, e estuda num colégio católico. O menino fantasia a existência de um sapo-cururu com o qual dialoga e desabafa e cria a imagem ideal de um pai, superposta à imagem cinematográfica do ator Maurice Chevalier, com quem conversa em sonhos e por quem se sente amado como um filho.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788506086506"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8506086507"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 316,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.6.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=XPuPDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=XPuPDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=XPuPDwAAQBAJ&pg=PT301&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&cd=14&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=XPuPDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=XPuPDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=XPuPDwAAQBAJ&rdid=book-XPuPDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Vamos_aquecer_o_sol-sample-epub.acsm?id=XPuPDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Vamos_aquecer_o_sol-sample-pdf.acsm?id=XPuPDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=XPuPDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "José \u003cb\u003eMauro de Vasconcelos\u003c/b\u003e. Essa produção resultou de uma importante atividade que o ainda jovem José \u003cb\u003eMauro\u003c/b\u003e exerceu ao ... \u003cb\u003eMeu Pé de Laranja Lima\u003c/b\u003e. Relato autobiográfico, o livro conta a história de uma criança pobre que&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "4m7pDwAAQBAJ",
+      "etag": "5gEtIfSRoR0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/4m7pDwAAQBAJ",
+      "volumeInfo": {
+        "title": "O meu pé de laranja lima",
+        "subtitle": "Em quadrinhos",
+        "authors": [
+          "José Mauro de Vasconcelos",
+          "Luiz Antonio Aguiar"
+        ],
+        "publisher": "Editora Melhoramentos",
+        "publishedDate": "2020-07-20",
+        "description": "Quem leu o livro O meu pé de laranja lima jamais esquece as aventuras e as desventuras do herói menino Zezé. Por isso, por ter se tornado uma das histórias mais amadas pelo público de todas as idades, foi contada no cinema, em novela da tevê, publicada em 23 países e traduzida em 15 idiomas. Um grandioso sucesso. Agora, você ganha a oportunidade de reviver — ou conhecer — toda essa emoção e essa torcida por Zezé nas páginas desta edição em quadrinhos. Ele tem 6 anos. Sua família é pobre e, com o pai desempregado, vive um momento bastante difícil. Em casa, tem aqueles que o adoram, mas tem também os que não entendem seu jeito livre de ser, e o maltratam, tornando sua vida quase insuportável. Mas o menino possui algo só seu: sua imaginação. É isso que torna o mundo de dor que o cerca em encantamento, a ponto de ele fazer amizade com um pé de laranja-lima — uma arvorezinha com quem conversa e brinca. Outros personagens vão surgir, tornando a história mais e mais tocante. Zezé vai descobrir a felicidade, mas também a perda e o sofrimento. Trata-se de uma narrativa que se torna parte da gente.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555390346"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555390344"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 123,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.6.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=4m7pDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=4m7pDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=4m7pDwAAQBAJ&printsec=frontcover&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&cd=15&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=4m7pDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=4m7pDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=4m7pDwAAQBAJ&rdid=book-4m7pDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_meu_p%C3%A9_de_laranja_lima-sample-epub.acsm?id=4m7pDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_meu_p%C3%A9_de_laranja_lima-sample-pdf.acsm?id=4m7pDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=4m7pDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Quem leu o livro O meu pé de laranja lima jamais esquece as aventuras e as desventuras do herói menino Zezé."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "XRLa0AEACAAJ",
+      "etag": "lfM+aJBiVR8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/XRLa0AEACAAJ",
+      "volumeInfo": {
+        "title": "O meu pé de laranja lima",
+        "subtitle": "historia de um meninozinho que um dia descobriu a dor...",
+        "authors": [
+          "José Mauro de Vasconcelos"
+        ],
+        "publishedDate": "1982",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1443486558"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=XRLa0AEACAAJ&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=XRLa0AEACAAJ&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_meu_p%C3%A9_de_laranja_lima.html?hl=&id=XRLa0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=XRLa0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "CP1LPgAACAAJ",
+      "etag": "CTd+cMx6Gtk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/CP1LPgAACAAJ",
+      "volumeInfo": {
+        "title": "Meu pé de laranja lima",
+        "authors": [
+          "José Mauro de Vasconcelos"
+        ],
+        "publishedDate": "2008",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9728202032"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789728202033"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 193,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=CP1LPgAACAAJ&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=CP1LPgAACAAJ&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Meu_p%C3%A9_de_laranja_lima.html?hl=&id=CP1LPgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=CP1LPgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xh3zzwEACAAJ",
+      "etag": "DlJM48fYOQQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xh3zzwEACAAJ",
+      "volumeInfo": {
+        "title": "O Meu Pé de Laranja Lima",
+        "subtitle": "Quadrinhos",
+        "authors": [
+          "José Mauro de Vasconcelos",
+          "Luiz Antonio Aguiar"
+        ],
+        "publishedDate": "2020-07-20",
+        "description": "Quem leu o livro O Meu Pé de Laranja Lima jamais esquece as aventuras e as desventuras do herói-menino Zezé. Por isso, por ter se tornado uma das histórias mais amadas pelo público de todas as idades, foi contada no cinema, em novela da tv, publicada em 23 países e traduzida em 15 idiomas. Um grandioso sucesso. Agora, você ganha a oportunidade de reviver – ou conhecer – toda essa emoção e essa torcida por Zezé nas páginas desta edição em quadrinhos. Ele tem 6 anos. Sua família é pobre e, com o pai desempregado, vive um momento bastante difícil. Em casa, tem aqueles que o adoram, mas tem também os que não entendem seu jeito livre de ser, e o maltratam, tornando sua vida quase insuportável. Mas o menino possui algo só seu: sua imaginação. É isso que torna o mundo de dor que o cerca em encantamento, a ponto de ele fazer amizade com um pé de laranja-lima — uma arvorezinha com quem conversa e brinca. Outros personagens vão surgir, tornando a história mais e mais tocante. Zezé vai descobrir a felicidade, mas também a perda e o sofrimento. Trata-se de uma narrativa que se torna parte da gente.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8506087252"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788506087251"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Comics & Graphic Novels"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "comicsContent": true,
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=xh3zzwEACAAJ&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=xh3zzwEACAAJ&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_Meu_P%C3%A9_de_Laranja_Lima.html?hl=&id=xh3zzwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xh3zzwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "When he grows up he wants to be a &#39;poet with a bow-tie&#39; but for now he entertains himself playing pranks on the other residents of his family&#39;s impoverished Rio de Janeiro shanty town and conjuring a varied cast of friends into being with ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "zKlHxgEACAAJ",
+      "etag": "E8TI92RAd3E",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zKlHxgEACAAJ",
+      "volumeInfo": {
+        "title": "Meu Pé de Laranja Lima",
+        "authors": [
+          "José Mauro de Vasconcelos"
+        ],
+        "publishedDate": "1996",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "850602496X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788506024966"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 193,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=zKlHxgEACAAJ&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=zKlHxgEACAAJ&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Meu_P%C3%A9_de_Laranja_Lima.html?hl=&id=zKlHxgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zKlHxgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "1_djxQEACAAJ",
+      "etag": "KPvAl3Zg5CM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1_djxQEACAAJ",
+      "volumeInfo": {
+        "title": "O Meu Pé De Laranja Lima",
+        "authors": [
+          "José Mauro De Vasconcelos",
+          "Jayme Cortez"
+        ],
+        "publishedDate": "2019-05",
+        "description": "Um clássico da literatura brasileira, com adaptações para a televisão, o cinema e o teatro, O Meu Pé de Laranja Lima é desses livros que marcam época. Lançado em 1968, trata-se de uma história fortemente autobiográfica, que demonstra a mão de um escritor experiente, ciente do efeito que pode provocar nos leitores com suas cenas e a composição de seus personagens. O protagonista Zezé tem 6 anos e mora num bairro modesto, na zona norte do Rio de Janeiro. O pai está desempregado, e a família passa por dificuldades. O menino vive aprontando, sem jamais se conformar com as limitações que o mundo lhe impõe – viaja com sua imaginação, brinca, explora, descobre, responde aos adultos, mete-se em confusões, causa pequenos desastres. As surras que lhe aplicam seu pai e sua irmã mais velha são seu suplício, a ponto de fazê-lo querer desistir da vida. No entanto, o apego ao mundo que criou felizmente sempre fala mais alto. Só não há remédio para a dor, para a perda. E Zezé muito cedo descobrirá isso. A alegria e a tristeza não poderiam estar mais bem combinadas do que nestas páginas. E isso, se não explica, justifica a imensa popularidade alcançada pelo livro.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8506086892"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788506086896"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 232,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=1_djxQEACAAJ&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=1_djxQEACAAJ&dq=intitle:O+Meu+P%C3%A9+de+Laranja+Lima+inauthor:Jos%C3%A9+Mauro+de+Vasconcelos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_Meu_P%C3%A9_De_Laranja_Lima.html?hl=&id=1_djxQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1_djxQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

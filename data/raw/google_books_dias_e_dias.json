@@ -1,0 +1,202 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "Aty3EAAAQBAJ",
+      "etag": "ZgcL6oTB0Bs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Aty3EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Dias e dias",
+        "authors": [
+          "Ana Miranda"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2023-04-06",
+        "description": "História e ficção se encontram neste romance sobre o amor de uma mulher pelo poeta Antonio Gonçalves Dias, autor da \"Canção do exílio\". A narrativa combina a paixão da jovem Feliciana pela escrita romântica com a descrição dos costumes brasileiros no século XIX, a descoberta da cultura indígena e o refinamento da sensibilidade feminina. \"Estamos diante de um livro que não se consegue parar de ler\", escreve José Mindlin na orelha deste romance de Ana Miranda. A história reúne três personagens centrais: Feliciana, uma jovem sonhadora e obstinada; o poeta romântico Antonio Gonçalves Dias, por quem ela nutre uma longa e intensa paixão, e o sabiá - não um sabiá específico, mas a espécie inteira, que na \"Canção do exílio\" simboliza a pátria distante. A narrativa de Ana Miranda combina história e ficção para contar uma história sobre o amor, os costumes provincianos no interior do Brasil durante o século XIX, a descoberta da cultura indígena, a beleza da poesia e os mistérios da sensibilidade. No romance, Feliciana toma conhecimento da vida íntima de Gonçalves Dias por meio das cartas enviadas pelo poeta a seu grande amigo Alexandre Teófilo de Carvalho Leal. Mostradas a Feliciana por Maria Luíza, esposa de Teófilo, as cartas registram muitas das questões existenciais do poeta. Feliciana descreve de forma emocionante a paixão que as cartas alimentam, e seu relato revela refinamentos da alma feminina. A trama tecida pela autora faz com que o leitor se identifique com Feliciana, uma mulher que desvenda o que sente por meio da escrita e da memória. Os personagens menores - o pai de Feliciana, colecionador de sabiás; Adelino, um tímido professor apaixonado por Feliciana, e Natalícia, a doce e severa preceptora - conferem ao livro uma grande riqueza humana. Antonio Gonçalves Dias (1823-1864) é o principal nome da poesia romântica brasileira. Além de \"Canção do exílio\", compôs os principais poemas da vertente indigenista do romantismo, entre eles \"I-Juca-Pirama\" e \"Leito de folhas verdes\". Com uma narrativa clara e simples, reproduzindo a linguagem do romantismo, Ana Miranda recorda mais uma vez a vida de um de nossos poetas - como fez também com Gregório de Matos em Boca do Inferno -, levando o leitor a uma viagem de encantamento lingüístico e conhecimento histórico.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535934816"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8535934812"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 252,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Aty3EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Aty3EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Aty3EAAAQBAJ&printsec=frontcover&dq=intitle:Dias+e+dias+inauthor:Ana+Miranda&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Aty3EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Aty3EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.61,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Aty3EAAAQBAJ&rdid=book-Aty3EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4610000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Dias_e_dias-sample-epub.acsm?id=Aty3EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Dias_e_dias-sample-pdf.acsm?id=Aty3EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Aty3EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A narrativa de Ana Miranda combina história e ficção para contar uma história sobre o amor, os costumes provincianos no interior do Brasil durante o século XIX, a descoberta da cultura indígena, a beleza da poesia e os mistérios da ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Aty3EAAAQBAJ",
+      "etag": "LTjqph0O+P4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Aty3EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Dias e dias",
+        "authors": [
+          "Ana Miranda"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2023-04-06",
+        "description": "História e ficção se encontram neste romance sobre o amor de uma mulher pelo poeta Antonio Gonçalves Dias, autor da \"Canção do exílio\". A narrativa combina a paixão da jovem Feliciana pela escrita romântica com a descrição dos costumes brasileiros no século XIX, a descoberta da cultura indígena e o refinamento da sensibilidade feminina. \"Estamos diante de um livro que não se consegue parar de ler\", escreve José Mindlin na orelha deste romance de Ana Miranda. A história reúne três personagens centrais: Feliciana, uma jovem sonhadora e obstinada; o poeta romântico Antonio Gonçalves Dias, por quem ela nutre uma longa e intensa paixão, e o sabiá - não um sabiá específico, mas a espécie inteira, que na \"Canção do exílio\" simboliza a pátria distante. A narrativa de Ana Miranda combina história e ficção para contar uma história sobre o amor, os costumes provincianos no interior do Brasil durante o século XIX, a descoberta da cultura indígena, a beleza da poesia e os mistérios da sensibilidade. No romance, Feliciana toma conhecimento da vida íntima de Gonçalves Dias por meio das cartas enviadas pelo poeta a seu grande amigo Alexandre Teófilo de Carvalho Leal. Mostradas a Feliciana por Maria Luíza, esposa de Teófilo, as cartas registram muitas das questões existenciais do poeta. Feliciana descreve de forma emocionante a paixão que as cartas alimentam, e seu relato revela refinamentos da alma feminina. A trama tecida pela autora faz com que o leitor se identifique com Feliciana, uma mulher que desvenda o que sente por meio da escrita e da memória. Os personagens menores - o pai de Feliciana, colecionador de sabiás; Adelino, um tímido professor apaixonado por Feliciana, e Natalícia, a doce e severa preceptora - conferem ao livro uma grande riqueza humana. Antonio Gonçalves Dias (1823-1864) é o principal nome da poesia romântica brasileira. Além de \"Canção do exílio\", compôs os principais poemas da vertente indigenista do romantismo, entre eles \"I-Juca-Pirama\" e \"Leito de folhas verdes\". Com uma narrativa clara e simples, reproduzindo a linguagem do romantismo, Ana Miranda recorda mais uma vez a vida de um de nossos poetas - como fez também com Gregório de Matos em Boca do Inferno -, levando o leitor a uma viagem de encantamento lingüístico e conhecimento histórico.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535934816"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8535934812"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 252,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Aty3EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Aty3EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Aty3EAAAQBAJ&pg=PA131&dq=intitle:Dias+e+dias+inauthor:Ana+Miranda&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Aty3EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Aty3EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.61,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Aty3EAAAQBAJ&rdid=book-Aty3EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4610000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Dias_e_dias-sample-epub.acsm?id=Aty3EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Dias_e_dias-sample-pdf.acsm?id=Aty3EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Aty3EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Ana \u003cb\u003eMiranda\u003c/b\u003e. of figura Alva sobre um fundo escuro , Ana Amélia vestia um vestido negro sem enfeite algum , pálida , nacarada como uma estrela que despencasse no céu iluminando - o todo , uma deusa inimi- tável que se acendesse num teatro&nbsp;..."
+      }
+    }
+  ]
+}

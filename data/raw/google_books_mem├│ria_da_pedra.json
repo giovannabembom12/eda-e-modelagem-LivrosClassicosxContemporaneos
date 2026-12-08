@@ -1,0 +1,80 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "kAqoBAAAQBAJ",
+      "etag": "lfcyWNqv8W8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kAqoBAAAQBAJ",
+      "volumeInfo": {
+        "title": "Memória da pedra",
+        "subtitle": "Romance",
+        "authors": [
+          "Mauricio Lyrio"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2013-04-18",
+        "description": "Em Memória da pedra, seu romance de estreia, Mauricio Lyrio examina as fraturas profundas da vida de um professor de filosofia que vê o seu cotidiano se transformar à medida que descobre um segredo de família. Um laudo de radiografia descoberto ao acaso leva Eduardo, um professor de filosofia no Rio de Janeiro nos anos 1990, a achar que a morte de seu pai, num acidente de carro, pode ter sido premeditada. A natureza do problema apontado no exame aproxima Eduardo do médico Gilberto e de sua mulher, a psicóloga Marina, de imaginação \"vertiginosa\". Eduardo também vai ao encontro de parentes para tentar desvendar os pequenos segredos e mentiras de uma família habituada a desistir de seus intentos. E é graças a uma mentira engenhosamente encenada num cruzamento da cidade que Eduardo conhece Romário, menino de rua de quem se aproxima, atraído pela inteligência em estado bruto. Identificação e afeto tortuosos que podem ter consequências inesperadas. Por meio de Eduardo, Romário vai conhecer as diferenças - e as semelhanças - entre a vida ao relento e nos apartamentos de classe média. Nas ruas, a dissimulação como forma de garantir a sobrevivência - conseguir uma esmola, escapar da morte. Nas salas de estar, a mentira como maneira de possibilitar o convívio - tolerar a hipocrisia do sogro, a traição de um amigo, a inadequação da cunhada. Como é possível conciliar dois mundos tão distintos? Em que ponto as diferenças levam à ruptura?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580866926"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580866928"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 274,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.15.14.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=kAqoBAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=kAqoBAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=kAqoBAAAQBAJ&dq=intitle:Mem%C3%B3ria+da+pedra+inauthor:Mauricio+Lyrio&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=kAqoBAAAQBAJ&dq=intitle:Mem%C3%B3ria+da+pedra+inauthor:Mauricio+Lyrio&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Mem%C3%B3ria_da_pedra.html?hl=&id=kAqoBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kAqoBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em Memória da pedra, seu romance de estreia, Mauricio Lyrio examina as fraturas profundas da vida de um professor de filosofia que vê o seu cotidiano se transformar à medida que descobre um segredo de família."
+      }
+    }
+  ]
+}

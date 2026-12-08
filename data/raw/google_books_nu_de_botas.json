@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "vRmoBAAAQBAJ",
+      "etag": "e/ZfRvbIQoU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vRmoBAAAQBAJ",
+      "volumeInfo": {
+        "title": "Nu, de botas",
+        "authors": [
+          "Antonio Prata"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2013-10-24",
+        "description": "Cheio de humor e lirismo, Nu, de botas traz as memórias de infância de Antonio Prata, o principal renovador da crônica brasileira. Em Nu, de botas, Antonio Prata revisita as passagens mais marcantes de sua infância. As memórias são iluminações sobre os primeiros anos de vida do autor, narradas com a precisão e o humor a que seus milhares de leitores já se habituaram na Folha de S.Paulo, jornal em que Prata escreve semanalmente desde 2010. As primeiras lembranças no quintal de casa, os amigos da vila, as férias na praia, o divórcio dos pais, o cometa Halley, Bozo e os desenhos animados da tevê, a primeira paixão, o sexo descoberto nas revistas pornográficas - toda a educação sentimental de um paulistano de classe média nascido nos anos 1970 aparece em Nu, de botas. O que chama a atenção, contudo, é a peculiaridade do olhar. Os textos não são memórias do adulto que olha para trás e revê sua trajetória com nostalgia ou distanciamento. Ao contrário, o autor retrocede ao ponto de vista da criança, que se espanta com o mundo e a ele confere um sentido muito particular - cômico, misterioso, lírico, encantado.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580868517"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580868513"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 128,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.14.14.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=vRmoBAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=vRmoBAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=vRmoBAAAQBAJ&dq=intitle:Nu,+de+botas+inauthor:Antonio+Prata&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=vRmoBAAAQBAJ&dq=intitle:Nu,+de+botas+inauthor:Antonio+Prata&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Nu_de_botas.html?hl=&id=vRmoBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vRmoBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Cheio de humor e lirismo, Nu, de botas traz as memórias de infância de Antonio Prata, o principal renovador da crônica brasileira. Em Nu, de botas, Antonio Prata revisita as passagens mais marcantes de sua infância."
+      }
+    }
+  ]
+}

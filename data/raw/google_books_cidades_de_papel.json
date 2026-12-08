@@ -1,0 +1,206 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "xYtfAAAAQBAJ",
+      "etag": "JacL3FPhqnw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xYtfAAAAQBAJ",
+      "volumeInfo": {
+        "title": "Cidades de papel",
+        "authors": [
+          "John Green"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2013-08-19",
+        "description": "Quentin Jacobsen tem uma paixão platônica pela magnífica vizinha e colega de escola Margo Roth Spiegelman. Até que em um cinco de maio que poderia ter sido outro dia qualquer, ela invade sua vida pela janela de seu quarto, com a cara pintada e vestida de ninja, convocando-o a fazer parte de um engenhoso plano de vingança. E ele, é claro, aceita. Assim que a noite de aventuras acaba e um novo dia se inicia, Q vai para a escola e então descobre que o paradeiro da sempre enigmática Margo é agora um mistério. No entanto, ele logo encontra pistas e começa a segui-las. Impelido em direção a um caminho tortuoso, quanto mais Q se aproxima de Margo, mais se distancia da imagem da garota que ele achava que conhecia. “A prosa de Green é impressionante — de gírias e palavrões hilários e intelectuais a filosofias complexas e observações verdadeiras e devastadoras.” School Library Journal “Green, numa abordagem adorável, apresenta um menino inteligente e sua maneira de amar. Cidades de papel tem diálogos reais — e muito engraçados —; um mistério intricado, porém crível, e personagens secundários encantadores.” Kirkus Reviews Best-seller da Veja",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580573916"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580573912"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 346,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "averageRating": 4.5,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.20.20.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xYtfAAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xYtfAAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=xYtfAAAAQBAJ&printsec=frontcover&dq=intitle:Cidades+de+papel+inauthor:John+Green,+Juliana+Romeiro&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=xYtfAAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=xYtfAAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=xYtfAAAAQBAJ&rdid=book-xYtfAAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Cidades_de_papel-sample-epub.acsm?id=xYtfAAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Cidades_de_papel-sample-pdf.acsm?id=xYtfAAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xYtfAAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Cidades de papel tem diálogos reais — e muito engraçados —; um mistério intricado, porém crível, e personagens secundários encantadores.” Kirkus Reviews Best-seller da Veja"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xYtfAAAAQBAJ",
+      "etag": "ays61OMRlgM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xYtfAAAAQBAJ",
+      "volumeInfo": {
+        "title": "Cidades de papel",
+        "authors": [
+          "John Green"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2013-08-19",
+        "description": "Quentin Jacobsen tem uma paixão platônica pela magnífica vizinha e colega de escola Margo Roth Spiegelman. Até que em um cinco de maio que poderia ter sido outro dia qualquer, ela invade sua vida pela janela de seu quarto, com a cara pintada e vestida de ninja, convocando-o a fazer parte de um engenhoso plano de vingança. E ele, é claro, aceita. Assim que a noite de aventuras acaba e um novo dia se inicia, Q vai para a escola e então descobre que o paradeiro da sempre enigmática Margo é agora um mistério. No entanto, ele logo encontra pistas e começa a segui-las. Impelido em direção a um caminho tortuoso, quanto mais Q se aproxima de Margo, mais se distancia da imagem da garota que ele achava que conhecia. “A prosa de Green é impressionante — de gírias e palavrões hilários e intelectuais a filosofias complexas e observações verdadeiras e devastadoras.” School Library Journal “Green, numa abordagem adorável, apresenta um menino inteligente e sua maneira de amar. Cidades de papel tem diálogos reais — e muito engraçados —; um mistério intricado, porém crível, e personagens secundários encantadores.” Kirkus Reviews Best-seller da Veja",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580573916"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580573912"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 346,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "averageRating": 4.5,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.20.20.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xYtfAAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xYtfAAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=xYtfAAAAQBAJ&pg=PT2&dq=intitle:Cidades+de+papel+inauthor:John+Green,+Juliana+Romeiro&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=xYtfAAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=xYtfAAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=xYtfAAAAQBAJ&rdid=book-xYtfAAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Cidades_de_papel-sample-epub.acsm?id=xYtfAAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Cidades_de_papel-sample-pdf.acsm?id=xYtfAAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xYtfAAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "John \u003cb\u003eGreen\u003c/b\u003e. JOHN \u003cb\u003eGREEN\u003c/b\u003e CIDADES DE \u003cb\u003ePAPEL\u003c/b\u003e Copyright © 2008 by John \u003cb\u003eGreen\u003c/b\u003e Todos os direitos reservados. Tradução de \u003cb\u003eJuliana Romeiro\u003c/b\u003e intrinseca perguntou ."
+      }
+    }
+  ]
+}

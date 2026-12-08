@@ -1,0 +1,156 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "xVOXCgAAQBAJ",
+      "etag": "TZZZgRvTyFM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xVOXCgAAQBAJ",
+      "volumeInfo": {
+        "title": "Vá, coloque um vigia",
+        "authors": [
+          "Harper Lee"
+        ],
+        "publisher": "Editora José Olympio",
+        "publishedDate": "2015-09-18",
+        "description": "A continuação de O sol é para todos, um dois maiores clássicos da literatura mundial Jean Louise Finch, mais conhecida como Scout, a heroína inesquecível de O sol é para todos, está de volta à sua pequena cidade natal, Maycomb, no Alabama, para visitar o pai, Atticus. Vinte anos se passaram. Estamos em meados dos anos 1950, no começo dos debates sobre segregação, e os Estados Unidos estão divididos em torno de questões raciais. Confrontada com a comunidade que a criou, mas da qual estava afastada desde sua mudança para Nova York, Jean Louise passa a ver sua família e amigos sob nova perspectiva e se espanta com inconsistências referentes à ética e a pensamentos nos âmbitos político, social e familiar.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788503012324"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8503012324"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 265,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.28.25.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xVOXCgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xVOXCgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=xVOXCgAAQBAJ&printsec=frontcover&dq=intitle:V%C3%A1,+coloque+um+vigia+inauthor:Harper+Lee&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=xVOXCgAAQBAJ&dq=intitle:V%C3%A1,+coloque+um+vigia+inauthor:Harper+Lee&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/V%C3%A1_coloque_um_vigia.html?hl=&id=xVOXCgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/V%C3%A1_coloque_um_vigia-sample-epub.acsm?id=xVOXCgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/V%C3%A1_coloque_um_vigia-sample-pdf.acsm?id=xVOXCgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xVOXCgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A continuação de O sol é para todos, um dois maiores clássicos da literatura mundial Jean Louise Finch, mais conhecida como Scout, a heroína inesquecível de O sol é para todos, está de volta à sua pequena cidade natal, Maycomb, no ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xVOXCgAAQBAJ",
+      "etag": "rDGKNn8mXfA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xVOXCgAAQBAJ",
+      "volumeInfo": {
+        "title": "Vá, coloque um vigia",
+        "authors": [
+          "Harper Lee"
+        ],
+        "publisher": "Editora José Olympio",
+        "publishedDate": "2015-09-18",
+        "description": "A continuação de O sol é para todos, um dois maiores clássicos da literatura mundial Jean Louise Finch, mais conhecida como Scout, a heroína inesquecível de O sol é para todos, está de volta à sua pequena cidade natal, Maycomb, no Alabama, para visitar o pai, Atticus. Vinte anos se passaram. Estamos em meados dos anos 1950, no começo dos debates sobre segregação, e os Estados Unidos estão divididos em torno de questões raciais. Confrontada com a comunidade que a criou, mas da qual estava afastada desde sua mudança para Nova York, Jean Louise passa a ver sua família e amigos sob nova perspectiva e se espanta com inconsistências referentes à ética e a pensamentos nos âmbitos político, social e familiar.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788503012324"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8503012324"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 265,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.28.25.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xVOXCgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xVOXCgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=xVOXCgAAQBAJ&pg=PT2&dq=intitle:V%C3%A1,+coloque+um+vigia+inauthor:Harper+Lee&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=xVOXCgAAQBAJ&dq=intitle:V%C3%A1,+coloque+um+vigia+inauthor:Harper+Lee&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/V%C3%A1_coloque_um_vigia.html?hl=&id=xVOXCgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/V%C3%A1_coloque_um_vigia-sample-epub.acsm?id=xVOXCgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/V%C3%A1_coloque_um_vigia-sample-pdf.acsm?id=xVOXCgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xVOXCgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eLee\u003c/b\u003e, Harper, 1926- Vá, \u003cb\u003ecoloque um vigia\u003c/b\u003e [recurso eletrônico] / Harper \u003cb\u003eLee\u003c/b\u003e ; tradução Beatriz Horta. - 1. ed. - Rio de Janeiro : José Olympio, 2015. recurso digital Tradução de: Go set a watchman Formato: epub Requisitos do sistema&nbsp;..."
+      }
+    }
+  ]
+}

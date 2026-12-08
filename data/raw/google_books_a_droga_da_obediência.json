@@ -1,0 +1,819 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 12,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "ky4nQAAACAAJ",
+      "etag": "tYsptdlnF4g",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ky4nQAAACAAJ",
+      "volumeInfo": {
+        "title": "A droga da obediência",
+        "subtitle": "a primeira aventura dos Karas",
+        "authors": [
+          "Pedro Bandeira"
+        ],
+        "publishedDate": "2009",
+        "description": "Uma turma de adolescentes enfrenta o mais diabólico dos crimes. Num clima de mistério e suspense, cinco estudantes - os Karas - enfrentam uma macabra trama internacional - o sinistro Doutor Q.I. pretende subjugar a humanidade aos seus desígnios, aplicando na juventude uma perigosa droga. E essa droga já está sendo experimentada em alunos dos melhores colégios de São Paulo. Este é um trabalho para os Karas - o avesso dos coroas, o contrário dos caretas.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8516045390"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788516045395"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 190,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ky4nQAAACAAJ&dq=intitle:A+droga+da+obedi%C3%AAncia+inauthor:Pedro+Bandeira&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ky4nQAAACAAJ&dq=intitle:A+droga+da+obedi%C3%AAncia+inauthor:Pedro+Bandeira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_droga_da_obedi%C3%AAncia.html?hl=&id=ky4nQAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ky4nQAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7HOVzAEACAAJ",
+      "etag": "0DGtmfVn9rU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7HOVzAEACAAJ",
+      "volumeInfo": {
+        "title": "A droga da obediencia",
+        "authors": [
+          "Pedro Bandeira"
+        ],
+        "publishedDate": "1984",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:817611744"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 136,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=7HOVzAEACAAJ&dq=intitle:A+droga+da+obedi%C3%AAncia+inauthor:Pedro+Bandeira&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=7HOVzAEACAAJ&dq=intitle:A+droga+da+obedi%C3%AAncia+inauthor:Pedro+Bandeira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_droga_da_obediencia.html?hl=&id=7HOVzAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7HOVzAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "yqCIEQAAQBAJ",
+      "etag": "zrnaPSrja3A",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yqCIEQAAQBAJ",
+      "volumeInfo": {
+        "title": "A droga da obediência",
+        "authors": [
+          "Pedro Bandeira"
+        ],
+        "publisher": "Moderna",
+        "publishedDate": "2025-01-27",
+        "description": "Uma turma de adolescentes enfrenta o mais diabólico dos crimes! Num clima de muito mistério e suspense, cinco estudantes – os Karas – enfrentam uma macabra trama internacional: o sinistro Doutor Q.I. pretende subjugar a humanidade aos seus desígnios, aplicando na juventude uma perigosa droga! E essa droga já está sendo experimentada em alunos dos melhores colégios de São Paulo. Esse é um trabalho para os Karas: o avesso dos coroas, o contrário dos caretas!",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788552723479"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8552723476"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 197,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=yqCIEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=yqCIEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=yqCIEQAAQBAJ&printsec=frontcover&dq=intitle:A+droga+da+obedi%C3%AAncia+inauthor:Pedro+Bandeira&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=yqCIEQAAQBAJ&dq=intitle:A+droga+da+obedi%C3%AAncia+inauthor:Pedro+Bandeira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_droga_da_obedi%C3%AAncia.html?hl=&id=yqCIEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_droga_da_obedi%C3%AAncia-sample-epub.acsm?id=yqCIEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_droga_da_obedi%C3%AAncia-sample-pdf.acsm?id=yqCIEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yqCIEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Uma turma de adolescentes enfrenta o mais diabólico dos crimes!"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "yqCIEQAAQBAJ",
+      "etag": "4VQ+jOWKLmw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yqCIEQAAQBAJ",
+      "volumeInfo": {
+        "title": "A droga da obediência",
+        "authors": [
+          "Pedro Bandeira"
+        ],
+        "publisher": "Moderna",
+        "publishedDate": "2025-01-27",
+        "description": "Uma turma de adolescentes enfrenta o mais diabólico dos crimes! Num clima de muito mistério e suspense, cinco estudantes – os Karas – enfrentam uma macabra trama internacional: o sinistro Doutor Q.I. pretende subjugar a humanidade aos seus desígnios, aplicando na juventude uma perigosa droga! E essa droga já está sendo experimentada em alunos dos melhores colégios de São Paulo. Esse é um trabalho para os Karas: o avesso dos coroas, o contrário dos caretas!",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788552723479"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8552723476"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 197,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=yqCIEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=yqCIEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=yqCIEQAAQBAJ&pg=PA1&dq=intitle:A+droga+da+obedi%C3%AAncia+inauthor:Pedro+Bandeira&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=yqCIEQAAQBAJ&dq=intitle:A+droga+da+obedi%C3%AAncia+inauthor:Pedro+Bandeira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_droga_da_obedi%C3%AAncia.html?hl=&id=yqCIEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_droga_da_obedi%C3%AAncia-sample-epub.acsm?id=yqCIEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_droga_da_obedi%C3%AAncia-sample-pdf.acsm?id=yqCIEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yqCIEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Pedro \u003cb\u003eBandeira\u003c/b\u003e. PEDRO \u003cb\u003eBANDEIRA\u003c/b\u003e 05 KARAS A \u003cb\u003eDROGA DA OBEDIENCIA\u003c/b\u003e MODERNA os Karas PEDRO \u003cb\u003eBANDEIRA\u003c/b\u003e A \u003cb\u003eDroga da Obediência\u003c/b\u003e. Front Cover."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "VHPHuAAACAAJ",
+      "etag": "WGyfSmLPowc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/VHPHuAAACAAJ",
+      "volumeInfo": {
+        "title": "A droga da obediência",
+        "subtitle": "mais uma aventura com os Karas!",
+        "authors": [
+          "Pedro Bandeira",
+          "Alberto Naddeo"
+        ],
+        "publishedDate": "2001",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8516012417"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788516012410"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 140,
+        "printType": "BOOK",
+        "categories": [
+          "Detective and mystery stories, Portuguese"
+        ],
+        "averageRating": 4.5,
+        "ratingsCount": 5,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=VHPHuAAACAAJ&dq=intitle:A+droga+da+obedi%C3%AAncia+inauthor:Pedro+Bandeira&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=VHPHuAAACAAJ&dq=intitle:A+droga+da+obedi%C3%AAncia+inauthor:Pedro+Bandeira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_droga_da_obedi%C3%AAncia.html?hl=&id=VHPHuAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=VHPHuAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "2qCIEQAAQBAJ",
+      "etag": "McAoHmVJXVY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2qCIEQAAQBAJ",
+      "volumeInfo": {
+        "title": "A droga do amor",
+        "authors": [
+          "Pedro Bandeira"
+        ],
+        "publisher": "Moderna",
+        "publishedDate": "2025-01-27",
+        "description": "Um cientista americano, que havia criado a cura para a praga do século, o mal que transformam o amor em morte, é sequestrado no Brasil. Magrí e Chumbinho tentam reunir a turma secreta dos Karas para investigar esse crime tão tremendo para a humanidade. Mas Miguel, Calu e Crânio, por não querer disputar entre si o amor por Magrí, decidem terminar com os Karas... Para agravar a situação, o Doutor Q.I., o rei dos criminosos, foge da Penitenciária de Segurança Máxima... Magrí, a única menina da turma, é quem afronta todos os riscos para desvendar esta trama eletrizante! Esse é mais um trabalho para os Karas: o avesso dos coroas, o contrário dos caretas!",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788552723493"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8552723492"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 181,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=2qCIEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=2qCIEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=2qCIEQAAQBAJ&pg=PT175&dq=intitle:A+droga+da+obedi%C3%AAncia+inauthor:Pedro+Bandeira&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=2qCIEQAAQBAJ&dq=intitle:A+droga+da+obedi%C3%AAncia+inauthor:Pedro+Bandeira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_droga_do_amor.html?hl=&id=2qCIEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_droga_do_amor-sample-epub.acsm?id=2qCIEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_droga_do_amor-sample-pdf.acsm?id=2qCIEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2qCIEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Pedro \u003cb\u003eBandeira\u003c/b\u003e. PEDRO \u003cb\u003eBANDEIRA\u003c/b\u003e 05 KARAS A \u003cb\u003eDROGA DA OBEDIENCIA\u003c/b\u003e MODERNA A \u003cb\u003edroga da obediência Bandeira\u003c/b\u003e , Pedro 9788552723479 192 Uma turma de adolescentes enfrenta o mais diabólico dos crimes ! Num clima de muito mistério e suspense&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "BmaPEQAAQBAJ",
+      "etag": "WtFTVrEXp80",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/BmaPEQAAQBAJ",
+      "volumeInfo": {
+        "title": "A Droga Da Amizade",
+        "authors": [
+          "Pedro Bandeira"
+        ],
+        "publisher": "Moderna",
+        "publishedDate": "2025-09-19",
+        "description": "Como Miguel começou a Turma dos Karas? Como conheceu e por que escolheu Magrí, Crânio, Calu, Chumbinho e a americana Peggy para formar esta turma tão especial? E por que Andrade era um policial diferente, melhor do que qualquer outro? Como cada um deles demonstrou ao líder dos Karas que era uma pessoa especial, tanto pela coragem, quanto pela honestidade, pelo caráter e pelo desejo de mudar o mundo para melhor? E o que terá acontecido com eles depois de todas as aventuras que estes sete heróis viveram? Em que se terão transformado todos eles depois de adultos?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788552723455"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "855272345X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 172,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=BmaPEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=BmaPEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=BmaPEQAAQBAJ&pg=PT169&dq=intitle:A+droga+da+obedi%C3%AAncia+inauthor:Pedro+Bandeira&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=BmaPEQAAQBAJ&dq=intitle:A+droga+da+obedi%C3%AAncia+inauthor:Pedro+Bandeira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_Droga_Da_Amizade.html?hl=&id=BmaPEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Droga_Da_Amizade-sample-epub.acsm?id=BmaPEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Droga_Da_Amizade-sample-pdf.acsm?id=BmaPEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=BmaPEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... alunos dos melhores colégios de São Paulo. Esse é um trabalho para os Karas: o avesso dos coroas, o contrário dos caretas! Compre agora e leia (Publicidade) PEDRO \u003cb\u003eBANDEIRA\u003c/b\u003e 05 KARAS A \u003cb\u003eDROGA\u003c/b\u003e DO AMOR MODERNA A A \u003cb\u003edroga da obediência\u003c/b\u003e ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "bBa8AAAACAAJ",
+      "etag": "XhP2rvXG1tA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/bBa8AAAACAAJ",
+      "volumeInfo": {
+        "title": "A Droga da obediência",
+        "subtitle": "a primeira aventura dos Karas!",
+        "authors": [
+          "Pedro Bandeira"
+        ],
+        "publishedDate": "2003",
+        "description": "Miguel, Crânio, Calú, Chumbinho e Magri - os cinco adolescentes que formam o grupo dos 'Karas' - enfrentam problemas éticos e tomam consciência e partido em questões sociais. Suas aventuras já se consagraram no gosto do adolescente brasileiro, alimentando suas emoções justamente no momento em que o jovem está entrando na fase do domínio do pensamento reflexivo e do idealismo. Neste livro, o famoso grupo dos Karas enfrenta seu primeiro grande caso. Alunos de colégios de São Paulo vêm desaparecendo misteriosamente, até que uma vítima é um aluno do próprio colégio Elite, onde estudam os Karas. Numa aventura eletrizante, esses cinco adolescentes defrontam-se com uma tenebrosa ameaça - uma droga produzida para reduzir a humanidade à obediência absoluta aos desígnios do sinistro doutor Q.I.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8516035204"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788516035204"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 191,
+        "printType": "BOOK",
+        "categories": [
+          "Detective and mystery stories, Portuguese"
+        ],
+        "averageRating": 4.5,
+        "ratingsCount": 25,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=bBa8AAAACAAJ&dq=intitle:A+droga+da+obedi%C3%AAncia+inauthor:Pedro+Bandeira&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=bBa8AAAACAAJ&dq=intitle:A+droga+da+obedi%C3%AAncia+inauthor:Pedro+Bandeira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_Droga_da_obedi%C3%AAncia.html?hl=&id=bBa8AAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=bBa8AAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Y3GREQAAQBAJ",
+      "etag": "blsspXnBjgc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Y3GREQAAQBAJ",
+      "volumeInfo": {
+        "title": "O Medo E A Ternura",
+        "authors": [
+          "Pedro Bandeira"
+        ],
+        "publisher": "Moderna",
+        "publishedDate": "2025-09-19",
+        "description": "A jovem Esmeralda é confundida com a filha de um milionário e levada por seus sequestradores para uma igreja abandonada, à espera de um resgate que nunca será pago! O que acontecerá com ela nas garras de três monstruosos sequestradores e vigiada pelo corcunda a quem chamam de Bicho Preto? O suspense e a tensão que você já conhece em outras obras de Pedro Bandeira estão mais impressionantes do que nunca neste romance de horrorizar, mas, principalmente, de enternecer...",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788552734697"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8552734699"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 115,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Y3GREQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Y3GREQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Y3GREQAAQBAJ&pg=PT110&dq=intitle:A+droga+da+obedi%C3%AAncia+inauthor:Pedro+Bandeira&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Y3GREQAAQBAJ&dq=intitle:A+droga+da+obedi%C3%AAncia+inauthor:Pedro+Bandeira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_Medo_E_A_Ternura.html?hl=&id=Y3GREQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_Medo_E_A_Ternura-sample-epub.acsm?id=Y3GREQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_Medo_E_A_Ternura-sample-pdf.acsm?id=Y3GREQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Y3GREQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eBANDEIRA\u003c/b\u003e 05 KARAS A \u003cb\u003eDROGA DA OBEDIENCIA\u003c/b\u003e C MODERNA A \u003cb\u003edroga da obediência Bandeira\u003c/b\u003e , Pedro 9788552723479 192 Uma turma de adolescentes enfrenta o mais diabólico dos crimes. Compre agora e leia ( Publicidade ). PEDRO ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "UmaPEQAAQBAJ",
+      "etag": "NKuWhMhtqTk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UmaPEQAAQBAJ",
+      "volumeInfo": {
+        "title": "A Marca De Uma Lágrima",
+        "authors": [
+          "Pedro Bandeira"
+        ],
+        "publisher": "Moderna",
+        "publishedDate": "2025-09-19",
+        "description": "Isabel, uma jovem inteligente e criativa de 14 anos, apaixona-se por seu primo Cristiano, que é apaixonado por Rosana, sua melhor amiga. Como seu amor não é correspondido, Isabel encontra um caminho para declarar-se a ele: escrevendo cartas românticas, que são assinadas pela amiga Rosana. Obcecada por esse sentimento, a adolescente nem se dá conta de Fernando, que a ama e está sempre por perto como um bom amigo. O assassinato da diretora da escola muda os rumos dos acontecimentos, e Isabel corre risco de vida por ter testemunhado mais do que devia. No hospital, descobre seu verdadeiro amor por Fernando.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788516073831"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8516073831"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 176,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=UmaPEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=UmaPEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=UmaPEQAAQBAJ&pg=PT172&dq=intitle:A+droga+da+obedi%C3%AAncia+inauthor:Pedro+Bandeira&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=UmaPEQAAQBAJ&dq=intitle:A+droga+da+obedi%C3%AAncia+inauthor:Pedro+Bandeira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_Marca_De_Uma_L%C3%A1grima.html?hl=&id=UmaPEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Marca_De_Uma_L%C3%A1grima-sample-epub.acsm?id=UmaPEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Marca_De_Uma_L%C3%A1grima-sample-pdf.acsm?id=UmaPEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UmaPEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Pedro \u003cb\u003eBandeira\u003c/b\u003e. PEDRO \u003cb\u003eBANDEIRA\u003c/b\u003e 05 KARAS A DROGE DA \u003cb\u003eOBEDIENCIA\u003c/b\u003e MODERNA A \u003cb\u003edroga da obediência Bandeira\u003c/b\u003e , Pedro 9788552723479 192 Uma turma de adolescentes enfrenta o mais diabólico dos crimes. Compre agora e leia ( Publicidade ) A \u003cb\u003edroga\u003c/b\u003e do&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "LEo2zwEACAAJ",
+      "etag": "VyVW6Lzooxg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/LEo2zwEACAAJ",
+      "volumeInfo": {
+        "title": "Los Karas y la droga de la obediencia",
+        "authors": [
+          "Pedro Bandeira"
+        ],
+        "publishedDate": "2013",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9561124173"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789561124172"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 180,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=LEo2zwEACAAJ&dq=intitle:A+droga+da+obedi%C3%AAncia+inauthor:Pedro+Bandeira&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=LEo2zwEACAAJ&dq=intitle:A+droga+da+obedi%C3%AAncia+inauthor:Pedro+Bandeira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Los_Karas_y_la_droga_de_la_obediencia.html?hl=&id=LEo2zwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=LEo2zwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_8CQkQEACAAJ",
+      "etag": "hZaUjdf3VuM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_8CQkQEACAAJ",
+      "volumeInfo": {
+        "title": "Droga de americana",
+        "subtitle": "mais uma aventura dos Karas",
+        "authors": [
+          "Pedro Bandeira"
+        ],
+        "publishedDate": "2001",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8516023702"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788516023706"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 157,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=_8CQkQEACAAJ&dq=intitle:A+droga+da+obedi%C3%AAncia+inauthor:Pedro+Bandeira&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=_8CQkQEACAAJ&dq=intitle:A+droga+da+obedi%C3%AAncia+inauthor:Pedro+Bandeira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Droga_de_americana.html?hl=&id=_8CQkQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_8CQkQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

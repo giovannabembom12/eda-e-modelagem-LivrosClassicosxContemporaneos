@@ -1,0 +1,205 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "LLwtAAAAYAAJ",
+      "etag": "z1KMS2tSxo0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/LLwtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Assassinatos na Academia Brasileira de Letras",
+        "subtitle": "romance",
+        "authors": [
+          "Jô Soares"
+        ],
+        "publishedDate": "2005",
+        "description": "Satirisk kriminalroman om en række mord på medlemmer af litteraturakamediet Academia Brasileira de Letras. Det foregår i Rio de Janeiro i 1924 og den meget litteraturinteresserede detektiv, Machado Machado, efterforsker sagen",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173015283209"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 268,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 7,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.6.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=LLwtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=LLwtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=LLwtAAAAYAAJ&q=intitle:Assassinatos+na+Academia+Brasileira+de+Letras+inauthor:J%C3%B4+Soares&dq=intitle:Assassinatos+na+Academia+Brasileira+de+Letras+inauthor:J%C3%B4+Soares&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=LLwtAAAAYAAJ&dq=intitle:Assassinatos+na+Academia+Brasileira+de+Letras+inauthor:J%C3%B4+Soares&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Assassinatos_na_Academia_Brasileira_de_L.html?hl=&id=LLwtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=LLwtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Satirisk kriminalroman om en række mord på medlemmer af litteraturakamediet Academia Brasileira de Letras. Det foregår i Rio de Janeiro i 1924 og den meget litteraturinteresserede detektiv, Machado Machado, efterforsker sagen"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "T-iVPwAACAAJ",
+      "etag": "xrJkZo98bIs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/T-iVPwAACAAJ",
+      "volumeInfo": {
+        "title": "Assassinatos na Academia Brasileira de Letras",
+        "authors": [
+          "Jô Soares"
+        ],
+        "publishedDate": "2006",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9722336215"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789722336215"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 190,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=T-iVPwAACAAJ&dq=intitle:Assassinatos+na+Academia+Brasileira+de+Letras+inauthor:J%C3%B4+Soares&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=T-iVPwAACAAJ&dq=intitle:Assassinatos+na+Academia+Brasileira+de+Letras+inauthor:J%C3%B4+Soares&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Assassinatos_na_Academia_Brasileira_de_L.html?hl=&id=T-iVPwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=T-iVPwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "LLwtAAAAYAAJ",
+      "etag": "8RFf7oSmOAs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/LLwtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Assassinatos na Academia Brasileira de Letras",
+        "subtitle": "romance",
+        "authors": [
+          "Jô Soares"
+        ],
+        "publishedDate": "2005",
+        "description": "Satirisk kriminalroman om en række mord på medlemmer af litteraturakamediet Academia Brasileira de Letras. Det foregår i Rio de Janeiro i 1924 og den meget litteraturinteresserede detektiv, Machado Machado, efterforsker sagen",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173015283209"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 268,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 7,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.6.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=LLwtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=LLwtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=LLwtAAAAYAAJ&q=intitle:Assassinatos+na+Academia+Brasileira+de+Letras+inauthor:J%C3%B4+Soares&dq=intitle:Assassinatos+na+Academia+Brasileira+de+Letras+inauthor:J%C3%B4+Soares&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=LLwtAAAAYAAJ&dq=intitle:Assassinatos+na+Academia+Brasileira+de+Letras+inauthor:J%C3%B4+Soares&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Assassinatos_na_Academia_Brasileira_de_L.html?hl=&id=LLwtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=LLwtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "romance Jô \u003cb\u003eSoares\u003c/b\u003e. PELO TELEFONE Enquanto Penna - Monteiro passara o dia desco- brindo subsídios sobre Aloysio Varejeira , Machado Ma- chado ficara na chefatura cumprindo a parte que detestava da sua profissão : preencher laudas for&nbsp;..."
+      }
+    }
+  ]
+}

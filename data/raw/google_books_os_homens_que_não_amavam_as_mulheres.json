@@ -1,0 +1,266 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 4,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "ItwSDAEACAAJ",
+      "etag": "IVKEEBuvqmE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ItwSDAEACAAJ",
+      "volumeInfo": {
+        "title": "A rainha do castelo de ar",
+        "publishedDate": "2015",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8535926186"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535926187"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 685,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ItwSDAEACAAJ&dq=intitle:Os+homens+que+n%C3%A3o+amavam+as+mulheres+inauthor:Stieg+Larsson%3B+Dorothee+de+Bruchard&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ItwSDAEACAAJ&dq=intitle:Os+homens+que+n%C3%A3o+amavam+as+mulheres+inauthor:Stieg+Larsson%3B+Dorothee+de+Bruchard&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_rainha_do_castelo_de_ar.html?hl=&id=ItwSDAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ItwSDAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Qim4jwEACAAJ",
+      "etag": "y+sO4I7VCiE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Qim4jwEACAAJ",
+      "volumeInfo": {
+        "title": "Os homens que não amavam as mulheres",
+        "publishedDate": "2015",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "853592616X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535926163"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 522,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Qim4jwEACAAJ&dq=intitle:Os+homens+que+n%C3%A3o+amavam+as+mulheres+inauthor:Stieg+Larsson%3B+Dorothee+de+Bruchard&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Qim4jwEACAAJ&dq=intitle:Os+homens+que+n%C3%A3o+amavam+as+mulheres+inauthor:Stieg+Larsson%3B+Dorothee+de+Bruchard&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Os_homens_que_n%C3%A3o_amavam_as_mulheres.html?hl=&id=Qim4jwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Qim4jwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "n6TRHAeCsUEC",
+      "etag": "n1/qSxK2UTs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/n6TRHAeCsUEC",
+      "volumeInfo": {
+        "title": "A menina que brincava com fogo",
+        "authors": [
+          "Stieg Larsson"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2009-04-13",
+        "description": "\"Não há inocentes. Apenas diferentes graus de responsabilidade\", raciocina Lisbeth Salander, protagonista de A menina que brincava com fogo, de Stieg Larsson. O autor - um jornalista sueco especializado em desmascarar organizações de extrema direita em seu país - morreu sem presenciar o sucesso de sua premiada saga policial, que, somente na Europa, já vendeu mais de 6,5 milhões de exemplares. Nada é o que parece ser nas histórias de Larsson. A própria Lisbeth parece uma garota frágil, mas é uma mulher determinada, ardilosa, perita tanto nas artimanhas da ciberpirataria quanto nas táticas do pugilismo, que sabe atacar com precisão quando se vê acuada. Mikael Blomkvist pode parecer apenas um jornalista em busca de um furo, mas no fundo é um investigador obstinado em desenterrar os crimes obscuros da sociedade sueca, sejam os cometidos por repórteres sensacionalistas, sejam os praticados por magistrados corruptos ou ainda aqueles perpetrados por lobos em pele de cordeiro. Um destes, o tutor de Lisbeth, foi morto a tiros. Na mesma noite, contudo, dois cordeiros também foram assassinados: um jornalista e uma criminologista que estavam prestes a denunciar uma rede de tráfico de mulheres. A arma usada nos crimes - um Colt 45 Magnum - não só foi a mesma como nela foram encontradas as impressões digitais de Lisbeth. Procurada por triplo homicídio, a moça desaparece. Mikael sabe que ela apenas está esperando o momento certo para provar que não é culpada e fazer justiça - a seu modo. Mas ele também sabe que precisa encontrá-la o mais rapidamente possível, pois mesmo uma jovem tão talentosa pode deparar-se com inimigos muito mais formidáveis - e que, se a polícia ou os bandidos a acharem primeiro, o resultado pode ser funesto, para ambos os lados. A menina que brincava com fogo segue as regras clássicas dos melhores thrillers, aplicando-as a elementos contemporâneos, como as novas tecnologias e os ícones da cultura pop. O resultado é um romance ao mesmo tempo movimentado e sangrento, intrigante e impossível de ser deixado de lado.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788563397133"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8563397133"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 633,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.18.18.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=n6TRHAeCsUEC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=n6TRHAeCsUEC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=n6TRHAeCsUEC&dq=intitle:Os+homens+que+n%C3%A3o+amavam+as+mulheres+inauthor:Stieg+Larsson%3B+Dorothee+de+Bruchard&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=n6TRHAeCsUEC&dq=intitle:Os+homens+que+n%C3%A3o+amavam+as+mulheres+inauthor:Stieg+Larsson%3B+Dorothee+de+Bruchard&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_menina_que_brincava_com_fogo.html?hl=&id=n6TRHAeCsUEC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=n6TRHAeCsUEC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Não há inocentes. Apenas diferentes graus de responsabilidade&quot;, raciocina Lisbeth Salander, protagonista de A menina que brincava com fogo, de Stieg Larsson."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "5ne_wAEACAAJ",
+      "etag": "Zon3PBVSiGk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5ne_wAEACAAJ",
+      "volumeInfo": {
+        "title": "Os homens que não amavam as mulheres",
+        "authors": [
+          "Stieg Larsson",
+          "Paulo Neves"
+        ],
+        "publishedDate": "2008",
+        "description": "Vem da Suécia um dos maiores êxitos no gênero de mistério dos últimos anos: a trilogia Millennium - da qual este romance, Os homens que não amavam as mulheres, é o primeiro volume. SEu autor, Stieg Larsson, jornalista e ativista político muito respeitado na Suécia, morreu subitamente em 2004, aos cinquenta anos, vítima de enfarte, e não pôde desfrutar do sucesso estrondoso de sua obra. SEus livros não só alcançaram o topo das vendas nos países em que foram lançados (além da própria Suécia, onde uma em cada quatro pessoas leu pelo menos um exemplar da série, a Alemanha, a Noruega, a Itália, a Dinamarca, a França, a Espanha, a Itália, a Espanha e a Inglaterra), como receberam críticas entusiasmadas. O motivo do sucesso reside em vários fronts. UM deles é a forma original com que Larsson engendra a trama, fazendo-a percorrer variados aspectos da vida contemporânea, da ciranda financeira feita de corrupção à invasão de privacidade, da violência sexual contra as mulheres aos movimentos neofascistas e ao abuso de poder de uma maneira geral. OUtro é a criação de personagens extremamente bem construídos e originais, como a jovem e genial hacker Lisbeth Salander, magérrima, com o corpo repleto de piercings e tatuagens e comportamento que beira a delinquência. O Terceiro é a maestria em conduzir a narrativa, repleta de suspense da primeira à última página. Os homens que não amavam as mulheres é um enigma a portas fechadas - passa-se na circunvizinhança de uma ilha. EM 1966, Harriet Vanger, jovem herdeira de um império industrial, some sem deixar vestígios. NO dia de seu desaparecimento, fechara-se o acesso à ilha onde ela e diversos membros de sua extensa família se encontravam. DEsde então, a cada ano, Henrik Vanger, o velho patriarca do clã, recebe uma flor emoldurada - o mesmo presente que Harriet lhe dava, até desaparecer. OU ser morta. POis Henrik está convencido de que ela foi assassinada. E Que um Vanger a matou. Quase quarenta anos depois, o industrial contrata o jornalista Mikael Blomkvist para conduzir uma investigação particular. MIkael, que acabara de ser condenado por difamação contra o financista Wennerstrom, preocupa-se com a crise de credibilidade que atinge sua revista, a Millennium. HEnrik lhe oferece proteção para a Millennium e provas contra Wennerstrom, se o jornalista consentir em investigar o assassinato de Harriet. MIkael descobre que suas inquirições não são bem-vindas pela família Vanger, e que muitos querem vê-lo pelas costas. DE preferência, morto. COm o auxílio de Lisbeth Salander, que conta com uma mente infatigável para a busca de dados - de preferência, os mais sórdidos -, ele logo percebe que a trilha de segredos e perversidades do clã industrial recua até muito antes do desaparecimento ou morte de Harriet. E Segue até muito depois.... Até um momento presente, desconfortavelmente presente. \"Os homens que não amavam as mulheres é uma fascinante e assustadora aventura vivida por um veterano jornalista e uma jovem e genial hacker cujo comportamento social beira o autismo. A Riqueza dos personagens, a narrativa ágil e inteligente e os surpreendentes desdobramentos da história formam um conjunto magnífico e revelam Stieg Larsson como um grande mestre da literatura de suspense.\" - Luiz Alfredo Garcia-Roza \"O problema com Larsson é que, se a gente se aventura e entra na história, está perdido: não tem mais como largar o livro. TAlvez seja porque os protagonistas são animados por uma paixão que é muito parecida com a que motiva a curiosidade (grande ou pequena) de todos nós: os dois, o jornalista bem-sucedido e a adorável jovem hacker (punk de corpo e espírito), são indivíduos sem família (ou quase), decididos a desvendar, justamente, um segredo de família.\" - Contardo Calligaris \"O alvoroço em torno do romance é plenamente justificado. SEu desempenho é excelente em todos os quesitos - personagem, história, atmosfera.\" - The Times \"O jornalista e a hacker são criações geniais. UM romance surpreendente, cheio de paixão e sutil perspicácia ao retratar mentes corruptas e degeneradas.\" - The Observer \"Ao contrário de muitos outros thrillers, por mais vigorosos que sejam, o de Stieg Larsson é inesquecível.\" - Le Monde \"Recomendo ao leitor se fechar durante um fim de semana munido de litros de café e alguns suprimentos, para se deliciar com a trilogia Millennium.\" - Rolling Stone",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8535913246"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535913248"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 522,
+        "printType": "BOOK",
+        "categories": [
+          "Journalists"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=5ne_wAEACAAJ&dq=intitle:Os+homens+que+n%C3%A3o+amavam+as+mulheres+inauthor:Stieg+Larsson%3B+Dorothee+de+Bruchard&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=5ne_wAEACAAJ&dq=intitle:Os+homens+que+n%C3%A3o+amavam+as+mulheres+inauthor:Stieg+Larsson%3B+Dorothee+de+Bruchard&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Os_homens_que_n%C3%A3o_amavam_as_mulheres.html?hl=&id=5ne_wAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5ne_wAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Journalist Mikael Blomkvist and hacker Lisbeth Salander investigate the disappearance of Harriet Vanger which took place forty years ago."
+      }
+    }
+  ]
+}

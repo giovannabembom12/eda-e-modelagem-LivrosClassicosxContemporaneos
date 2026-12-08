@@ -1,0 +1,69 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "epFptgEACAAJ",
+      "etag": "9Xn5sLOXqLU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/epFptgEACAAJ",
+      "volumeInfo": {
+        "title": "Clarice",
+        "authors": [
+          "Roger Mello",
+          "Felipe Cavalcante"
+        ],
+        "publishedDate": "2018-05-10",
+        "description": "\"Clarice\", obra inédita de Roger Mello, apresenta por meio da ficção as observações de duas crianças que vivenciaram a ditadura militar. O autor entrega no olhar curioso da menina Clarice os questionamentos de diferentes gerações sobre o exercício de poder do adulto, sobre os medos, as contradições, as fugas e a opressão. Quanto pesa um livro que afunda no lago com a sua história e a história de quem o leu? Quão perigoso é ter um lago de livros emergindo no pensamento? Em fortes linhas, os autores deste livro traçam, como arquitetos, uma estrutura ficcional capaz de transportar o leitor de todas as idades por uma cidade construída e destruída pela utopia. Uma história que subverte o olhar como um caleidoscópio, um filtro, um cobogó, um reflexo no lago. Uma Brasília por memórias familiares sem a preocupação de entregar fatos, mas sim possibilidades de vivências das personagens. A obra reúne os talentos de Roger Mello, já consagrado no Brasil e no exterior, e do jovem ilustrador e designer Felipe Cavalcante, que revela o seu compromisso com a arte e a infância. Clarice é uma daquelas histórias que não conseguimos parar de ler e reler porque foi projetada num clima de suspense, em que as mensagens são cifradas e incompletas. Os artistas nos entregam o prazer de decifrar olhares, senhas, sumiços e sussurros.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8526024027"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788526024021"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 124,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=epFptgEACAAJ&dq=intitle:Clarice+inauthor:Roger+Mello&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=epFptgEACAAJ&dq=intitle:Clarice+inauthor:Roger+Mello&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Clarice.html?hl=&id=epFptgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=epFptgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "pEjmzQEACAAJ",
+      "etag": "OmyImD5fPho",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/pEjmzQEACAAJ",
+      "volumeInfo": {
+        "title": "Obra escogida",
+        "authors": [
+          "Santiago - Traductor/a Kovadloff",
+          "David - Otra Jackson",
+          "Haroldo de - Compilador/a o Editor/a Campos",
+          "Haroldo de - Prologuista Campos",
+          "Oswald de - Autor/a Andrade",
+          "Héctor - Traductor/a Olea",
+          "Márgara - Traductor/a Russotto"
+        ],
+        "publishedDate": "2019",
+        "description": "Oswald de Andrade (Brasil, 1890-1955), novelista, poeta, periodista, fue un gran agitador de ideas, siempre en la vanguardia de los movimientos de su tiempo. En 1924 publica el Manifiesto de poesía de Palo de Brasil, de importantes definiciones estéticas y literarias. Oswald de Andrade, al igual que Mario y la generación modernista, contribuyó al rescate del portugués de Brasil hasta entonces en las manos de los mitos del bien decir y de las convenciones de la lengua escrita, artificial y pedante, tutelada por gramáticos puristas que deseaban imponer a los escritores brasileños los paradigmas lusitanos del lenguaje. Posteriormente Oswald de Andrade publica otro combativo texto: el Manifiesto antropófago, que propugna devorar los valores europeos para así destruirlos e incorporarlos a la realidad brasileña. Este volumen incluye ambos manifiestos así como las dos obras maestras de su novelística: Memorias sentimentales de Juan Miramar (1924) y Serafín Ponte Grande (1933), los poemas Cantar de los cantares para flauta y vihuela y la tesis La crisis de la filosofía mesiánica.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1192544264"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=pEjmzQEACAAJ&dq=intitle:Obra+incompleta+-+2+tomos+inauthor:ANDRADE,+Oswald+de&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=pEjmzQEACAAJ&dq=intitle:Obra+incompleta+-+2+tomos+inauthor:ANDRADE,+Oswald+de&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obra_escogida.html?hl=&id=pEjmzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=pEjmzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Oswald de Andrade (Brasil, 1890-1955), novelista, poeta, periodista, fue un gran agitador de ideas, siempre en la vanguardia de los movimientos de su tiempo."
+      }
+    }
+  ]
+}

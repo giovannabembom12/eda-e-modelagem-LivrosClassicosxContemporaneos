@@ -1,0 +1,927 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 11,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "DpyDDwAAQBAJ",
+      "etag": "bllwes+Xh38",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/DpyDDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Sempre teremos o verão",
+        "authors": [
+          "Jenny Han"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2019-01-14",
+        "description": "Reviravoltas e momentos de tirar o fôlego na conclusão da trilogia que inspirou O verão que mudou minha vida, série de sucesso do Amazon Prime Video Com uma história encantadora e personagens inesquecíveis, a Trilogia Verão acompanha os amores, as desilusões e os dilemas da protagonista Belly dos 15 aos 24 anos. Em meio a descobertas e mudanças, ela se apaixona, se envolve em um triângulo amoroso, entra na universidade e descobre que amadurecer também significa tomar decisões difíceis. A trama escrita por Jenny Han, autora de Para todos os garotos que já amei, inspirou a série de sucesso O verão que mudou minha vida, do Amazon Prime Video. Os garotos da família Fisher sempre estiveram ao lado de Belly em suas aventuras. Conrad é ousado, sombrio, inteligente. Já Jeremiah é confiável, engraçado, espontâneo. Mesmo sendo tão diferentes, os três constroem uma amizade que parece inabalável. Apenas parece... No último e emocionante livro da trilogia, Belly vai precisar tomar a decisão mais importante de sua vida e encarar algo que, no fundo, sempre soube que aconteceria: ela vai partir o coração de um deles. Primeiros romances jovens de Jenny Han, os livros da Trilogia Verão foram lançados anteriormente no Brasil no início dos anos 2000 e relançados pela Intrínseca em 2019, com tradução inédita e novas capas.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551004494"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8551004492"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 238,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.14.15.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=DpyDDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=DpyDDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=DpyDDwAAQBAJ&printsec=frontcover&dq=intitle:Sempre+Teremos+o+Ver%C3%A3o+inauthor:Jenny+Han&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=DpyDDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=DpyDDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=DpyDDwAAQBAJ&rdid=book-DpyDDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Sempre_teremos_o_ver%C3%A3o-sample-epub.acsm?id=DpyDDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Sempre_teremos_o_ver%C3%A3o-sample-pdf.acsm?id=DpyDDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=DpyDDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Primeiros romances jovens de Jenny Han, os livros da Trilogia Verão foram lançados anteriormente no Brasil no início dos anos 2000 e relançados pela Intrínseca em 2019, com tradução inédita e novas capas."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "uhV_AwAAQBAJ",
+      "etag": "UskjqCF9KIw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/uhV_AwAAQBAJ",
+      "volumeInfo": {
+        "title": "Sempre teremos o verão - O verão que mudou minha vida",
+        "authors": [
+          "Jenny Han"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2014-04-30",
+        "description": "Belly sempre esteve dividida entre os Fisher. Mas isso parecia ter ficado no passado. Assim como os incríveis dias de verão na casa de praia em Cousins Beach. Conrad, seu primeiro amor, se tornou apenas uma recordação. Agora, era Jeremiah quem ela amava, era com ele que Belly imaginava o futuro. Eles resolvem se casar e passar o resto da vida juntos, mesmo que para isso precisem enfrentar as famílias, que desde o início são contra essa decisão. Mas quando Belly retorna à casa de praia e reencontra Conrad, antigos sentimentos vêm à tona. Com o dia do casamento se aproximando, as incertezas só aumentam. Seria possível voltar atrás? Ou melhor, seria o certo a fazer? Mais uma vez ela está na casa de praia, dividida entre os dois únicos meninos que já amou. Neste último volume da série O verão que mudou minha vida, Belly está mais madura e se vê diante de uma importante decisão que mudará sua vida e a dos Fisher para sempre.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501033062"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501033065"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 279,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.10.8.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=uhV_AwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=uhV_AwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=uhV_AwAAQBAJ&printsec=frontcover&dq=intitle:Sempre+Teremos+o+Ver%C3%A3o+inauthor:Jenny+Han&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=uhV_AwAAQBAJ&dq=intitle:Sempre+Teremos+o+Ver%C3%A3o+inauthor:Jenny+Han&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sempre_teremos_o_ver%C3%A3o_O_ver%C3%A3o_que_mud.html?hl=&id=uhV_AwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Sempre_teremos_o_ver%C3%A3o_O_ver%C3%A3o_que_mud-sample-epub.acsm?id=uhV_AwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Sempre_teremos_o_ver%C3%A3o_O_ver%C3%A3o_que_mud-sample-pdf.acsm?id=uhV_AwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=uhV_AwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Belly sempre esteve dividida entre os Fisher."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "9xfREAAAQBAJ",
+      "etag": "1mH+7ZWccos",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9xfREAAAQBAJ",
+      "volumeInfo": {
+        "title": "Cartas de Conrad para Belly",
+        "subtitle": "Uma história de Sempre teremos o verão",
+        "authors": [
+          "Jenny Han"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2023-08-16",
+        "description": "Neste conto extra, vamos descobrir o que aconteceu com Conrad e Belly após o desfecho da Trilogia Verão, que inspirou a série do Amazon Prime Video A vida de Isabel Conklin é marcada pelo verão, quando reencontra o mar e, principalmente, Conrad e Jeremiah Fisher. Os irmãos sempre estiveram ao lado de Belly em suas aventuras, e os três construíram uma amizade inabalável. No entanto, tudo muda em uma dessas férias, porque Conrad demonstra sentir algo por ela. E Jeremiah também. Em meio a descobertas e mudanças, Belly se apaixona, se envolve em um triângulo amoroso, entra na universidade e descobre que amadurecer também significa tomar decisões difíceis. No último livro da trilogia, a garota viaja para um intercâmbio na Espanha, e de repente começa a receber cartas. Mesmo sem resposta, as cartas não param de chegar... Em Cartas de Conrad para Belly, vamos descobrir o que ela vivenciou enquanto estava longe, o que Conrad queria lhe dizer e o que aconteceu com os dois após Sempre teremos o verão, terceiro livro da trilogia que inspirou a série O verão que mudou minha vida, do Amazon Prime Video.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555606041"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555606045"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 13,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=9xfREAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=9xfREAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=9xfREAAAQBAJ&printsec=frontcover&dq=intitle:Sempre+Teremos+o+Ver%C3%A3o+inauthor:Jenny+Han&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=9xfREAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=9xfREAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=9xfREAAAQBAJ&rdid=book-9xfREAAAQBAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Cartas_de_Conrad_para_Belly-sample-epub.acsm?id=9xfREAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Cartas_de_Conrad_para_Belly-sample-pdf.acsm?id=9xfREAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9xfREAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em Cartas de Conrad para Belly, vamos descobrir o que ela vivenciou enquanto estava longe, o que Conrad queria lhe dizer e o que aconteceu com os dois após Sempre teremos o verão, terceiro livro da trilogia que inspirou a série O verão ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "snhjEQAAQBAJ",
+      "etag": "CLaHBPG8Huo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/snhjEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Teremos Sempre o Verão",
+        "authors": [
+          "Jenny Han"
+        ],
+        "publisher": "SECRET SOCIETY",
+        "publishedDate": "2025-06-09",
+        "description": "Uma inesquecível história sobre amizade e amor que revela que não é possível fugir ao destino, nem apressá-lo. Neste verão, nada ficará como dantes. «A vida pode seguir em duas direções. É pegar ou largar. Este foi um desses momentos. Grandioso. Não os há muito maiores do que este.» Pode um primeiro amor durar para sempre? Prestes a conseguir o seu final feliz, e com a certeza de que Jeremiah é a sua alma gémea, Belly ruma à casa de praia, o lugar perfeito para parar e respirar. Mas o reencontro com Conrad desperta a nostalgia de um primeiro grande amor que se guardou em segurança. Será que a relação com Jeremiah tem mesmo futuro? E terá Belly realmente esquecido Conrad? Chegou o tão aguardado momento em que Belly tem de decidir qual dos dois irmãos conquistou definitivamente o seu coração.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789895891238"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9895891237"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 281,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=snhjEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=snhjEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=snhjEQAAQBAJ&printsec=frontcover&dq=intitle:Sempre+Teremos+o+Ver%C3%A3o+inauthor:Jenny+Han&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=snhjEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=snhjEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 12.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 12.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=snhjEQAAQBAJ&rdid=book-snhjEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 12990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 12990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Teremos_Sempre_o_Ver%C3%A3o-sample-epub.acsm?id=snhjEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Teremos_Sempre_o_Ver%C3%A3o-sample-pdf.acsm?id=snhjEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=snhjEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Uma inesquecível história sobre amizade e amor que revela que não é possível fugir ao destino, nem apressá-lo."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "rFi8DgAAQBAJ",
+      "etag": "6YZW+/WDZUQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/rFi8DgAAQBAJ",
+      "volumeInfo": {
+        "title": "Agora e para sempre, Lara Jean",
+        "authors": [
+          "Jenny Han"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2017-05-12",
+        "description": "Na aguardada conclusão da série Para todos os garotos que já amei, Lara Jean vai ter que tomar as decisões mais difíceis de sua vida. Em Para todos os garotos que já amei, as cartas mais secretas de Lara Jean — aquelas em que se declara às suas paixonites platônicas para conseguir superá-las — foram enviadas aos destinatários sem explicação, e em P.S.: Ainda amo você Lara Jean descobriu os altos e baixos de estar em um relacionamento que não é de faz de conta. Na surpreendente e emocionante conclusão da série, o último ano de Lara Jean no colégio não podia estar melhor: ela está apaixonadíssima pelo namorado, Peter; seu pai vai se casar em breve com a vizinha, a sra. Rothschild; e sua irmã mais velha, Margot, vai passar o verão em casa. Mas, por mais que esteja se divertindo muito — organizando o casamento do pai e fazendo planos para os passeios de turma e para o baile de formatura —, Lara Jean não pode ignorar as grandes decisões que precisa tomar, e a principal delas envolve a universidade na qual vai estudar. A menina viu Margot passar pelos mesmos questionamentos, e agora é ela quem precisa decidir se vai deixar sua família — e, quem sabe, o amor de sua vida — para trás. Quando o coração e a razão apontam para direções diferentes, qual deles se deve ouvir? “Doce, delicado e muito, muito divertido. No fim, você vai desejar poder ficar mais um pouquinho com Lara Jean.” John Green, autor de A culpa é das estrelas e de Cidades de papel",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551001998"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "855100199X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 291,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 4,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.17.18.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=rFi8DgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=rFi8DgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=rFi8DgAAQBAJ&pg=PT164&dq=intitle:Sempre+Teremos+o+Ver%C3%A3o+inauthor:Jenny+Han&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=rFi8DgAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=rFi8DgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=rFi8DgAAQBAJ&rdid=book-rFi8DgAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Agora_e_para_sempre_Lara_Jean-sample-epub.acsm?id=rFi8DgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Agora_e_para_sempre_Lara_Jean-sample-pdf.acsm?id=rFi8DgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=rFi8DgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Jenny \u003cb\u003eHan\u003c/b\u003e. Uma última dança . Nós dois estamos em silêncio . Ainda não acabou . Ainda \u003cb\u003etemos o verão\u003c/b\u003e inteiro pela frente . Mas o ensino médio , nós dois aqui , juntos , os atuais Lara Jean e Peter , essa fase acabou . Nunca mais&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "BX-_xbnJ9WMC",
+      "etag": "v7lBHtHDEkQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/BX-_xbnJ9WMC",
+      "volumeInfo": {
+        "title": "Sem você não é verão - O verão que mudou minha vida",
+        "authors": [
+          "Jenny Han"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2013-03-14",
+        "description": "Continuação de O verão que mudou minha vida, segundo de uma trilogia que conquistou público e crítica ao acompanhar o súbito despertar sexual e emocional de três amigos: Jeremiah, Conrad e Isabel. Jenny Han trabalhou como vendedora de livros infantis e, ainda, como bibliotecária em um colégio para jovens da elite do Upper West Side. Essas experiências serviram de base para entender melhor seus personagens e seu público. Sua sintonia com eles é impressionante. E transparece também aqui neste volume. Tem tudo que uma garota quer em um verão\" - Sarah Dessen",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501402981"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501402982"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 264,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.9.9.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=BX-_xbnJ9WMC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=BX-_xbnJ9WMC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=BX-_xbnJ9WMC&printsec=frontcover&dq=intitle:Sempre+Teremos+o+Ver%C3%A3o+inauthor:Jenny+Han&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=BX-_xbnJ9WMC&dq=intitle:Sempre+Teremos+o+Ver%C3%A3o+inauthor:Jenny+Han&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sem_voc%C3%AA_n%C3%A3o_%C3%A9_ver%C3%A3o_O_ver%C3%A3o_que_mu.html?hl=&id=BX-_xbnJ9WMC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Sem_voc%C3%AA_n%C3%A3o_%C3%A9_ver%C3%A3o_O_ver%C3%A3o_que_mu-sample-epub.acsm?id=BX-_xbnJ9WMC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Sem_voc%C3%AA_n%C3%A3o_%C3%A9_ver%C3%A3o_O_ver%C3%A3o_que_mu-sample-pdf.acsm?id=BX-_xbnJ9WMC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=BX-_xbnJ9WMC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Jenny Han trabalhou como vendedora de livros infantis e, ainda, como bibliotecária em um colégio para jovens da elite do Upper West Side. Essas experiências serviram de base para entender melhor seus personagens e seu público."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "yLB7EAAAQBAJ",
+      "etag": "KCLkJky76Q4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yLB7EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Agora e para Sempre",
+        "authors": [
+          "Jenny Han"
+        ],
+        "publisher": "TOPSELLER #BLISS",
+        "publishedDate": "2022-07-12",
+        "description": "Apesar de tanta coisa estar a acontecer ao mesmo tempo, chegou o momento de escolher uma universidade... e Lara só pensa em frequentar a melhor! TOP MUNDIAL DE VENDAS UM FENÓMENO NETFLIX Finalista do Goodreads Choice Awards Melhor Romance Young Adult Lara Jean atravessa um dos momentos mais emocionantes da sua vida. O namoro com Peter está cada vez mais intenso, o baile de finalistas está à porta, o pai vai voltar a casar e a sua irmã mais velha, Margot, vem passar o verão a casa. Ainda assim, apesar de tanta coisa estar a acontecer ao mesmo tempo, chegou o momento de escolher uma universidade? e Lara só pensa em frequentar a melhor! Só que entre organizar o casamento do pai e os preparativos para o baile de finalistas, o tempo escasseia e Lara sente-se algo perdida. Deverá deixar a família e o seu grande amor para trás ou apostar tudo no seu futuro? Quando o coração e a razão nos indicam direções diferentes, qual dos dois devemos seguir? O final emocionante da trilogia A Todos os Rapazes que Amei «Uma história doce e muito divertida.» Entertainment Weekly «Um final imperdível para os fãs de Lara Jean.» Booklist",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789895645695"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9895645694"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 352,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=yLB7EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=yLB7EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=yLB7EAAAQBAJ&pg=PT262&dq=intitle:Sempre+Teremos+o+Ver%C3%A3o+inauthor:Jenny+Han&hl=&cd=7&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=yLB7EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=yLB7EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 14.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 14.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=yLB7EAAAQBAJ&rdid=book-yLB7EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 14990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 14990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Agora_e_para_Sempre-sample-epub.acsm?id=yLB7EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Agora_e_para_Sempre-sample-pdf.acsm?id=yLB7EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yLB7EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eteremos\u003c/b\u003e passado o \u003cb\u003everão\u003c/b\u003e separados. Na cerimónia de formatura, todas as raparigas estão vestidas de branco. É tudo branco. Estou a usar o mesmo vestido que a Margot usou há dois anos — sem mangas, às bolinhas e saia pelo joelho. A Trina&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "yLB7EAAAQBAJ",
+      "etag": "ahQuBJsA6ow",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yLB7EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Agora e para Sempre",
+        "authors": [
+          "Jenny Han"
+        ],
+        "publisher": "TOPSELLER #BLISS",
+        "publishedDate": "2022-07-12",
+        "description": "Apesar de tanta coisa estar a acontecer ao mesmo tempo, chegou o momento de escolher uma universidade... e Lara só pensa em frequentar a melhor! TOP MUNDIAL DE VENDAS UM FENÓMENO NETFLIX Finalista do Goodreads Choice Awards Melhor Romance Young Adult Lara Jean atravessa um dos momentos mais emocionantes da sua vida. O namoro com Peter está cada vez mais intenso, o baile de finalistas está à porta, o pai vai voltar a casar e a sua irmã mais velha, Margot, vem passar o verão a casa. Ainda assim, apesar de tanta coisa estar a acontecer ao mesmo tempo, chegou o momento de escolher uma universidade? e Lara só pensa em frequentar a melhor! Só que entre organizar o casamento do pai e os preparativos para o baile de finalistas, o tempo escasseia e Lara sente-se algo perdida. Deverá deixar a família e o seu grande amor para trás ou apostar tudo no seu futuro? Quando o coração e a razão nos indicam direções diferentes, qual dos dois devemos seguir? O final emocionante da trilogia A Todos os Rapazes que Amei «Uma história doce e muito divertida.» Entertainment Weekly «Um final imperdível para os fãs de Lara Jean.» Booklist",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789895645695"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9895645694"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 352,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=yLB7EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=yLB7EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=yLB7EAAAQBAJ&printsec=frontcover&dq=intitle:Sempre+Teremos+o+Ver%C3%A3o+inauthor:Jenny+Han&hl=&cd=8&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=yLB7EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=yLB7EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 14.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 14.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=yLB7EAAAQBAJ&rdid=book-yLB7EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 14990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 14990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Agora_e_para_Sempre-sample-epub.acsm?id=yLB7EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Agora_e_para_Sempre-sample-pdf.acsm?id=yLB7EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yLB7EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Apesar de tanta coisa estar a acontecer ao mesmo tempo, chegou o momento de escolher uma universidade... e Lara só pensa em frequentar a melhor!"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "dWj9zwEACAAJ",
+      "etag": "oeWG9jPaNr8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/dWj9zwEACAAJ",
+      "volumeInfo": {
+        "title": "O Verão Que Mudou Minha Vida",
+        "subtitle": "(Trilogia Verão vol. 1)",
+        "authors": [
+          "Jenny Han"
+        ],
+        "publishedDate": "2019-01-14",
+        "description": "Primeiro livro da trilogia que inspirou a série de sucesso do Amazon Prime Video Com uma história encantadora e personagens inesquecíveis, a Trilogia Verão acompanha os amores, as desilusões e os dilemas da protagonista Belly dos 15 aos 24 anos. Em meio a descobertas e mudanças, ela se apaixona, se envolve em um triângulo amoroso, entra na universidade e descobre que amadurecer também significa tomar decisões difíceis. A trama escrita por Jenny Han, autora de Para todos os garotos que já amei, inspirou a série de sucesso O verão que mudou minha vida, do Amazon Prime Video. Sempre que chegam as férias de verão, Isabel Conklin deixa para trás sua vida monótona na cidade e vai com a família para Cousins Beach. A casa de praia é seu segundo lar, e é lá que Belly reencontra as pessoas que mais ama: a melhor amiga de sua mãe, Susannah, e os filhos dela, Conrad e Jeremiah. Ano após ano, ela tenta se aproximar de Conrad, mas nunca dá certo. Parece que o garoto nunca vai corresponder aos sentimentos de Belly. Dessa vez, no entanto, ela percebe algo diferente: Jeremiah passou a enxergá-la com outros olhos, e os dois estão cada vez mais próximos. Belly mudou. E esse verão tem tudo para ser o melhor de sua vida. Primeiros romances jovens de Jenny Han, os livros da Trilogia Verão foram lançados anteriormente no Brasil no início dos anos 2000 e relançados pela Intrínseca em 2019, com tradução inédita e novas capas.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8551004441"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551004449"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=dWj9zwEACAAJ&dq=intitle:Sempre+Teremos+o+Ver%C3%A3o+inauthor:Jenny+Han&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=dWj9zwEACAAJ&dq=intitle:Sempre+Teremos+o+Ver%C3%A3o+inauthor:Jenny+Han&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_Ver%C3%A3o_Que_Mudou_Minha_Vida.html?hl=&id=dWj9zwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=dWj9zwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Belly spends the summer she turns sixteen at the beach just like every other summer of her life, but this time things are very different."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "pOMB0AEACAAJ",
+      "etag": "aUeQxR0LGus",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/pOMB0AEACAAJ",
+      "volumeInfo": {
+        "title": "Sem Você Não é Verão",
+        "subtitle": "(Trilogia Verão vol. 2)",
+        "authors": [
+          "Jenny Han"
+        ],
+        "publishedDate": "2019-01-14",
+        "description": "Segundo livro da trilogia apaixonante que inspirou O verão que mudou minha vida, série de sucesso do Amazon Prime Video Com uma história encantadora e personagens inesquecíveis, a Trilogia Verão acompanha os amores, as desilusões e os dilemas da protagonista Belly dos 15 aos 24 anos. Em meio a descobertas e mudanças, ela se apaixona, se envolve em um triângulo amoroso, entra na universidade e descobre que amadurecer também significa tomar decisões difíceis. A trama escrita por Jenny Han, autora de Para todos os garotos que já amei, inspirou a série de sucesso O verão que mudou minha vida, do Amazon Prime Video. Belly sempre passou as férias em Cousins Beach, mas, após tudo que aconteceu na última vez em que esteve lá, tudo mudou. Esse será o verão mais difícil de sua vida, o primeiro em que ela ficará em casa, sem a companhia de Susannah e sem as aventuras com os irmãos Fisher. Taylor, sua melhor amiga, está cheia de planos: as duas irão se divertir em muitas festas e se bronzear à beira da piscina. Mas quando Jeremiah liga para Belly e conta que Conrad desapareceu sem deixar pistas, todos os caminhos levam Belly de volta à casa de praia. Primeiros romances jovens de Jenny Han, os livros da Trilogia Verão foram lançados anteriormente no Brasil no início dos anos 2000 e relançados pela Intrínseca em 2019, com tradução inédita e novas capas.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8551004468"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551004463"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=pOMB0AEACAAJ&dq=intitle:Sempre+Teremos+o+Ver%C3%A3o+inauthor:Jenny+Han&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=pOMB0AEACAAJ&dq=intitle:Sempre+Teremos+o+Ver%C3%A3o+inauthor:Jenny+Han&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sem_Voc%C3%AA_N%C3%A3o_%C3%A9_Ver%C3%A3o.html?hl=&id=pOMB0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=pOMB0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Teenaged Isobel &quot;Belly&quot; Conklin, whose life revolves around spending the summer at her mother&#39;s best friend&#39;s beach house, reflects on the tragic events of the past year that changed her life forever."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "G-PQ0AEACAAJ",
+      "etag": "gzNTdWBnh20",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/G-PQ0AEACAAJ",
+      "volumeInfo": {
+        "title": "The Summer I Turned Pretty Mp3",
+        "authors": [
+          "Jenny Han"
+        ],
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1442255646"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=G-PQ0AEACAAJ&dq=intitle:Sempre+Teremos+o+Ver%C3%A3o+inauthor:Jenny+Han&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=G-PQ0AEACAAJ&dq=intitle:Sempre+Teremos+o+Ver%C3%A3o+inauthor:Jenny+Han&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Summer_I_Turned_Pretty_Mp3.html?hl=&id=G-PQ0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=G-PQ0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

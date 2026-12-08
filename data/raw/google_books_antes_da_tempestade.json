@@ -1,0 +1,170 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "ZFk6DwAAQBAJ",
+      "etag": "E+wgbCytgG4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZFk6DwAAQBAJ",
+      "volumeInfo": {
+        "title": "Antes da tempestade",
+        "authors": [
+          "Dinah Jefferies"
+        ],
+        "publisher": "Editora Paralela",
+        "publishedDate": "2017-11-10",
+        "description": "Da autora do best-seller número 1 na Inglaterra, uma história de amor inesquecível no coração da Índia colonial. \"Para conhecer o amor verdadeiro é preciso ser arrasado por ele.\" Rajputana, Índia, 1930. Desde a morte de seu marido, a jovem inglesa Eliza tem como única companhia sua câmera. Determinada a se firmar como fotógrafa profissional, ela acaba de aceitar um convite do governo britânico para se hospedar durante um ano no castelo da família real local. Sua missão: fotografar, para o acervo da Coroa inglesa, a vida no Estado principesco de Juraipore. Ao conhecer Jayant, irmão mais novo do marajá, Eliza embarca na aventura mais transformadora de sua vida. Acompanhada pelo príncipe rebelde e misterioso, ela conhecerá uma terra marcada por contrastes — com paisagens de beleza incomparável, cultura rica e vibrante e, ao mesmo tempo, a mais devastadora das misérias. Enquanto Eliza desperta Jayant para a pobreza que circunda o castelo, ele mostra a ela as injustiças do domínio britânico na Índia. Juntos, descobrem uma afinidade de alma e uma paixão arrebatadora. Mas a família real fará de tudo — até o impensável — para impedir a aproximação entre o nobre indiano e a viúva inglesa.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788554510275"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8554510275"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 338,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.6.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ZFk6DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ZFk6DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ZFk6DwAAQBAJ&printsec=frontcover&dq=intitle:Antes+da+tempestade+inauthor:Dinah+Jefferies&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=ZFk6DwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ZFk6DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 3.03,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=ZFk6DwAAQBAJ&rdid=book-ZFk6DwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 3030000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Antes_da_tempestade-sample-epub.acsm?id=ZFk6DwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Antes_da_tempestade-sample-pdf.acsm?id=ZFk6DwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZFk6DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Da autora do best-seller número 1 na Inglaterra, uma história de amor inesquecível no coração da Índia colonial."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "HhW9tAEACAAJ",
+      "etag": "huDxLsEHEak",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/HhW9tAEACAAJ",
+      "volumeInfo": {
+        "title": "Antes Da Tempestade",
+        "authors": [
+          "Dinah Jefferies",
+          "Andre Fontenelle"
+        ],
+        "publishedDate": "2017-11-10",
+        "description": "Rajputana, Índia, 1930. Desde a morte de seu marido, a jovem inglesa Eliza tem como única companhia sua câmera. Determinada a se firmar como fotógrafa profissional, ela acaba de aceitar um convite do governo britânico para se hospedar durante um ano no castelo da família real local. Sua missão: fotografar, para o acervo da Coroa inglesa, a vida no Estado principesco de Juraipore. Ao conhecer Jayant, irmão mais novo do marajá, Eliza embarca na aventura mais transformadora de sua vida. Acompanhada pelo príncipe rebelde e misterioso, ela conhecerá uma terra marcada por contrastes - com paisagens de beleza incomparável, cultura rica e vibrante e, ao mesmo tempo, a mais devastadora das misérias. Enquanto Eliza desperta Jayant para a pobreza que circunda o castelo, ele mostra a ela as injustiças do domínio britânico na Índia. Juntos, descobrem uma afinidade de alma e uma paixão arrebatadora. Mas a família real fará de tudo - até o impensável - para impedir a aproximação entre o nobre indiano e a viúva inglesa.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8584390987"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788584390984"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 344,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=HhW9tAEACAAJ&dq=intitle:Antes+da+tempestade+inauthor:Dinah+Jefferies&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=HhW9tAEACAAJ&dq=intitle:Antes+da+tempestade+inauthor:Dinah+Jefferies&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Antes_Da_Tempestade.html?hl=&id=HhW9tAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=HhW9tAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "1930, Rajputana, India."
+      }
+    }
+  ]
+}

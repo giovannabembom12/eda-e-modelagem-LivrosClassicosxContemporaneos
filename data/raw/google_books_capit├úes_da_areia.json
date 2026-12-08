@@ -1,0 +1,1184 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "hG0VAQAAMAAJ",
+      "etag": "MlFM4Zm2/iA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hG0VAQAAMAAJ",
+      "volumeInfo": {
+        "title": "Obras de Jorge Amado: Capitães da areia",
+        "authors": [
+          "Jorge Amado"
+        ],
+        "publishedDate": "1930",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "WISC:89010154557"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 332,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.6.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=hG0VAQAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=hG0VAQAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=hG0VAQAAMAAJ&q=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=hG0VAQAAMAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_de_Jorge_Amado_Capit%C3%A3es_da_areia.html?hl=&id=hG0VAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hG0VAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Z4LDtAEACAAJ",
+      "etag": "2zeWAVa6nlI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Z4LDtAEACAAJ",
+      "volumeInfo": {
+        "title": "Obras de Jorge Amado",
+        "subtitle": "Capitães de Areia",
+        "authors": [
+          "Jorge Amado"
+        ],
+        "publishedDate": "1970",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:310767943"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 292,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=Z4LDtAEACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Z4LDtAEACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_de_Jorge_Amado.html?hl=&id=Z4LDtAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Z4LDtAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "DvuEPZSJ3Z0C",
+      "etag": "UA6uRKtkm5o",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/DvuEPZSJ3Z0C",
+      "volumeInfo": {
+        "title": "Capitães da Areia",
+        "subtitle": "romance",
+        "authors": [
+          "Jorge Amado"
+        ],
+        "publishedDate": "1961",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "VAND:30081045048943"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 344,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.0.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=DvuEPZSJ3Z0C&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=DvuEPZSJ3Z0C&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=DvuEPZSJ3Z0C&q=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=DvuEPZSJ3Z0C&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Capit%C3%A3es_da_Areia.html?hl=&id=DvuEPZSJ3Z0C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=DvuEPZSJ3Z0C&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "rD8mzwEACAAJ",
+      "etag": "VCdJgdFvecM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/rD8mzwEACAAJ",
+      "volumeInfo": {
+        "title": "Capitães da areia",
+        "authors": [
+          "Jorge Amado"
+        ],
+        "publishedDate": "1970",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:248226496"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=rD8mzwEACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=rD8mzwEACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Capit%C3%A3es_da_areia.html?hl=&id=rD8mzwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=rD8mzwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7kgu0AEACAAJ",
+      "etag": "LXiyTr513jo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7kgu0AEACAAJ",
+      "volumeInfo": {
+        "title": "Capitães da areia",
+        "subtitle": "(romance)",
+        "authors": [
+          "Jorge Amado (Schriftsteller)"
+        ],
+        "publishedDate": "1969",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1284378515"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=7kgu0AEACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=7kgu0AEACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Capit%C3%A3es_da_areia.html?hl=&id=7kgu0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7kgu0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "3qstAAAAYAAJ",
+      "etag": "PAEH9YFZGN8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3qstAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Capitães da areia",
+        "subtitle": "romance. [Il. de Poty",
+        "authors": [
+          "Jorge Amado"
+        ],
+        "publishedDate": "1969",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173018330429"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 318,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.7.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=3qstAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=3qstAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=3qstAAAAYAAJ&q=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=3qstAAAAYAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Capit%C3%A3es_da_areia.html?hl=&id=3qstAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3qstAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "hobvMgEACAAJ",
+      "etag": "uMsMWK84Jms",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hobvMgEACAAJ",
+      "volumeInfo": {
+        "title": "Capitães da areia. 5a edição, etc",
+        "authors": [
+          "Jorge Amado"
+        ],
+        "publishedDate": "1954",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:557702145"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 304,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=hobvMgEACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=hobvMgEACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Capit%C3%A3es_da_areia_5a_edi%C3%A7%C3%A3o_etc.html?hl=&id=hobvMgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hobvMgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "leYczwEACAAJ",
+      "etag": "8bijSEbrItU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/leYczwEACAAJ",
+      "volumeInfo": {
+        "title": "Capitães de areia",
+        "authors": [
+          "Jorge Amado"
+        ],
+        "publishedDate": "1963",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:7565388"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=leYczwEACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=leYczwEACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Capit%C3%A3es_de_areia.html?hl=&id=leYczwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=leYczwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "m5QLMwEACAAJ",
+      "etag": "zDr4R9Vu06o",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/m5QLMwEACAAJ",
+      "volumeInfo": {
+        "title": "Capitães Da Areia. Romance. (15.a Edição.) [With Plates and a Portrait.].",
+        "authors": [
+          "Jorge Amado"
+        ],
+        "publishedDate": "1967",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:557702162"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 299,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=m5QLMwEACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=m5QLMwEACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Capit%C3%A3es_Da_Areia_Romance_15_a_Edi%C3%A7%C3%A3o.html?hl=&id=m5QLMwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=m5QLMwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vrpXcgAACAAJ",
+      "etag": "+X+OM5Lb/CU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vrpXcgAACAAJ",
+      "volumeInfo": {
+        "title": "Obras",
+        "subtitle": "Capitães da Areia",
+        "authors": [
+          "Jorge Amado"
+        ],
+        "publishedDate": "1952",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:632872809"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 295,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=vrpXcgAACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=vrpXcgAACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras.html?hl=&id=vrpXcgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vrpXcgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "hG0VAQAAMAAJ",
+      "etag": "S4OcUmbkkNQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hG0VAQAAMAAJ",
+      "volumeInfo": {
+        "title": "Obras de Jorge Amado: Capitães da areia",
+        "authors": [
+          "Jorge Amado"
+        ],
+        "publishedDate": "1930",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "WISC:89010154557"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 332,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.6.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=hG0VAQAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=hG0VAQAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=hG0VAQAAMAAJ&q=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=hG0VAQAAMAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_de_Jorge_Amado_Capit%C3%A3es_da_areia.html?hl=&id=hG0VAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hG0VAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "\u003cb\u003eJorge\u003c/b\u003e Amado. praça , que teve sua residência furtada em mais de um conto de réis e um seu empregado ferido pelo desalmado chefe dessa malta de jovens bandidos . NA RESIDÊNCIA DO COMENDADOR JOSÉ FERREIRA No Corredor da Vitória , coração&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "E1kooAEACAAJ",
+      "etag": "CEWL9cMVqdI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/E1kooAEACAAJ",
+      "volumeInfo": {
+        "title": "Capitães da areia",
+        "subtitle": "texto integral e definitivo fixado por Paloma Amado e Pedro Costa sob a orientação do autor",
+        "authors": [
+          "Jorge Amado",
+          "Paloma Jorge Amado Costa",
+          "Pedro Costa"
+        ],
+        "publishedDate": "2013",
+        "description": "Story about a gang of orphans and abandoned children and teenagers living on the streets of Bahia in the 1930s who survive by stealing.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "972205130X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789722051309"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 263,
+        "printType": "BOOK",
+        "categories": [
+          "Abandoned children"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=E1kooAEACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=E1kooAEACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Capit%C3%A3es_da_areia.html?hl=&id=E1kooAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=E1kooAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Story about a gang of orphans and abandoned children and teenagers living on the streets of Bahia in the 1930s who survive by stealing."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "LR0azcQcgI8C",
+      "etag": "kZq/gNRftZY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/LR0azcQcgI8C",
+      "volumeInfo": {
+        "title": "Capitães da areia",
+        "subtitle": "romance",
+        "authors": [
+          "Jorge Amado"
+        ],
+        "publishedDate": "1971",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "VAND:30081003646761"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 208,
+        "printType": "BOOK",
+        "categories": [
+          "Brazilian literature"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=LR0azcQcgI8C&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=LR0azcQcgI8C&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=LR0azcQcgI8C&q=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=LR0azcQcgI8C&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Capit%C3%A3es_da_areia.html?hl=&id=LR0azcQcgI8C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=LR0azcQcgI8C&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "romance \u003cb\u003eJorge\u003c/b\u003e Amado. - - negro ... Tu conta ? Quando findar de ler eu conto . Tu vai ver só que E volveu os olhos para as páginas do livro . João Grande acendeu um cigarro barato , ofereceu outro em silêncio ao Pro- fessor e ficou&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "AC_PAAAACAAJ",
+      "etag": "q7lKjQHbzG0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/AC_PAAAACAAJ",
+      "volumeInfo": {
+        "title": "Mar Morto",
+        "subtitle": "Capitães da areia",
+        "authors": [
+          "Jorge Amado"
+        ],
+        "publishedDate": "2000",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9722017020"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789722017022"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 507,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=AC_PAAAACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=AC_PAAAACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Mar_Morto.html?hl=&id=AC_PAAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=AC_PAAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "wHpkHAAACAAJ",
+      "etag": "SAGOUylAHwc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wHpkHAAACAAJ",
+      "volumeInfo": {
+        "title": "Capitães da Areia",
+        "subtitle": "em quadrinhos sem cortes",
+        "authors": [
+          "Jorge Amado",
+          "Ruy Trindade"
+        ],
+        "publishedDate": "1995",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:76164818"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 180,
+        "printType": "BOOK",
+        "categories": [
+          "Comic books, strips, etc"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=wHpkHAAACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=wHpkHAAACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Capit%C3%A3es_da_Areia.html?hl=&id=wHpkHAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wHpkHAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "g2vxzQEACAAJ",
+      "etag": "G+jXrnzrJAU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/g2vxzQEACAAJ",
+      "volumeInfo": {
+        "title": "O amor do soldado",
+        "subtitle": "historia de um poeta e sua amante",
+        "authors": [
+          "Jorge Amado"
+        ],
+        "publishedDate": "1958",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1025807000"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 225,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=g2vxzQEACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=g2vxzQEACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_amor_do_soldado.html?hl=&id=g2vxzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=g2vxzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8CGCngEACAAJ",
+      "etag": "Wz3JMjwgLHw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8CGCngEACAAJ",
+      "volumeInfo": {
+        "title": "Capitães da Areía",
+        "authors": [
+          "Jorge Amado"
+        ],
+        "publishedDate": "1996",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9721041351"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789721041356"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 71,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=8CGCngEACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=8CGCngEACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Capit%C3%A3es_da_Are%C3%ADa.html?hl=&id=8CGCngEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8CGCngEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "CNHdswEACAAJ",
+      "etag": "eS8pE5mLV/Q",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/CNHdswEACAAJ",
+      "volumeInfo": {
+        "title": "Capitâes da areia [romance].",
+        "authors": [
+          "Jorge Amado"
+        ],
+        "publishedDate": "1954",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:21935176"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 304,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=CNHdswEACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=CNHdswEACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Capit%C3%A2es_da_areia_romance.html?hl=&id=CNHdswEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=CNHdswEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "96xFAQAAIAAJ",
+      "etag": "zKcbi9GOeag",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/96xFAQAAIAAJ",
+      "volumeInfo": {
+        "title": "Fundação Casa de Jorge Amado: Jorge Amado, produção ativa",
+        "authors": [
+          "Fundação Casa de Jorge Amado"
+        ],
+        "publishedDate": "2009",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105133350053"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 428,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.9.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=96xFAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=96xFAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=96xFAQAAIAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=96xFAQAAIAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Funda%C3%A7%C3%A3o_Casa_de_Jorge_Amado_Jorge_Ama.html?hl=&id=96xFAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=96xFAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "bZq50AEACAAJ",
+      "etag": "LkTEjt4zFec",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/bZq50AEACAAJ",
+      "volumeInfo": {
+        "title": "Obras de Jorge Amado: Os velhos marinheiros",
+        "authors": [
+          "Jorge Amado"
+        ],
+        "publishedDate": "1930",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:7430173"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=bZq50AEACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=bZq50AEACAAJ&dq=intitle:Capit%C3%A3es+da+areia+inauthor:AMADO,+JORGE&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_de_Jorge_Amado_Os_velhos_marinheir.html?hl=&id=bZq50AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=bZq50AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

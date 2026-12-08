@@ -1,0 +1,170 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "ecLWCQAAQBAJ",
+      "etag": "nRSHk4NagLk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ecLWCQAAQBAJ",
+      "volumeInfo": {
+        "title": "Grey",
+        "subtitle": "Cinquenta tons de cinza pelos olhos de Christian",
+        "authors": [
+          "E L James"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2015-09-17",
+        "description": "Na voz de Christian, e através de seus pensamentos, reflexões e sonhos, E L James oferece uma nova perspectiva da história de amor que dominou milhares de leitores ao redor do mundo. Christian Grey controla tudo e todos a seu redor: seu mundo é organizado, disciplinado e terrivelmente vazio – até o dia em que Anastasia Steele surge em seu escritório, uma armadilha de pernas torneadas e longos cabelos castanhos. Christian tenta esquecê-la, mas em vez disso acaba envolvido num turbilhão de emoções que não compreende e às quais não consegue resistir. Diferentemente de qualquer mulher que ele já conheceu, a tímida e quieta Ana parece enxergar através de Christian – além do empresário extremamente bem-sucedido, de estilo de vida sofisticado, até o homem de coração frio e ferido. Será que, com Ana, Christian conseguirá dissipar os horrores de sua infância que o assombram todas as noites? Ou seus desejos sexuais obscuros, sua compulsão por controle e a profunda aversão que sente por si mesmo vão afastar a garota e destruir a frágil esperança que ela lhe oferece? Best seller VEJA",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580577723"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580577721"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 696,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.28.26.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ecLWCQAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ecLWCQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ecLWCQAAQBAJ&dq=intitle:Cinquenta+tons+de+cinza+inauthor:E+L+James%3B+Adalgisa+Campos+da+Silva&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=ecLWCQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ecLWCQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=ecLWCQAAQBAJ&rdid=book-ecLWCQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ecLWCQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Christian Grey controla tudo e todos a seu redor: seu mundo é organizado, disciplinado e terrivelmente vazio – até o dia em que Anastasia Steele surge em seu escritório, uma armadilha de pernas torneadas e longos cabelos castanhos."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "yRaQvgEACAAJ",
+      "etag": "ut2nusMndIY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yRaQvgEACAAJ",
+      "volumeInfo": {
+        "title": "Cinquenta tons de cinza",
+        "subtitle": "pelos olhos de Christian",
+        "authors": [
+          "E. L. James",
+          "Adalgisa Campos da Silva"
+        ],
+        "publishedDate": "2015",
+        "description": "When literature student Anastasia Steele is drafted to interview the successful young entrepreneur Christian Grey for her campus magazine, she finds him attractive, enigmatic and intimidating. Convinced their meeting went badly, she tries to put Grey out of her mind - until he happens to turn up at the out-of-town hardware store where she works part-time. Erotic, amusing, and deeply moving, the Fifty Shades Trilogy is a tale that will obsess you, possess you, and stay with you forever.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "858057773X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580577730"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 524,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=yRaQvgEACAAJ&dq=intitle:Cinquenta+tons+de+cinza+inauthor:E+L+James%3B+Adalgisa+Campos+da+Silva&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=yRaQvgEACAAJ&dq=intitle:Cinquenta+tons+de+cinza+inauthor:E+L+James%3B+Adalgisa+Campos+da+Silva&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Cinquenta_tons_de_cinza.html?hl=&id=yRaQvgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yRaQvgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "When literature student Anastasia Steele is drafted to interview the successful young entrepreneur Christian Grey for her campus magazine, she finds him attractive, enigmatic and intimidating."
+      }
+    }
+  ]
+}

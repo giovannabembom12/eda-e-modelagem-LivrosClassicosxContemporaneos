@@ -1,0 +1,534 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 7,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "-mGZ062dBzAC",
+      "etag": "0m66/+K+Y2Y",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-mGZ062dBzAC",
+      "volumeInfo": {
+        "title": "The Mimic Men",
+        "authors": [
+          "V. S. Naipaul"
+        ],
+        "publisher": "Pan Macmillan",
+        "publishedDate": "2002",
+        "description": "Ralph Singh is writing his memoirs in an attempt to impose order on a chaotic existence in this novel that evokes a colonial man's experience in the postcolonial world. V.S. Naipaul is the author of 13 works of fiction and ten of non-fiction and won the 2001 Nobel Prize for Literature.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0330487108"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780330487108"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 292,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.4.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-mGZ062dBzAC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-mGZ062dBzAC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=-mGZ062dBzAC&dq=intitle:Os+m%C3%ADmicos+inauthor:V.+S.+Naipaul&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=-mGZ062dBzAC&dq=intitle:Os+m%C3%ADmicos+inauthor:V.+S.+Naipaul&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Mimic_Men.html?hl=&id=-mGZ062dBzAC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-mGZ062dBzAC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Ralph Singh is writing his memoirs in an attempt to impose order on a chaotic existence in this novel that evokes a colonial man&#39;s experience in the postcolonial world."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ZqqOEAAAQBAJ",
+      "etag": "2Mn4PhUaHUo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZqqOEAAAQBAJ",
+      "volumeInfo": {
+        "title": "A Bend in the River",
+        "authors": [
+          "V. S. Naipaul"
+        ],
+        "publisher": "National Geographic Books",
+        "publishedDate": "1989-03-13",
+        "description": "In the \"brilliant novel\" (The New York Times) V.S. Naipaul takes us deeply into the life of one man—an Indian who, uprooted by the bloody tides of Third World history, has come to live in an isolated town at the bend of a great river in a newly independent African nation. Naipaul gives us the most convincing and disturbing vision yet of what happens in a place caught between the dangerously alluring modern world and its own tenacious past and traditions.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780679722021"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0679722025"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ZqqOEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ZqqOEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=ZqqOEAAAQBAJ&dq=intitle:Os+m%C3%ADmicos+inauthor:V.+S.+Naipaul&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ZqqOEAAAQBAJ&dq=intitle:Os+m%C3%ADmicos+inauthor:V.+S.+Naipaul&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_Bend_in_the_River.html?hl=&id=ZqqOEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZqqOEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "In the &quot;brilliant novel&quot; (The New York Times) V.S. Naipaul takes us deeply into the life of one man—an Indian who, uprooted by the bloody tides of Third World history, has come to live in an isolated town at the bend of a great river in a ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FvUEafERsxoC",
+      "etag": "0hBtrRdOv/M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FvUEafERsxoC",
+      "volumeInfo": {
+        "title": "The Nightwatchman's Occurrence Book",
+        "subtitle": "And Other Comic Inventions",
+        "authors": [
+          "V. S. Naipaul"
+        ],
+        "publisher": "Vintage Canada",
+        "publishedDate": "2012-04-02",
+        "description": "(includes The Suffrage of Elvira, A Flag on the Island and Mr. Stone and the Knights Companion) Written early in V. S. Naipaul’s prolific career, these three works of fiction — two novels and a collection of stories — are ample evidence of his cosmopolitan reach and his seemingly effortless command of broad comedy and acute observation.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780307398574"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0307398579"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 624,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=FvUEafERsxoC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=FvUEafERsxoC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=FvUEafERsxoC&printsec=frontcover&dq=intitle:Os+m%C3%ADmicos+inauthor:V.+S.+Naipaul&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=FvUEafERsxoC&dq=intitle:Os+m%C3%ADmicos+inauthor:V.+S.+Naipaul&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Nightwatchman_s_Occurrence_Book.html?hl=&id=FvUEafERsxoC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/The_Nightwatchman_s_Occurrence_Book-sample-epub.acsm?id=FvUEafERsxoC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FvUEafERsxoC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "(includes The Suffrage of Elvira, A Flag on the Island and Mr. Stone and the Knights Companion) Written early in V. S. Naipaul’s prolific career, these three works of fiction — two novels and a collection of stories — are ample ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "oOVJDQAAQBAJ",
+      "etag": "YjjniE7yTnM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/oOVJDQAAQBAJ",
+      "volumeInfo": {
+        "title": "Miguel Street",
+        "authors": [
+          "V.S. Naipaul"
+        ],
+        "publisher": "DEBOLS!LLO",
+        "publishedDate": "2016-11-25",
+        "description": "Situada durante la Segunda Guerra Mundial y narrada por un adolescente sin nombre, precoz observador de su barrio, Miguel Street es una novela de juventud, tierna y divertida, que rebosa vida en todas sus páginas. Por el Premio Nobel de Literatura V.S. Naipaul. Para los vecinos de Miguel Street, un rincón olvidado de la capital de Trinidad, su barrio es un compendio del mundo, donde cada cual es diferente a los demás. Allí viven Popo, el carpintero, que descuida el trabajo que le da sustento para construir «la cosa sin nombre». Man-man, que huye de la oficina para representar su propia crucifixión. Big Foot, el matón asustadizo de lágrimas cristalizadas. Y la adorable señora Hereira, esclavizada por un marido monstruoso. Sus vidas y las leyendas que los vecinos levantan a su alrededor son interpretadas por V.S. Naipaul con verbo dickensiano y compasión chejoviana.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788466340021"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8466340025"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 225,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.14.11.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=oOVJDQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=oOVJDQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=oOVJDQAAQBAJ&printsec=frontcover&dq=intitle:Os+m%C3%ADmicos+inauthor:V.+S.+Naipaul&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=oOVJDQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=oOVJDQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=oOVJDQAAQBAJ&rdid=book-oOVJDQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Miguel_Street-sample-epub.acsm?id=oOVJDQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Miguel_Street-sample-pdf.acsm?id=oOVJDQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=oOVJDQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Por el Premio Nobel de Literatura V.S. Naipaul. Para los vecinos de Miguel Street, un rincón olvidado de la capital de Trinidad, su barrio es un compendio del mundo, donde cada cual es diferente a los demás."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "MIKeOBz1y2sC",
+      "etag": "hIRQ9jzzD5E",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/MIKeOBz1y2sC",
+      "volumeInfo": {
+        "title": "In a Free State",
+        "authors": [
+          "V. S. Naipaul"
+        ],
+        "publisher": "Vintage Canada",
+        "publishedDate": "2011-12-14",
+        "description": "Winner of the 1971 Booker Prize, this grouping of two stories — a short novel within a prologue and an epilogue from Naipaul’s travel journals — is held together by Naipaul’s pervading concern with the themes of exile, freedom and prejudice.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780307370563"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0307370569"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 284,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=MIKeOBz1y2sC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=MIKeOBz1y2sC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=MIKeOBz1y2sC&printsec=frontcover&dq=intitle:Os+m%C3%ADmicos+inauthor:V.+S.+Naipaul&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=MIKeOBz1y2sC&dq=intitle:Os+m%C3%ADmicos+inauthor:V.+S.+Naipaul&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/In_a_Free_State.html?hl=&id=MIKeOBz1y2sC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/In_a_Free_State-sample-epub.acsm?id=MIKeOBz1y2sC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=MIKeOBz1y2sC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Winner of the 1971 Booker Prize, this grouping of two stories — a short novel within a prologue and an epilogue from Naipaul’s travel journals — is held together by Naipaul’s pervading concern with the themes of exile, freedom and ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "PH_e64KhynwC",
+      "etag": "ptKFsGO25V4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/PH_e64KhynwC",
+      "volumeInfo": {
+        "title": "The Middle Passage",
+        "authors": [
+          "V S Naipaul"
+        ],
+        "publisher": "Picador",
+        "publishedDate": "1996-04-01",
+        "description": "Naipaul's first travel book - travelling from London to his birthplace, the Caribbean. Naipaul's first work of travel writing is an account of his journey from London to his birthplace, the Caribbean island of Trinidad. It is both a journey to the familiar and to the strange and Naipaul records it all with immense sensitivity, honesty and clear analysis. He journeys to British Guiana, Surinam, Martinique and Jamaica and forms a provocative and at times piercingly funny study of societies whose common heritage of colonialism and slavery is examined with unique insight.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781743296011"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1743296010"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 264,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.6.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=PH_e64KhynwC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=PH_e64KhynwC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=PH_e64KhynwC&dq=intitle:Os+m%C3%ADmicos+inauthor:V.+S.+Naipaul&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=PH_e64KhynwC&dq=intitle:Os+m%C3%ADmicos+inauthor:V.+S.+Naipaul&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Middle_Passage.html?hl=&id=PH_e64KhynwC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=PH_e64KhynwC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Naipaul&#39;s first travel book - travelling from London to his birthplace, the Caribbean. Naipaul&#39;s first work of travel writing is an account of his journey from London to his birthplace, the Caribbean island of Trinidad."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-1pYPgAACAAJ",
+      "etag": "dlg0TZD5Gao",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-1pYPgAACAAJ",
+      "volumeInfo": {
+        "title": "Magic Seeds",
+        "subtitle": "A Novel",
+        "authors": [
+          "V. S. Naipaul"
+        ],
+        "publishedDate": "2005",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0330485237"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780330485234"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 293,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-1pYPgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-1pYPgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=-1pYPgAACAAJ&dq=intitle:Os+m%C3%ADmicos+inauthor:V.+S.+Naipaul&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=-1pYPgAACAAJ&dq=intitle:Os+m%C3%ADmicos+inauthor:V.+S.+Naipaul&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Magic_Seeds.html?hl=&id=-1pYPgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-1pYPgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

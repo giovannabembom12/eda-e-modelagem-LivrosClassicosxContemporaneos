@@ -1,0 +1,81 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "KqnDCAAAQBAJ",
+      "etag": "5Q0ZkBwYAis",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/KqnDCAAAQBAJ",
+      "volumeInfo": {
+        "title": "Enigmas da primavera",
+        "authors": [
+          "João Almino"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2015-04-29",
+        "description": "Enigmas da primavera atualiza a mais divulgada história de amor da literatura árabe, originalmente registrada em versos pelo poeta persa Nizami, no século XII. Na história de João Almino, o jovem Majnum apaixona-se por Laila, uma mulher quinze anos mais velha e casada. Sem poder viver esse amor, Majnun busca, confuso e insaciável, respostas para suas fraquezas e delírios. Passa os dias escrevendo uma novela e um ensaio sobre a tolerância no Islã. E, absorto em suas leituras, mistura ficção e realidade na sua relação com a Espanha medieval. Por onde anda em Brasília se depara com sua fixação por Laila e suas dúvidas existenciais, quase levando-o a loucura. Suspeito do assassinato do marido de Laila, ele vê na ida para a Espanha, durante a Jornada Mundial da Juventude de 2011, a oportunidade de fuga. Lá, conhece mais sobre religião, fé e política.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501104397"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501104396"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 264,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.9.11.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=KqnDCAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=KqnDCAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=KqnDCAAAQBAJ&printsec=frontcover&dq=intitle:Enigmas+da+primavera+inauthor:Jo%C3%A3o+Almino&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=KqnDCAAAQBAJ&dq=intitle:Enigmas+da+primavera+inauthor:Jo%C3%A3o+Almino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Enigmas_da_primavera.html?hl=&id=KqnDCAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Enigmas_da_primavera-sample-epub.acsm?id=KqnDCAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Enigmas_da_primavera-sample-pdf.acsm?id=KqnDCAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=KqnDCAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Enigmas da primavera atualiza a mais divulgada história de amor da literatura árabe, originalmente registrada em versos pelo poeta persa Nizami, no século XII."
+      }
+    }
+  ]
+}

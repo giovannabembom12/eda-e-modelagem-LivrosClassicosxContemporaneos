@@ -1,0 +1,1505 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "24_5EAAAQBAJ",
+      "etag": "PMGXrbCw+/4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/24_5EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Anne of Windy Poplars",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publisher": "ببلومانيا للنشر والتوزيع",
+        "publishedDate": "2024-03-06",
+        "description": "Anne Shirley has left Redmond College behind to begin a new job and a new chapter of her life away from Green Gables. Now she faces a new challenge: the Pringles. They're known as the royal family of Summerside--and they quickly let Anne know she is not the person they had wanted as principal of Summerside High School. But as she settles into the cozy tower room at Windy Poplars, Anne finds she has great allies in the widows Aunt Kate and Aunt Chatty--and in their irrepressible housekeeper, Rebecca Dew. As Anne learns Summerside's strangest secrets, winning the support of the prickly Pringles becomes only the first of her delicious triumphs.",
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 290,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=24_5EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=24_5EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=24_5EAAAQBAJ&printsec=frontcover&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=24_5EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=24_5EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 3.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=24_5EAAAQBAJ&rdid=book-24_5EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 3990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Anne_of_Windy_Poplars-sample-pdf.acsm?id=24_5EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=24_5EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "But as she settles into the cozy tower room at Windy Poplars, Anne finds she has great allies in the widows Aunt Kate and Aunt Chatty--and in their irrepressible housekeeper, Rebecca Dew."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7Qp-EQAAQBAJ",
+      "etag": "4RGinpkflIw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7Qp-EQAAQBAJ",
+      "volumeInfo": {
+        "title": "Anne of Windy Poplar",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publisher": "W. Books",
+        "publishedDate": "2025-08-15",
+        "description": "In Anne of Windy Poplars, Anne Shirley takes on a new role as the principal of Summerside High School, while living in the charming house of Windy Poplars. As she faces difficult students, town feuds, and stubborn residents, Anne's optimism and imagination help her win over even the toughest hearts. Through her letters to Gilbert, Anne shares her challenges and triumphs, finding friendship and wisdom along the way. L. M. Montgomery's delightful novel is a testament to the power of kindness, resilience, and Anne's unyielding spirit.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786552942685"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6552942680"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 232,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=7Qp-EQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=7Qp-EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=7Qp-EQAAQBAJ&printsec=frontcover&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=7Qp-EQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=7Qp-EQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 3.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=7Qp-EQAAQBAJ&rdid=book-7Qp-EQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 3990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Anne_of_Windy_Poplar-sample-epub.acsm?id=7Qp-EQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Anne_of_Windy_Poplar-sample-pdf.acsm?id=7Qp-EQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7Qp-EQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Through her letters to Gilbert, Anne shares her challenges and triumphs, finding friendship and wisdom along the way. L. M. Montgomery&#39;s delightful novel is a testament to the power of kindness, resilience, and Anne&#39;s unyielding spirit."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7zXmEAAAQBAJ",
+      "etag": "pcqEH3L8z0I",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7zXmEAAAQBAJ",
+      "volumeInfo": {
+        "title": "ANNE OF WINDY POPLARS",
+        "subtitle": "Anne Shirley Series",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publisher": "DigiCat",
+        "publishedDate": "2023-12-23",
+        "description": "In \"Anne of Windy Poplars,\" Lucy Maud Montgomery continues the beloved adventures of Anne Shirley, diving into her new life as a teacher at the Pringle school in the quaint town of Summerside. Written in an epistolary style, the novel charts Anne's experiences through a series of letters, capturing her vivid imagination and indomitable spirit. Montgomery's rich descriptive passages and heartfelt characterizations immerse readers in a landscape punctuated by both humor and poignant moments, reflecting the societal expectations of early 20th century Canadian life while delving into themes of identity, belonging, and personal growth. Lucie Maud Montgomery, a prolific author deeply influenced by her own experiences in Prince Edward Island, penned this novel against the backdrop of her understanding of isolated communities and the transformative power of education. Drawing on her own challenges as a woman writer in a male-dominated literary landscape, Montgomery imbues Anne with both resilience and vulnerability, making her a relatable character who resonates with readers from diverse backgrounds. \"Anne of Windy Poplars\" is a quintessential read for those who cherish coming-of-age stories and the exploration of one's identity. Montgomery's lyrical prose and deep emotional insights not only provide a nostalgic journey for longtime fans of Anne but also invite new readers to discover the timeless magic of this endearing character.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "EAN:8596547762478"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 293,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=7zXmEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=7zXmEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=7zXmEAAAQBAJ&printsec=frontcover&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=7zXmEAAAQBAJ&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/ANNE_OF_WINDY_POPLARS.html?hl=&id=7zXmEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/ANNE_OF_WINDY_POPLARS-sample-epub.acsm?id=7zXmEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/ANNE_OF_WINDY_POPLARS-sample-pdf.acsm?id=7zXmEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7zXmEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Lucie Maud Montgomery, a prolific author deeply influenced by her own experiences in Prince Edward Island, penned this novel against the backdrop of her understanding of isolated communities and the transformative power of education."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "IfL2xgEACAAJ",
+      "etag": "z3L7+SC2WbQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/IfL2xgEACAAJ",
+      "volumeInfo": {
+        "title": "Anne of Windy Poplars",
+        "subtitle": "Annotated",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publisher": "Independently Published",
+        "publishedDate": "2019-06-30",
+        "description": "This book has re-edited for correction of any kind of grammatical errors for your clear understanding at the time of when you read.Anne Shirley has left Redmond College behind to begin a new job and a new chapter of her life away from Green Gables. Now she faces a new challenge: the Pringles. They're known as the royal family of Summerside - and they quickly let Anne know she is not the person they had wanted as principal of Summerside High School. But as she settles into the cosy tower room at Windy Poplars, Anne finds she has great allies in the widows Aunt Kate and Aunt Chatty - and in their irrepressible housekeeper, Rebecca Dew. As Anne learns Summerside's strangest secrets, winning the support of the prickly Pringles becomes only the first of her delicious triumphs.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1077247591"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781077247598"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 260,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=IfL2xgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=IfL2xgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=IfL2xgEACAAJ&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=IfL2xgEACAAJ&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Windy_Poplars.html?hl=&id=IfL2xgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=IfL2xgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book has re-edited for correction of any kind of grammatical errors for your clear understanding at the time of when you read.Anne Shirley has left Redmond College behind to begin a new job and a new chapter of her life away from Green ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "KOwaEQAAQBAJ",
+      "etag": "MVs+lVvqByo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/KOwaEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Anne of Windy Poplars",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publisher": "Prabhat Prakashan",
+        "publishedDate": "2024-08-20",
+        "description": "Step into the charming world of Lucy Maud Montgomery’s \"Anne of Windy Poplars,\" an enchanting epistolary novel that captures the beloved character Anne Shirley's experiences as she serves as principal of a high school in Summerside, Prince Edward Island. First published in 1936, this installment, also known as \"Anne of Windy Willows\" in various regions, offers a unique glimpse into Anne’s life through her heartfelt letters to her fiancé, Gilbert Blythe. In \"Anne of Windy Poplars,\" Montgomery continues the story of Anne Shirley as she navigates her new role in Summerside. The novel, written as a series of letters from Anne to Gilbert, provides a delightful and intimate look into her life and the colorful characters she encounters. Although it is the fourth book in the series chronologically, it was the seventh book written by Montgomery, showcasing her skill in weaving personal and professional challenges into a captivating narrative. What insights into Anne's life and growth are revealed through her letters to Gilbert? How does she manage the responsibilities of her new role while maintaining her unique charm and optimism? Discover how Anne balances her duties with her personal life, offering a rich tapestry of her experiences and interactions. Experience the warmth and wit of Montgomery's storytelling as Anne shares her adventures, challenges, and reflections from her time at Windy Poplars. This novel not only continues Anne’s story but also deepens our understanding of her character and the beloved world she inhabits. Are you ready to explore the next chapter in Anne Shirley's journey? Dive into \"Anne of Windy Poplars\" and enjoy the heartfelt letters and enchanting experiences that define this beloved installment. Embrace the charm of Anne's adventures. Purchase \"Anne of Windy Poplars\" now and immerse yourself in the captivating world of Lucy Maud Montgomery's timeless series.",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 257,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=KOwaEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=KOwaEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=KOwaEQAAQBAJ&printsec=frontcover&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=KOwaEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=KOwaEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0.46,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0.46,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=KOwaEQAAQBAJ&rdid=book-KOwaEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 460000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 460000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Anne_of_Windy_Poplars-sample-epub.acsm?id=KOwaEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Anne_of_Windy_Poplars-sample-pdf.acsm?id=KOwaEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=KOwaEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This novel not only continues Anne’s story but also deepens our understanding of her character and the beloved world she inhabits. Are you ready to explore the next chapter in Anne Shirley&#39;s journey?"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "3N7bEAAAQBAJ",
+      "etag": "HcuBADHh26g",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3N7bEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Anne Windy Poplars",
+        "authors": [
+          "Lucy Maud Montgomery "
+        ],
+        "publisher": "Camelot Editora",
+        "publishedDate": "2023-10-09",
+        "description": "O quarto livro desta série traz novas aventuras de Anne Shirley, agora com 22 anos, que aceita o emprego de diretora em uma escola de ensino médio em Summerside. Enquanto tenta se adaptar à vida na nova cidade e lidar com as personalidades peculiares de seus moradores, a ruiva de espírito aventureiro conta suas cativantes experiências por meio de cartas endereçadas ao seu amado Gilbert Blythe, que está estudando medicina em outra cidade. Emocionantes histórias vão encantar os leitores em mais esta narrativa cativante de Montgomery",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 190,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=3N7bEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=3N7bEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=3N7bEAAAQBAJ&printsec=frontcover&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=3N7bEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=3N7bEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=3N7bEAAAQBAJ&rdid=book-3N7bEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3N7bEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Emocionantes histórias vão encantar os leitores em mais esta narrativa cativante de Montgomery"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "46EA0QEACAAJ",
+      "etag": "x1ckIS5MdNo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/46EA0QEACAAJ",
+      "volumeInfo": {
+        "title": "Anne of Windy Poplars",
+        "subtitle": "Anne Shirley Series 4 by Lucy Maud Montgomery",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publishedDate": "2020",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798668206018"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=46EA0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=46EA0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=46EA0QEACAAJ&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=46EA0QEACAAJ&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Windy_Poplars.html?hl=&id=46EA0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=46EA0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "DNQ7EQAAQBAJ",
+      "etag": "vRh7x2+H+NY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/DNQ7EQAAQBAJ",
+      "volumeInfo": {
+        "title": "A Comprehensive Summary and Analysis of Anne of Windy Poplars by Lucy Maud Montgomery",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publisher": "Prabhat Prakashan",
+        "publishedDate": "2025-01-02",
+        "description": "Anne of Windy Poplars, by Lucy Maud Montgomery, is a captivating novel that delves into the life of Anne Shirley as she embarks on a new chapter as the principal of Summerside High School. This book chronicles her experiences over three years in Summerside, Prince Edward Island, during which she navigates complex social dynamics, fosters meaningful friendships, and experiences personal growth while remaining true to her unique spirit. Through a series of letters to her fiancé, Gilbert Blythe, Anne shares her observations, thoughts, and feelings, offering readers a glimpse into her vibrant inner world. This book offers a unique exploration of Anne’s life, detailing her experiences beyond Green Gables, as she matures and faces new challenges.",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 9,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=DNQ7EQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=DNQ7EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=DNQ7EQAAQBAJ&printsec=frontcover&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&cd=8&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=DNQ7EQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=DNQ7EQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0.12,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0.12,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=DNQ7EQAAQBAJ&rdid=book-DNQ7EQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 120000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 120000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Comprehensive_Summary_and_Analysis_of-sample-epub.acsm?id=DNQ7EQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Comprehensive_Summary_and_Analysis_of-sample-pdf.acsm?id=DNQ7EQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=DNQ7EQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Set in the charming town of Summerside, Prince Edward Island, the story unfolds through a series of heartfelt letters Anne writes to her fiancé, Gilbert Blythe."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "1X0G0QEACAAJ",
+      "etag": "2R0P5mG94qE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1X0G0QEACAAJ",
+      "volumeInfo": {
+        "title": "Anne of the Island and Anne of Windy Poplars",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publisher": "Nimbus Publishing Limited",
+        "publishedDate": "2025-05-14",
+        "description": "With a beautiful new cover by celebrated illustrator Briana Corr Scott, Lucy Maud Montgomery's classic books Anne of Green Gables and Anne of Avonlea are available together as the first in a series of new bindup editions.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1774714299"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781774714294"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=1X0G0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=1X0G0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=1X0G0QEACAAJ&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=1X0G0QEACAAJ&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_the_Island_and_Anne_of_Windy_Pop.html?hl=&id=1X0G0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1X0G0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "With a beautiful new cover by celebrated illustrator Briana Corr Scott, Lucy Maud Montgomery&#39;s classic books Anne of Green Gables and Anne of Avonlea are available together as the first in a series of new bindup editions."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xsHiEAAAQBAJ",
+      "etag": "O2xWxeVvZY0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xsHiEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Anne of Windy Poplars: Anne Shirley Series, Unabridged",
+        "subtitle": "Enriched edition.",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publisher": "DigiCat",
+        "publishedDate": "2023-11-28",
+        "description": "In 'Anne of Windy Poplars,' Lucy Maud Montgomery continues the adventures of the indomitable Anne Shirley, now a young schoolteacher at Windy Poplars Academy. The narrative unfolds through a series of letters, allowing Montgomery to explore themes of personal growth, community, and the profound impact of education. Rich in character development and imbued with the author's signature lyrical prose, this installment reveals Anne's wit and imagination as she navigates the complexities of adulthood in a small town. The book is set against the backdrop of post-Victorian Canada, reflecting the changing societal norms and gender roles of the time, thus situating Anne's experiences within a broader literary and historical context. Lucy Maud Montgomery, a Canadian author best known for her beloved 'Anne of Green Gables' series, was inspired by her own childhood experiences in Prince Edward Island. Drawing from her life as a teacher and her fascination with nature and imagination, Montgomery's writings often reflect her struggles with depression and her longing for connection, all of which are woven into Anne's spirited journey. Montgomery's personal experiences lend depth and authenticity to Anne's character, making her relatable and timeless. 'Anne of Windy Poplars' is a compelling read for anyone who cherishes stories of resilience and transformation. Montgomery's enchanting prose and heartfelt storytelling make this book an exquisite continuation of Anne Shirley's legacy. Readers will find themselves entranced by Anne's adventures and the vibrant community that supports her, solidifying this novel as an essential part of classic Canadian literature. In this enriched edition, we have carefully created added value for your reading experience: - A succinct Introduction situates the work's timeless appeal and themes. - The Synopsis outlines the central plot, highlighting key developments without spoiling critical twists. - A detailed Historical Context immerses you in the era's events and influences that shaped the writing. - An Author Biography reveals milestones in the author's life, illuminating the personal insights behind the text. - A thorough Analysis dissects symbols, motifs, and character arcs to unearth underlying meanings. - Reflection questions prompt you to engage personally with the work's messages, connecting them to modern life. - Hand‐picked Memorable Quotes shine a spotlight on moments of literary brilliance. - Interactive footnotes clarify unusual references, historical allusions, and archaic phrases for an effortless, more informed read.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "EAN:8596547735939"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 347,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.7.7.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xsHiEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xsHiEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=xsHiEAAAQBAJ&printsec=frontcover&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=xsHiEAAAQBAJ&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Windy_Poplars_Anne_Shirley_Serie.html?hl=&id=xsHiEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Anne_of_Windy_Poplars_Anne_Shirley_Serie-sample-epub.acsm?id=xsHiEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Anne_of_Windy_Poplars_Anne_Shirley_Serie-sample-pdf.acsm?id=xsHiEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xsHiEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&#39;Anne of Windy Poplars&#39; is a compelling read for anyone who cherishes stories of resilience and transformation. Montgomery&#39;s enchanting prose and heartfelt storytelling make this book an exquisite continuation of Anne Shirley&#39;s legacy."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "aCVkyAEACAAJ",
+      "etag": "eSv4EN5rii8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/aCVkyAEACAAJ",
+      "volumeInfo": {
+        "title": "Anne of Windy Poplars",
+        "subtitle": "By L.M Montgomery",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publishedDate": "2019-07-29",
+        "description": "ANNE OF WINDY POPLARS BY LUCY MAUD MONTGOMERY (CLASSIC BOOKS) WITH BEAUTIFUL CLASSIC COVER. PERFECTLY FOR EVERYONE WHO LOVES CLASSIC BOOKS OR AS A GIFT FOR YOU LOVED ONE. GET YOURS TODAY! Specifications: Cover Finish: GLOSSY Dimensions: 5,25\" x 8\" (13,34 x 20,32 cm) Interior: White Paper Pages: 222",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1086149130"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781086149135"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 224,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=aCVkyAEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=aCVkyAEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=aCVkyAEACAAJ&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=aCVkyAEACAAJ&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Windy_Poplars.html?hl=&id=aCVkyAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=aCVkyAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "ANNE OF WINDY POPLARS BY LUCY MAUD MONTGOMERY (CLASSIC BOOKS) WITH BEAUTIFUL CLASSIC COVER."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "VXX8zQEACAAJ",
+      "etag": "3YO+lvP5CDk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/VXX8zQEACAAJ",
+      "volumeInfo": {
+        "title": "Anne Of Windy Poplars",
+        "subtitle": "An Epistolary Novel by Canadian Author Lucy Maud Montgomery",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publishedDate": "2020-10-15",
+        "description": "Anne Of Windy Poplars L. M. Montgomery \ufeff1936 Anne of Windy Poplars-published as Anne of Windy Willows in the UK, Australia, and Japan-is an epistolary novel by Canadian author L. M. Montgomery. First published in 1936 by McClelland and Stewart, it details Anne Shirley's experiences over three years teaching at a high school in Summerside, Prince Edward Island. The novel features a series of letters Anne sends to her intended, Gilbert Blythe, who is completing medical school. Chronologically, the book is fourth in the series, but it was the seventh book written. Anne of Windy Poplars takes place over the three years between Anne's graduation from Redmond College and her marriage to Gilbert Blythe. While Gilbert is in medical school, Anne takes a job as the principal of Summerside High School, where she also teaches. She lives in a large house called Windy Poplars with two elderly widows, Aunt Kate and Aunt Chatty, along with their housekeeper, Rebecca Dew, and their cat, Dusty Miller.During her time in Summerside, Anne must learn to manage many of Summerside's inhabitants, including the clannish and resentful Pringle family, her bitter colleague Katherine Brooke, and others of Summerside's more eccentric residents. Additionally, Anne befriends the young and lonely Elizabeth Grayson, a motherless member of the Pringle family who lives next door to Windy Poplars. She frequently visits Marilla at Green Gables.At the end of the novel, Anne departs Summerside, returning to Green Gables and Avonlea for her wedding to Gilbert. Upon her departure many of the town's residents express that they will greatly miss her as they have grown very fond of her or have been helped by her, including Katherine Brooke and Elizabeth Grayson.Anne Shirley - The book's main protagonist. After becoming engaged to Gilbert Blythe, Anne accepts the job of Summerside High principal until Gilbert finishes medical school.Rebecca Dew - Aunt Chatty and Aunt Kate's housekeeper. Summerside believes that she rules the \"widows\" with her outspoken ways and her demands. However, her employers have long learned to manage her through reverse psychology. She is genuinely fond of Anne and very kind.Elizabeth Grayson - A lonely and unhappy child that lives next door to Anne. She is being raised by her Great-Grandmother and her Great Grandmother's elderly housekeeper, whom Elizabeth calls \"The Woman\". Her father left her to work overseas when Elizabeth's mother died. Elizabeth changes her name, calling herself Lizzie or Bess, based on her mood. She worships Anne and Anne, in turn, loves and cares for Elizabeth. Anne tries to find ways to bring joy to Elizabeth's life.Aunt Chatty/Charlotte MacLeanAunt Kate/Kate McComberKatherine Brooke - The Vice Principal of Summerside High. She resents Anne because she believes that she should have been offered the job as Principal. Katherine is sarcastic and bitter, but a good teacher.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "2382745339"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9782382745335"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 202,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=VXX8zQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=VXX8zQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=VXX8zQEACAAJ&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=VXX8zQEACAAJ&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_Of_Windy_Poplars.html?hl=&id=VXX8zQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=VXX8zQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The novel features a series of letters Anne sends to her intended, Gilbert Blythe, who is completing medical school. Chronologically, the book is fourth in the series, but it was the seventh book written."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "rF8m0AEACAAJ",
+      "etag": "LdJThPeC5f4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/rF8m0AEACAAJ",
+      "volumeInfo": {
+        "title": "Anne of Windy Poplars",
+        "authors": [
+          "Lucy Maud Montgomery",
+          "L. M. Montgomery"
+        ],
+        "publishedDate": "2012-03-31",
+        "description": "\"Anne of Windy Willows\" is the fourth book in the \"Anne of Green Gables\" series by L. M. Montgomery. It details Anne Shirley's experiences over three years teaching at a high school in Summerside, Prince Edward Island. Here her biggest challenge is the high-status Pringles family who are not what one would expect them to be. Anne captures her experiences in a series of letters to her intended, Gilbert Blythe, who is completing medical school. Read Anne's journey in her own words and find out how she overcomes the hard times.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1789432855"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781789432855"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=rF8m0AEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=rF8m0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=rF8m0AEACAAJ&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=rF8m0AEACAAJ&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Windy_Poplars.html?hl=&id=rF8m0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=rF8m0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Anne of Windy Willows&quot; is the fourth book in the &quot;Anne of Green Gables&quot; series by L. M. Montgomery."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "RdWOzgEACAAJ",
+      "etag": "TUVkUjT8i2M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/RdWOzgEACAAJ",
+      "volumeInfo": {
+        "title": "Anne of Green Gables: Annotated Edition",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publishedDate": "2021-05-29",
+        "description": "This ebook compiles Lucy Maud Montgomery's complete 'Anne of Green Gables' novels, including \"Anne of Green Gables\", \"Anne of Windy Poplars\", \"Anne of Ingleside\" and \"Rainbow Valley\". This edition has been professionally formatted and contains several tables of contents. The first table of contents (at the very beginning of the ebook) lists the titles of all novels included in this volume. By clicking on one of those titles you will be redirected to the beginning of that work, where you'll find a new TOC that lists all the chapters and sub-chapters of that specific work.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798511922621"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 286,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=RdWOzgEACAAJ&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=RdWOzgEACAAJ&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Green_Gables_Annotated_Edition.html?hl=&id=RdWOzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=RdWOzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This edition has been professionally formatted and contains several tables of contents. The first table of contents (at the very beginning of the ebook) lists the titles of all novels included in this volume."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Wa36EQAAQBAJ",
+      "etag": "otd2TLngQRs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Wa36EQAAQBAJ",
+      "volumeInfo": {
+        "title": "Anne de Green Gables – Tome 4 : Anne de Windy Poplars (Novelaris)",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publisher": "Novelaris",
+        "publishedDate": "2026-07-30",
+        "description": "Anne Shirley est fiancée à Gilbert Blythe — et séparée de lui pour trois ans. Nommée directrice de l'école de Summerside, elle arrive dans une ville dominée par la famille Pringle, qui considère le poste comme réservé aux leurs et accueille Anne avec une froideur calculée. Anne de Windy Poplars est construit autour des lettres qu'Anne écrit chaque semaine à Gilbert — c'est à travers elles que Summerside se révèle : ses habitants attachants, ses vieilles rancœurs, et les Pringle qui cèdent l'un après l'autre, souvent sans s'en rendre compte. On retrouve ici une Anne plus sûre d'elle qu'à Avonlea — qui sait attendre, observer, et trouver le point d'entrée dans chaque cœur fermé. Cette nouvelle traduction d'Anne de Windy Poplars de Lucy Maud Montgomery, quatrième tome de la saga Anne de Green Gables paru en 1936 — le volume où Anne apprend qu'une ville, comme une personne, s'apprivoise.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9783689315733"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "3689315735"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 325,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Wa36EQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Wa36EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=Wa36EQAAQBAJ&printsec=frontcover&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&cd=15&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Wa36EQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Wa36EQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Wa36EQAAQBAJ&rdid=book-Wa36EQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Anne_de_Green_Gables_Tome_4_Anne_de_Wind-sample-epub.acsm?id=Wa36EQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Anne_de_Green_Gables_Tome_4_Anne_de_Wind-sample-pdf.acsm?id=Wa36EQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Wa36EQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Cette nouvelle traduction d&#39;Anne de Windy Poplars de Lucy Maud Montgomery, quatrième tome de la saga Anne de Green Gables paru en 1936 — le volume où Anne apprend qu&#39;une ville, comme une personne, s&#39;apprivoise."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "s-MSvgEACAAJ",
+      "etag": "BgyT9URBxVY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/s-MSvgEACAAJ",
+      "volumeInfo": {
+        "title": "Anne of Windy Poplars",
+        "subtitle": "(a Bookmark Star Edition)",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publisher": "Independently Published",
+        "publishedDate": "2018-11-04",
+        "description": "Anne of Windy Poplars, also published as Anne of Windy Willows in the UK, Australia and Japan is book four in the Anne of Green Gables series, by Lucy Maud Montgomery. Anne of Windy Poplars follows Anne Shirley from the age of 22 to 25, and chronicles Anne's experiences over three years teaching at a high school in Summerside, Prince Edward Island. The novel features a series of letters Anne sends to her intended, Gilbert Blythe, who is completing medical school. Chronologically, this book is fourth in the series, but it was the seventh book written. During her time in Summerside, Anne must learn to manage many of Summerside's inhabitants, including the clannish and resentful Pringle family, her bitter colleague Katherine Brooke, and others of Summerside's more eccentric residents. Additionally, Anne befriends the young and lonely Elizabeth Grayson, a motherless member of the Pringle family who lives next door to Windy Poplars. Since publication, the Anne of Green Gables series have sold more than 50 million copies and have been translated into 20 languages.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1730874061"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781730874062"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 154,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=s-MSvgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=s-MSvgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=s-MSvgEACAAJ&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=s-MSvgEACAAJ&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Windy_Poplars.html?hl=&id=s-MSvgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=s-MSvgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The novel features a series of letters Anne sends to her intended, Gilbert Blythe, who is completing medical school. Chronologically, this book is fourth in the series, but it was the seventh book written."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8ZejzQEACAAJ",
+      "etag": "/qdyhIKENCs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8ZejzQEACAAJ",
+      "volumeInfo": {
+        "title": "Anne of Windy Poplars",
+        "authors": [
+          "Lucy Montgomery"
+        ],
+        "publishedDate": "2020-06-21",
+        "description": "Anne of Windy Poplars is the fourth book in the Anne of Green Gables series, written by Lucy Maud Montgomery about Anne Shirley.Anne of Windy Poplars takes place over the three years between Anne's graduation from Redmond College and her marriage to Gilbert Blythe. While Gilbert is in medical school, Anne takes a job as the principal of Summerside High School, where she also teaches. She lives in a large house called Windy Poplars with two elderly widows, Aunt Kate and Aunt Chatty, along with their housekeeper, Rebecca Dew, and their cat, Dusty Miller.During her time in Summerside, Anne must learn to manage many of Summerside's inhabitants, including the clannish and resentful Pringle family, her bitter colleague Katherine Brooke, and others of Summerside's more eccentric residents. Additionally, Anne befriends the young and lonely Elizabeth Grayson, a motherless member of the Pringle family who lives next door to Windy Poplars. She frequently visits Marilla at Green Gables.At the end of the novel, Anne departs Summerside, returning to Green Gables and Avonlea for her wedding to Gilbert. Upon her departure many of the town's residents express that they will greatly miss her as they have grown very fond of her or have been helped by her, including Katherine Brooke and Elizabeth Grayson.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798655845497"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 89,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=8ZejzQEACAAJ&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=8ZejzQEACAAJ&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Windy_Poplars.html?hl=&id=8ZejzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8ZejzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Anne of Windy Poplars is the fourth book in the Anne of Green Gables series, written by Lucy Maud Montgomery about Anne Shirley.Anne of Windy Poplars takes place over the three years between Anne&#39;s graduation from Redmond College and her ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "RxrmEAAAQBAJ",
+      "etag": "65+ScgLmlAc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/RxrmEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Anne of Green Gables Collection",
+        "subtitle": "Enriched edition. ALL 14 Books in One Volume",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publisher": "Good Press",
+        "publishedDate": "2023-12-28",
+        "description": "The \"Anne of Green Gables Collection\" by Lucy Maud Montgomery presents a delightful journey through the whimsical and spirited life of Anne Shirley, an imaginative orphan who transforms the lives of those around her in the fictional community of Avonlea. Crafted with Montgomery's characteristic lyrical style, this collection encapsulates themes of belonging, identity, and the beauty of nature, while seamlessly interweaving humor and poignant moments. Set against the backdrop of late 19th-century rural Canada, the stories reflect the social mores of the time while showcasing the evolution of Anne's character from a spirited girl to a thoughtful young woman. Lucy Maud Montgomery, a Canadian author deeply influenced by her own experiences growing up in Prince Edward Island, channeled her love for storytelling and nature into her writing. Faced with personal struggles and the realities of her time, Montgomery's works often echo her own desires for adventure and belonging. Her portrayal of Anne Shirley, infused with Montgomery's personal creativity and resilience, offers readers insight into her own life challenges and triumphs. This collection is a must-read for those seeking both nostalgia and inspiration. Montgomery's ability to capture the essence of youth, imagination, and perseverance resonates deeply with readers of all ages, making it an enduring classic. Dive into the world of Anne and rediscover the magic of imagination and friendship. In this enriched edition, we have carefully created added value for your reading experience: - A comprehensive Introduction outlines these selected works' unifying features, themes, or stylistic evolutions. - The Author Biography highlights personal milestones and literary influences that shape the entire body of writing. - A Historical Context section situates the works in their broader era—social currents, cultural trends, and key events that underpin their creation. - A concise Synopsis (Selection) offers an accessible overview of the included texts, helping readers navigate plotlines and main ideas without revealing critical twists. - A unified Analysis examines recurring motifs and stylistic hallmarks across the collection, tying the stories together while spotlighting the different work's strengths. - Reflection questions inspire deeper contemplation of the author's overarching message, inviting readers to draw connections among different texts and relate them to modern contexts. - Lastly, our hand‐picked Memorable Quotes distill pivotal lines and turning points, serving as touchstones for the collection's central themes.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "EAN:8596547791874"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 3103,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.8.8.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=RxrmEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=RxrmEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=RxrmEAAAQBAJ&printsec=frontcover&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=RxrmEAAAQBAJ&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Green_Gables_Collection.html?hl=&id=RxrmEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Anne_of_Green_Gables_Collection-sample-epub.acsm?id=RxrmEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Anne_of_Green_Gables_Collection-sample-pdf.acsm?id=RxrmEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=RxrmEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Her portrayal of Anne Shirley, infused with Montgomery&#39;s personal creativity and resilience, offers readers insight into her own life challenges and triumphs. This collection is a must-read for those seeking both nostalgia and inspiration."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "tTLmEAAAQBAJ",
+      "etag": "abneWikZHTI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/tTLmEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Anne of Green Gables - Complete Collection",
+        "subtitle": "Enriched edition. An Enchanting Tale of Friendship and Self-Discovery in Avonlea",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publisher": "Good Press",
+        "publishedDate": "2023-12-29",
+        "description": "In the Complete Collection of \"Anne of Green Gables,\" Lucy Maud Montgomery invites readers into the enchanting world of Avonlea through the eyes of Anne Shirley, a spirited orphan with a vivid imagination. Marked by lyrical prose and rich descriptions, Montgomery's literary style interweaves themes of identity, belonging, and the transformative power of nature, while capturing the subtleties of rural Canadian life in the early 20th century. The collection explores Anne's coming-of-age journey, her relationships with the inhabitants of Green Gables, and her indomitable spirit that inspires those around her. Lucy Maud Montgomery, a Canadian author deeply influenced by her own experiences growing up in Prince Edward Island, drew upon her cultural heritage and personal struggles to create Anne Shirley. Montgomery's reflections on solitude, friendship, and the pursuit of dreams resonate throughout Anne's character and experiences, reflecting the author's own quests for acceptance and fulfillment. Her evocative storytelling and keen observations of human emotions have made her a beloved figure in children's literature. This Complete Collection is a must-read for anyone interested in the intricacies of childhood, imagination, and social dynamics within a tight-knit community. Montgomery's portrayal of Anne's adventures not only provides escapism but also imparts invaluable life lessons, making it a timeless work that speaks to both young readers and adults alike. In this enriched edition, we have carefully created added value for your reading experience: - A comprehensive Introduction outlines these selected works' unifying features, themes, or stylistic evolutions. - The Author Biography highlights personal milestones and literary influences that shape the entire body of writing. - A Historical Context section situates the works in their broader era—social currents, cultural trends, and key events that underpin their creation. - A concise Synopsis (Selection) offers an accessible overview of the included texts, helping readers navigate plotlines and main ideas without revealing critical twists. - A unified Analysis examines recurring motifs and stylistic hallmarks across the collection, tying the stories together while spotlighting the different work's strengths. - Reflection questions inspire deeper contemplation of the author's overarching message, inviting readers to draw connections among different texts and relate them to modern contexts. - Lastly, our hand‐picked Memorable Quotes distill pivotal lines and turning points, serving as touchstones for the collection's central themes.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "EAN:8596547793113"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 3100,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=tTLmEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=tTLmEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=tTLmEAAAQBAJ&printsec=frontcover&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=tTLmEAAAQBAJ&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Green_Gables_Complete_Collection.html?hl=&id=tTLmEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Anne_of_Green_Gables_Complete_Collection-sample-epub.acsm?id=tTLmEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Anne_of_Green_Gables_Complete_Collection-sample-pdf.acsm?id=tTLmEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=tTLmEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "In the Complete Collection of &quot;Anne of Green Gables,&quot; Lucy Maud Montgomery invites readers into the enchanting world of Avonlea through the eyes of Anne Shirley, a spirited orphan with a vivid imagination."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "MXKEGwAACAAJ",
+      "etag": "Yb3bvgKT1l0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/MXKEGwAACAAJ",
+      "volumeInfo": {
+        "title": "Anne of Windy Willows",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publishedDate": "1992",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0207177562"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780207177569"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 224,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=MXKEGwAACAAJ&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=MXKEGwAACAAJ&dq=intitle:Anne+de+Windy+Poplars+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Windy_Willows.html?hl=&id=MXKEGwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=MXKEGwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "JgnQTWYvmt0C",
+      "etag": "CAHTK0lCs1s",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/JgnQTWYvmt0C",
+      "volumeInfo": {
+        "title": "A garota de papel",
+        "authors": [
+          "Guillaume Musso"
+        ],
+        "publisher": "Verus Editora",
+        "publishedDate": "2013-02-25",
+        "description": "A garota de papel conta a história de Tom Boyd, um escritor best-seller em crise criativa e amorosa. Aurore, famosa pianista e seu grande amor, já está em outra. Tom está no fundo do poço quando Billie, uma das personagens de seus romances, aparece em sua vida. Ela é encantadora e está desesperada: precisa voltar para o seu mundo e vai morrer se ele parar de escrever! Juntos, Tom e Billie vão viver uma aventura extraordinária, em que realidade e ficção se confundem e se chocam num jogo mortal e sedutor ... Uma aventura ágil e picante, um thriller romântico e fantástico. Em 2010, A garota de papel ocupou o 1o lugar nas listas de best-sellers da França e o 2o lugar em 2011, com mais de 1 milhão de exemplares vendidos.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788576862185"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8576862182"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 436,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.28.29.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=JgnQTWYvmt0C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=JgnQTWYvmt0C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=JgnQTWYvmt0C&printsec=frontcover&dq=intitle:A+garota+de+papel+inauthor:Guillaume+Musso&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=JgnQTWYvmt0C&dq=intitle:A+garota+de+papel+inauthor:Guillaume+Musso&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_garota_de_papel.html?hl=&id=JgnQTWYvmt0C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_garota_de_papel-sample-epub.acsm?id=JgnQTWYvmt0C&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_garota_de_papel-sample-pdf.acsm?id=JgnQTWYvmt0C&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=JgnQTWYvmt0C&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A garota de papel conta a história de Tom Boyd, um escritor best-seller em crise criativa e amorosa."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "JgnQTWYvmt0C",
+      "etag": "rWSFdn0/9RQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/JgnQTWYvmt0C",
+      "volumeInfo": {
+        "title": "A garota de papel",
+        "authors": [
+          "Guillaume Musso"
+        ],
+        "publisher": "Verus Editora",
+        "publishedDate": "2013-02-25",
+        "description": "A garota de papel conta a história de Tom Boyd, um escritor best-seller em crise criativa e amorosa. Aurore, famosa pianista e seu grande amor, já está em outra. Tom está no fundo do poço quando Billie, uma das personagens de seus romances, aparece em sua vida. Ela é encantadora e está desesperada: precisa voltar para o seu mundo e vai morrer se ele parar de escrever! Juntos, Tom e Billie vão viver uma aventura extraordinária, em que realidade e ficção se confundem e se chocam num jogo mortal e sedutor ... Uma aventura ágil e picante, um thriller romântico e fantástico. Em 2010, A garota de papel ocupou o 1o lugar nas listas de best-sellers da França e o 2o lugar em 2011, com mais de 1 milhão de exemplares vendidos.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788576862185"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8576862182"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 436,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.28.29.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=JgnQTWYvmt0C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=JgnQTWYvmt0C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=JgnQTWYvmt0C&pg=PT41&dq=intitle:A+garota+de+papel+inauthor:Guillaume+Musso&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=JgnQTWYvmt0C&dq=intitle:A+garota+de+papel+inauthor:Guillaume+Musso&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_garota_de_papel.html?hl=&id=JgnQTWYvmt0C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_garota_de_papel-sample-epub.acsm?id=JgnQTWYvmt0C&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_garota_de_papel-sample-pdf.acsm?id=JgnQTWYvmt0C&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=JgnQTWYvmt0C&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Guillaume \u003cb\u003eMusso\u003c/b\u003e. festas privadas \u003cb\u003eem\u003c/b\u003e boates ou mansões \u003cb\u003edo\u003c/b\u003e tamanho \u003cb\u003ede\u003c/b\u003e palácios , pude conversar com atores , cantores e escritores que me haviam feito sonhar quando jovem . Mas esses encontros esbarraram no muro da desilusão e \u003cb\u003edo\u003c/b\u003e&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "fXFIEAAAQBAJ",
+      "etag": "cgKTmNFKtko",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/fXFIEAAAQBAJ",
+      "volumeInfo": {
+        "title": "A garota e a noite",
+        "authors": [
+          "Guillaume Musso"
+        ],
+        "publisher": "L&PM Editores",
+        "publishedDate": "2021-11-10",
+        "description": "Thomas Degalais, escritor de sucesso radicado em Manhattan, volta à cidade onde passou parte da adolescência, na Côte d'Azur, mais de duas décadas após concluir o ensino secundário. O motivo: uma festa de comemoração no Liceu Saint-Exupéry. Lá encontra, entre outros ex-colegas, os antigos amigos Fanny e Maxime. Uma ausência, porém, é notória nos festejos: a de Vinca Rockwell, a aluna mais brilhante do liceu, que, 25 anos antes, fugiu com o professor de filosofia com quem tinha um relacionamento secreto – e nunca mais foi vista. Algo impede que Thomas, Fanny e Maxime relaxem e aproveitem a ocasião. Afinal, depois de quanto tempo o passado é considerado passado?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556662190"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556662194"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 327,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=fXFIEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=fXFIEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=fXFIEAAAQBAJ&pg=PT140&dq=intitle:A+garota+de+papel+inauthor:Guillaume+Musso&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=fXFIEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=fXFIEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=fXFIEAAAQBAJ&rdid=book-fXFIEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_garota_e_a_noite-sample-epub.acsm?id=fXFIEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_garota_e_a_noite-sample-pdf.acsm?id=fXFIEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=fXFIEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Guillaume \u003cb\u003eMusso\u003c/b\u003e. todos os canais \u003cb\u003ede\u003c/b\u003e esportes - L&#39;Équipe , Canal + Sport , Eurosport , beIN - , parou na reprise \u003cb\u003edo\u003c/b\u003e ... \u003cb\u003epapel\u003c/b\u003e pardo . Pegou as fotos , inspecionou - as , com um olho na partida \u003cb\u003ede\u003c/b\u003e tênis . Pensei que fosse se&nbsp;..."
+      }
+    }
+  ]
+}

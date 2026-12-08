@@ -1,0 +1,138 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "Vm2aIsAr8iEC",
+      "etag": "tAWtq5teuvs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Vm2aIsAr8iEC",
+      "volumeInfo": {
+        "title": "As esganadas",
+        "authors": [
+          "Jô Soares"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2011-10-14",
+        "description": "Rio, 1938. Um perigoso assassino está à solta nas ruas. Seu alvo: mulheres jovens, bonitas e... gordas. Sua arma: irresistíveis doces portugueses. Com requintes de crueldade gastronômica, ele mata sem piedade suas vítimas, e depois expõe seus cadáveres acintosamente, escarnecendo das autoridades. Em As esganadas, o autor do best-seller O xangô de Baker Street explora mais uma vez tema que lhe é caro: os assassinatos em série. No entanto, tal como Alfred Hitchcock, que desprezava os romances policiais cujo objetivo se resume a descobrir quem é o criminoso (o famoso \"whodonit\"), Jô Soares revela logo no início não somente quem é o desalmado como sua motivação psicológica (melhor dizer psicanalítica) para matar. O delicioso núcleo narrativo está nas tentativas aparvalhadas da polícia de encontrar um criminoso que, além de muito esperto e de não despertar suspeita nenhuma, possui uma rara característica física que dificulta sobremaneira a utilização dos novos \"métodos científicos\" da polícia carioca.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580861310"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580861314"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 257,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.17.16.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Vm2aIsAr8iEC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Vm2aIsAr8iEC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Vm2aIsAr8iEC&dq=intitle:As+esganadas+inauthor:J%C3%B4+Soares&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Vm2aIsAr8iEC&dq=intitle:As+esganadas+inauthor:J%C3%B4+Soares&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/As_esganadas.html?hl=&id=Vm2aIsAr8iEC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Vm2aIsAr8iEC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em As esganadas, o autor do best-seller O xangô de Baker Street explora mais uma vez tema que lhe é caro: os assassinatos em série."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vnIcswEACAAJ",
+      "etag": "ehHpOZI2UKQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vnIcswEACAAJ",
+      "volumeInfo": {
+        "title": "As esganadas",
+        "subtitle": "romance",
+        "authors": [
+          "Jô Soares"
+        ],
+        "publishedDate": "2011",
+        "description": "Rio, 1938. Um perigoso assassino está à solta nas ruas. Seu alvo são mulheres jovens, bonitas e... gordas. Sua arma são irresistíveis doces portugueses. Com requintes de crueldade gastronômica, ele mata sem piedade suas vítimas e depois expõe seus cadáveres acintosamente, escarnecendo das autoridades.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8535919759"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535919752"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 262,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=vnIcswEACAAJ&dq=intitle:As+esganadas+inauthor:J%C3%B4+Soares&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=vnIcswEACAAJ&dq=intitle:As+esganadas+inauthor:J%C3%B4+Soares&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/As_esganadas.html?hl=&id=vnIcswEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vnIcswEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "PCfyEAAAQBAJ",
+      "etag": "yLMdazHaFPg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/PCfyEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Tudo que deixamos inacabado",
+        "authors": [
+          "Rebecca Yarros"
+        ],
+        "publisher": "Arqueiro",
+        "publishedDate": "2024-04-04",
+        "description": "“Leitura perfeita para os fãs de histórias épicas de amor com cenas sexy.” — Crossroads Reviews Aos 28 anos, Georgia Stanton é obrigada a recomeçar a vida depois de um doloroso divórcio. Ao voltar para a casa da família no Colorado, ela se vê cara a cara com o autor best-seller Noah Harrison, que está na cidade para fechar um contrato e terminar o último livro da bisavó dela, uma famosa escritora. Ele é tão arrogante em pessoa quanto nas entrevistas, e Georgia não concorda que ele seja a escolha perfeita para essa tarefa. Noah está no auge da carreira. Não há nada que o “menino de ouro” da ficção não tenha conquistado, mas ele não pode deixar passar batido o que pode ser a melhor obra do século: o romance inacabado de Scarlett Stanton, de quem ele é fã incondicional. Escrever um final adequado para a lendária autora é uma coisa, mas lidar com Georgia, a linda, teimosa e desconfiada bisneta dela, é uma situação bem diferente. À medida que leem as memórias de Scarlett, tanto no manuscrito quanto nas suas cartas, os dois percebem por que ela nunca acabou o livro, que é baseado no romance real entre ela e um piloto da Segunda Guerra, que não teve final feliz. Georgia conhece muito bem a infelicidade de um amor que não deu certo e, apesar da química entre ela e Noah, está determinada a aprender com os erros da bisavó, mesmo que isso signifique destruir a carreira do escritor.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555656213"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555656212"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 469,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.8.6.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=PCfyEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=PCfyEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=PCfyEAAAQBAJ&printsec=frontcover&dq=intitle:Tudo+que+deixamos+inacabado+inauthor:Rebecca+Yarros&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=PCfyEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=PCfyEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=PCfyEAAAQBAJ&rdid=book-PCfyEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Tudo_que_deixamos_inacabado-sample-epub.acsm?id=PCfyEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=PCfyEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "“Leitura perfeita para os fãs de histórias épicas de amor com cenas sexy.” — Crossroads Reviews Aos 28 anos, Georgia Stanton é obrigada a recomeçar a vida depois de um doloroso divórcio."
+      }
+    }
+  ]
+}

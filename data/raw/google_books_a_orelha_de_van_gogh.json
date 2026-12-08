@@ -1,0 +1,488 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 7,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "ArwtAAAAYAAJ",
+      "etag": "P48XYZVLhkM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ArwtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "A orelha de Van Gogh",
+        "subtitle": "contos",
+        "authors": [
+          "Moacyr Scliar"
+        ],
+        "publishedDate": "1989",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173022990975"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 176,
+        "printType": "BOOK",
+        "categories": [
+          "Short stories, Brazilian"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ArwtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ArwtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ArwtAAAAYAAJ&q=intitle:A+orelha+de+Van+Gogh+inauthor:Moacyr+Scliar&dq=intitle:A+orelha+de+Van+Gogh+inauthor:Moacyr+Scliar&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ArwtAAAAYAAJ&dq=intitle:A+orelha+de+Van+Gogh+inauthor:Moacyr+Scliar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_orelha_de_Van_Gogh.html?hl=&id=ArwtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ArwtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003ede\u003c/b\u003e vôo dentro do continente literário latino - americano , sem no entanto colocar - se em posição \u003cb\u003ede\u003c/b\u003e estranheza ou \u003cb\u003ede\u003c/b\u003e marginalidade nesse contexto . Prova eloqüente disso é o fato \u003cb\u003ede\u003c/b\u003e A \u003cb\u003eorelha de Van Gogh\u003c/b\u003e , o mais recente trabalho \u003cb\u003ede Scliar\u003c/b\u003e&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "BhL9twAACAAJ",
+      "etag": "psCqtRAVpBc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/BhL9twAACAAJ",
+      "volumeInfo": {
+        "title": "A orelha de Van Gogh",
+        "subtitle": "contos",
+        "authors": [
+          "Moacyr Scliar"
+        ],
+        "publishedDate": "1993",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:246633002"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 193,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=BhL9twAACAAJ&dq=intitle:A+orelha+de+Van+Gogh+inauthor:Moacyr+Scliar&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=BhL9twAACAAJ&dq=intitle:A+orelha+de+Van+Gogh+inauthor:Moacyr+Scliar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_orelha_de_Van_Gogh.html?hl=&id=BhL9twAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=BhL9twAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "mQ28BkkNvocC",
+      "etag": "ps4mkQUPy88",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mQ28BkkNvocC",
+      "volumeInfo": {
+        "title": "A Massagista Japonesa",
+        "authors": [
+          "Moacyr Scliar"
+        ],
+        "publisher": "L&PM Editores",
+        "publishedDate": "2011-06-10",
+        "description": "\"A massagista japonesa\" reúne 35 crônicas de Moacyr Scliar escritas na década de 80. Como foi uma característica permanente de seu trabalho como cronista, o autor usa como matéria-prima pequenos detalhes do cotidiano, sempre permeado pelo humor. Com um olhar aguçado para captar o absurdo, Scliar dá novos contornos ao mundano, denunciando pelo grotesco as loucuras do dia a dia.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525423672"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "852542367X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 83,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.22.27.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=mQ28BkkNvocC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=mQ28BkkNvocC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=mQ28BkkNvocC&pg=PT70&dq=intitle:A+orelha+de+Van+Gogh+inauthor:Moacyr+Scliar&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=mQ28BkkNvocC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=mQ28BkkNvocC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=mQ28BkkNvocC&rdid=book-mQ28BkkNvocC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Massagista_Japonesa-sample-epub.acsm?id=mQ28BkkNvocC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Massagista_Japonesa-sample-pdf.acsm?id=mQ28BkkNvocC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mQ28BkkNvocC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eScliar\u003c/b\u003e mãe um nasceu incentivou-o casal \u003cb\u003ede\u003c/b\u003e em imigrantes Porto a ler Alegre, desde judeus pequeno: em da 1937 ... \u003cb\u003eorelha de Van Gogh\u003c/b\u003e e com três Prêmios Açorianos: em 1996, com Dicionário do viajante insólito, crônicas; em 2002, com&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "XvIuAAAAYAAJ",
+      "etag": "IsJXarBIILk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/XvIuAAAAYAAJ",
+      "volumeInfo": {
+        "title": "A paixão transformada",
+        "subtitle": "história da medicina na literatura",
+        "authors": [
+          "Moacyr Scliar"
+        ],
+        "publishedDate": "1996",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173004747953"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 316,
+        "printType": "BOOK",
+        "categories": [
+          "Literature and medicine"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=XvIuAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=XvIuAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=XvIuAAAAYAAJ&q=intitle:A+orelha+de+Van+Gogh+inauthor:Moacyr+Scliar&dq=intitle:A+orelha+de+Van+Gogh+inauthor:Moacyr+Scliar&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=XvIuAAAAYAAJ&dq=intitle:A+orelha+de+Van+Gogh+inauthor:Moacyr+Scliar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_paix%C3%A3o_transformada.html?hl=&id=XvIuAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=XvIuAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "história da medicina na literatura Moacyr \u003cb\u003eScliar\u003c/b\u003e. doença diferente da sífilis ( gesto \u003cb\u003ede\u003c/b\u003e conseqüências trágicas para ... \u003cb\u003eorelha de Van Gogh\u003c/b\u003e ( 1988 , Prêmio Casa \u003cb\u003ede\u003c/b\u003e Las Américas ) , Sonhos tropicais ( 1992 ) e Contos reunidos ( 1995 )&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ZtHuAAAAMAAJ",
+      "etag": "4y9u6RPBvC8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZtHuAAAAMAAJ",
+      "volumeInfo": {
+        "title": "A guerra no Bom Fim",
+        "authors": [
+          "Moacyr Scliar"
+        ],
+        "publishedDate": "2004",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "IND:30000111351445"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 132,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ZtHuAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ZtHuAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ZtHuAAAAMAAJ&q=intitle:A+orelha+de+Van+Gogh+inauthor:Moacyr+Scliar&dq=intitle:A+orelha+de+Van+Gogh+inauthor:Moacyr+Scliar&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ZtHuAAAAMAAJ&dq=intitle:A+orelha+de+Van+Gogh+inauthor:Moacyr+Scliar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_guerra_no_Bom_Fim.html?hl=&id=ZtHuAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZtHuAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003ede\u003c/b\u003e Moacyr \u003cb\u003eScliar\u003c/b\u003e . São Paulo : Global , 1984 . Dez contos escolhidos . Brasília : Horizonte , 1984 . O olho enigmático . Rio \u003cb\u003ede\u003c/b\u003e Janeiro : Guanabara , 1986 . A \u003cb\u003eorelha de Van Gogh\u003c/b\u003e . São Paulo : Companhia das Letras , 1995 . Contos&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "gZQeAQAAIAAJ",
+      "etag": "7a5C+qKQA+g",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/gZQeAQAAIAAJ",
+      "volumeInfo": {
+        "title": "A face oculta",
+        "subtitle": "inusitadas e reveladoras histórias da medicina",
+        "authors": [
+          "Moacyr Scliar"
+        ],
+        "publisher": "Artes E Oficios",
+        "publishedDate": "2001",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105110833725"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 236,
+        "printType": "BOOK",
+        "categories": [
+          "Medical"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.8.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=gZQeAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=gZQeAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=gZQeAQAAIAAJ&q=intitle:A+orelha+de+Van+Gogh+inauthor:Moacyr+Scliar&dq=intitle:A+orelha+de+Van+Gogh+inauthor:Moacyr+Scliar&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=gZQeAQAAIAAJ&dq=intitle:A+orelha+de+Van+Gogh+inauthor:Moacyr+Scliar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_face_oculta.html?hl=&id=gZQeAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=gZQeAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "inusitadas e reveladoras histórias da medicina Moacyr \u003cb\u003eScliar\u003c/b\u003e. oacyr \u003cb\u003eScliar\u003c/b\u003e nasceu em Porto Alegre ( RS ) em 1937 . Descendente \u003cb\u003ede\u003c/b\u003e ... \u003cb\u003eorelha de Van Gogh\u003c/b\u003e ( contos ) , Contos reunidos , A paixão transformada : história da medicina na literatura&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "IrwtAAAAYAAJ",
+      "etag": "HBZ/Yp4jneU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/IrwtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "La oreja de Van Gogh",
+        "authors": [
+          "Moacyr Scliar"
+        ],
+        "publishedDate": "1989",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173022990964"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 124,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.5.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=IrwtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=IrwtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=IrwtAAAAYAAJ&q=intitle:A+orelha+de+Van+Gogh+inauthor:Moacyr+Scliar&dq=intitle:A+orelha+de+Van+Gogh+inauthor:Moacyr+Scliar&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=IrwtAAAAYAAJ&dq=intitle:A+orelha+de+Van+Gogh+inauthor:Moacyr+Scliar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/La_oreja_de_Van_Gogh.html?hl=&id=IrwtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=IrwtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

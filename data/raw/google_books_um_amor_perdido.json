@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "FMRUDwAAQBAJ",
+      "etag": "n1CmexbW+04",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FMRUDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Um amor perdido",
+        "authors": [
+          "Alyson Richman"
+        ],
+        "publisher": "Editora Bertrand Brasil",
+        "publishedDate": "2018-04-13",
+        "description": "Separados pela guerra, ligados pela memória: uma história envolvente e instigante no rastro da Segunda Guerra Mundial. Na Praga do pré-guerra, Lenka, uma jovem estudante de arte, apaixona-se por Josef, um médico recém-formado. Judeus e muito ligados à família, eles são cheios de ideais e sonhos para o futuro. Casam-se, mas, pouco tempo depois, como tantos outros, são separados pela guerra. Os caminhos impostos pelo destino os afastam, mas deixam marcas permanentes: o caos e as informações truncadas os levam a crer que o outro morreu. Na América, Josef torna-se um obstetra bem-sucedido e constrói uma família, apesar de nunca esquecer a mulher que acredita ter morrido. No gueto de Terezín, Lenka sobrevive graças aos seus dotes artísticos e à memória de um marido que julgava nunca voltar a ver. Apesar de todas as provações e infortúnios, mantém a chama daquele primeiro amor acesa, guardada em seu coração. Da glamourosa vida em Praga antes da ocupação aos horrores da Europa nazista, Um amor perdido explora o poder do primeiro amor, a resiliência do espírito humano e a eterna capacidade de recordar.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788528623192"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "852862319X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 293,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.6.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=FMRUDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=FMRUDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=FMRUDwAAQBAJ&dq=intitle:Um+amor+perdido+inauthor:Alyson+Richman&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=FMRUDwAAQBAJ&dq=intitle:Um+amor+perdido+inauthor:Alyson+Richman&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Um_amor_perdido.html?hl=&id=FMRUDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FMRUDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Da glamourosa vida em Praga antes da ocupação aos horrores da Europa nazista, Um amor perdido explora o poder do primeiro amor, a resiliência do espírito humano e a eterna capacidade de recordar."
+      }
+    }
+  ]
+}

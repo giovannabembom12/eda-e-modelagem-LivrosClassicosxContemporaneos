@@ -1,0 +1,559 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 7,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "R5ypjwEACAAJ",
+      "etag": "ncN2PmyYhZ4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/R5ypjwEACAAJ",
+      "volumeInfo": {
+        "title": "A batalha do apocalipse",
+        "subtitle": "da queda dos anjos ao crepúsculo do mundo",
+        "publishedDate": "2012",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9722348035"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789722348034"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 606,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=R5ypjwEACAAJ&dq=intitle:A+batalha+do+apocalipse+inauthor:Eduardo+Spohr&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=R5ypjwEACAAJ&dq=intitle:A+batalha+do+apocalipse+inauthor:Eduardo+Spohr&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_batalha_do_apocalipse.html?hl=&id=R5ypjwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=R5ypjwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "yJN8FbEnXQoC",
+      "etag": "VaRwi8/pmYo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yJN8FbEnXQoC",
+      "volumeInfo": {
+        "title": "A batalha do Apocalipse",
+        "authors": [
+          "Eduardo Spohr"
+        ],
+        "publisher": "Verus Editora",
+        "publishedDate": "2011-08-15",
+        "description": "Há muitos e muitos anos, tantos quanto o número de estrelas no céu, o paraíso celeste foi palco de um terrível levante. Um grupo de anjos guerreiros, amantes da justiça e da liberdade, desafiou a tirania dos poderosos arcanjos, levantando armas contra seus opressores. Expulsos, os renegados foram forçados ao exílio e condenados a vagar pelo mundo dos homens até o Dia do Juízo Final. Mas eis que chega o momento do Apocalipse, o tempo do ajuste de contas. Único sobrevivente do expurgo, Ablon, o líder dos renegados, é convidado por Lúcifer, o Arcanjo Negro, a se juntar às suas legiões na Batalha do Armagedon, o embate final entre o céu e o inferno, a guerra que decidirá não só o destino do mundo, mas o futuro da humanidade. Das ruínas da Babilônia ao esplendor do Império Romano, das vastas planícies da China aos gelados castelos da Inglaterra medieval, A Batalha do Apocalipse não é apenas uma viagem pela história humana – é também uma jornada de conhecimento, um épico empolgante, repleto de lutas heroicas, magia, romance e suspense.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788576861119"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8576861119"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 658,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4.5,
+        "ratingsCount": 8,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.54.54.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=yJN8FbEnXQoC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=yJN8FbEnXQoC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=yJN8FbEnXQoC&printsec=frontcover&dq=intitle:A+batalha+do+apocalipse+inauthor:Eduardo+Spohr&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=yJN8FbEnXQoC&dq=intitle:A+batalha+do+apocalipse+inauthor:Eduardo+Spohr&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_batalha_do_Apocalipse.html?hl=&id=yJN8FbEnXQoC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_batalha_do_Apocalipse-sample-epub.acsm?id=yJN8FbEnXQoC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_batalha_do_Apocalipse-sample-pdf.acsm?id=yJN8FbEnXQoC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yJN8FbEnXQoC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Das ruínas da Babilônia ao esplendor do Império Romano, das vastas planícies da China aos gelados castelos da Inglaterra medieval, A Batalha do Apocalipse não é apenas uma viagem pela história humana – é também uma jornada de ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "yJN8FbEnXQoC",
+      "etag": "SVHGpK9wy2k",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yJN8FbEnXQoC",
+      "volumeInfo": {
+        "title": "A batalha do Apocalipse",
+        "authors": [
+          "Eduardo Spohr"
+        ],
+        "publisher": "Verus Editora",
+        "publishedDate": "2011-08-15",
+        "description": "Há muitos e muitos anos, tantos quanto o número de estrelas no céu, o paraíso celeste foi palco de um terrível levante. Um grupo de anjos guerreiros, amantes da justiça e da liberdade, desafiou a tirania dos poderosos arcanjos, levantando armas contra seus opressores. Expulsos, os renegados foram forçados ao exílio e condenados a vagar pelo mundo dos homens até o Dia do Juízo Final. Mas eis que chega o momento do Apocalipse, o tempo do ajuste de contas. Único sobrevivente do expurgo, Ablon, o líder dos renegados, é convidado por Lúcifer, o Arcanjo Negro, a se juntar às suas legiões na Batalha do Armagedon, o embate final entre o céu e o inferno, a guerra que decidirá não só o destino do mundo, mas o futuro da humanidade. Das ruínas da Babilônia ao esplendor do Império Romano, das vastas planícies da China aos gelados castelos da Inglaterra medieval, A Batalha do Apocalipse não é apenas uma viagem pela história humana – é também uma jornada de conhecimento, um épico empolgante, repleto de lutas heroicas, magia, romance e suspense.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788576861119"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8576861119"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 658,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4.5,
+        "ratingsCount": 8,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.54.54.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=yJN8FbEnXQoC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=yJN8FbEnXQoC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=yJN8FbEnXQoC&pg=PT11&dq=intitle:A+batalha+do+apocalipse+inauthor:Eduardo+Spohr&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=yJN8FbEnXQoC&dq=intitle:A+batalha+do+apocalipse+inauthor:Eduardo+Spohr&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_batalha_do_Apocalipse.html?hl=&id=yJN8FbEnXQoC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_batalha_do_Apocalipse-sample-epub.acsm?id=yJN8FbEnXQoC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_batalha_do_Apocalipse-sample-pdf.acsm?id=yJN8FbEnXQoC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yJN8FbEnXQoC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Eduardo \u003cb\u003eSpohr\u003c/b\u003e. espelhado. O capacete, de crista vermelha e queixada pontuda, fora posto de lado, deixando aparentes as feições masculinas, a barba por fazer e o rosto cheio de cicatrizes horríveis, adquiridas nas \u003cb\u003eBatalhas\u003c/b\u003e Primevas&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "4Fya1epwnbIC",
+      "etag": "GYvhiHNWq2k",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/4Fya1epwnbIC",
+      "volumeInfo": {
+        "title": "A Torre das Almas",
+        "authors": [
+          "Eduardo Spohr"
+        ],
+        "publisher": "Editora Draco",
+        "publishedDate": "2012-03-06",
+        "description": "Neste conto que é o primeiro spin-off oficial do best-seller A Batalha do Apocalipse, um grupo de anjos de Gabriel é enviado à Terra para averiguar o que parece ser um simples caso de espírito aprisionado. No curso da missão, os celestiais encontram pistas de uma possível conspiração que, se confirmada, pode ameaçar os exércitos rebeldes e reverter a balança das forças no céu.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788562942686"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8562942685"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 16,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.10.11.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=4Fya1epwnbIC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=4Fya1epwnbIC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=4Fya1epwnbIC&pg=PP3&dq=intitle:A+batalha+do+apocalipse+inauthor:Eduardo+Spohr&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=4Fya1epwnbIC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=4Fya1epwnbIC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.5,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.5,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=4Fya1epwnbIC&rdid=book-4Fya1epwnbIC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1500000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1500000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Torre_das_Almas-sample-epub.acsm?id=4Fya1epwnbIC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Torre_das_Almas-sample-pdf.acsm?id=4Fya1epwnbIC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=4Fya1epwnbIC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eBatalha do Apocalipse\u003c/b\u003e. Atualmente, além de seus projetos gráficos, ministra o curso Estrutura Literária – A Jornada ... \u003cb\u003eSpohr\u003c/b\u003e Todos os direitos reservados à Editora Draco Publisher: Erick Santos Cardoso Produção editorial: Janaina&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "4Fya1epwnbIC",
+      "etag": "8tn7A5QUkEI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/4Fya1epwnbIC",
+      "volumeInfo": {
+        "title": "A Torre das Almas",
+        "authors": [
+          "Eduardo Spohr"
+        ],
+        "publisher": "Editora Draco",
+        "publishedDate": "2012-03-06",
+        "description": "Neste conto que é o primeiro spin-off oficial do best-seller A Batalha do Apocalipse, um grupo de anjos de Gabriel é enviado à Terra para averiguar o que parece ser um simples caso de espírito aprisionado. No curso da missão, os celestiais encontram pistas de uma possível conspiração que, se confirmada, pode ameaçar os exércitos rebeldes e reverter a balança das forças no céu.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788562942686"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8562942685"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 16,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.10.11.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=4Fya1epwnbIC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=4Fya1epwnbIC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=4Fya1epwnbIC&printsec=frontcover&dq=intitle:A+batalha+do+apocalipse+inauthor:Eduardo+Spohr&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=4Fya1epwnbIC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=4Fya1epwnbIC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.5,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.5,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=4Fya1epwnbIC&rdid=book-4Fya1epwnbIC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1500000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1500000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Torre_das_Almas-sample-epub.acsm?id=4Fya1epwnbIC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Torre_das_Almas-sample-pdf.acsm?id=4Fya1epwnbIC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=4Fya1epwnbIC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Neste conto que é o primeiro spin-off oficial do best-seller A Batalha do Apocalipse, um grupo de anjos de Gabriel é enviado à Terra para averiguar o que parece ser um simples caso de espírito aprisionado."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "GWv4CgAAQBAJ",
+      "etag": "aeRLBTwj8/Y",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/GWv4CgAAQBAJ",
+      "volumeInfo": {
+        "title": "Paraíso perdido - Filhos do Éden - vol. 3",
+        "authors": [
+          "Eduardo Spohr"
+        ],
+        "publisher": "Verus Editora",
+        "publishedDate": "2015-11-19",
+        "description": "O aguardado terceiro volume da série Filhos do Éden No princípio, Deus criou a luz, as galáxias e os seres vivos, partindo em seguida para o eterno descanso. Os arcanjos tomaram o controle do céu, e os sentinelas, um coro inferior de alados, assumiram a província da terra. Relegados ao paraíso, ordenados a servir, não a governar, os arcanjos invejaram a espécie humana, então Lúcifer, a Estrela da Manhã, convenceu seu irmão — Miguel, o Príncipe dos Anjos — a destruir cada homem e cada mulher no planeta. Os sentinelas se opuseram a eles, foram perseguidos e seu líder, Metatron, arrastado à prisão, para de lá finalmente escapar, agora que o Apocalipse se anuncia. Dos calabouços celestes surgiu o boato de que, enlouquecido, ele traçara um plano secreto, descobrindo um jeito de retomar seu santuário perdido, tornando-se o único e soberano deus sobre o mundo. Antes da Batalha do Armagedon, antes que o sétimo dia encontre seu fim, dois antigos aliados, Lúcifer e Miguel, atuais adversários, se deparam com uma nova ameaça — uma que já consideravam vencida: a perpétua luta entre o sagrado e o profano, entre os arcanjos e os sentinelas, que novamente, e pela última vez, se baterão pelo domínio da terra, agora e para sempre.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788576864950"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8576864959"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 839,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.40.36.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=GWv4CgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=GWv4CgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=GWv4CgAAQBAJ&printsec=frontcover&dq=intitle:A+batalha+do+apocalipse+inauthor:Eduardo+Spohr&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=GWv4CgAAQBAJ&dq=intitle:A+batalha+do+apocalipse+inauthor:Eduardo+Spohr&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Para%C3%ADso_perdido_Filhos_do_%C3%89den_vol_3.html?hl=&id=GWv4CgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Para%C3%ADso_perdido_Filhos_do_%C3%89den_vol_3-sample-epub.acsm?id=GWv4CgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Para%C3%ADso_perdido_Filhos_do_%C3%89den_vol_3-sample-pdf.acsm?id=GWv4CgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=GWv4CgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O aguardado terceiro volume da série Filhos do Éden No princípio, Deus criou a luz, as galáxias e os seres vivos, partindo em seguida para o eterno descanso."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xdzDO2xj324C",
+      "etag": "ER0vdaOiL5k",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xdzDO2xj324C",
+      "volumeInfo": {
+        "title": "Apocalipse - A força da esperança",
+        "authors": [
+          "Eduardo Arens",
+          "Manuel Díaz Mateos"
+        ],
+        "publisher": "Edicoes Loyola",
+        "publishedDate": "2004-03-09",
+        "description": "A linguagem colorida e cheia de símbolos de que é feito este livro escrito por João tem servido para justificar esperanças e desesperos. Por motivos óbvios, nós preferimos ficar com a esperança.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8515026457"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788515026456"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 388,
+        "printType": "BOOK",
+        "categories": [
+          "Religion"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "4.4.5.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xdzDO2xj324C&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xdzDO2xj324C&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=xdzDO2xj324C&dq=intitle:A+batalha+do+apocalipse+inauthor:Eduardo+Spohr&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=xdzDO2xj324C&dq=intitle:A+batalha+do+apocalipse+inauthor:Eduardo+Spohr&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Apocalipse_A_for%C3%A7a_da_esperan%C3%A7a.html?hl=&id=xdzDO2xj324C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xdzDO2xj324C&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,1435 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "4c2CEAAAQBAJ",
+      "etag": "g8l3FZLyun4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/4c2CEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Viagens Na Minha Terra",
+        "authors": [
+          "Almeida Garrett"
+        ],
+        "publisher": "Clube de Autores",
+        "publishedDate": "2016-02-23",
+        "description": "No romance, Joaninha é uma moça que mora apenas com sua avó, D. Francisca. Semanalmente, elas recebem a visita de Frei Dinis, que traz notícias do filho de D. Francisca, Carlos. Ele está ausente da cidade já há alguns anos e faz parte do grupo de D. Pedro. Frei Dinis e D. Francisca guardam algum segredo sobre Carlos. Frei Dinis foi um nobre cheio de posses, mas resolveu abandonar tudo e sumir e volta para Santarém dois anos depois, como frei. O narrador critica essa mudança, por para ele qualquer um poderia facilmente ser ordenado frei de uma hora para outra. Quando a guerra civil atinge Santarém, Carlos, que havia ido para a Inglaterra após desentender-se com Frei Dinis, resolve voltar à cidade. É quando ele reencontra sua prima Joaninha. Eles trocam um beijo apaixonado como se fossem namorados. Porém, Carlos tem uma esposa na Inglaterra, chamada Georgina, se vê atormentado pela dúvida de contar ou não a verdade para sua prima.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "EAN:3410002044983"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 234,
+        "printType": "BOOK",
+        "categories": [
+          "Religion"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=4c2CEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=4c2CEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=4c2CEAAAQBAJ&printsec=frontcover&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=4c2CEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=4c2CEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3.58,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 3.58,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=4c2CEAAAQBAJ&rdid=book-4c2CEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3580000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 3580000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Viagens_Na_Minha_Terra-sample-pdf.acsm?id=4c2CEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=4c2CEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "No romance, Joaninha é uma moça que mora apenas com sua avó, D. Francisca."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ACRHmQEACAAJ",
+      "etag": "BULJ05sEMCY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ACRHmQEACAAJ",
+      "volumeInfo": {
+        "title": "Obras completas de Almeida Garrett",
+        "subtitle": "Viagens na minha terra",
+        "authors": [
+          "Almeida Garrett",
+          "João Gaspar Simões"
+        ],
+        "publishedDate": "1983",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:258166174"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 369,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ACRHmQEACAAJ&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ACRHmQEACAAJ&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_completas_de_Almeida_Garrett.html?hl=&id=ACRHmQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ACRHmQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "qvuUEQAAQBAJ",
+      "etag": "sy1OYzeue4U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qvuUEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Viagens na Minha Terra (Completo)",
+        "authors": [
+          "Almeida Garrett"
+        ],
+        "publisher": "Primento Digital sprl",
+        "publishedDate": "2025-01-09",
+        "description": "Descubra a magia de uma viagem que transcende o tempo e o espaço! Em \"Viagens na Minha Terra\", Almeida Garrett convida-o a embarcar numa jornada fascinante pelas paisagens e pela alma de Portugal. Este clássico da literatura portuguesa não é apenas um relato de viagem, mas uma profunda reflexão sobre a identidade e a cultura lusitana. Temas únicos como a interseção entre o passado e o presente, a crítica social e a busca pela essência nacional são explorados com maestria. Garrett combina narrativa, ensaio e ficção de forma inovadora, criando uma obra que é ao mesmo tempo um diário de viagem e um romance. O estilo inconfundível de Garrett, com sua prosa rica e poética, cativa o leitor desde a primeira página. Reconhecido como um dos maiores escritores do Romantismo português, Garrett recebeu aclamação por sua capacidade de capturar a beleza e a complexidade de Portugal. Este livro destina-se a leitores apaixonados por literatura clássica, história e cultura portuguesa, bem como a todos que apreciam uma narrativa envolvente e reflexiva. Não perca a oportunidade de explorar \"Viagens na Minha Terra\" e deixe-se inspirar por uma obra que continua a ressoar através dos tempos. Adquira já o seu exemplar e embarque nesta viagem inesquecível!",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9782528021095"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "2528021097"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 339,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=qvuUEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=qvuUEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=qvuUEQAAQBAJ&printsec=frontcover&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=qvuUEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=qvuUEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.39,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.39,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=qvuUEQAAQBAJ&rdid=book-qvuUEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11390000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11390000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qvuUEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Descubra a magia de uma viagem que transcende o tempo e o espaço! Em &quot;Viagens na Minha Terra&quot;, Almeida Garrett convida-o a embarcar numa jornada fascinante pelas paisagens e pela alma de Portugal."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vJguOwAACAAJ",
+      "etag": "IiA1q4SpXS8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vJguOwAACAAJ",
+      "volumeInfo": {
+        "title": "Viagens na minha terra de Almeida Garrett",
+        "authors": [
+          "João Baptista da Silva Leitão de Almeida Garrett Almeida Garrett (Visconde de)",
+          "Alberto Carvalho"
+        ],
+        "publishedDate": "1991",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:43462463"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 225,
+        "printType": "BOOK",
+        "categories": [
+          "Portuguese literature"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=vJguOwAACAAJ&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=vJguOwAACAAJ&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Viagens_na_minha_terra_de_Almeida_Garret.html?hl=&id=vJguOwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vJguOwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "6p1GAQAAMAAJ",
+      "etag": "4Uu73K1HIH8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6p1GAQAAMAAJ",
+      "volumeInfo": {
+        "title": "Viagens na minha terra",
+        "authors": [
+          "João Baptista da Silva Leitão de Almeida Garrett Almeida Garrett (Visconde de)"
+        ],
+        "publishedDate": "1846",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UIUC:30112101504725"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 262,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.8.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=6p1GAQAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=6p1GAQAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=6p1GAQAAMAAJ&printsec=frontcover&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=6p1GAQAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=6p1GAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=6p1GAQAAMAAJ&rdid=book-6p1GAQAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Viagens_na_minha_terra.epub?id=6p1GAQAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6p1GAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "nl0NEQAAQBAJ",
+      "etag": "nwUbr2ypDsg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nl0NEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Viagens Na Minha Terra (Completo)",
+        "subtitle": "Most Valuable Bestseller eBooks",
+        "authors": [
+          "Visconde de João Batista da Silva Leitão de Almeida Garrett Almeida Garrett"
+        ],
+        "publisher": "Prabhat Prakashan",
+        "publishedDate": "2024-06-08",
+        "description": "Explorando a Alma de Portugal em \"Viagens na Minha Terra\" por Almeida Garrett Embarque em uma jornada única pelas paisagens, tradições e peculiaridades de Portugal com \"Viagens na Minha Terra\", uma obra-prima da literatura portuguesa escrita por Almeida Garrett. Neste livro envolvente, os leitores são convidados a acompanhar o autor em uma viagem interior e exterior através das terras lusitanas. A história gira em torno das viagens de um jovem estudante, Carlos, pelo país, acompanhado por um padre e um criado. Durante sua jornada, eles encontram uma miríade de personagens coloridos e vivenciam uma série de experiências que revelam as complexidades e os encantos de Portugal. Nas páginas de \"Viagens na Minha Terra\", Almeida Garrett tece uma narrativa que combina elementos de romance de viagem, ensaio político e reflexão filosófica. Sua prosa fluída e evocativa transporta os leitores para as aldeias pitorescas, os castelos imponentes e os campos ensolarados do país. Os personagens que povoam este livro são apresentados com uma riqueza de detalhes que os torna verdadeiramente memoráveis. De camponeses humildes a nobres decadentes, cada figura é um reflexo das diversas camadas da sociedade portuguesa do século XIX. O tom geral de \"Viagens na Minha Terra\" é de celebração e crítica, com Almeida Garrett exaltando as belezas naturais e culturais de Portugal ao mesmo tempo em que questiona as injustiças sociais e as limitações da sociedade de sua época. Sua visão penetrante e sua paixão pelo país são evidentes em cada página. Desde sua publicação, \"Viagens na Minha Terra\" tem sido aclamado como uma das grandes obras da literatura portuguesa, destacando-se pela sua escrita elegante e sua profunda conexão com a alma do povo português. Sua influência perdura até os dias de hoje, inspirando gerações de escritores e leitores. Ao mergulhar nas páginas deste livro extraordinário, você será transportado para um mundo de descobertas e reflexões, onde cada estrada e cada encontro revela uma nova faceta da rica tapeçaria que é Portugal. Prepare-se para uma viagem inesquecível através das páginas deste clássico atemporal. Não perca a oportunidade de descobrir a magia de \"Viagens na Minha Terra\" por Almeida Garrett. Pegue seu exemplar agora e deixe-se envolver pela beleza e pela profundidade deste retrato apaixonado de Portugal e de seu povo.",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 260,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=nl0NEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=nl0NEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=nl0NEQAAQBAJ&printsec=frontcover&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=nl0NEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=nl0NEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0.51,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0.51,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=nl0NEQAAQBAJ&rdid=book-nl0NEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 510000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 510000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Viagens_Na_Minha_Terra_Completo-sample-epub.acsm?id=nl0NEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Viagens_Na_Minha_Terra_Completo-sample-pdf.acsm?id=nl0NEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nl0NEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Não perca a oportunidade de descobrir a magia de &quot;Viagens na Minha Terra&quot; por Almeida Garrett. Pegue seu exemplar agora e deixe-se envolver pela beleza e pela profundidade deste retrato apaixonado de Portugal e de seu povo."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7FKMkrMftYEC",
+      "etag": "fDSG4h2jqnQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7FKMkrMftYEC",
+      "volumeInfo": {
+        "title": "Obras do Visconde de Almeida-Garrett",
+        "subtitle": "Viagens na minha terra.2",
+        "authors": [
+          "Joao-Baptista da Silva Leitao d'Almeida Garrett"
+        ],
+        "publishedDate": "1846",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "IBNR:CR102013676"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 252,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.7.7.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=7FKMkrMftYEC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=7FKMkrMftYEC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=7FKMkrMftYEC&printsec=frontcover&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&cd=7&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=7FKMkrMftYEC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=7FKMkrMftYEC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=7FKMkrMftYEC&rdid=book-7FKMkrMftYEC&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Obras_do_Visconde_de_Almeida_Garrett.epub?id=7FKMkrMftYEC&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7FKMkrMftYEC&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "waRtRGdngswC",
+      "etag": "0nk1c9SlzHA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/waRtRGdngswC",
+      "volumeInfo": {
+        "title": "Viagens na minha terra",
+        "authors": [
+          "João Baptista da Silva Leitão de Almeida Garrett Almeida Garrett (Visconde de)"
+        ],
+        "publishedDate": "1960",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UCR:31210002471801"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 266,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=waRtRGdngswC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=waRtRGdngswC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=waRtRGdngswC&q=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=waRtRGdngswC&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Viagens_na_minha_terra.html?hl=&id=waRtRGdngswC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=waRtRGdngswC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "h0AQEQAAQBAJ",
+      "etag": "3tDe4+jVK48",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/h0AQEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Viagens na Minha Terra (Volume I)",
+        "authors": [
+          "Visconde de João Batista da Silva Leitão de Almeida Garrett Almeida Garrett"
+        ],
+        "publisher": "Prabhat Prakashan",
+        "publishedDate": "2024-06-25",
+        "description": "Descubra \"Viagens na Minha Terra (Volume I)\" por Almeida Garrett Embarque em uma jornada literária única com \"Viagens na Minha Terra (Volume I)\" por Almeida Garrett, uma obra que combina viagem, história e reflexão em uma prosa magistral. Neste volume inicial da sua obra-prima, Almeida Garrett nos guia por uma viagem sentimental e intelectual por Portugal do século XIX. Através dos olhos do narrador, somos transportados por paisagens deslumbrantes, cidades históricas e encontros com personagens inesquecíveis que revelam as complexidades da sociedade e cultura portuguesas da época. Almeida Garrett não apenas descreve as belezas naturais e arquitetônicas do país, mas também tece uma narrativa que aborda temas como política, identidade nacional e crítica social. Sua prosa é marcada por um estilo eloquente e uma profundidade de pensamento que convida os leitores a refletirem sobre as questões mais prementes de seu tempo. O tom do livro varia entre o humor sutil e a melancolia, refletindo as emoções do narrador enquanto ele revisita memórias pessoais e encontros que moldaram sua visão de Portugal. As \"Viagens na Minha Terra\" são mais do que um relato de viagem; são uma exploração profunda da alma portuguesa e um testemunho da habilidade literária de Almeida Garrett em capturar a essência de um país em transformação. Esta obra continua a encantar leitores com sua riqueza de detalhes, personagens vívidos e reflexões perspicazes sobre a condição humana e nacional. É um tesouro literário que não deve ser perdido por aqueles que apreciam a literatura clássica e a exploração cultural. Não perca a oportunidade de descobrir \"Viagens na Minha Terra (Volume I)\" por Almeida Garrett. Adquira seu exemplar hoje e deixe-se transportar pelas páginas deste clássico da literatura portuguesa.",
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 132,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.0.1.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=h0AQEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=h0AQEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=h0AQEQAAQBAJ&printsec=frontcover&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&cd=9&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=h0AQEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=h0AQEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0.51,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0.51,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=h0AQEQAAQBAJ&rdid=book-h0AQEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 510000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 510000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Viagens_na_Minha_Terra_Volume_I-sample-pdf.acsm?id=h0AQEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=h0AQEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Descubra &quot;Viagens na Minha Terra (Volume I)&quot; por Almeida Garrett Embarque em uma jornada literária única com &quot;Viagens na Minha Terra (Volume I)&quot; por Almeida Garrett, uma obra que combina viagem, história e reflexão em uma prosa ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "pPuUEQAAQBAJ",
+      "etag": "s4ZZmQNkCv4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/pPuUEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Viagens na Minha Terra (Volume II)",
+        "authors": [
+          "Almeida Garrett"
+        ],
+        "publisher": "Primento Digital sprl",
+        "publishedDate": "2025-01-09",
+        "description": "Descubra os segredos ocultos de uma terra repleta de história e emoção! Em \"Viagens na Minha Terra (Volume II)\", Almeida Garrett convida-o a embarcar numa jornada fascinante através das paisagens e das almas de Portugal. Este volume continua a narrativa envolvente, entrelaçando a realidade com a ficção de forma magistral, enquanto revela as complexidades culturais e sociais do país. Os temas únicos desta obra incluem a exploração da identidade nacional, a crítica social e a introspeção pessoal, tudo isso envolto numa prosa rica e poética. Garrett, com sua originalidade inconfundível, desafia o leitor a refletir sobre o passado e o presente, oferecendo uma visão perspicaz e muitas vezes provocadora. Os pontos fortes do livro residem no seu estilo literário inigualável, que combina narrativa envolvente com uma análise profunda e crítica da sociedade. Reconhecido como um dos grandes clássicos da literatura portuguesa, \"Viagens na Minha Terra\" é uma obra que continua a ser estudada e admirada por críticos e leitores em todo o mundo. Destinado a um público que aprecia a literatura clássica, a história e a crítica social, este livro é ideal para aqueles que desejam mergulhar em uma leitura que é tanto educativa quanto inspiradora. Não perca a oportunidade de explorar esta obra-prima de Almeida Garrett. Adquira já o seu exemplar e deixe-se levar por uma viagem inesquecível através das páginas deste clássico intemporal!",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9782528021118"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "2528021119"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 149,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=pPuUEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=pPuUEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=pPuUEQAAQBAJ&printsec=frontcover&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&cd=10&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=pPuUEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=pPuUEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.39,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.39,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=pPuUEQAAQBAJ&rdid=book-pPuUEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11390000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11390000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=pPuUEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Descubra os segredos ocultos de uma terra repleta de história e emoção! Em &quot;Viagens na Minha Terra (Volume II)&quot;, Almeida Garrett convida-o a embarcar numa jornada fascinante através das paisagens e das almas de Portugal."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "jGxgEAAAQBAJ",
+      "etag": "H3zv36ISJ4U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/jGxgEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Viagens na Minha Terra",
+        "subtitle": "Reflexões sobre Portugal ao longo das Viagens literárias",
+        "authors": [
+          "João Batista da Silva Leitão de Almeida Garrett Visconde de Almeida Garrett"
+        ],
+        "publisher": "Good Press",
+        "publishedDate": "2022-02-15",
+        "description": "\"Viagens na Minha Terra\" é uma obra seminal do romantismo português, escrita por Almeida Garrett em 1846, que combina uma narrativa de viagem com reflexões sobre a identidade nacional e a cultura portuguesa. O livro é estruturado em um formato epistolar que narra a jornada do protagonista, um escritor que viaja por Portugal, do Norte ao Sul, contemplando paisagens, tradições e a diversidade cultural do país. Garrett utiliza um estilo lírico e poético, infundindo a narrativa com uma profunda sensibilidade estética e emocional, bem como elementos de crítica social que revelam o estado da nação na época. Ao evocar símbolos e temas do romantismo, o autor destaca a beleza do cenário português, ao mesmo tempo em que questiona as realidades políticas e sociais de sua época. Almeida Garrett, uma figura central da literatura portuguesa, foi também político, dramaturgo e poeta, cuja formação e experiências moldaram suas obras. Nascido em 1799, ele esteve imerso em um ambiente literário e político turbulento. Ao longo de sua vida, Garrett se preocupou em afirmar uma identidade nacional em oposição ao domínio literário e cultural estrangeiro, especialmente o francês. Este contexto de busca por uma identidade própria é um dos motores que impulsionam \"Viagens na Minha Terra\", refletindo seu desejo de valorizar a essência portuguesa. Recomendo \"Viagens na Minha Terra\" a qualquer leitor interessado em explorar uma obra rica em conteúdo cultural e estético, que não só capta a beleza e complexidade de Portugal, mas também estabelece diálogos com a modernidade da época. Através de uma prosa envolvente e reflexiva, Garrett oferece uma experiência literária única que ressoa até os dias atuais, sendo essencial para a compreensão da literatura e identidade portuguesa.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "EAN:4064066407568"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 238,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=jGxgEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=jGxgEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=jGxgEAAAQBAJ&printsec=frontcover&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&cd=11&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=jGxgEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=jGxgEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=jGxgEAAAQBAJ&rdid=book-jGxgEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Viagens_na_Minha_Terra-sample-epub.acsm?id=jGxgEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Viagens_na_Minha_Terra-sample-pdf.acsm?id=jGxgEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=jGxgEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Viagens na Minha Terra&quot; é uma obra seminal do romantismo português, escrita por Almeida Garrett em 1846, que combina uma narrativa de viagem com reflexões sobre a identidade nacional e a cultura portuguesa."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "oC-CMQEACAAJ",
+      "etag": "TM0eiH8zXx0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/oC-CMQEACAAJ",
+      "volumeInfo": {
+        "title": "Viagens na minha terra",
+        "authors": [
+          "João Baptista da Silva Leitão de Almeida Garrett",
+          "Arminda Fortes"
+        ],
+        "publishedDate": "1949",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:633744326"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 352,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=oC-CMQEACAAJ&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=oC-CMQEACAAJ&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Viagens_na_minha_terra.html?hl=&id=oC-CMQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=oC-CMQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "IEkQEQAAQBAJ",
+      "etag": "oxVYp3jmGwE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/IEkQEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Viagens na Minha Terra (Volume II)",
+        "authors": [
+          "Visconde de João Batista da Silva Leitão de Almeida Garrett Almeida Garrett"
+        ],
+        "publisher": "Prabhat Prakashan",
+        "publishedDate": "2024-06-25",
+        "description": "Descubra as \"Viagens na Minha Terra\" (Volume II) por Visconde de João Batista da Silva Leitão de Almeida Garrett Embarque em uma jornada fascinante pelas \"Viagens na Minha Terra\" (Volume II), onde Almeida Garrett transporta os leitores através de paisagens vívidas e reflexões profundas. Nesta continuação envolvente, o autor continua a explorar as complexidades da sociedade portuguesa do século XIX, entrelaçando história, política e cultura com sua prosa marcante. Acompanhe o Visconde de João Batista da Silva Leitão em suas viagens pelo Portugal rural e urbano, revelando personagens coloridos e histórias comoventes. Com sua habilidade narrativa magistral, Almeida Garrett captura a essência da alma portuguesa, oferecendo insights perspicazes sobre a identidade nacional e as transformações sociais da época. Com uma mistura única de realismo e romantismo, \"Viagens na Minha Terra\" (Volume II) convida os leitores a mergulharem nas profundezas da cultura portuguesa, explorando temas universais de amor, amizade e justiça social. A prosa eloquente do autor cria uma experiência de leitura enriquecedora e emocionalmente cativante. Desde sua publicação, esta obra tem sido celebrada por sua riqueza literária e relevância histórica, destacando-se como um clássico da literatura portuguesa. É um tesouro para os amantes da boa leitura e uma fonte de inspiração para todos aqueles interessados em explorar a riqueza cultural de Portugal. Não perca a oportunidade de explorar as \"Viagens na Minha Terra\" (Volume II) e vivenciar a magia da prosa de Almeida Garrett. Garanta seu exemplar agora e permita-se ser transportado para um mundo de beleza, nostalgia e reflexão profunda.",
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 120,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.0.1.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=IEkQEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=IEkQEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=IEkQEQAAQBAJ&printsec=frontcover&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&cd=13&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=IEkQEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=IEkQEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=IEkQEQAAQBAJ&rdid=book-IEkQEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Viagens_na_Minha_Terra_Volume_II-sample-pdf.acsm?id=IEkQEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=IEkQEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Descubra as &quot;Viagens na Minha Terra&quot; (Volume II) por Visconde de João Batista da Silva Leitão de Almeida Garrett Embarque em uma jornada fascinante pelas &quot;Viagens na Minha Terra&quot; (Volume II), onde Almeida Garrett transporta os leitores ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "svuUEQAAQBAJ",
+      "etag": "aadXa5VoDSU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/svuUEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Viagens na Minha Terra (Volume I)",
+        "authors": [
+          "Almeida Garrett"
+        ],
+        "publisher": "Primento Digital sprl",
+        "publishedDate": "2025-01-09",
+        "description": "Descubra a magia de uma viagem que transcende o tempo e o espaço! Em \"Viagens na Minha Terra (Volume I)\", Almeida Garrett convida-o a embarcar numa jornada fascinante pelas paisagens e pela alma de Portugal. Este clássico da literatura portuguesa não é apenas um relato de viagem, mas uma exploração profunda da identidade nacional e das complexidades humanas. Combinando magistralmente a narrativa de viagem com a crítica social e política, Garrett oferece uma visão única e perspicaz do Portugal do século XIX. Através de uma prosa envolvente e poética, o autor transporta o leitor para um mundo onde a história e a ficção se entrelaçam de forma sublime. O livro destaca-se pela sua originalidade, ao misturar géneros literários e ao desafiar as convenções da época. Garrett não só narra as suas experiências e observações, mas também reflete sobre questões universais, como a liberdade, a justiça e a identidade cultural. Reconhecido pela sua escrita elegante e pela profundidade das suas reflexões, \"Viagens na Minha Terra\" é uma obra-prima que continua a ser estudada e admirada por críticos e leitores em todo o mundo. Este volume é ideal para amantes de literatura clássica, estudantes de literatura portuguesa e qualquer pessoa interessada em compreender melhor a história e a cultura de Portugal. Não perca a oportunidade de se deixar envolver por esta obra intemporal. Adquira já \"Viagens na Minha Terra (Volume I)\" e descubra por que razão Almeida Garrett é considerado um dos maiores escritores da língua portuguesa!",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9782528021101"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "2528021100"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 187,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=svuUEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=svuUEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=svuUEQAAQBAJ&printsec=frontcover&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&cd=14&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=svuUEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=svuUEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.39,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.39,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=svuUEQAAQBAJ&rdid=book-svuUEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11390000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11390000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=svuUEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Não perca a oportunidade de se deixar envolver por esta obra intemporal. Adquira já &quot;Viagens na Minha Terra (Volume I)&quot; e descubra por que razão Almeida Garrett é considerado um dos maiores escritores da língua portuguesa!"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "9UimswEACAAJ",
+      "etag": "Y40Wu2M4BNQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9UimswEACAAJ",
+      "volumeInfo": {
+        "title": "Viagens na minha terra",
+        "authors": [
+          "Almeida Garrett"
+        ],
+        "publishedDate": "1938",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:817664423"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 268,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=9UimswEACAAJ&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=9UimswEACAAJ&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Viagens_na_minha_terra.html?hl=&id=9UimswEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9UimswEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "1YktwQEACAAJ",
+      "etag": "3eOT45drduQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1YktwQEACAAJ",
+      "volumeInfo": {
+        "title": "Viagens na minha terra",
+        "authors": [
+          "Almeida Garrett"
+        ],
+        "publishedDate": "1910",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:833388264"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 154,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=1YktwQEACAAJ&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=1YktwQEACAAJ&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Viagens_na_minha_terra.html?hl=&id=1YktwQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1YktwQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "GMc6nwEACAAJ",
+      "etag": "xxtXse0sbVg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/GMc6nwEACAAJ",
+      "volumeInfo": {
+        "title": "Viagens na Minha Terra",
+        "authors": [
+          "Almeida Garrett",
+          "Augusto da Costa Dias"
+        ],
+        "publishedDate": "1963",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:246019205"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 343,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=GMc6nwEACAAJ&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=GMc6nwEACAAJ&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Viagens_na_Minha_Terra.html?hl=&id=GMc6nwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=GMc6nwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "6s41zgEACAAJ",
+      "etag": "w86hR6yTLDw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6s41zgEACAAJ",
+      "volumeInfo": {
+        "title": "Sentido e unidade das Viagens na minha terra de Almeida Garrett",
+        "authors": [
+          "João Baptista da Silva Leitão de Almeida Garrett Almeida Garrett (Visconde de)"
+        ],
+        "publishedDate": "1981",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "LCCN:85597674"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 225,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=6s41zgEACAAJ&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=6s41zgEACAAJ&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sentido_e_unidade_das_Viagens_na_minha_t.html?hl=&id=6s41zgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6s41zgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "cCQ9DQEACAAJ",
+      "etag": "Yysr05+NU/0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/cCQ9DQEACAAJ",
+      "volumeInfo": {
+        "title": "Sentido e unidade das viagens na minha terra de Almeida Garrett",
+        "publishedDate": "1979",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "LCCN:81142632"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 225,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=cCQ9DQEACAAJ&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=cCQ9DQEACAAJ&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sentido_e_unidade_das_viagens_na_minha_t.html?hl=&id=cCQ9DQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=cCQ9DQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "KrJzzQEACAAJ",
+      "etag": "p6yFmTybsdE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/KrJzzQEACAAJ",
+      "volumeInfo": {
+        "title": "Viagens na minhaterra de Almeida Garrett",
+        "authors": [
+          "João Baptista da#Silva Leitao Almeida Garrett"
+        ],
+        "publishedDate": "1987",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1146470879"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 225,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=KrJzzQEACAAJ&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=KrJzzQEACAAJ&dq=intitle:Viagens+na+minha+terra+inauthor:Almeida+Garrett&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Viagens_na_minhaterra_de_Almeida_Garrett.html?hl=&id=KrJzzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=KrJzzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "q5MJEAAAQBAJ",
+      "etag": "pgI48t2aFg8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/q5MJEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Espere até me ver de coroa",
+        "authors": [
+          "Leah Johnson"
+        ],
+        "publisher": "Alt",
+        "publishedDate": "2020-12-15",
+        "description": "Primeiro livro young adult a ser escolhido para o clube de leitura da atriz Reese Whiterspoon Uma apaixonante comédia romântica que navega a realidade complexa de uma protagonista negra, pobre e queer “Eu nasci realeza. Tudo o que eu precisava fazer era escolher minha coroa.” Liz Lighty sempre achou que fosse negra, pobre e estranha demais para brilhar em sua pequena cidade rica e obcecada por festas de formatura. Mas tudo bem, porque ela tem um plano: estudar na renomada Pennington College, onde fará parte de sua conhecida orquestra e, eventualmente, se tornará médica. No entanto, quando Liz descobre que não pode mais contar com a ajuda financeira que esperava, seus planos vão por água abaixo – até ela ser lembrada da bolsa de estudos que sua escola oferece para o rei e a rainha da festa de formatura. Não há nada que Liz odeie mais do que ser o centro das atenções. Ela não quer ter sua vida exposta nas redes sociais, lidar com concorrentes do nível Meninas Malvadas e ser obrigada a participar de uma série de eventos humilhantes. Mas ela está disposta a fazer o que for preciso para estudar em Pennington. A única coisa que torna tudo levemente suportável é a nova garota da escola, Mack. Ela é inteligente, engraçada, e tão estranha quanto Liz. Mas Mack também está na disputa pelo título de rainha. Será que se apaixonar pela concorrência impedirá Liz de conseguir a coroa... ou a colocará direto em sua cabeça?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786588131107"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6588131100"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 339,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=q5MJEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=q5MJEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=q5MJEAAAQBAJ&pg=PT3&dq=intitle:Espere+at%C3%A9+me+ver+de+coroa+inauthor:Leah+Johnson&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=q5MJEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=q5MJEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.67,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.74,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=q5MJEAAAQBAJ&rdid=book-q5MJEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9670000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7740000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Espere_at%C3%A9_me_ver_de_coroa-sample-epub.acsm?id=q5MJEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Espere_at%C3%A9_me_ver_de_coroa-sample-pdf.acsm?id=q5MJEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=q5MJEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Leah \u003cb\u003eJohnson\u003c/b\u003e. LEAH. \u003cb\u003eJOHNSON\u003c/b\u003e. é escritora, editora e eterna moradora do centro- oeste dos EUA, no momento fazendo hora extra em Nova York. Formada pela Universidade \u003cb\u003ede\u003c/b\u003e Indiana e com um mestrado pela Sarah Lawrence College, ela atualmente&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "q5MJEAAAQBAJ",
+      "etag": "KyO7SLL4guI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/q5MJEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Espere até me ver de coroa",
+        "authors": [
+          "Leah Johnson"
+        ],
+        "publisher": "Alt",
+        "publishedDate": "2020-12-15",
+        "description": "Primeiro livro young adult a ser escolhido para o clube de leitura da atriz Reese Whiterspoon Uma apaixonante comédia romântica que navega a realidade complexa de uma protagonista negra, pobre e queer “Eu nasci realeza. Tudo o que eu precisava fazer era escolher minha coroa.” Liz Lighty sempre achou que fosse negra, pobre e estranha demais para brilhar em sua pequena cidade rica e obcecada por festas de formatura. Mas tudo bem, porque ela tem um plano: estudar na renomada Pennington College, onde fará parte de sua conhecida orquestra e, eventualmente, se tornará médica. No entanto, quando Liz descobre que não pode mais contar com a ajuda financeira que esperava, seus planos vão por água abaixo – até ela ser lembrada da bolsa de estudos que sua escola oferece para o rei e a rainha da festa de formatura. Não há nada que Liz odeie mais do que ser o centro das atenções. Ela não quer ter sua vida exposta nas redes sociais, lidar com concorrentes do nível Meninas Malvadas e ser obrigada a participar de uma série de eventos humilhantes. Mas ela está disposta a fazer o que for preciso para estudar em Pennington. A única coisa que torna tudo levemente suportável é a nova garota da escola, Mack. Ela é inteligente, engraçada, e tão estranha quanto Liz. Mas Mack também está na disputa pelo título de rainha. Será que se apaixonar pela concorrência impedirá Liz de conseguir a coroa... ou a colocará direto em sua cabeça?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786588131107"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6588131100"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 339,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=q5MJEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=q5MJEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=q5MJEAAAQBAJ&printsec=frontcover&dq=intitle:Espere+at%C3%A9+me+ver+de+coroa+inauthor:Leah+Johnson&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=q5MJEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=q5MJEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.67,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.74,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=q5MJEAAAQBAJ&rdid=book-q5MJEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9670000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7740000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Espere_at%C3%A9_me_ver_de_coroa-sample-epub.acsm?id=q5MJEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Espere_at%C3%A9_me_ver_de_coroa-sample-pdf.acsm?id=q5MJEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=q5MJEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Primeiro livro young adult a ser escolhido para o clube de leitura da atriz Reese Whiterspoon Uma apaixonante comédia romântica que navega a realidade complexa de uma protagonista negra, pobre e queer “Eu nasci realeza."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "TrNmEAAAQBAJ",
+      "etag": "EuIxGb4lZoc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/TrNmEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Meu lugar ao sol",
+        "authors": [
+          "Leah Johnson"
+        ],
+        "publisher": "Alt",
+        "publishedDate": "2022-03-29",
+        "description": "Da autora best-seller de Espere até me ver de coroa Uma história sobre ser corajoso o suficiente para ser você mesmo e sobre o poder da música de transformar e conectar todas as pessoas Olivia é especialista em se apaixonar e em sofrer desilusões amorosas. Mas agora, depois de levar o pior pé na bunda da história, ela está determinada a virar a página e se tornar uma nova pessoa. E que lugar melhor para fazer isso do que no Festival de Música Farmland, em um fim de semana livre de paqueras ao lado de sua melhor amiga? Toni está prestes a começar a faculdade, o último lugar em que gostaria de estar. Ainda incerta sobre a carreira que deseja seguir e aprendendo a lidar com o luto, a garota espera que ir ao festival que mudou a história de seu pai a ajude a encontrar o ritmo da própria vida. Quando as duas chegam ao Farmland, seus caminhos se cruzam e elas entendem que precisam unir forças se quiserem aproveitar todas as oportunidades que o festival tem a oferecer. Conforme se aproximam, no entanto, o fim de semana começa a sair dos trilhos, e logo Olivia e Toni percebem que precisam uma da outra — e da música — de maneiras além das que haviam imaginado.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786588131558"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6588131550"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 254,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=TrNmEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=TrNmEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=TrNmEAAAQBAJ&printsec=frontcover&dq=intitle:Espere+at%C3%A9+me+ver+de+coroa+inauthor:Leah+Johnson&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=TrNmEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=TrNmEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.67,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.74,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=TrNmEAAAQBAJ&rdid=book-TrNmEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9670000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7740000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Meu_lugar_ao_sol-sample-epub.acsm?id=TrNmEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Meu_lugar_ao_sol-sample-pdf.acsm?id=TrNmEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=TrNmEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Da autora best-seller de Espere até me ver de coroa Uma história sobre ser corajoso o suficiente para ser você mesmo e sobre o poder da música de transformar e conectar todas as pessoas Olivia é especialista em se apaixonar e em sofrer ..."
+      }
+    }
+  ]
+}

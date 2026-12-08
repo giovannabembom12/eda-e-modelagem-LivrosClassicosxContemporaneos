@@ -1,0 +1,676 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 8,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "trbGCgAAQBAJ",
+      "etag": "lwAwP18GrdI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/trbGCgAAQBAJ",
+      "volumeInfo": {
+        "title": "Feliz ano velho e Ainda estou aqui: Box digital",
+        "authors": [
+          "Marcelo Rubens Paiva"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2015-10-19",
+        "description": "Um clássico da literatura brasileira contemporânea, \"Feliz ano velho\" em edição conjunta com \"Ainda estou aqui\", novo livro de Marcelo Rubens Paiva \"Feliz ano velho\" é o primeiro livro de Marcelo Rubens Paiva. Aos vinte anos, ele sobe em uma pedra e mergulha numa lagoa imitando o Tio Patinhas. A lagoa é rasa, ele esmigalha uma vértebra e perde os movimentos do corpo. Escrito com sentido de urgência, o livro relata as mudanças irreversíveis na vida do garoto a partir do acidente. Ele é transferido de um hospital a outro, enfrenta médicos reticentes, luta para conquistar pequenas reações do corpo. Aos poucos, se dá conta de sua nova realidade, irreversível. E entende que é preciso lutar. O texto expressa a irreverência e a determinação da juventude, mesmo na adversidade, e a compreensão precoce \"de que o futuro é uma quantidade infinita de incertezas\". Trinta e cinco anos depois de \"Feliz ano velho\", Marcelo Rubens Paiva volta a escrever sobre a sua história em \"Ainda estou aqui\". Eunice Paiva é uma mulher de muitas vidas. Casada com o deputado Rubens Paiva, esteve ao seu lado quando foi cassado e exilado, em 1964. Mãe de cinco filhos, passou a criá-los sozinha quando, em 1971, o marido foi preso por agentes da ditadura, a seguir torturado e morto. Em meio à dor, ela se reinventou. Voltou a estudar, tornou-se advogada, defensora dos direitos indígenas. Nunca chorou na frente das câmeras. Ao falar de Eunice, e de sua última luta, desta vez contra o Alzheimer, Marcelo Rubens Paiva fala também da memória, da infância e do filho. E mergulha num momento negro da história recente brasileira para contar — e tentar entender — o que de fato ocorreu com Rubens Paiva, seu pai, naquele janeiro de 1971.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788579624476"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8579624479"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 490,
+        "printType": "BOOK",
+        "categories": [
+          "Biography & Autobiography"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.8.9.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=trbGCgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=trbGCgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=trbGCgAAQBAJ&printsec=frontcover&dq=intitle:Feliz+ano+velho+inauthor:Marcelo+Rubens+Paiva&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=trbGCgAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=trbGCgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=trbGCgAAQBAJ&rdid=book-trbGCgAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Feliz_ano_velho_e_Ainda_estou_aqui_Box_d-sample-epub.acsm?id=trbGCgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Feliz_ano_velho_e_Ainda_estou_aqui_Box_d-sample-pdf.acsm?id=trbGCgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=trbGCgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Trinta e cinco anos depois de &quot;Feliz ano velho&quot;, Marcelo Rubens Paiva volta a escrever sobre a sua história em &quot;Ainda estou aqui&quot;. Eunice Paiva é uma mulher de muitas vidas."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "LRpgAAAAMAAJ",
+      "etag": "Ccm0n3QZs5Q",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/LRpgAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Feliz ano velho",
+        "authors": [
+          "Marcelo Rubens Paiva"
+        ],
+        "publishedDate": "1982",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173023118208"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 240,
+        "printType": "BOOK",
+        "categories": [
+          "People with quadriplegia"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.5.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=LRpgAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=LRpgAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=LRpgAAAAMAAJ&q=intitle:Feliz+ano+velho+inauthor:Marcelo+Rubens+Paiva&dq=intitle:Feliz+ano+velho+inauthor:Marcelo+Rubens+Paiva&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=LRpgAAAAMAAJ&dq=intitle:Feliz+ano+velho+inauthor:Marcelo+Rubens+Paiva&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Feliz_ano_velho.html?hl=&id=LRpgAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=LRpgAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "iQdLEQAAQBAJ",
+      "etag": "2AmRpm3j4vg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/iQdLEQAAQBAJ",
+      "volumeInfo": {
+        "title": "O novo agora",
+        "subtitle": "Do mesmo autor de Feliz ano velho e Ainda estou aqui",
+        "authors": [
+          "Marcelo Rubens Paiva"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2025-04-22",
+        "description": "O novo agora é a brilhante sequência de Feliz ano velho e Ainda estou aqui . Nele, Marcelo Rubens Paiva intercala memórias e acontecimentos familiares para construir uma narrativa envolvente e íntima sobre a paternidade. E recria, com sensibilidade, um momento desafiador da história recente do país. Escritor, pai depois dos cinquenta anos, cadeirante e considerado inimigo pelo governo vigente: assim Marcelo Rubens Paiva se descreve, neste livro franco e emocional, sequência autobiográfica de Feliz ano velho e Ainda estou aqui — cujo filme, dirigido por Walter Salles e com Fernanda Torres no papel principal, foi vencedor do prêmio de melhor roteiro do Festival de Veneza e candidato ao Oscar de melhor filme. Nas obras anteriores, ele fala sobre o acidente que o deixou numa cadeira de rodas aos vinte anos, o desaparecimento do pai, Rubens, durante a ditadura militar, e a luta da mãe, Eunice, para cuidar sozinha dos cinco filhos, se tornar uma defensora dos direitos indígenas e, por fim, enfrentar o Alzheimer. Desta vez, em O novo agora, é o próprio Marcelo quem está no papel de pai. Às vezes bem-humorado, em outras melancólico, Marcelo mergulha nas agruras da paternidade, ao mesmo tempo em que recorda períodos especialmente duros do país: primeiro, a guinada política que atinge em cheio sua família e artistas. Depois, a pandemia. E, em meio a isso, a lenta fragmentação do casamento. A escrita avança e recua no tempo, retoma memórias de infância e relatos de seus pais e, aos poucos, constrói um retrato complexo de uma família atravessada por crises em diferentes níveis, incerta quanto ao futuro, mas que, aos poucos, aprende a sobreviver. E a sair do outro lado refeita.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788556522825"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8556522823"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 247,
+        "printType": "BOOK",
+        "categories": [
+          "Biography & Autobiography"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=iQdLEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=iQdLEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=iQdLEQAAQBAJ&printsec=frontcover&dq=intitle:Feliz+ano+velho+inauthor:Marcelo+Rubens+Paiva&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=iQdLEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=iQdLEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.15,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=iQdLEQAAQBAJ&rdid=book-iQdLEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6150000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_novo_agora-sample-epub.acsm?id=iQdLEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_novo_agora-sample-pdf.acsm?id=iQdLEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=iQdLEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O novo agora é a brilhante sequência de Feliz ano velho e Ainda estou aqui . Nele, Marcelo Rubens Paiva intercala memórias e acontecimentos familiares para construir uma narrativa envolvente e íntima sobre a paternidade."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "qoGUEAAAQBAJ",
+      "etag": "w7luG6U+YUw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qoGUEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Feliz ano velho (Edição comemorativa de 40 anos)",
+        "authors": [
+          "Marcelo Rubens Paiva"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2022-12-14",
+        "description": "Um clássico da não ficção brasileira lançado em 1982, Feliz ano velho marca a estreia de Marcelo Rubens Paiva na literatura e desde então vem conquistando gerações de leitores com sua prosa tocante e ao mesmo tempo irreverente. Essa edição comemorativa de 40 anos inclui caderno de fotos e apresentação de Maria Ribeiro. O romance autobiográfico sobre o acidente que colocou Marcelo Rubens Paiva em uma cadeira de rodas quando tinha vinte anos se tornou, rapidamente, sucesso de público e crítica — liderou por quatro anos a lista dos mais vendidos; ganhou versões, entre outros idiomas, em inglês, espanhol e tcheco; foi adaptado para o teatro e para o cinema; conquistou prêmios como o Jabuti; se tornou tema de inúmeros trabalhos e pesquisas nas universidades país afora. Porém, o que se revela mais importante é como até hoje não para de conquistar uma legião de leitores. Longe de ser o simples testemunho de uma experiência dolorosa, Feliz ano velho é o retrato geracional de uma juventude que, no final dos anos 1970, experimentava a abertura do governo militar e o sonho da redemocratização. O estilo de Marcelo, calcado num humor despretensioso e ao mesmo tempo mordaz, afasta a narrativa de qualquer pendor para o melodrama ou a autopiedade — pelo contrário, esse é um texto de enorme força que, passados quarenta anos, continua atual, vibrante e uma leitura indispensável.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557827574"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "655782757X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 265,
+        "printType": "BOOK",
+        "categories": [
+          "Biography & Autobiography"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=qoGUEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=qoGUEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=qoGUEAAAQBAJ&printsec=frontcover&dq=intitle:Feliz+ano+velho+inauthor:Marcelo+Rubens+Paiva&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=qoGUEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=qoGUEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.61,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=qoGUEAAAQBAJ&rdid=book-qoGUEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4610000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Feliz_ano_velho_Edi%C3%A7%C3%A3o_comemorativa_de-sample-epub.acsm?id=qoGUEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Feliz_ano_velho_Edi%C3%A7%C3%A3o_comemorativa_de-sample-pdf.acsm?id=qoGUEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qoGUEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Um clássico da não ficção brasileira lançado em 1982, Feliz ano velho marca a estreia de Marcelo Rubens Paiva na literatura e desde então vem conquistando gerações de leitores com sua prosa tocante e ao mesmo tempo irreverente."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "AmGFEQAAQBAJ",
+      "etag": "H1f9UpkV0wE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/AmGFEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Feliz Ano Velho",
+        "authors": [
+          "Marcelo Rubens Paiva"
+        ],
+        "publisher": "D. QUIXOTE",
+        "publishedDate": "2025-09-30",
+        "description": "O romance autobiográfico sobre o acidente que colocou Marcelo Rubens Paiva numa cadeira de rodas quando tinha vinte anos marcou a estreia literária do autor e tornou-se, rapidamente, um sucesso entre o público e a crítica – amplamente traduzido, foi adaptado para teatro e cinema, conquistou prémios como o Jabuti, tornou-se tema de inúmeros trabalhos nas universidades brasileiras e, desde a sua publicação em 1982 até hoje, não tem parado de conquistar gerações de leitores. Longe de ser o simples testemunho de uma experiência dolorosa, Feliz Ano Velho é o retrato geracional de uma juventude que, no final dos anos 1970, experimentava a abertura do governo militar e o sonho da redemocratização. Durante o período de recuperação, Marcelo conta detalhes da sua infância e da sua juventude, dos seus casos amorosos e da sua carreira musical; fala também da repressão da ditadura militar e da perseguição aos cidadãos que se opusessem ao regime, incluindo a invasão da sua casa por seis militares que levaram o seu pai, o deputado federal Rubens Beyrodt Paiva, que Marcelo não voltaria a ver e cuja história desenvolve em Ainda estou aqui.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789722085960"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9722085964"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 217,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=AmGFEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=AmGFEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=AmGFEQAAQBAJ&pg=PT58&dq=intitle:Feliz+ano+velho+inauthor:Marcelo+Rubens+Paiva&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=AmGFEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=AmGFEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 16.33,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=AmGFEQAAQBAJ&rdid=book-AmGFEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 16330000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Feliz_Ano_Velho-sample-epub.acsm?id=AmGFEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Feliz_Ano_Velho-sample-pdf.acsm?id=AmGFEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=AmGFEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eRubens Paiva\u003c/b\u003e fora morto . Segundo o repórter , nosso ex - presidente riu e falou pro senador Vitorino Freire : - Acidente de trabalho . \u003cb\u003eRubens Paiva\u003c/b\u003e não foi o único « desaparecido » . Há centenas de famílias na mesma situação : filhos&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "trbGCgAAQBAJ",
+      "etag": "H5+gC3zJ124",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/trbGCgAAQBAJ",
+      "volumeInfo": {
+        "title": "Feliz ano velho e Ainda estou aqui: Box digital",
+        "authors": [
+          "Marcelo Rubens Paiva"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2015-10-19",
+        "description": "Um clássico da literatura brasileira contemporânea, \"Feliz ano velho\" em edição conjunta com \"Ainda estou aqui\", novo livro de Marcelo Rubens Paiva \"Feliz ano velho\" é o primeiro livro de Marcelo Rubens Paiva. Aos vinte anos, ele sobe em uma pedra e mergulha numa lagoa imitando o Tio Patinhas. A lagoa é rasa, ele esmigalha uma vértebra e perde os movimentos do corpo. Escrito com sentido de urgência, o livro relata as mudanças irreversíveis na vida do garoto a partir do acidente. Ele é transferido de um hospital a outro, enfrenta médicos reticentes, luta para conquistar pequenas reações do corpo. Aos poucos, se dá conta de sua nova realidade, irreversível. E entende que é preciso lutar. O texto expressa a irreverência e a determinação da juventude, mesmo na adversidade, e a compreensão precoce \"de que o futuro é uma quantidade infinita de incertezas\". Trinta e cinco anos depois de \"Feliz ano velho\", Marcelo Rubens Paiva volta a escrever sobre a sua história em \"Ainda estou aqui\". Eunice Paiva é uma mulher de muitas vidas. Casada com o deputado Rubens Paiva, esteve ao seu lado quando foi cassado e exilado, em 1964. Mãe de cinco filhos, passou a criá-los sozinha quando, em 1971, o marido foi preso por agentes da ditadura, a seguir torturado e morto. Em meio à dor, ela se reinventou. Voltou a estudar, tornou-se advogada, defensora dos direitos indígenas. Nunca chorou na frente das câmeras. Ao falar de Eunice, e de sua última luta, desta vez contra o Alzheimer, Marcelo Rubens Paiva fala também da memória, da infância e do filho. E mergulha num momento negro da história recente brasileira para contar — e tentar entender — o que de fato ocorreu com Rubens Paiva, seu pai, naquele janeiro de 1971.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788579624476"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8579624479"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 490,
+        "printType": "BOOK",
+        "categories": [
+          "Biography & Autobiography"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.8.9.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=trbGCgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=trbGCgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=trbGCgAAQBAJ&pg=PT3&dq=intitle:Feliz+ano+velho+inauthor:Marcelo+Rubens+Paiva&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=trbGCgAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=trbGCgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=trbGCgAAQBAJ&rdid=book-trbGCgAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Feliz_ano_velho_e_Ainda_estou_aqui_Box_d-sample-epub.acsm?id=trbGCgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Feliz_ano_velho_e_Ainda_estou_aqui_Box_d-sample-pdf.acsm?id=trbGCgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=trbGCgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Marcelo \u003cb\u003eRubens Paiva\u003c/b\u003e. ALFAGUARA Grafia atualizada segundo o Acordo Ortográfico da Língua Portuguesa de 1990 , que entrou em vigor no Brasil em 2009 . FELIZ \u003cb\u003eANO VELHO\u003c/b\u003e Copyright © 1982 , 2015 by Marcelo \u003cb\u003eRubens Paiva\u003c/b\u003e Capa Alceu Chiesorin&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "atFckgEACAAJ",
+      "etag": "LVgrgSxdKxM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/atFckgEACAAJ",
+      "volumeInfo": {
+        "title": "Feliz ano velho",
+        "subtitle": "romance",
+        "authors": [
+          "Marcelo Rubens Paiva"
+        ],
+        "publishedDate": "2006",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "857302822X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788573028225"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 276,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=atFckgEACAAJ&dq=intitle:Feliz+ano+velho+inauthor:Marcelo+Rubens+Paiva&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=atFckgEACAAJ&dq=intitle:Feliz+ano+velho+inauthor:Marcelo+Rubens+Paiva&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Feliz_ano_velho.html?hl=&id=atFckgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=atFckgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "jexgwgEACAAJ",
+      "etag": "7U+xu89/qXw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/jexgwgEACAAJ",
+      "volumeInfo": {
+        "title": "Feliz año velho",
+        "authors": [
+          "Marcelo Rubens Paiva"
+        ],
+        "publishedDate": "1987",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:923502886"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 232,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=jexgwgEACAAJ&dq=intitle:Feliz+ano+velho+inauthor:Marcelo+Rubens+Paiva&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=jexgwgEACAAJ&dq=intitle:Feliz+ano+velho+inauthor:Marcelo+Rubens+Paiva&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Feliz_a%C3%B1o_velho.html?hl=&id=jexgwgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=jexgwgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

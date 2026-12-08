@@ -1,0 +1,1486 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "9HrhjgEACAAJ",
+      "etag": "qmftNBD4ODI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9HrhjgEACAAJ",
+      "volumeInfo": {
+        "title": "Numero Zero",
+        "authors": [
+          "Umberto Eco"
+        ],
+        "publisher": "HarperVia",
+        "publishedDate": "2015",
+        "description": "From the best-selling author of The Name of the Rose and The Prague Cemetery, a novel about the murky world of media politics, conspiracy, and murder",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0544811836"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780544811836"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=9HrhjgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=9HrhjgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=9HrhjgEACAAJ&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=9HrhjgEACAAJ&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Numero_Zero.html?hl=&id=9HrhjgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9HrhjgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "From the best-selling author of The Name of the Rose and The Prague Cemetery, a novel about the murky world of media politics, conspiracy, and murder"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "hVzkCQAAQBAJ",
+      "etag": "57QO1Wcf7LY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hVzkCQAAQBAJ",
+      "volumeInfo": {
+        "title": "Número zero",
+        "authors": [
+          "Umberto Eco"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2015-06-12",
+        "description": "Um grupo de redatores, reunido ao acaso, prepara um jornal. Não se trata de um jornal informativo; seu objetivo é chantagear, difamar, prestar serviços duvidosos a seu editor. Um redator paranoico, vagando por uma Milão alucinada (ou alucinado numa Milão normal), reconstitui cinquenta anos de história sobre um cenário diabólico, que gira em torno do cadáver putrefato de um pseudo-Mussolini. Nas sombras, a Gladio, a loja maçônica P2, o assassinato do papa João Paulo I, o golpe de Estado de Junio Valerio Borghese, a CIA, os terroristas vermelhos manobrados pelos serviços secretos, vinte anos de atentados e cortinas de fumaça — um conjunto de fatos inexplicáveis que parecem inventados, até um documentário da BBC mostrar que são verídicos, ou que pelo menos estão sendo confessados por seus autores. Um perfeito manual do mau jornalismo que o leitor percorre sem saber se foi inventado ou simplesmente gravado ao vivo. Uma história que se passa em 1992, na qual se prefiguram tantos mistérios e tantas loucuras dos vinte anos seguintes. Uma aventura amarga e grotesca que se desenrola na Europa do fim da Segunda Guerra até os dias de hoje.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501105400"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501105406"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 155,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.33.33.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=hVzkCQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=hVzkCQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=hVzkCQAAQBAJ&pg=PP1&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=hVzkCQAAQBAJ&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/N%C3%BAmero_zero.html?hl=&id=hVzkCQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/N%C3%BAmero_zero-sample-epub.acsm?id=hVzkCQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/N%C3%BAmero_zero-sample-pdf.acsm?id=hVzkCQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hVzkCQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Umberto \u003cb\u003eEco\u003c/b\u003e. UMBERTO \u003cb\u003eECO\u003c/b\u003e número \u003cb\u003eZERO\u003c/b\u003e UMBERTO \u003cb\u003eECO\u003c/b\u003e TRADUÇÃO DE IVONE BENEDETTI número \u003cb\u003eZERO\u003c/b\u003e. Front Cover."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "va4yBwAAQBAJ",
+      "etag": "AQsLT6imEAM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/va4yBwAAQBAJ",
+      "volumeInfo": {
+        "title": "Número Zero",
+        "authors": [
+          "Umberto Eco"
+        ],
+        "publisher": "ROSA VENTS",
+        "publishedDate": "2015-04-09",
+        "description": "Número Zero, la última novel·la d'Umberto Eco, ens descobreix la cara fosca del periodisme i com la nostra realitat està en mans dels qui construeixen les notícies. «Els perdedors y els autodidactes, sempre tenen coneixements més vastos que els guanyadors. Si vols guanyar has de saber una sola cosa i no perdre temps amb les altres: el plaer de l'erudició està reservat als perdedors.» Amb aquestes credencials se'ns presenta en Colonna, el protagonista de Número Zero, que a l'abril del 1992, als cinquanta anys, rep una estranya proposta d'un tal Simei: es convertirà en el cap de redacció de Demà, un diari que s'avança als esdeveniments a còpia de suposicions i molta imaginació, sense tenir gaire en compte el límit que separa la veritat de la mentida i de passada fent xantatge a les altes esferes del poder. L'home, que fins en aquest moment ha malviscut fent de documentalista i que, en paraules de la seva exdona, és un perdedor compulsiu, accepta el repte a canvi d'una quantitat considerable de diners, i comença l'aventura. Reunits en un despatx confortable, en Colonna i altres sis col·legues preparen el que serà el Número Zero, l'edició anticipada del nou diari, i per això indaguen en arxius que parlen dels secrets ocults de la CIA, del Vaticà i de la vida de Mussolini. Tot sembla anar sobre rodes fins que un cadàver estès en un carreró de Milà i un amor discret canvien el destí del nostre heroi i la manera com nosaltres, lectors, mirarem la realitat, o el que en quedi. La crítica ha dit... «Umberto Eco ha escrit una novel·la que és el manual de comunicació del nostre temps.» Roberto Saviano «A Número Zero, Umberto Eco escriu una paròdia ferotge sobre el periodisme i la política.» Jesús Ceberio, Babelia «Eco ha alliberat la seva vena més irreverent i esbojarrada i ha escrit una novel·la enlluernadora que ens mostra les entranyes dels taulells, amb les seves xafarderies i informacions infundades.» Rafael Narbona, El Cultura de El Mundo",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788415961826"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8415961820"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 169,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.22.19.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=va4yBwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=va4yBwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "ca",
+        "previewLink": "http://books.google.com/books?id=va4yBwAAQBAJ&printsec=frontcover&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=va4yBwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=va4yBwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=va4yBwAAQBAJ&rdid=book-va4yBwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/N%C3%BAmero_Zero-sample-epub.acsm?id=va4yBwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/N%C3%BAmero_Zero-sample-pdf.acsm?id=va4yBwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=va4yBwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Número Zero, la última novel·la d&#39;Umberto Eco, ens descobreix la cara fosca del periodisme i com la nostra realitat està en mans dels qui construeixen les notícies. «Els perdedors y els autodidactes, sempre tenen coneixements més ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "279YPCqOvQIC",
+      "etag": "KZEC3Sqqww0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/279YPCqOvQIC",
+      "volumeInfo": {
+        "title": "The Mysterious Flame of Queen Loana",
+        "authors": [
+          "Umberto Eco"
+        ],
+        "publisher": "Houghton Mifflin Harcourt",
+        "publishedDate": "2006",
+        "description": "To recall his memories, Yambo withdraws to the family home where he searches old newspapers, comics, records, photo albums, and diaries to relive the story of his generation: Mussolini, Catholic education and guilt, Josephine Baker, Flash Gordon, and Fred Astaire.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0156030438"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780156030434"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 484,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 3.5,
+        "ratingsCount": 14,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.10.7.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=279YPCqOvQIC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=279YPCqOvQIC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=279YPCqOvQIC&printsec=frontcover&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=279YPCqOvQIC&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Mysterious_Flame_of_Queen_Loana.html?hl=&id=279YPCqOvQIC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/The_Mysterious_Flame_of_Queen_Loana-sample-pdf.acsm?id=279YPCqOvQIC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=279YPCqOvQIC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The faces of your spouse and children are strange, and the outlines of your childhood are only a blur. This is the crisis that Yambo, an Italian bookseller, faces when he regains consciousness after suffering a stroke."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "YFDOAwAAQBAJ",
+      "etag": "JJW0Q68NFok",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/YFDOAwAAQBAJ",
+      "volumeInfo": {
+        "title": "Travels in Hyperreality",
+        "authors": [
+          "Umberto Eco"
+        ],
+        "publisher": "HMH",
+        "publishedDate": "2014-06-24",
+        "description": "A \"scintillating collection\" of essays on Disneyland, medieval times, and much more, from the author of Foucault's Pendulum (Los Angeles Times). Collected here are some of Umberto Eco's finest popular essays, recording the incisive and surprisingly entertaining observations of his restless intellectual mind. As the author puts it in the preface to the second edition: \"In these pages, I try to interpret and to help others interpret some 'signs.' These signs are not only words, or images; they can also be forms of social behavior, political acts, artificial landscapes.\" From Disneyland to holography and wax museums, Eco explores America's obsession with artificial reality, suggesting that the craft of forgery has in certain cases exceeded reality itself. He examines Western culture's enduring fascination with the middle ages, proposing that our most pressing modern concerns began in that time. He delves into an array of topics, from sports to media to what he calls the crisis of reason. Throughout these travels—both physical and mental—Eco displays the same wit, learning, and lively intelligence that delighted readers of The Name of the Rose and Foucault's Pendulum. Translated by William Weaver",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780547545967"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0547545967"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 322,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Criticism"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.18.18.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=YFDOAwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=YFDOAwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=YFDOAwAAQBAJ&printsec=frontcover&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=YFDOAwAAQBAJ&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Travels_in_Hyperreality.html?hl=&id=YFDOAwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Travels_in_Hyperreality-sample-epub.acsm?id=YFDOAwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Travels_in_Hyperreality-sample-pdf.acsm?id=YFDOAwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=YFDOAwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Collected here are some of Umberto Eco&#39;s finest popular essays, recording the incisive and surprisingly entertaining observations of his restless intellectual mind."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "qT87DwAAQBAJ",
+      "etag": "E/gUWm4qJCw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qT87DwAAQBAJ",
+      "volumeInfo": {
+        "title": "Chronicles of a Liquid Society",
+        "authors": [
+          "Umberto Eco"
+        ],
+        "publisher": "Houghton Mifflin Harcourt",
+        "publishedDate": "2017",
+        "description": "A posthumous collection of essays by the great novelist, essayist, literary critic, and philosopher Umberto Eco",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780544974487"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0544974484"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 319,
+        "printType": "BOOK",
+        "categories": [
+          "History"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=qT87DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=qT87DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=qT87DwAAQBAJ&printsec=frontcover&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=qT87DwAAQBAJ&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Chronicles_of_a_Liquid_Society.html?hl=&id=qT87DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Chronicles_of_a_Liquid_Society-sample-pdf.acsm?id=qT87DwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qT87DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A posthumous collection of essays by the great novelist, essayist, literary critic, and philosopher Umberto Eco"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "PfXyxVAj74EC",
+      "etag": "+fKSHH47al0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/PfXyxVAj74EC",
+      "volumeInfo": {
+        "title": "Foucault's Pendulum",
+        "authors": [
+          "Umberto Eco"
+        ],
+        "publisher": "MacMillan",
+        "publishedDate": "1990",
+        "description": "Three Milan editors, who have spent much time rewriting crackpot manuscripts on the occult, decide to have a little fun. Their plan encompasses the secrets of the solar system, Satanic initiation rites, and Brazilian voodoo. A terrific joke--until people begin to disappear.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0330314971"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780330314978"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 660,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.7.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=PfXyxVAj74EC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=PfXyxVAj74EC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=PfXyxVAj74EC&q=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=PfXyxVAj74EC&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Foucault_s_Pendulum.html?hl=&id=PfXyxVAj74EC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=PfXyxVAj74EC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Here is an incredible journey of thought and history, memory and fantasy, a tour de force as enthralling as anything Umberto Eco--or indeed anyone--has ever devised. &quot;From the Paperback edition."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "HICO0AEACAAJ",
+      "etag": "yLZ50sJfHwA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/HICO0AEACAAJ",
+      "volumeInfo": {
+        "title": "ʼA mhatʻ cañʻ suñña",
+        "subtitle": "Numero zero by Umberto Eco",
+        "authors": [
+          "Umberto Eco"
+        ],
+        "publishedDate": "2023",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1419402943"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Conspiracies"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=HICO0AEACAAJ&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=HICO0AEACAAJ&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/%CA%BCA_mhat%CA%BB_ca%C3%B1%CA%BB_su%C3%B1%C3%B1a.html?hl=&id=HICO0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=HICO0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "oRgZyxrB6ZEC",
+      "etag": "O3o+Vr1rWcs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/oRgZyxrB6ZEC",
+      "volumeInfo": {
+        "title": "The Island of the Day Before",
+        "authors": [
+          "Umberto Eco"
+        ],
+        "publisher": "Houghton Mifflin Harcourt",
+        "publishedDate": "2006",
+        "description": "\"A profound and ingenious story artfully told . . . Renaissance battles, love poems, and sea journeys in the age of exploration.\" --The New York Times Book Review Roberto della Griva is an Italian nobleman living in 1643. His mission is to travel the South Pacific and discover the means by which navigators can understand the mystery of longitude. After a violent storm, however, Roberto finds himself shipwrecked--on a ship. Swept from the Amaryllis, he has managed to pull himself aboard the Daphne, anchored in the bay of a beautiful island. The ship is fully provisioned, but the crew is missing. As Roberto explores the different cabinets in the hold, he remembers chapters from his youth: Ferrante, his imaginary evil brother; the siege of Casale, that meaningless chess move in the Thirty Years' War in which he lost his father; and the lessons given him on fencing, blasphemy, and the writing of love letters. The Island of the Day Before is a fascinating, lyrical tale about a young dreamer's search for love and meaning. \"A masterpiece . . . intellectually stimulating and dramatically intriguing.\" --Chicago Tribune \"A story both thought provoking and surprisingly humorous.\" USA Today \"Umberto Eco . . . is the last of the great 20th century polymathic fabulists in the tradition of Joyce and Nabokov and Borges.\" The Wall Street Journal UMBERTO ECO is a professor of semiotics at the University of Bologna and the bestselling author of numerous novels and collections of essays. He lives in Milan. Translated from the Italian by William Weaver \"",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0156030373"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780156030373"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 532,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 3.5,
+        "ratingsCount": 16,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.8.11.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=oRgZyxrB6ZEC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=oRgZyxrB6ZEC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=oRgZyxrB6ZEC&printsec=frontcover&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=oRgZyxrB6ZEC&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Island_of_the_Day_Before.html?hl=&id=oRgZyxrB6ZEC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/The_Island_of_the_Day_Before-sample-pdf.acsm?id=oRgZyxrB6ZEC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=oRgZyxrB6ZEC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Umberto Eco, one of the greatest storytellers of all time, continues to enthrall readers with this exquisitely crafted novel that celebrates the romance, war, politics, philosophy, and science of the baroque period in all its lush and ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7S9dAAAAMAAJ",
+      "etag": "EjulR9Gvla8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7S9dAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Postscript to The Name of the Rose",
+        "authors": [
+          "Umberto Eco"
+        ],
+        "publisher": "San Diego : Harcourt Brace Jovanovich",
+        "publishedDate": "1984",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015007020285"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 104,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=7S9dAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=7S9dAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=7S9dAAAAMAAJ&q=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=7S9dAAAAMAAJ&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Postscript_to_The_Name_of_the_Rose.html?hl=&id=7S9dAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7S9dAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "1f8WvgAACAAJ",
+      "etag": "7Di/zjjJ8VM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1f8WvgAACAAJ",
+      "volumeInfo": {
+        "title": "Número Zero",
+        "authors": [
+          "Umberto Eco"
+        ],
+        "description": "Este é um romance que não deixa ninguém indiferente à reflexão sobre os jornais e o jornalismo. Como cenário de fundo tem uma redacção de um jornal diário, que se está a constituir de modo apressado e por razões que menos se relacionam com o objectivo de preparar boa informação e mais respeitam à criação de uma \"fachada\" para servir interesses próprios. Neste caso, não os interesses dos jornalistas, poucos, relativamente mal pagos e com histórias de carreira onde o sucesso não tem tido lugar, mas sim os interesses de quem tem poder, dinheiro ou ambos. Poderá um órgão de comunicação social servir para ter os inimigos na mão e chegar aonde se quer? Um jornal que está a dar os primeiros passos muito tem para decidir. E esta obra de Umberto Eco torna-se, nesta vertente, numa espécie de \"manual\" de decisões onde a qualidade do produto final está mais arredada das preocupações do que seria desejável. Neste jornal, designado Amanhã, há espaço para criar notícias, reciclar notícias e encobrir notícias. Sendo esta uma obra de ficção, a leitura que pode ser feita do que lá se escreve vai além da boa leitura que a narrativa proporciona. Poder e jornalismo associam-se aqui a teorias da conspiração. Um redactor paranóico que anda pela Milão em que a história se passa, segue atrás de pistas que remontam ao fim da Segunda Guerra Mundial e, somando factos, chega a um complexo resultado que tem tudo para convencer. Começa pelo cadáver de um pseudo-Mussolini e segue pelos meandos da política, envolvendo o Vaticano, a máfia, os juízes e os serviços secretos.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9896166439"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789896166434"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 164,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=1f8WvgAACAAJ&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=1f8WvgAACAAJ&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/N%C3%BAmero_Zero.html?hl=&id=1f8WvgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1f8WvgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FAhXAAAAYAAJ",
+      "etag": "ryCuB5f1Cwo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FAhXAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Apocalypse Postponed",
+        "authors": [
+          "Umberto Eco"
+        ],
+        "publishedDate": "1995",
+        "description": "Billed as the definitive portrait of Western culture on the brink of self-destruction, this book provides the perfect attack on and apology for mass culture. Eco exposes mass culture as both mankind's nemesis and its salvation.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UVA:X004041230"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 332,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=FAhXAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=FAhXAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=FAhXAAAAYAAJ&q=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=FAhXAAAAYAAJ&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Apocalypse_Postponed.html?hl=&id=FAhXAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FAhXAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Billed as the definitive portrait of Western culture on the brink of self-destruction, this book provides the perfect attack on and apology for mass culture. Eco exposes mass culture as both mankind&#39;s nemesis and its salvation."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "mhJQPgAACAAJ",
+      "etag": "z+lzrXav02Y",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mhJQPgAACAAJ",
+      "volumeInfo": {
+        "title": "How to Travel with a Salmon and Other Essays",
+        "authors": [
+          "Umberto Eco"
+        ],
+        "publishedDate": "1995",
+        "description": "This witty and irreverent collection of essays presents Eco's playful but unfailingly accurate takes on everything from militarism, computer jargon, Westerns, librarians and bureaucrats to meals on airplanes, Amtrak trains, bad coffee, express mail, fax machines and pornography. \"An uncanny combination of the profound and the profane\".--San Francisco Chronicle.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0151002142"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780151002146"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 248,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=mhJQPgAACAAJ&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=mhJQPgAACAAJ&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/How_to_Travel_with_a_Salmon_and_Other_Es.html?hl=&id=mhJQPgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mhJQPgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This witty and irreverent collection of essays presents Eco&#39;s playful but unfailingly accurate takes on everything from militarism, computer jargon, Westerns, librarians and bureaucrats to meals on airplanes, Amtrak trains, bad coffee, ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "XkLsB1NExjEC",
+      "etag": "MSlHBnkYIVM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/XkLsB1NExjEC",
+      "volumeInfo": {
+        "title": "Five Moral Pieces",
+        "authors": [
+          "Umberto Eco"
+        ],
+        "publisher": "Houghton Mifflin Harcourt",
+        "publishedDate": "2002-10-01",
+        "description": "In this prescient essay collection, the acclaimed author of Foucault's Pendulum examines the cultural trends and perils at the dawn of the 21st century. In the last decade of the 20th century, Umberto Eco saw an urgent need to embrace tolerance and multiculturalism in the face of our world's ever-increasing interconnectivity. At a talk delivered during the first Gulf War, he points out the absurdity of armed conflict in a globalized economy where the flow of information is unstoppable and the enemy is always behind the lines. Elsewhere, he questions the influence of the news media and identifies its contribution to our collective disillusionment with politics. In a deeply personal essay, Eco recalls his boyhood experience of Italy's liberation from fascism. He then analyzes the universal elements of fascism, including the \"cult of tradition\" and a \"suspicion of intellectual life.\" And finally, in an open letter to an Italian cardinal, Eco reflects on a question underlying all the reflections in the book: What does it mean to be moral or ethical when one doesn't believe in God? \" At just 111 pages, Five Moral Pieces packs a philosophical wallop surprising in such a slender book. Or maybe not so surprising. Eco's prose here is beautiful.\"— January Magazine",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780547564050"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0547564058"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 131,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.12.14.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=XkLsB1NExjEC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=XkLsB1NExjEC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=XkLsB1NExjEC&printsec=frontcover&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=XkLsB1NExjEC&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Five_Moral_Pieces.html?hl=&id=XkLsB1NExjEC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Five_Moral_Pieces-sample-epub.acsm?id=XkLsB1NExjEC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Five_Moral_Pieces-sample-pdf.acsm?id=XkLsB1NExjEC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=XkLsB1NExjEC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot; At just 111 pages, Five Moral Pieces packs a philosophical wallop surprising in such a slender book. Or maybe not so surprising. Eco&#39;s prose here is beautiful.&quot;— January Magazine"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "rgGFAAAAIAAJ",
+      "etag": "rTfDc3EAcY8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/rgGFAAAAIAAJ",
+      "volumeInfo": {
+        "title": "The Limits of Interpretation",
+        "authors": [
+          "Umberto Eco"
+        ],
+        "publisher": "Bloomington, Ind. : Indiana University Press",
+        "publishedDate": "1990",
+        "description": "In this new collection of essays, Eco focuses on what he calls the limits of interpretation, or, as he once noted in another context, \"\"the cancer of uncontrolled interpretation\"\". Readers of Eco's other work will find here all the ingredients with which they have become familiar--vast learning, an agile and exciting mind, good humor and a brilliance of insight.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UCSC:32106009685626"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 312,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Criticism"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.12.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=rgGFAAAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=rgGFAAAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=rgGFAAAAIAAJ&q=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=rgGFAAAAIAAJ&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Limits_of_Interpretation.html?hl=&id=rgGFAAAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=rgGFAAAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "In this new collection of essays, Eco focuses on what he calls the limits of interpretation, or, as he once noted in another context, &quot;&quot;the cancer of uncontrolled interpretation&quot;&quot;."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "tG2REAAAQBAJ",
+      "etag": "Xya4Q/OJdWE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/tG2REAAAQBAJ",
+      "volumeInfo": {
+        "title": "Número Cero / Numero Zero",
+        "authors": [
+          "Umberto Eco"
+        ],
+        "publisher": "National Geographic Books",
+        "publishedDate": "2019-02-19",
+        "description": "Número Cero, de Umberto Eco, nos descubre la cara oscura del periodismo y la manera en que nuestra realidad está en manos de quienes construyen las noticias. «Los perdedores y los autodidactas siempre saben mucho más que los ganadores. Si quieres ganar, tienes que concentrarte en un solo objetivo, y más te vale no perder el tiempo en saber más: el placer de la erudición está reservado a los perdedores.» Con estas credenciales se nos presenta Colonna, el protagonista de Número Cero, que en abril de 1992, a sus cincuenta años, recibe una extraña propuesta de un tal Simei: va a convertirse en redactor jefe de Domani, un diario que se adelantará a los acontecimientos a base de suposiciones y mucha imaginación, sin reparar casi en el límite que separa la verdad de la mentira, y chantajeando de paso a las altas esferas del poder. El hombre, que hasta la fecha ha malvivido como documentalista y en palabras de su ex mujer es un perdedor compulsivo, acepta el reto a cambio de una cantidad considerable de dinero, y arranca la aventura. Reunidos en un despacho confortable, Colonna y otros seis colegas preparan el Número Cero, la edición anticipada del nuevo periódico, indagando en archivos que esconden los secretos ocultos de la CIA, del Vaticano y de la vida de Mussolini. Todo parece ir sobre ruedas hasta que un cadáver tendido en una callejuela de Milán y un amor discreto cambian el destino de nuestro héroe y el modo en que sus lectores vamos a mirar la realidad, o lo que queda de ella. ENGLISH DESCRIPTION Umberto Eco’s new novel Número Cero / Numero Zero, reveals the dark side of journalism and the sense in which our reality is in the hands of those who report the news. Colonna, the protagonist, who at fifty years old receives a strange proposal from a certain Simei. He is told that he will become editor in chief of “Domani”, a newspaper that will anticipate incidents and report them ahead of time based on assumptions and a lot of imagination. Colonna, who to this day has had a hopeless life as a documentary maker and, in his ex-wife’s words, is a compulsive loser, accepts the challenge in exchange for a considerable amount of money, and so the adventure begins. Gathered in a comfortable office, Colonna and six other colleagues prepare Numero Zero, the much-anticipated edition of the new newspaper, rummaging through archives that conceal hidden secrets from the CIA, the Vatican, and Mussolini’s life. Everything seems to be running smoothly until a corpse lying in an alley in Milan and a understated and low-key new love change Colonna’s destiny forever, and the way in which his readers will see reality, or whatever is left of it.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788466332002"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8466332006"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=tG2REAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=tG2REAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=tG2REAAAQBAJ&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=tG2REAAAQBAJ&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/N%C3%BAmero_Cero_Numero_Zero.html?hl=&id=tG2REAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=tG2REAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Gathered in a comfortable office, Colonna and six other colleagues prepare Numero Zero, the much-anticipated edition of the new newspaper, rummaging through archives that conceal hidden secrets from the CIA, the Vatican, and Mussolini’s ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "UuneEAAAQBAJ",
+      "etag": "WssGmZwzzHk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UuneEAAAQBAJ",
+      "volumeInfo": {
+        "title": "The Search for the Perfect Language",
+        "authors": [
+          "Umberto Eco"
+        ],
+        "publisher": "John Wiley & Sons",
+        "publishedDate": "1997-04-08",
+        "description": "The idea that there once existed a language which perfectly and unambiguously expressed the essence of all possible things and concepts has occupied the minds of philosophers, theologians, mystics and others for at least two millennia. This is an investigation into the history of that idea and of its profound influence on European thought, culture and history. From the early Dark Ages to the Renaissance it was widely believed that the language spoken in the Garden of Eden was just such a language, and that all current languages were its decadent descendants from the catastrophe of the Fall and at Babel. The recovery of that language would, for theologians, express the nature of divinity, for cabbalists allow access to hidden knowledge and power, and for philosophers reveal the nature of truth. Versions of these ideas remained current in the Enlightenment, and have recently received fresh impetus in attempts to create a natural language for artificial intelligence. The story that Umberto Eco tells ranges widely from the writings of Augustine, Dante, Descartes and Rousseau, arcane treatises on cabbalism and magic, to the history of the study of language and its origins. He demonstrates the initimate relation between language and identity and describes, for example, how and why the Irish, English, Germans and Swedes - one of whom presented God talking in Swedish to Adam, who replied in Danish, while the serpent tempted Eve in French - have variously claimed their language as closest to the original. He also shows how the late eighteenth-century discovery of a proto-language (Indo-European) for the Aryan peoples was perverted to support notions of racial superiority. To this subtle exposition of a history of extraordinary complexity, Umberto Eco links the associated history of the manner in which the sounds of language and concepts have been written and symbolized. Lucidly and wittily written, the book is, in sum, a tour de force of scholarly detection and cultural interpretation, providing a series of original perspectives on two thousand years of European History. The paperback edition of this book is not available through Blackwell outside of North America.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780631205104"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0631205101"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 406,
+        "printType": "BOOK",
+        "categories": [
+          "History"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=UuneEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=UuneEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=UuneEAAAQBAJ&printsec=frontcover&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=UuneEAAAQBAJ&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Search_for_the_Perfect_Language.html?hl=&id=UuneEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/The_Search_for_the_Perfect_Language-sample-pdf.acsm?id=UuneEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UuneEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The paperback edition of this book is not available through Blackwell outside of North America."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "EAIUBwAAQBAJ",
+      "etag": "23Yjj0sDDFk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/EAIUBwAAQBAJ",
+      "volumeInfo": {
+        "title": "Número Cero",
+        "authors": [
+          "Umberto Eco"
+        ],
+        "publisher": "LUMEN",
+        "publishedDate": "2015-04-09",
+        "description": "Número Cero, la nueva novela de Umberto Eco, nos descubre la cara oscura del periodismo y la manera en que nuestra realidad está en manos de quienes construyen las noticias «Umberto Eco cambió nuestra mirada sobre los libros: imprescindibles, pequeños, frágiles, a veces criminales, casi siempre salvadores. Un maestro que nos enseñó a entrelazar la sabiduría y el juego con su estilo sagaz y lúdico, con su asombrosa inventiva y certera lucidez.» Irene Vallejo «Los perdedores y los autodidactas siempre saben mucho más que los ganadores. Si quieres ganar, tienes que concentrarte en un solo objetivo, y más te vale no perder el tiempo en saber más: el placer de la erudición está reservado a los perdedores.» Con estas credenciales se nos presenta Colonna, el protagonista de Número Cero, que en abril de 1992, a sus cincuenta años, recibe una extraña propuesta de un tal Simei: va a convertirse en redactor jefe de Domani, un diario que se adelantará a los acontecimientos a base de suposiciones y mucha imaginación, sin reparar casi en el límite que separa la verdad de la mentira, y chantajeando de paso a las altas esferas del poder. El hombre, que hasta la fecha ha malvivido como documentalista y en palabras de su ex mujer es un perdedor compulsivo, acepta el reto a cambio de una cantidad considerable de dinero, y arranca la aventura. Reunidos en un despacho confortable, Colonna y otros seis colegas preparan el Número Cero, la edición anticipada del nuevo periódico, indagando en archivos que esconden los secretos ocultos de la CIA, del Vaticano y de la vida de Mussolini. Todo parece ir sobre ruedas hasta que un cadáver tendido en una callejuela de Milán y un amor discreto cambian el destino de nuestro héroe y el modo en que sus lectores vamos a mirar la realidad, o lo que queda de ella. La crítica ha dicho... «Umberto Eco ha escrito una novela que es el manual de comunicación de nuestro tiempo.» Roberto Saviano «En Número Cero, Umberto Eco escribe una parodia feroz sobre el periodismo y la política.» Jesús Ceberio, Babelia «Eco ha liberado su lado más irreverente y disparatado y ha escrito una novela chispeante que nos muestra las tripas de los tabloides, con sus chismes e infundios.» Rafael Narbona, El Cultural de El Mundo",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788426402370"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8426402372"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 176,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.23.21.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=EAIUBwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=EAIUBwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=EAIUBwAAQBAJ&printsec=frontcover&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&cd=18&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=EAIUBwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=EAIUBwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=EAIUBwAAQBAJ&rdid=book-EAIUBwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/N%C3%BAmero_Cero-sample-epub.acsm?id=EAIUBwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/N%C3%BAmero_Cero-sample-pdf.acsm?id=EAIUBwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=EAIUBwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Número Cero, la nueva novela de Umberto Eco, nos descubre la cara oscura del periodismo y la manera en que nuestra realidad está en manos de quienes construyen las noticias «Umberto Eco cambió nuestra mirada sobre los libros: ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "WPyz8ikWrsEC",
+      "etag": "IRA2Ac1X1+Q",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WPyz8ikWrsEC",
+      "volumeInfo": {
+        "title": "Kant and the Platypus",
+        "subtitle": "Essays on Language and Cognition",
+        "authors": [
+          "Umberto Eco"
+        ],
+        "publisher": "HMH",
+        "publishedDate": "2017-08-01",
+        "description": "How do we know a cat is a cat . . . and why do we call it a cat? An \"intriguing and often fascinating\" look at words, perceptions, and the relationship between them ( Newark Star-Ledger). In Kant and the Platypus, the renowned semiotician, philosopher, and bestselling author of The Name of the Rose and Foucault's Pendulum explores the question of how much of our perception of things is based on cognitive ability, and how much on linguistic resources. In six remarkable essays, Umberto Eco explores in depth questions of reality, perception, and experience. Basing his ideas on common sense, Eco shares a vast wealth of literary and historical knowledge, touching on issues that affect us every day. At once philosophical and amusing, Kant and the Platypus is a tour of the world of our senses, told by a master of knowing what is real and what is not. \"An erudite, detailed inquirity into the philosophy of mind . . . Here, Eco is continental philosopher, semiotician, and cognitive scientist rolled all into one.\" — Library Journal (starred review)",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780547563787"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0547563787"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 480,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Criticism"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 4,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.14.15.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=WPyz8ikWrsEC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=WPyz8ikWrsEC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=WPyz8ikWrsEC&printsec=frontcover&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=WPyz8ikWrsEC&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Kant_and_the_Platypus.html?hl=&id=WPyz8ikWrsEC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Kant_and_the_Platypus-sample-epub.acsm?id=WPyz8ikWrsEC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Kant_and_the_Platypus-sample-pdf.acsm?id=WPyz8ikWrsEC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WPyz8ikWrsEC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "In Kant and the Platypus, the renowned semiotician, philosopher, and bestselling author of The Name of the Rose and Foucault&#39;s Pendulum explores the question of how much of our perception of things is based on cognitive ability, and how ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "lvY3LwEACAAJ",
+      "etag": "UeAC7zPHH+A",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lvY3LwEACAAJ",
+      "volumeInfo": {
+        "title": "The Infinity of Lists",
+        "authors": [
+          "Umberto Eco"
+        ],
+        "publisher": "MacLehose Press",
+        "publishedDate": "2012",
+        "description": "Reflections on how the idea of catalogs has changed over the centuries and how, from one period to another, it has expressed the spirit of the times. Companion to the author's History of beauty and On ugliness.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1906694893"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781906694890"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 408,
+        "printType": "BOOK",
+        "categories": [
+          "Aesthetics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=lvY3LwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=lvY3LwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=lvY3LwEACAAJ&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=lvY3LwEACAAJ&dq=intitle:N%C3%BAmero+Zero+inauthor:Umberto+Eco&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Infinity_of_Lists.html?hl=&id=lvY3LwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lvY3LwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Reflections on how the idea of catalogs has changed over the centuries and how, from one period to another, it has expressed the spirit of the times. Companion to the author&#39;s History of beauty and On ugliness."
+      }
+    }
+  ]
+}

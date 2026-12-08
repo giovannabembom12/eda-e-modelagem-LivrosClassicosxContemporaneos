@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "OqoyDwAAQBAJ",
+      "etag": "pXPF5SR1tbY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/OqoyDwAAQBAJ",
+      "volumeInfo": {
+        "title": "O livro dos espelhos",
+        "authors": [
+          "E.O. Chirovici"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2017-08-25",
+        "description": "O livro que inspirou o filme A teia, estrelado por Russell Crowe. A verdade de um é a mentira de outro. Uma obra com uma trama tão perturbadora que coloca o leitor num jogo de espelhos. Quando o agente literário Peter Katz recebe o manuscrito parcial da obra intitulada O livro dos espelhos para avaliação, fica imediatamente intrigado pela carta de apresentação. Nele, o autor, Richard Flynn, resgata da memória acontecimentos que podem estar ligados à misteriosa morte de Joseph Wieder, prestigiado professor da Universidade de Princeton, assassinado brutalmente em sua casa pouco antes do Natal de 1987 - um caso famoso e ainda sem solução. Ao chegar ao fim da leitura, Katz suspeita de que Richard Flynn tenha escrito o livro ou para confessar o crime ou para enfim revelar quem cometeu o violento assassinato. Mas suas suspeitas só poderão ser confirmadas se ele tiver acesso ao restante do manuscrito, e isso se mostra impossível: o autor está à beira da morte no hospital e ninguém sabe onde estão as páginas que faltam. Determinado a descobrir como termina essa história, Katz contrata o jornalista John Keller para reconstruir os eventos da época e escrever uma versão true crime do livro de memórias de Flynn. Mas a determinação de Katz, motivada pelo potencial explosivo do caso e pelo sucesso de vendas que um livro como esse poderia obter, acaba levando todos os envolvidos para um jogo de espelhos, em que ninguém é o que parece ser, e no qual a verdade pode ser apenas um reflexo distorcido da realidade - e muito mais perigosa e ameaçadora do que ele poderia imaginar. Construído de maneira brilhante em uma narrativa elegante e transbordando de suspense até a última página, O livro dos espelhos é um livro dentro de um livro como você nunca leu antes. \"Inteligente e sofisticado - a história de um crime contada como Picasso pintava seus quadros. Recomendo fortemente\" Lee Child \"Um livro de estreia impressionante, inteligente e bem escrito.\" The Times",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501112163"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "850111216X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 267,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.24.23.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=OqoyDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=OqoyDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=OqoyDwAAQBAJ&dq=intitle:O+livro+dos+espelhos+inauthor:E.+O.+Chirovici&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=OqoyDwAAQBAJ&dq=intitle:O+livro+dos+espelhos+inauthor:E.+O.+Chirovici&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_livro_dos_espelhos.html?hl=&id=OqoyDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=OqoyDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Quando o agente literário Peter Katz recebe o manuscrito parcial da obra intitulada O livro dos espelhos para avaliação, fica imediatamente intrigado pela carta de apresentação."
+      }
+    }
+  ]
+}

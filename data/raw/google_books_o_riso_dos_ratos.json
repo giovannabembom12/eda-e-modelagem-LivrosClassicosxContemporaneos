@@ -1,0 +1,202 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "z7opEAAAQBAJ",
+      "etag": "a7UU+6lbO9w",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/z7opEAAAQBAJ",
+      "volumeInfo": {
+        "title": "O riso dos ratos",
+        "authors": [
+          "Joca Reiners Terron"
+        ],
+        "publisher": "Todavia",
+        "publishedDate": "2021-05-07",
+        "description": "Nesta epopeia sobre a obsessão, um homem acometido por uma doença fatal promete vingar a filha da brutalidade de que foi alvo. No entanto, o agressor está fora de alcance, assim como a própria filha desaparecida, e o mundo que o homem conhecia não existe mais. Desse modo, ele mergulhará num inferno de violência, no qual as lembranças e o absurdo vão se sobrepor aos horrores da realidade e da existência. Um romance sem precedentes na literatura brasileira.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556921327"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556921327"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 211,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=z7opEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=z7opEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=z7opEAAAQBAJ&printsec=frontcover&dq=intitle:O+riso+dos+ratos+inauthor:Joca+Reiners+Terron&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=z7opEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=z7opEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=z7opEAAAQBAJ&rdid=book-z7opEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_riso_dos_ratos-sample-epub.acsm?id=z7opEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_riso_dos_ratos-sample-pdf.acsm?id=z7opEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=z7opEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Nas ruas, o tempo andou para trás e a cidade é uma ruína sem lei. No retrato desse país sem nome e sem esperança, Joca Reiners Terron imprime a urgência do presente ao mesmo tempo que investiga as chagas do passado."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "z7opEAAAQBAJ",
+      "etag": "eh4c7nuvUFU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/z7opEAAAQBAJ",
+      "volumeInfo": {
+        "title": "O riso dos ratos",
+        "authors": [
+          "Joca Reiners Terron"
+        ],
+        "publisher": "Todavia",
+        "publishedDate": "2021-05-07",
+        "description": "Nesta epopeia sobre a obsessão, um homem acometido por uma doença fatal promete vingar a filha da brutalidade de que foi alvo. No entanto, o agressor está fora de alcance, assim como a própria filha desaparecida, e o mundo que o homem conhecia não existe mais. Desse modo, ele mergulhará num inferno de violência, no qual as lembranças e o absurdo vão se sobrepor aos horrores da realidade e da existência. Um romance sem precedentes na literatura brasileira.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556921327"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556921327"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 211,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=z7opEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=z7opEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=z7opEAAAQBAJ&pg=PT3&dq=intitle:O+riso+dos+ratos+inauthor:Joca+Reiners+Terron&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=z7opEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=z7opEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=z7opEAAAQBAJ&rdid=book-z7opEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_riso_dos_ratos-sample-epub.acsm?id=z7opEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_riso_dos_ratos-sample-pdf.acsm?id=z7opEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=z7opEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Joca \u003cb\u003eReiners Terron\u003c/b\u003e. Para jt e , por que não , também para FT E para a Egípcia do Crato O passado é imprevisível, disse o senhor bispo. Os \u003cb\u003erato\u003c/b\u003e."
+      }
+    }
+  ]
+}

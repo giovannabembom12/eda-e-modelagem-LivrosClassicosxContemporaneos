@@ -1,0 +1,1418 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "QwU269ZODtcC",
+      "etag": "exb79exYAT0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/QwU269ZODtcC",
+      "volumeInfo": {
+        "title": "A metamorfose",
+        "authors": [
+          "Franz Kafka"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "1997-08-07",
+        "description": "O absurdo - um homem comum converter-se em inseto - narrado no tom preciso, frio e lógico de Kafka, capaz de integrar naturalmente o pesadelo ao cotidiano. Na tradução consagrada de Modesto Carone. A metamorfose é a mais célebre novela de Franz Kafka e uma das mais importantes de toda a história da literatura. Sem a menor cerimônia, o texto coloca o leitor diante de um caixeiro-viajante - o famoso Gregor Samsa - transformado em inseto monstruoso. A partir daí, a história é narrada com um realismo inesperado que associa o inverossímil e o senso de humor ao que é trágico, grotesco e cruel na condição humana - tudo no estilo transparente e perfeito desse mestre inconfundível da ficção universal.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580861396"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "858086139X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 86,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "3.18.18.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=QwU269ZODtcC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=QwU269ZODtcC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=QwU269ZODtcC&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=QwU269ZODtcC&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_metamorfose.html?hl=&id=QwU269ZODtcC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=QwU269ZODtcC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Na tradução consagrada de Modesto Carone. A metamorfose é a mais célebre novela de Franz Kafka e uma das mais importantes de toda a história da literatura."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "cccgEQAAQBAJ",
+      "etag": "iHGrJnu2IQs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/cccgEQAAQBAJ",
+      "volumeInfo": {
+        "title": "A Metamorfose",
+        "authors": [
+          "Franz Kafka"
+        ],
+        "publisher": "Antofágica",
+        "publishedDate": "2019-05-10",
+        "description": "Um dos maiores clássicos da literatura mundial, agora em nova tradução do alemão e com mais de 90 ilustrações do artista Lourenço Mutarelli.xtos da história. Além de tradução inédita feita por Petê Rissatti, essa nova edição traz 93 ilustrações exclusivas, por meio das quais o artista e escritor Lourenço Mutarelli interpreta o processo de transformação de Gregor. Inclui-se, por fim, um ensaio de Flavio Ricardo Vassoler, doutor em literatura comparada, sobre a contemporaneidade de Franz Kafka. Esta versão em ebook traz um material inédito e exclusivo: um texto de Ana Kiffer, escritora e professora do Programa de Pós-Graduação em Literatura, Cultura e Contemporaneidade da PUC-Rio.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786580210039"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6580210036"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 154,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=cccgEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=cccgEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=cccgEQAAQBAJ&pg=PT137&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=cccgEQAAQBAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_Metamorfose.html?hl=&id=cccgEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Metamorfose-sample-epub.acsm?id=cccgEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Metamorfose-sample-pdf.acsm?id=cccgEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=cccgEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eFranz\u003c/b\u003e Kafka : “ Há esperança , mas não para nós &quot; . FLÁVIO RICARDO VASSOLER é escritor , professor , youtuber ... \u003cb\u003eModesto Carone\u003c/b\u003e . São Paulo : Companhia das Letras , 2002. p . 37 . Dados Internacionais de Catalogação na Publicação&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "lVK3EAAAQBAJ",
+      "etag": "VSuHcmTV7lg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lVK3EAAAQBAJ",
+      "volumeInfo": {
+        "title": "A transformação",
+        "authors": [
+          "Franz Kafka"
+        ],
+        "publisher": "Hedra",
+        "publishedDate": "2023-04-03",
+        "description": "Obra mais famosa de Franz Kafka, \"A metamorfose\" dispensa apresentações. A história da transformação de Gregor Samsa é um clássico porque condensa perfeitamente as características da prosa kafkiana, conceito que se torna importante na nossa repertoriação do mundo: kafkiano é, pois, o contraditório da cultura ocidental desumanizada, em que o irracional é criado justamente pelas estruturas burocráticas ultrarracionalizadas. Samsa, o personagem principal, uma vez transformado em inseto, toma consciência de que sua alienação precedia a mutação de seu corpo. É a própria metamorfose que lhe dá a chance de olhar de si para si, sujeito e objeto. Franz Kafka é, pois, um realista, do único tipo que o século XX comporta. O naturalismo do século XIX não faz mais sentido no mundo em que o culto à razão produziu duas guerras mundiais; o caminho para o real é pela via do absurdo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788577158393"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "857715839X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 144,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=lVK3EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=lVK3EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=lVK3EAAAQBAJ&pg=PT15&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=lVK3EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=lVK3EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=lVK3EAAAQBAJ&rdid=book-lVK3EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_transforma%C3%A7%C3%A3o-sample-epub.acsm?id=lVK3EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_transforma%C3%A7%C3%A3o-sample-pdf.acsm?id=lVK3EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lVK3EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eModesto Carone\u003c/b\u003e , responsável pela primeira tradução brasileira diretamente do alemão , na década de 1980 , propõe ... \u003cb\u003emetamorfose\u003c/b\u003e é bem maior , o que confirma sua extensa popularização . O processo exige mais do leitor , e O&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "sNqCzwEACAAJ",
+      "etag": "hnyUNdLTxqY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/sNqCzwEACAAJ",
+      "volumeInfo": {
+        "title": "A Metamorfose",
+        "authors": [
+          "Franz Kafka"
+        ],
+        "publishedDate": "2022-11-05",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1619653583"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781619653580"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=sNqCzwEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=sNqCzwEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_Metamorfose.html?hl=&id=sNqCzwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=sNqCzwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "YXvhtgEACAAJ",
+      "etag": "X82NgwuxRVM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/YXvhtgEACAAJ",
+      "volumeInfo": {
+        "title": "The Metamorphosis Franz Kafka",
+        "authors": [
+          "Franz Kafka"
+        ],
+        "publisher": "Createspace Independent Publishing Platform",
+        "publishedDate": "2018-04-27",
+        "description": "Gregor is the main character of the story. He works as a traveling salesman in order to provide money for his sister and parents. He wakes up one morning finding himself transformed into an insect. After the metamorphosis, Gregor becomes unable to work and is confined to his room for most of the remainder of the story. This prompts his family to begin working once again. Gregor is depicted as isolated from society and often misunderstands the true intentions of others.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1717476805"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781717476807"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 56,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=YXvhtgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=YXvhtgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=YXvhtgEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=YXvhtgEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Metamorphosis_Franz_Kafka.html?hl=&id=YXvhtgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=YXvhtgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Gregor is the main character of the story."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Bi8faQkqf-EC",
+      "etag": "L8MdpbGAvds",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Bi8faQkqf-EC",
+      "volumeInfo": {
+        "title": "The Metamorphosis",
+        "authors": [
+          "Franz Kafka"
+        ],
+        "publisher": "The Floating Press",
+        "publishedDate": "2009-01-01",
+        "description": "The Metamorphosis begins almost comically. A man wakes up to find he has turned into an insect. But the claustrophobic, dirty room and the increasingly distressed narrator soon turn this into a tale of slow horror. Most horrifying of all is his family's reaction to his metamorphosis and their final solution to the problem.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781775412137"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "177541213X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 95,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.3.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Bi8faQkqf-EC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Bi8faQkqf-EC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=Bi8faQkqf-EC&printsec=frontcover&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Bi8faQkqf-EC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Bi8faQkqf-EC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 3.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Bi8faQkqf-EC&rdid=book-Bi8faQkqf-EC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 3990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/The_Metamorphosis-sample-epub.acsm?id=Bi8faQkqf-EC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Bi8faQkqf-EC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The Metamorphosis begins almost comically. A man wakes up to find he has turned into an insect. But the claustrophobic, dirty room and the increasingly distressed narrator soon turn this into a tale of slow horror."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "rSaIvgAACAAJ",
+      "etag": "2r8FPplxQs4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/rSaIvgAACAAJ",
+      "volumeInfo": {
+        "title": "The Metamorphosis",
+        "authors": [
+          "Kafka Franz"
+        ],
+        "publisher": "Createspace Independent Publishing Platform",
+        "publishedDate": "2016-10-24",
+        "description": "The Metamorphosis (German: Die Verwandlung) is a novella by Franz Kafka, first published in 1915. The story begins with a traveling salesman, Gregor Samsa, waking to find himself transformed into a \"monstrous vermin\".",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1539707725"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781539707721"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Alienation (Social psychology)"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=rSaIvgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=rSaIvgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=rSaIvgAACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=rSaIvgAACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Metamorphosis.html?hl=&id=rSaIvgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=rSaIvgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The Metamorphosis (German: Die Verwandlung) is a novella by Franz Kafka, first published in 1915. The story begins with a traveling salesman, Gregor Samsa, waking to find himself transformed into a &quot;monstrous vermin&quot;."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "RB-3zAEACAAJ",
+      "etag": "n+ZxQs5/O8c",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/RB-3zAEACAAJ",
+      "volumeInfo": {
+        "title": "The Metamorphosis - Franz Kafka [English]",
+        "authors": [
+          "Franz Kafka"
+        ],
+        "publishedDate": "2019-12-16",
+        "description": "\"The Metamorphosis\" (original German title: \"Die Verwandlung\") is a short novel by Franz Kafka, first published in 1915. It is often cited as one of the seminal works of fiction of the 20th century and is widely studied in colleges and universities across the western world. The story begins with a traveling salesman, Gregor Samsa, waking to find himself transformed into an insect.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1676119043"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781676119043"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 102,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=RB-3zAEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=RB-3zAEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=RB-3zAEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=RB-3zAEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Metamorphosis_Franz_Kafka_English.html?hl=&id=RB-3zAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=RB-3zAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The story begins with a traveling salesman, Gregor Samsa, waking to find himself transformed into an insect."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "LkYOzgEACAAJ",
+      "etag": "VxG12ycpGcE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/LkYOzgEACAAJ",
+      "volumeInfo": {
+        "title": "Metamorphosis by Franz Kafka",
+        "authors": [
+          "Franz Kafka"
+        ],
+        "publishedDate": "2020-11-22",
+        "description": "\"The Metamorphosis\" (original German title: \"Die Verwandlung\") is a short novel by Franz Kafka, first published in 1915. It is often cited as one of the seminal works of fiction of the 20th century and is widely studied in colleges and universities across the western world. The story begins with a traveling salesman, Gregor Samsa, waking to find himself transformed into an insect.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798569694532"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 78,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=LkYOzgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=LkYOzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=LkYOzgEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=LkYOzgEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Metamorphosis_by_Franz_Kafka.html?hl=&id=LkYOzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=LkYOzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The story begins with a traveling salesman, Gregor Samsa, waking to find himself transformed into an insect."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FE1dzgEACAAJ",
+      "etag": "tVB3PxIHF8s",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FE1dzgEACAAJ",
+      "volumeInfo": {
+        "title": "The Metamorphosis Annotated",
+        "authors": [
+          "Franz Kafka"
+        ],
+        "publishedDate": "2021-04",
+        "description": "The Metamorphosis is a novella written by Franz Kafka which was first published in 1915. One of Kafka best known works, The Metamorphosis tells the story of salesman Gregor Samsa who wakes one morning to find himself inexplicably transformed into a huge insect subsequently struggling to adjust to this new condition. The novella has been widely discussed among literary critics, with differing interpretations being offered.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798731624145"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 72,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=FE1dzgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=FE1dzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=FE1dzgEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=FE1dzgEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Metamorphosis_Annotated.html?hl=&id=FE1dzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FE1dzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "One of Kafka best known works, The Metamorphosis tells the story of salesman Gregor Samsa who wakes one morning to find himself inexplicably transformed into a huge insect subsequently struggling to adjust to this new condition."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "rZ8WMQAACAAJ",
+      "etag": "X1AIYA9B9AA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/rZ8WMQAACAAJ",
+      "volumeInfo": {
+        "title": "Metamorphosis",
+        "authors": [
+          "Franz Kafka"
+        ],
+        "publisher": "Createspace Independent Publishing Platform",
+        "publishedDate": "2016-12-05",
+        "description": "The Metamorphosis (German: Die Verwandlung, also sometimes translated as The Transformation) is a novella by Franz Kafka, first published in 1915. It has been called one of the seminal works of fiction of the 20th century and is studied in colleges and universities across the Western world. The story begins with a traveling salesman, Gregor Samsa, waking to find himself transformed (metamorphosed) into a large, monstrous insect-like creature. The cause of Gregor's transformation is never revealed, and Kafka himself never gave an explanation. The rest of Kafka's novella deals with Gregor's attempts to adjust to his new condition as he deals with being burdensome to his parents and sister, who are repelled by the horrible, verminous creature Gregor has become.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1540853233"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781540853233"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 126,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=rZ8WMQAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=rZ8WMQAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=rZ8WMQAACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=rZ8WMQAACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Metamorphosis.html?hl=&id=rZ8WMQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=rZ8WMQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The story begins with a traveling salesman, Gregor Samsa, waking to find himself transformed (metamorphosed) into a large, monstrous insect-like creature."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "DRsfzgEACAAJ",
+      "etag": "yueKIf/mqnE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/DRsfzgEACAAJ",
+      "volumeInfo": {
+        "title": "The Metamorphosis Illustrated",
+        "authors": [
+          "Franz Kafka"
+        ],
+        "publisher": "Independently Published",
+        "publishedDate": "2020-12-19",
+        "description": "The Metamorphosis (German: Die Verwandlung) is a novella written by Franz Kafka which was first published in 1915. One of Kafka's best-known works, The Metamorphosis tells the story of salesman Gregor Samsa who wakes one morning to find himself inexplicably transformed into a huge insect (German ungeheures Ungeziefer, literally \"monstrous vermin\"), subsequently struggling to adjust to this new condition. The novella has been widely discussed among literary critics, with differing interpretations being offered",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798583681532"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 72,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=DRsfzgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=DRsfzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=DRsfzgEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=DRsfzgEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Metamorphosis_Illustrated.html?hl=&id=DRsfzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=DRsfzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "One of Kafka&#39;s best-known works, The Metamorphosis tells the story of salesman Gregor Samsa who wakes one morning to find himself inexplicably transformed into a huge insect (German ungeheures Ungeziefer, literally &quot;monstrous vermin&quot;), ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "l7SzvwEACAAJ",
+      "etag": "D52GNTPjGIU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/l7SzvwEACAAJ",
+      "volumeInfo": {
+        "title": "The Metamorphosis",
+        "subtitle": "A New Translation, Texts and Contexts, Criticism",
+        "authors": [
+          "Franz Kafka"
+        ],
+        "publisher": "W. W. Norton",
+        "publishedDate": "2016",
+        "description": "Franz Kafka's 1915 novella of nightmarish transformation became a worldwide classic and remains a century later one of the most widely read works of fiction in the world. This new and acclaimed translation is accompanied by possible inspirations and critical analysis of Gregor Samsa's strange story.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0393923207"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780393923209"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=l7SzvwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=l7SzvwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=l7SzvwEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=l7SzvwEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Metamorphosis.html?hl=&id=l7SzvwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=l7SzvwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Franz Kafka&#39;s 1915 novella of nightmarish transformation became a worldwide classic and remains a century later one of the most widely read works of fiction in the world."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "0PmjzgEACAAJ",
+      "etag": "JN/jdsphPDc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0PmjzgEACAAJ",
+      "volumeInfo": {
+        "title": "The Metamorphosis by Franz Kafka Annotated",
+        "authors": [
+          "Franz Kafka"
+        ],
+        "publishedDate": "2021-04-02",
+        "description": "Gregor Samsa wakes up to find that he has been transformed into a giant insect. Gregor briefly examines his new body, but wonders only momentarily about what has happened to him. His attention quickly switches to observing his room, which he finds very ordinary but a bit small, and a framed magazine clipping of a woman in fur hanging up on the wall. Since he can't turn on his side, Gregor cannot fall asleep, so instead he begins thinking about his job. He is a traveling salesman, and he hates traveling because he dislikes worrying and getting up early. Gregor's chief at work is extremely tyrannical, and Gregor wants to quit the job but cannot do so until he has paid off the debts that his parents owe the chief.Gregor wants to get up to go to work, but suddenly realizes that he is already late and must have missed the alarm. He can't call in sick because he has not missed a day of work in five years and it would look suspicious. Gregor's mother calls to him, and he answers her, noticing that his voice is changing. Gregor's father and Grete, his sister, realize that he is still at home and try to enter his room, but he has locked his doors and they can't get in. Gregor attempts to get out of bed, but finds this very difficult. He realizes that he is now very late, and lies back hoping that some clear thinking will resolve the situation. Suddenly the doorbell rings and the chief clerk comes into the apartment. Angry that his firm sends the chief clerk himself if he is only a little late, Gregor finally swings himself out of bed.As the family entreats Gregor to open the door, he refuses. Mrs. Samsa insists that Gregor must be ill or he would not be acting like this. The chief clerk loses his temper and tells Gregor that he is shocked by his attitude, insisting that his position in the company is not unassailable because his work has been poor lately. Gregor is angered by this speech, and insists that he is simply feeling slightly indisposed but will soon return to work. He retorts that his business has not been bad lately. Because of the changes in Gregor's voice, no one outside understands a word he says. Fearing he is ill, his parents send Grete and the servant girl to get the doctor and the locksmith. With great difficulty Gregor manages to open the door by himself.Seeing Gregor, the chief clerk backs away while his father begins to weep. Gregor begs the chief clerk to explain the situation at the office and to stand up for him. He says that he will gladly come back to work and asks the chief clerk not to leave without agreeing with him. Gregor tries to stop the clerk so as to keep him from leaving with such a negative view of things, but then his mother, backing away, knocks over a coffee pot, causing a commotion and giving the chief clerk an opportunity to get away. Gregor's father picks up a walking stick to drive Gregor back into his room. Gregor gets stuck in the doorway, and his father shoves him through, injuring him in the process, and slams the door behind him.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798732223118"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 65,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=0PmjzgEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=0PmjzgEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Metamorphosis_by_Franz_Kafka_Annotat.html?hl=&id=0PmjzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0PmjzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Gregor Samsa wakes up to find that he has been transformed into a giant insect."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "sJb1zQEACAAJ",
+      "etag": "RQPFnO1GZjg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/sJb1zQEACAAJ",
+      "volumeInfo": {
+        "title": "The Metamorphosis by Franz Kafka",
+        "authors": [
+          "Franz Kafka"
+        ],
+        "publishedDate": "2020-10-18",
+        "description": "Since his death in 1924, Kafka has come to be regarded as one of the greatest modern writers, one whose work brilliantly explores the anxiety, futility, and complexity of modern life. The precision and clarity of Kafka's style, its powerful symbolism, and his existential exploration of the human condition have given his work universal significance. In addition to the title selection, considered by many critics Kafka's most perfect work, this collection includes \"The Judgment,\" \"In the Penal Colony,\" \"A Country Doctor,\" and \"A Report to an Academy.\"",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798699607310"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 40,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=sJb1zQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=sJb1zQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=sJb1zQEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=sJb1zQEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Metamorphosis_by_Franz_Kafka.html?hl=&id=sJb1zQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=sJb1zQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "In addition to the title selection, considered by many critics Kafka&#39;s most perfect work, this collection includes &quot;The Judgment,&quot; &quot;In the Penal Colony,&quot; &quot;A Country Doctor,&quot; and &quot;A Report to an Academy.&quot;"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "eHz0zQEACAAJ",
+      "etag": "3Udpt8OMjck",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/eHz0zQEACAAJ",
+      "volumeInfo": {
+        "title": "Metamorphosis by Franz Kafka",
+        "subtitle": "Franz Kafka Short Stories",
+        "authors": [
+          "Franz Kafka"
+        ],
+        "publishedDate": "2020-10-07",
+        "description": "The Metamorphosis is a novella by Franz Kafka, first published in 1915. It has been cited as one of the seminal works of fiction of the 20th century and is studied in colleges and universities across the Western world. The story begins with a traveling salesman, Gregor Samsa, waking to find himself transformed (metamorphosed) into a large, monstrous insect-like creature. The cause of Samsa's transformation is never revealed, and Kafka himself never gave an explanation. The rest of Kafka's novella deals with Gregor's attempts to adjust to his new condition as he deals with being burdensome to his parents and sister, who are repulsed by the horrible, verminous creature Gregor has become.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798694961288"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 49,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=eHz0zQEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=eHz0zQEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Metamorphosis_by_Franz_Kafka.html?hl=&id=eHz0zQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=eHz0zQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The Metamorphosis is a novella by Franz Kafka, first published in 1915. It has been cited as one of the seminal works of fiction of the 20th century and is studied in colleges and universities across the Western world."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "4MPCrQEACAAJ",
+      "etag": "tWylyj1Zf10",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/4MPCrQEACAAJ",
+      "volumeInfo": {
+        "title": "Metamorphosis in Plain and Simple English",
+        "subtitle": "(a Modern Translation and the Original Version)",
+        "authors": [
+          "Franz Kafka",
+          "BookCaps"
+        ],
+        "publisher": "CreateSpace",
+        "publishedDate": "2014-11-10",
+        "description": "A business man wakes up and discovers he has been turned into a cockroach of sorts! Beginnings don't get much better then that! Unfortunately, a hundred years has made most translations of Kafka's classic work feel a bit dated. BookCaps can help with this fresh translation for the modern reader. If you have struggled in the past reading Kafka, then BookCaps can help you out. This book is a modern translation of The Metamorphosis. The original text is also presented in the book, along with a comparable version of both text. We all need refreshers every now and then. Whether you are a student trying to cram for that big final, or someone just trying to understand a book more, BookCaps can help. We are a small, but growing company, and are adding titles every month. Visit BookCaps.com to find out more.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1503183998"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781503183995"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 112,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=4MPCrQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=4MPCrQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=4MPCrQEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=4MPCrQEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Metamorphosis_in_Plain_and_Simple_Englis.html?hl=&id=4MPCrQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=4MPCrQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book is a modern translation of The Metamorphosis.The original text is also presented in the book, along with a comparable version of both text.We all need refreshers every now and then."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "i_U9zgEACAAJ",
+      "etag": "QeJAL5UOelk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/i_U9zgEACAAJ",
+      "volumeInfo": {
+        "title": "Metamorphosis by Annotated Edition",
+        "subtitle": "Franz Kafka",
+        "authors": [
+          "Franz Kafka"
+        ],
+        "publishedDate": "2021-02-11",
+        "description": "Kafka wrote The Metamorphosis in 1912, the year he felt his creativity finally taking a definite form. It was one of fairly few works Kafka was to publish in his lifetime. In 1913 he turned down an offer to publish the story, possibly because he was saving it for a book he was planning called Sons. A year later he sent the book to a friend who was prevented from publishing it by his conservative editors. Finally, The Metamorphosis appeared in print in 1915, after Kafka asked a publisher to put it out in a very unusual display of concern for publication.The writing process on this novel was laborious, taking three weeks in November and December, and the final product turned out to be the longest work Kafka ever completed in his life. The novel is clearly highly autobiographical in its content. To shed some light on the driving themes, we should make a brief examination of Kafka's life, his beliefs, and his ideas on writing. The actual conditions of his life, especially his family life, are certainly a model for the family interactions of the novel, and the form of the story comes from Kafka's watching of a play.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798708006622"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 83,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=i_U9zgEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=i_U9zgEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Metamorphosis_by_Annotated_Edition.html?hl=&id=i_U9zgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=i_U9zgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "In 1913 he turned down an offer to publish the story, possibly because he was saving it for a book he was planning called Sons. A year later he sent the book to a friend who was prevented from publishing it by his conservative editors."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "jOFwzgEACAAJ",
+      "etag": "/cYNbwqgoR4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/jOFwzgEACAAJ",
+      "volumeInfo": {
+        "title": "The Metamorphosis By Franz Kafka Annotated (Penguin Classics)",
+        "authors": [
+          "Franz Kafka"
+        ],
+        "publishedDate": "2021-05-04",
+        "description": "The Metamorphosis is a novella written by Franz Kafka which was first published in 1915. One of Kafka best known works, The Metamorphosis tells the story of salesman Gregor Samsa who wakes one morning to find himself inexplicably transformed into a huge insect subsequently struggling to adjust to this new condition. The novella has been widely discussed among literary critics, with differing interpretations being offered.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798748623308"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 62,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=jOFwzgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=jOFwzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=jOFwzgEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=jOFwzgEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Metamorphosis_By_Franz_Kafka_Annotat.html?hl=&id=jOFwzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=jOFwzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "One of Kafka best known works, The Metamorphosis tells the story of salesman Gregor Samsa who wakes one morning to find himself inexplicably transformed into a huge insect subsequently struggling to adjust to this new condition."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "JdKxoQEACAAJ",
+      "etag": "8y0i/2c7W2M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/JdKxoQEACAAJ",
+      "volumeInfo": {
+        "title": "The Metamorphosis",
+        "subtitle": "Original and Unabridged",
+        "authors": [
+          "Franz Kafka"
+        ],
+        "publisher": "Createspace Independent Publishing Platform",
+        "publishedDate": "2014-09-05",
+        "description": "The Metamorphosis (German, Die Verwandlung), a novella by Franz Kafka is cited as one of the seminal works of fiction of the 20th century and is studied in colleges and universities across the Western world. Gregor Samsa, a traveling salesman, wakes to find himself transformed (metamorphosed) into a large, monstrous insect-like creature. The cause of Gregor's transformation is never revealed, and Kafka himself never gave an explanation. The novella deals with Gregor's attempts to adjust to his new condition as he deals with being burdensome to his parents and sister, who are repulsed by the horrible, verminous creature Gregor has become.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1499744404"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781499744408"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=JdKxoQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=JdKxoQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=JdKxoQEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=JdKxoQEACAAJ&dq=intitle:A+metamorfose+inauthor:Kafka,+Franz+and+Carone,+Modesto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Metamorphosis.html?hl=&id=JdKxoQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=JdKxoQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The Metamorphosis (German, Die Verwandlung), a novella by Franz Kafka is cited as one of the seminal works of fiction of the 20th century and is studied in colleges and universities across the Western world."
+      }
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "XVvkCQAAQBAJ",
+      "etag": "Kia3yh8XDVY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/XVvkCQAAQBAJ",
+      "volumeInfo": {
+        "title": "O sol é para todos",
+        "authors": [
+          "Harper Lee"
+        ],
+        "publisher": "Editora José Olympio",
+        "publishedDate": "2015-06-12",
+        "description": "A nova edição revista de um dos maiores clássicos da literatura mundial. Harper Lee nos apresenta um livro emblemático sobre racismo e injustiça, que marca seus leitores desde a sua primeira publicação e mostra seu valor até hoje. O sol é para todos conta a história de um advogado branco que defende um homem negro acusado de estuprar uma mulher branca nos Estados Unidos dos anos 1930 e enfrenta represálias da comunidade racista. O livro é narrado pela sensível Scout, filha do advogado e ainda criança na época. Uma história atemporal sobre tolerância, perda da inocência e conceito de justiça.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788503012645"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8503012642"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 386,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 3.5,
+        "ratingsCount": 3,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.31.27.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=XVvkCQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=XVvkCQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=XVvkCQAAQBAJ&printsec=frontcover&dq=intitle:O+sol+%C3%A9+para+todos+inauthor:Harper+Lee&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=XVvkCQAAQBAJ&dq=intitle:O+sol+%C3%A9+para+todos+inauthor:Harper+Lee&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_sol_%C3%A9_para_todos.html?hl=&id=XVvkCQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_sol_%C3%A9_para_todos-sample-epub.acsm?id=XVvkCQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_sol_%C3%A9_para_todos-sample-pdf.acsm?id=XVvkCQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=XVvkCQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O sol é para todos conta a história de um advogado branco que defende um homem negro acusado de estuprar uma mulher branca nos Estados Unidos dos anos 1930 e enfrenta represálias da comunidade racista."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "XVvkCQAAQBAJ",
+      "etag": "XfEVdkPwq2k",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/XVvkCQAAQBAJ",
+      "volumeInfo": {
+        "title": "O sol é para todos",
+        "authors": [
+          "Harper Lee"
+        ],
+        "publisher": "Editora José Olympio",
+        "publishedDate": "2015-06-12",
+        "description": "A nova edição revista de um dos maiores clássicos da literatura mundial. Harper Lee nos apresenta um livro emblemático sobre racismo e injustiça, que marca seus leitores desde a sua primeira publicação e mostra seu valor até hoje. O sol é para todos conta a história de um advogado branco que defende um homem negro acusado de estuprar uma mulher branca nos Estados Unidos dos anos 1930 e enfrenta represálias da comunidade racista. O livro é narrado pela sensível Scout, filha do advogado e ainda criança na época. Uma história atemporal sobre tolerância, perda da inocência e conceito de justiça.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788503012645"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8503012642"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 386,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 3.5,
+        "ratingsCount": 3,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.31.27.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=XVvkCQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=XVvkCQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=XVvkCQAAQBAJ&pg=PT171&dq=intitle:O+sol+%C3%A9+para+todos+inauthor:Harper+Lee&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=XVvkCQAAQBAJ&dq=intitle:O+sol+%C3%A9+para+todos+inauthor:Harper+Lee&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_sol_%C3%A9_para_todos.html?hl=&id=XVvkCQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_sol_%C3%A9_para_todos-sample-epub.acsm?id=XVvkCQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_sol_%C3%A9_para_todos-sample-pdf.acsm?id=XVvkCQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=XVvkCQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Harper \u003cb\u003eLee\u003c/b\u003e. maneiras eram do tempo dos barcos fluviais e do colégio interno; aprovava e defendia \u003cb\u003etodos\u003c/b\u003e os princípios morais e era uma fofoqueira incurável. Quando ela frequentava a escola, a palavra “insegurança” ainda não constava dos&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "85oLzQEACAAJ",
+      "etag": "ndyIy64OGao",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/85oLzQEACAAJ",
+      "volumeInfo": {
+        "title": "O sol e para todos",
+        "authors": [
+          "Harper Lee"
+        ],
+        "publishedDate": "1963",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:816812485"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 314,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=85oLzQEACAAJ&dq=intitle:O+sol+%C3%A9+para+todos+inauthor:Harper+Lee&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=85oLzQEACAAJ&dq=intitle:O+sol+%C3%A9+para+todos+inauthor:Harper+Lee&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_sol_e_para_todos.html?hl=&id=85oLzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=85oLzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

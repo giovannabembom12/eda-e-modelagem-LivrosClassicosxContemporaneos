@@ -1,0 +1,656 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 8,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "Z6XfuQAACAAJ",
+      "etag": "oJ4QzfR1sRM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Z6XfuQAACAAJ",
+      "volumeInfo": {
+        "title": "O céu dos suicidas",
+        "authors": [
+          "Ricardo Lísias"
+        ],
+        "publishedDate": "2012-01-01",
+        "description": "Este é um romance com fundo autobiográfico, em que Ricardo Lísias relata o suicídio de André, um amigo de longa data. O personagem principal é um colecionador, que não coleciona nada há anos, mas presta serviços de consultoria a colecionadores. Enquanto ele relata sua história, a intercala com a de André.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8579621259"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788579621253"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 186,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Z6XfuQAACAAJ&dq=intitle:O+c%C3%A9u+dos+suicidas+inauthor:Ricardo+L%C3%ADsias&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Z6XfuQAACAAJ&dq=intitle:O+c%C3%A9u+dos+suicidas+inauthor:Ricardo+L%C3%ADsias&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_c%C3%A9u_dos_suicidas.html?hl=&id=Z6XfuQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Z6XfuQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "UY0xBQAAQBAJ",
+      "etag": "SRuz1bfEBrA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UY0xBQAAQBAJ",
+      "volumeInfo": {
+        "title": "Delegado Tobias 1",
+        "subtitle": "O assassinato do autor",
+        "authors": [
+          "Ricardo Lísias"
+        ],
+        "publisher": "eGaláxia Ebooks",
+        "publishedDate": "2014-11-06",
+        "description": "Primeira de cinco partes do e-folhetim Delegado Tobias. Entenda como tudo começou. Ricardo Lísias morreu. Ricardo Lísias é acusado de assassinato. Quem é Ricardo Lísias? Escritores, críticos literários e jornalistas aparecem como personagens nessa narrativa cheia de humor e mistério, que coloca em questão o próprio entendimento da criação literária neste início de século XXI.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788567080963"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8567080967"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 34,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.8.7.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=UY0xBQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=UY0xBQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=UY0xBQAAQBAJ&printsec=frontcover&dq=intitle:O+c%C3%A9u+dos+suicidas+inauthor:Ricardo+L%C3%ADsias&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=UY0xBQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=UY0xBQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=UY0xBQAAQBAJ&rdid=book-UY0xBQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Delegado_Tobias_1-sample-epub.acsm?id=UY0xBQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UY0xBQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Primeira de cinco partes do e-folhetim Delegado Tobias. Entenda como tudo começou. Ricardo Lísias morreu. Ricardo Lísias é acusado de assassinato. Quem é Ricardo Lísias?"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "uvljEAAAQBAJ",
+      "etag": "lEN1+uQ8Pe4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/uvljEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Uma dor perfeita",
+        "authors": [
+          "Ricardo Lísias"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2022-04-26",
+        "description": "Um romance impressionante sobre os efeitos da pandemia e sobre uma família que, à beira do fim, permanece unida. Internado com uma grave infecção de covid-19, Ricardo Lísias fala do delírio e da dor, da angústia dos médicos e dos pacientes, e da possibilidade de nunca mais rever o filho, em uma narrativa impactante e emocional. \"Um leve mal-estar. Estou com aquela variante que não faz nada\", diz o narrador neste romance, momentos antes de ser internado na unidade de tratamento intensivo para covid-19 de um hospital em São Paulo. Nos instantes seguintes, ele irá sofrer um colapso pulmonar que o levará ao delírio, à dor, e ao medo diante da morte. Em Uma dor perfeita, Ricardo Lísias narra o período em que esteve de fato internado, oscilando entre a consciência e o devaneio. Ele descreve a luta de médicos e enfermeiros, e a angústia pelos pacientes que não sobreviveram. Fala das dificuldades de recuperação e mostra como, mesmo depois do trauma, a doença deixa marcas profundas na relação com os outros. Mas o livro é, acima de tudo, a narrativa de um pai. Um pai que, em seu delírio, vê a esposa com os olhos \"de pedra\", o filho com o rosto \"embaçado\", e teme nunca mais encontrá-los.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557824351"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "655782435X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 120,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=uvljEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=uvljEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=uvljEAAAQBAJ&printsec=frontcover&dq=intitle:O+c%C3%A9u+dos+suicidas+inauthor:Ricardo+L%C3%ADsias&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=uvljEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=uvljEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.15,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=uvljEAAAQBAJ&rdid=book-uvljEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6150000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Uma_dor_perfeita-sample-epub.acsm?id=uvljEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Uma_dor_perfeita-sample-pdf.acsm?id=uvljEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=uvljEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em Uma dor perfeita, Ricardo Lísias narra o período em que esteve de fato internado, oscilando entre a consciência e o devaneio. Ele descreve a luta de médicos e enfermeiros, e a angústia pelos pacientes que não sobreviveram."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ZQc1AAAAQBAJ",
+      "etag": "s6QWOP+HOzo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZQc1AAAAQBAJ",
+      "volumeInfo": {
+        "title": "Divórcio",
+        "authors": [
+          "Ricardo Lísias"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2013-07-31",
+        "description": "Em agosto de 2011, casado há 4 meses, o narrador de Divórcio encontra acidentalmente o diário da esposa em que, entre outras coisas, ela escreve: \"O Ricardo é patético, qualquer criança teria vergonha de ter um pai desse. Casei com um homem que não viveu.\". \"Depois de quatro dias sem dormir, achei que tivesse morrido\", o narrador, Ricardo Lísias, desabafa. A partir de então, descreve o que chama de \"seu desmoronamento\" e a tentativa de compreender o que o levou ao ponto crítico. A literatura, e treinos de corrida cada vez mais intensos, servem para que alguma lucidez retorne a sua vida. Mas nem sempre é possível explicar friamente o que ocorreu, dar ordem aos sentimentos conflitantes, à dor e à obsessão, ao desejo de esquecer. É isso o que torna Divórcio um romance sem paralelos. Num fluxo emocionante, numa reconstrução ficcional da memória, o autor ultrapassa os limites da autoficção e alcança um novo terreno, em que a literatura — a literatura combativa, desafiadora — tem a última palavra.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788579622380"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8579622387"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 207,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.9.10.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ZQc1AAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ZQc1AAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ZQc1AAAAQBAJ&dq=intitle:O+c%C3%A9u+dos+suicidas+inauthor:Ricardo+L%C3%ADsias&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ZQc1AAAAQBAJ&dq=intitle:O+c%C3%A9u+dos+suicidas+inauthor:Ricardo+L%C3%ADsias&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Div%C3%B3rcio.html?hl=&id=ZQc1AAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZQc1AAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em agosto de 2011, casado há 4 meses, o narrador de Divórcio encontra acidentalmente o diário da esposa em que, entre outras coisas, ela escreve: &quot;O Ricardo é patético, qualquer criança teria vergonha de ter um pai desse."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "UA6cBAAAQBAJ",
+      "etag": "TtN5dpG/cdQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UA6cBAAAQBAJ",
+      "volumeInfo": {
+        "title": "Delegado Tobias 3",
+        "subtitle": "O começo da fama",
+        "authors": [
+          "Ricardo Lísias"
+        ],
+        "publisher": "e-galáxia",
+        "publishedDate": "2014-09-25",
+        "description": "Terceira parte do folhetim online \"Delegado Tobias\". Surge um terceiro Ricardo Lísias! O Delegado Jeremias fecha o cerco sobre os suspeitos. O Delegado Paulo Tobias, afastado do caso, entra para a carreira literária. Falso, fictício ou verdadeiro? Afinal, o chamado \"caso Lísias\" é ou não é ficção? Escritores, críticos literários e jornalistas aparecem como personagens nessa narrativa cheia de humor e mistério, que coloca em questão o próprio entendimento da criação literária neste início de século XXI.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788567080871"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8567080878"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 32,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.10.9.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=UA6cBAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=UA6cBAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=UA6cBAAAQBAJ&printsec=frontcover&dq=intitle:O+c%C3%A9u+dos+suicidas+inauthor:Ricardo+L%C3%ADsias&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=UA6cBAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=UA6cBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=UA6cBAAAQBAJ&rdid=book-UA6cBAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Delegado_Tobias_3-sample-epub.acsm?id=UA6cBAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UA6cBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Terceira parte do folhetim online &quot;Delegado Tobias&quot;. Surge um terceiro Ricardo Lísias! O Delegado Jeremias fecha o cerco sobre os suspeitos. O Delegado Paulo Tobias, afastado do caso, entra para a carreira literária."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7DgqDwAAQBAJ",
+      "etag": "nPI+fYxAN6o",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7DgqDwAAQBAJ",
+      "volumeInfo": {
+        "title": "A vista particular",
+        "authors": [
+          "Ricardo Lísias"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2016-10-14",
+        "description": "A improvável parceria entre um artista plástico recluso e um traficante dará início a uma das jornadas mais absurdas e cômicas da literatura brasileira. José de Arariboia é um artista relativamente bem-sucedido. Sua série de quadros sobre o Rio de Janeiro fez algum sucesso, e ele está prestes a montar sua primeira exposição individual. Mas tudo muda quando ele é visto subindo a favela do Pavão-Pavãozinho. Ninguém sabe o que acontece por lá. Na volta, uma inesperada performance deixa as pessoas em delírio. O que poderia ter sido uma catástrofe se transforma em sensação. Filmado pelos pedestres, o acontecimento se torna um fenômeno na internet, e Arariboia arma uma parceria com Biribó, o traficante do morro, que está disposto a ajudar o artista em uma nova e ousada ideia. Mescla de sátira feroz e crítica social, A vista particular é um livro que leva ao limite — e nos faz questionar — os absurdos do cotidiano.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543807478"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8543807476"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 116,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.2.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=7DgqDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=7DgqDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=7DgqDwAAQBAJ&dq=intitle:O+c%C3%A9u+dos+suicidas+inauthor:Ricardo+L%C3%ADsias&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=7DgqDwAAQBAJ&dq=intitle:O+c%C3%A9u+dos+suicidas+inauthor:Ricardo+L%C3%ADsias&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_vista_particular.html?hl=&id=7DgqDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7DgqDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Mescla de sátira feroz e crítica social, A vista particular é um livro que leva ao limite — e nos faz questionar — os absurdos do cotidiano."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vYMzEAAAQBAJ",
+      "etag": "kAJkHsmkgWs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vYMzEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Diário da catástrofe brasileira: Ano II",
+        "subtitle": "Um genocídio escancarado",
+        "authors": [
+          "Ricardo Lísias"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2021-07-12",
+        "description": "Ricardo Lísias retorna em Diário da catástrofe brasileira: Ano II evidenciando o projeto de genocídio e negacionismo que fez do Brasil um recordista de mortes na pandemia de Covid-19 Se, no Diário da catástrofe brasileira: Ano I, Ricardo Lísias mostra como o Brasil assistiu à destruição de sua imagem no exterior com o isolamento político, os desastres ambientais e as declarações absurdas do (des)governo Bolsonaro em seu início, neste Ano II o autor evidencia como o país se tornou sinônimo de morte, com o cumprimento eficaz das tétricas promessas de campanha feitas pelo presidente da República. Em um inspirado resumo do que foi o ano de 2020, Ricardo Lísias mostra como uma catástrofe foi preparada no Brasil: a disseminação de um vírus contagioso e letal ofereceu ao presidente da República a oportunidade para um genocídio – calma e organizadamente preparado, à luz do dia e sem nenhum tipo de oposição efetiva. A cuidadosa negligência com que o governo federal tratou a pandemia, na verdade, obedece ao plano que seu líder já anunciava na campanha de 2018. Embora atracado aos fatos do presente, este Diário não é um livro passageiro: diluindo a fronteira entre os gêneros literários, forçando os limites que estabelecem a diferença artificial entre arte e realidade, Lísias dá mais um passo em sua obra radical e confessadamente voltada para lidar com os problemas mais urgentes da sociedade brasileira. Com o texto cuidadoso de sempre, aqui não há contemporização, e o nome do pior candidato da história eleitoral brasileira, tristemente eleito, é trocado por seu correlato direto: a Morte. O segundo ano do diário de um dos escritores mais elogiados da literatura contemporânea é um livro doloroso, às vezes violento e outras trágico, mas necessário.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555873160"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555873167"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 484,
+        "printType": "BOOK",
+        "categories": [
+          "History"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=vYMzEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=vYMzEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=vYMzEAAAQBAJ&dq=intitle:O+c%C3%A9u+dos+suicidas+inauthor:Ricardo+L%C3%ADsias&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=vYMzEAAAQBAJ&dq=intitle:O+c%C3%A9u+dos+suicidas+inauthor:Ricardo+L%C3%ADsias&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Di%C3%A1rio_da_cat%C3%A1strofe_brasileira_Ano_II.html?hl=&id=vYMzEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vYMzEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Ricardo Lísias retorna em Diário da catástrofe brasileira: Ano II evidenciando o projeto de genocídio e negacionismo que fez do Brasil um recordista de mortes na pandemia de Covid-19 Se, no Diário da catástrofe brasileira: Ano I, ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "StfpDwAAQBAJ",
+      "etag": "+LQSz3Ypkms",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/StfpDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Diário da catástrofe brasileira",
+        "subtitle": "Ano I – O inimaginável foi eleito",
+        "authors": [
+          "Ricardo Lísias"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2020-07-13",
+        "description": "Ainda na noite de 28 de outubro de 2018 — quando 57 mihões, 796 mil e 986 brasileiros fizeram o inimaginável e depositara na urna o voto em um candidato que não tinha nenhum programa de governo organizado, havia feito declarações racistas, machistas e homofóbicas e elogiara abertamente torturadores e a ditadura militar —, o escritor Ricardo Lísias começou este Diário da catástrofe brasileira, que, obsessivamente, não largou até hoje. Pouco mais de um ano depois, a polícia tornou-se ainda mais violenta, casos de censura voltaram às artes, o Brasil virou motivo de piada no mundo, o desmatamento atingiu índices mais do que alarmantes, centenas de agrotóxicos foram liberados para uso, a população é estimulada a não acreditar em dados científicos, a agressão à imprensa por parte do governo é corriqueira e a economia, vejam só, continua em crise. O leitor encontrará aqui uma análise reveladora do material de campanha que circulou ainda antes de 2018 e que até agora não foi bem avaliado. Da mesma maneira, tanto a Operação Lava Jato quanto seu principal condutor, o ex-ministro Sérgio Moro, são vistos de forma original e surpreendente. O texto alterna momentos de assombro, outros de indignação, sem perder em nenhum momento a coerência e a necessidade (que ele parece entender como uma obrigação) de achar sentido para o sucesso daquele que foi, nas palavras de Lísias, \"o pior candidato da história eleitoral brasileira\". Não há nenhuma condescendência: se sobram muitas críticas à imprensa, por exemplo, Lísias avalia seu próprio comportamento, e o de seu meio, ao mesmo tempo em que desenvolve hipóteses sobre arte, sociedade e cultura. As páginas do Diário da catástrofe brasileira se desenvolvem sem que as principais conjunções adversativas sejam usadas. Para o autor, definitivamente, passou da hora do mas, porém, todavia, no entanto e contudo. E este é só um exemplo da originalidade deste livro às vezes assustador, outras, engraçado, e sempre ousado e esclarecedor.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555870657"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555870656"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 416,
+        "printType": "BOOK",
+        "categories": [
+          "Political Science"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.8.8.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=StfpDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=StfpDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=StfpDwAAQBAJ&dq=intitle:O+c%C3%A9u+dos+suicidas+inauthor:Ricardo+L%C3%ADsias&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=StfpDwAAQBAJ&dq=intitle:O+c%C3%A9u+dos+suicidas+inauthor:Ricardo+L%C3%ADsias&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Di%C3%A1rio_da_cat%C3%A1strofe_brasileira.html?hl=&id=StfpDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=StfpDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Ainda na noite de 28 de outubro de 2018 — quando 57 mihões, 796 mil e 986 brasileiros fizeram o inimaginável e depositara na urna o voto em um candidato que não tinha nenhum programa de governo organizado, havia feito declarações ..."
+      }
+    }
+  ]
+}

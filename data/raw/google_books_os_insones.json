@@ -1,0 +1,139 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "NAgeAQAAIAAJ",
+      "etag": "bJIuTv9ZUX0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/NAgeAQAAIAAJ",
+      "volumeInfo": {
+        "title": "Os insones",
+        "authors": [
+          "Tony Bellotto"
+        ],
+        "publisher": "Companhia Das Letras",
+        "publishedDate": "2007",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105131866043"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 252,
+        "printType": "BOOK",
+        "categories": [
+          "Portuguese language"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "3.6.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=NAgeAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=NAgeAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=NAgeAQAAIAAJ&q=intitle:Os+insones+inauthor:bellotto,+tony&dq=intitle:Os+insones+inauthor:bellotto,+tony&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=NAgeAQAAIAAJ&dq=intitle:Os+insones+inauthor:bellotto,+tony&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Os_insones.html?hl=&id=NAgeAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=NAgeAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "\u003cb\u003eTony\u003c/b\u003e Bellotto. chover . Zé Luís trabalhava no centro , mas era um homem do subúrbio . Um solitário que vivia num sobrado espaçoso em Duque de Caxias , com quartos intactos à espera dos filhos nas férias . Um homem que matava o tempo&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "NAgeAQAAIAAJ",
+      "etag": "ddXJVYHLumk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/NAgeAQAAIAAJ",
+      "volumeInfo": {
+        "title": "Os insones",
+        "authors": [
+          "Tony Bellotto"
+        ],
+        "publisher": "Companhia Das Letras",
+        "publishedDate": "2007",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105131866043"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 252,
+        "printType": "BOOK",
+        "categories": [
+          "Portuguese language"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "3.6.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=NAgeAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=NAgeAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=NAgeAQAAIAAJ&q=intitle:Os+insones+inauthor:bellotto,+tony&dq=intitle:Os+insones+inauthor:bellotto,+tony&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=NAgeAQAAIAAJ&dq=intitle:Os+insones+inauthor:bellotto,+tony&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Os_insones.html?hl=&id=NAgeAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=NAgeAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

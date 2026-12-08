@@ -1,0 +1,156 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "WzXTAgAAQBAJ",
+      "etag": "k0zvgDxqK2o",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WzXTAgAAQBAJ",
+      "volumeInfo": {
+        "title": "O condenado",
+        "authors": [
+          "Bernard Cornwell"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2014-02-10",
+        "description": "Em O CONDENADO, Cornwell construiu um thriller de mistério que o consagrou como um dos principais escritores históricos da atualidade. Sua descrição dos enforcamentos é impressionante, assim como os detalhes da crueldade nas prisões inglesas do século XIX. Por meio de criteriosa pesquisa histórica e da narrativa envolvente com a qual disseca a vida de seus personagens, o autor acompanha o fim da guerra entre Inglaterra e França. Rider Sandman — um dos heróis de Waterloo — volta para casa e encontra um país corrupto, pobre, repleto de conflitos sociais e onde o cadafalso se tornou sinônimo de justiça.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501102225"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501102229"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 451,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "3.27.26.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=WzXTAgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=WzXTAgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=WzXTAgAAQBAJ&printsec=frontcover&dq=intitle:O+condenado+inauthor:cornwell,+bernard&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=WzXTAgAAQBAJ&dq=intitle:O+condenado+inauthor:cornwell,+bernard&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_condenado.html?hl=&id=WzXTAgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_condenado-sample-epub.acsm?id=WzXTAgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_condenado-sample-pdf.acsm?id=WzXTAgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WzXTAgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em O CONDENADO, Cornwell construiu um thriller de mistério que o consagrou como um dos principais escritores históricos da atualidade."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "WzXTAgAAQBAJ",
+      "etag": "YH6A7x0stIQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WzXTAgAAQBAJ",
+      "volumeInfo": {
+        "title": "O condenado",
+        "authors": [
+          "Bernard Cornwell"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2014-02-10",
+        "description": "Em O CONDENADO, Cornwell construiu um thriller de mistério que o consagrou como um dos principais escritores históricos da atualidade. Sua descrição dos enforcamentos é impressionante, assim como os detalhes da crueldade nas prisões inglesas do século XIX. Por meio de criteriosa pesquisa histórica e da narrativa envolvente com a qual disseca a vida de seus personagens, o autor acompanha o fim da guerra entre Inglaterra e França. Rider Sandman — um dos heróis de Waterloo — volta para casa e encontra um país corrupto, pobre, repleto de conflitos sociais e onde o cadafalso se tornou sinônimo de justiça.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501102225"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501102229"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 451,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "3.27.26.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=WzXTAgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=WzXTAgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=WzXTAgAAQBAJ&pg=PT8&dq=intitle:O+condenado+inauthor:cornwell,+bernard&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=WzXTAgAAQBAJ&dq=intitle:O+condenado+inauthor:cornwell,+bernard&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_condenado.html?hl=&id=WzXTAgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_condenado-sample-epub.acsm?id=WzXTAgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_condenado-sample-pdf.acsm?id=WzXTAgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WzXTAgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "\u003cb\u003eBernard\u003c/b\u003e Cornwell. existe nenhum homem ou mulher que seja culpado aqui , senhor , pelo menos se a gente perguntar ! Sir Henry tentou manter a respiração curta , para não ter de inalar o miasma nauseante de excremento , suor e podridão&nbsp;..."
+      }
+    }
+  ]
+}

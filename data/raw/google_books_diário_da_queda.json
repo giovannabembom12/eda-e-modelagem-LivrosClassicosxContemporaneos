@@ -1,0 +1,65 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "CesStwAACAAJ",
+      "etag": "9vt4ZHFHXSs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/CesStwAACAAJ",
+      "volumeInfo": {
+        "title": "Diário da queda",
+        "authors": [
+          "Michel Laub"
+        ],
+        "publisher": "Companhia Das Letras",
+        "publishedDate": "2011-01-01",
+        "description": "Um garoto de treze anos se machuca numa festa de aniversário. Quando adulto, um de seus colegas narra o episódio. A partir das motivações do que se revela mais que um acidente, cujas consequências se projetam em diversos fatos de sua vida nas décadas seguintes - a adolescência conturbada, uma mudança de cidade, um casamento em crise -, ele constrói uma reflexão sobre identidade, afeto e perda. Dessa reflexão fazem parte também as trajetórias de seu pai, com quem o protagonista tem uma relação difícil, e de seu avô, sobrevivente de Auschwitz que passou anos escrevendo um diário secreto e bizarro. São três gerações, cuja história parece ser uma só; são lembranças que se juntam de maneira fragmentada, como numa lista em que os fatos carregam em si tanto inocência quanto brutalidade.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8535918175"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535918175"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 151,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=CesStwAACAAJ&dq=intitle:Di%C3%A1rio+da+queda+inauthor:Michel+Laub&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=CesStwAACAAJ&dq=intitle:Di%C3%A1rio+da+queda+inauthor:Michel+Laub&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Di%C3%A1rio_da_queda.html?hl=&id=CesStwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=CesStwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

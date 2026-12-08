@@ -1,0 +1,202 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "aXo4DwAAQBAJ",
+      "etag": "j24ff9Qg+O8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/aXo4DwAAQBAJ",
+      "volumeInfo": {
+        "title": "Enquanto os dentes",
+        "authors": [
+          "Carlos Eduardo Pereira"
+        ],
+        "publisher": "Editora Todavia S.A",
+        "publishedDate": "2017-11-01",
+        "description": "Um romance urgente sobre intolerância e marginalização de uma nova e potente voz da literatura brasileira. Uma manhã chuvosa no Rio de Janeiro. Antônio, um cadeirante negro de classe média, circula pela cidade enquanto o caminhão que carrega sua pequena mudança se afasta da casa em que ele viveu até então. De metrô, ônibus e balsa, não sem dificuldades, ele se desloca em sua cadeira de rodas capenga em direção à sua nova casa, que de nova não tem tanto assim: endividado e sem outra alternativa, Antônio está voltando à casa da sua infância, à casa do pai, a quem ele não vê há mais de vinte anos. Enquanto avança nessa odisseia particular rumo à casa dos pais, ele atravessa também um percurso memorial pelas passagens mais cruciais da sua vida: o relacionamento com seu pai – o \"Comandante\"–, os anos na Escola militar, a descoberta da homossexualidade, a carreira de fotógrafo, o acidente que o tornou paraplégico. Com uma escrita precisa e mordaz, Carlos Eduardo Pereira constrói em \"Enquanto os Dentes\" um retrato duro e necessário de um Brasil violento: não a violência das ruas, mas a agressividade da intolerância e da discriminação que se escondem dentro das próprias casas, famílias e instituições.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788593828317"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8593828310"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 105,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.7.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=aXo4DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=aXo4DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=aXo4DwAAQBAJ&printsec=frontcover&dq=intitle:Enquanto+os+dentes+inauthor:Carlos+Eduardo+Pereira&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=aXo4DwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=aXo4DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=aXo4DwAAQBAJ&rdid=book-aXo4DwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Enquanto_os_dentes-sample-epub.acsm?id=aXo4DwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Enquanto_os_dentes-sample-pdf.acsm?id=aXo4DwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=aXo4DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Com uma escrita precisa e mordaz, Carlos Eduardo Pereira constrói em &quot;Enquanto os Dentes&quot; um retrato duro e necessário de um Brasil violento: não a violência das ruas, mas a agressividade da intolerância e da discriminação que se ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "aXo4DwAAQBAJ",
+      "etag": "SrOO6/LK1Kk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/aXo4DwAAQBAJ",
+      "volumeInfo": {
+        "title": "Enquanto os dentes",
+        "authors": [
+          "Carlos Eduardo Pereira"
+        ],
+        "publisher": "Editora Todavia S.A",
+        "publishedDate": "2017-11-01",
+        "description": "Um romance urgente sobre intolerância e marginalização de uma nova e potente voz da literatura brasileira. Uma manhã chuvosa no Rio de Janeiro. Antônio, um cadeirante negro de classe média, circula pela cidade enquanto o caminhão que carrega sua pequena mudança se afasta da casa em que ele viveu até então. De metrô, ônibus e balsa, não sem dificuldades, ele se desloca em sua cadeira de rodas capenga em direção à sua nova casa, que de nova não tem tanto assim: endividado e sem outra alternativa, Antônio está voltando à casa da sua infância, à casa do pai, a quem ele não vê há mais de vinte anos. Enquanto avança nessa odisseia particular rumo à casa dos pais, ele atravessa também um percurso memorial pelas passagens mais cruciais da sua vida: o relacionamento com seu pai – o \"Comandante\"–, os anos na Escola militar, a descoberta da homossexualidade, a carreira de fotógrafo, o acidente que o tornou paraplégico. Com uma escrita precisa e mordaz, Carlos Eduardo Pereira constrói em \"Enquanto os Dentes\" um retrato duro e necessário de um Brasil violento: não a violência das ruas, mas a agressividade da intolerância e da discriminação que se escondem dentro das próprias casas, famílias e instituições.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788593828317"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8593828310"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 105,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.7.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=aXo4DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=aXo4DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=aXo4DwAAQBAJ&pg=PP1&dq=intitle:Enquanto+os+dentes+inauthor:Carlos+Eduardo+Pereira&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=aXo4DwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=aXo4DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=aXo4DwAAQBAJ&rdid=book-aXo4DwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Enquanto_os_dentes-sample-epub.acsm?id=aXo4DwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Enquanto_os_dentes-sample-pdf.acsm?id=aXo4DwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=aXo4DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Carlos \u003cb\u003eEduardo Pereira\u003c/b\u003e. enquanto os \u003cb\u003edentes\u003c/b\u003e CARLOS \u003cb\u003eEDUARDO PEREIRA\u003c/b\u003e • Carlos \u003cb\u003eEduardo Pereira\u003c/b\u003e Enquanto os \u003cb\u003edentes\u003c/b\u003e todavia. Front Cover."
+      }
+    }
+  ]
+}

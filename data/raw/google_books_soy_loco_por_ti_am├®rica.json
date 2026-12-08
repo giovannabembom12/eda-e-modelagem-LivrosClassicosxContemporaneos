@@ -1,0 +1,131 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "L80tAAAAYAAJ",
+      "etag": "V+R2+PZKeUs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/L80tAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Soy loco por ti, América!",
+        "authors": [
+          "Marcos Rey"
+        ],
+        "publishedDate": "1978",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173022868563"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 196,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.8.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=L80tAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=L80tAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=L80tAAAAYAAJ&q=intitle:Soy+Loco+Por+Ti+Am%C3%A9rica!+inauthor:Marcos+Rey&dq=intitle:Soy+Loco+Por+Ti+Am%C3%A9rica!+inauthor:Marcos+Rey&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=L80tAAAAYAAJ&dq=intitle:Soy+Loco+Por+Ti+Am%C3%A9rica!+inauthor:Marcos+Rey&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Soy_loco_por_ti_Am%C3%A9rica.html?hl=&id=L80tAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=L80tAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Marcos \u003cb\u003eRey\u003c/b\u003e. PQ9. Soy. loco. por. ti. ,. \u003cb\u003eAmérica\u003c/b\u003e ! ( ... ) Nas sete histórias de “ Soy \u003cb\u003eloco por ti\u003c/b\u003e , \u003cb\u003eAmerica\u003c/b\u003e ! &quot; , a temática maior é o ca- pitalismo selvagem de nossas grandes capitais . E que não deram certo – sujeitas a um “&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "x78JAQAAIAAJ",
+      "etag": "T92pBsbWvEs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/x78JAQAAIAAJ",
+      "volumeInfo": {
+        "title": "Soy loco por ti, América!",
+        "authors": [
+          "Marcos Rey"
+        ],
+        "publishedDate": "1978",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UCAL:B3190054"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 216,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "3.6.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=x78JAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=x78JAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=x78JAQAAIAAJ&q=intitle:Soy+Loco+Por+Ti+Am%C3%A9rica!+inauthor:Marcos+Rey&dq=intitle:Soy+Loco+Por+Ti+Am%C3%A9rica!+inauthor:Marcos+Rey&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=x78JAQAAIAAJ&dq=intitle:Soy+Loco+Por+Ti+Am%C3%A9rica!+inauthor:Marcos+Rey&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Soy_loco_por_ti_Am%C3%A9rica.html?hl=&id=x78JAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=x78JAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

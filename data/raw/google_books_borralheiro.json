@@ -1,0 +1,158 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "PWxRk_RiWbUC",
+      "etag": "ATObUaj+GEs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/PWxRk_RiWbUC",
+      "volumeInfo": {
+        "title": "Borralheiro",
+        "subtitle": "Minha viagem pela casa",
+        "authors": [
+          "Fabrício Carpinejar"
+        ],
+        "publisher": "Editora Bertrand Brasil",
+        "publishedDate": "2012-04-09",
+        "description": "Borralheiro é o novo homem do lar, que não tem vergonha de sua sensibilidade, que cuida dos filhos e pensa no jantar, que é romântico e adora lojas, que pede desculpa com o riso e se orgulha da própria carência. Diante de sua mulher, não resiste e pergunta, a todo momento, o que ela está pensando e o que está fazendo. Quando o leitor se dá conta, está varrendo a sala, limpando a vida, preparando a comida e as conversas, arrumando a cama e os pensamentos, colocando a roupa e a fragilidade no varal, e atendendo aos caprichos insanos do outro.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788528615869"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8528615863"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 232,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.27.32.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=PWxRk_RiWbUC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=PWxRk_RiWbUC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=PWxRk_RiWbUC&printsec=frontcover&dq=intitle:Borralheiro+inauthor:Fabr%C3%ADcio+Carpinejar&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=PWxRk_RiWbUC&dq=intitle:Borralheiro+inauthor:Fabr%C3%ADcio+Carpinejar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Borralheiro.html?hl=&id=PWxRk_RiWbUC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Borralheiro-sample-epub.acsm?id=PWxRk_RiWbUC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Borralheiro-sample-pdf.acsm?id=PWxRk_RiWbUC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=PWxRk_RiWbUC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Borralheiro é o novo homem do lar, que não tem vergonha de sua sensibilidade, que cuida dos filhos e pensa no jantar, que é romântico e adora lojas, que pede desculpa com o riso e se orgulha da própria carência."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "PWxRk_RiWbUC",
+      "etag": "fKoJvIFPT1Y",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/PWxRk_RiWbUC",
+      "volumeInfo": {
+        "title": "Borralheiro",
+        "subtitle": "Minha viagem pela casa",
+        "authors": [
+          "Fabrício Carpinejar"
+        ],
+        "publisher": "Editora Bertrand Brasil",
+        "publishedDate": "2012-04-09",
+        "description": "Borralheiro é o novo homem do lar, que não tem vergonha de sua sensibilidade, que cuida dos filhos e pensa no jantar, que é romântico e adora lojas, que pede desculpa com o riso e se orgulha da própria carência. Diante de sua mulher, não resiste e pergunta, a todo momento, o que ela está pensando e o que está fazendo. Quando o leitor se dá conta, está varrendo a sala, limpando a vida, preparando a comida e as conversas, arrumando a cama e os pensamentos, colocando a roupa e a fragilidade no varal, e atendendo aos caprichos insanos do outro.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788528615869"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8528615863"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 232,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.27.32.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=PWxRk_RiWbUC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=PWxRk_RiWbUC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=PWxRk_RiWbUC&pg=PT49&dq=intitle:Borralheiro+inauthor:Fabr%C3%ADcio+Carpinejar&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=PWxRk_RiWbUC&dq=intitle:Borralheiro+inauthor:Fabr%C3%ADcio+Carpinejar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Borralheiro.html?hl=&id=PWxRk_RiWbUC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Borralheiro-sample-epub.acsm?id=PWxRk_RiWbUC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Borralheiro-sample-pdf.acsm?id=PWxRk_RiWbUC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=PWxRk_RiWbUC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Minha viagem pela casa Fabrício \u003cb\u003eCarpinejar\u003c/b\u003e. ♡. AS. PUTAS. DA. MEMÓRIA. N. ão consigo mais fechar os olhos . Descobri a transa de olhos abertos . A imaginação se rendeu à nudez . É como um ex - fumante que recupera o cheiro , o paladar , a&nbsp;..."
+      }
+    }
+  ]
+}

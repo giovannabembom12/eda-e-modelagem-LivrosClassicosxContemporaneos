@@ -1,0 +1,352 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 5,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "uvJZ4qxdV5MC",
+      "etag": "PoLivZd1U+8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/uvJZ4qxdV5MC",
+      "volumeInfo": {
+        "title": "Apaixonados - Fallen - vol. 3,5",
+        "subtitle": "Histórias de amor de Fallen",
+        "authors": [
+          "Lauren Kate"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2012-05-24",
+        "description": "Coadjuvantes podem ser muito mais interessantes que o personagem principal. Na série Fallen, de Lauren Kate — sucesso de vendas, com mais de 300 mil exemplares vendidos somente no Brasil e mais de 1,5 milhão nos Estados Unidos —, a história de Luce e Daniel é permeada por muitas outras, também muito singulares. Em Apaixonados: Histórias de amor de Fallen, ela passeia por essas outras histórias e por outros tipos e exemplos de amor.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501400833"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501400831"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 232,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.46.49.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=uvJZ4qxdV5MC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=uvJZ4qxdV5MC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=uvJZ4qxdV5MC&dq=intitle:Apaixonados:+Hist%C3%B3rias+de+amor+de+Fallen+inauthor:Lauren+Kate&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=uvJZ4qxdV5MC&dq=intitle:Apaixonados:+Hist%C3%B3rias+de+amor+de+Fallen+inauthor:Lauren+Kate&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Apaixonados_Fallen_vol_3_5.html?hl=&id=uvJZ4qxdV5MC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=uvJZ4qxdV5MC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Na série Fallen, de Lauren Kate — sucesso de vendas, com mais de 300 mil exemplares vendidos somente no Brasil e mais de 1,5 milhão nos Estados Unidos —, a história de Luce e Daniel é permeada por muitas outras, também muito ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "WRSfzgEACAAJ",
+      "etag": "9CDaWSuIx6A",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WRSfzgEACAAJ",
+      "volumeInfo": {
+        "title": "LAUREN KATE FALLEN NOVEL COLLECTION.",
+        "authors": [
+          "LAUREN. KATE"
+        ],
+        "publishedDate": "2012",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1780816197"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781780816197"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=WRSfzgEACAAJ&dq=intitle:Apaixonados:+Hist%C3%B3rias+de+amor+de+Fallen+inauthor:Lauren+Kate&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=WRSfzgEACAAJ&dq=intitle:Apaixonados:+Hist%C3%B3rias+de+amor+de+Fallen+inauthor:Lauren+Kate&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/LAUREN_KATE_FALLEN_NOVEL_COLLECTION.html?hl=&id=WRSfzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WRSfzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "GWLJAuXqpukC",
+      "etag": "toZGe5iMeTY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/GWLJAuXqpukC",
+      "volumeInfo": {
+        "title": "Paixão (Vol. 3 Fallen)",
+        "authors": [
+          "Lauren Kate"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2011-12-27",
+        "description": "Ultrapassando a impressionante marca de 150 mil exemplares vendidos apenas no Brasil, traduzido para mais de 30 países e em breve nas telas pelos estúdios Disney, que comprou os direitos para o cinema, o extraordinário romance entre Luce e seu anjo caído, Daniel, ganha ainda mais drama, mitologia e suspense nesse novo capítulo. Após uma verdadeira eternidade para encontrar seu verdadeiro amor, a mortal Luce está determinada a destravar o seu futuro viajando por suas vidas passadas. Antes que Luce e Daniel se conhecessem na Sword & Cross e tivessem lutado contra Imortais e Párias, eles viveram muitas vidas. Luce não sabe mais o que pensar. Seu amor por Daniel é mais forte do que tudo — exceto, talvez, pela necessidade de saber mais sobre a história dos dois e as razões por trás da terrível maldição que atormenta suas vidas repetidamente.Após um impulso irracional, Luce se arrisca ao mergulhar em um Anunciador. Ela agora está atravessando séculos, caminhando por suas vidas passadas e entrando em contato com versões passadas de si mesma e de Daniel, de modo a compreender seu destino. Cada século, cada vida, detém uma pista.Mas Daniel nunca a abandonou, nem a abandonaria. Então, a persegue através do passado, tentando alcançá-la sem descanso, antes que Luce possa tentar reescrever a história... colocando em risco todas as suas encarnações.Quantas mortes um verdadeiro amor pode aguentar? Quanta dor e desespero? Poderão Luce e Daniel compreender seu passado, de modo a mudar o futuro?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501098238"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "850109823X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 378,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.48.51.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=GWLJAuXqpukC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=GWLJAuXqpukC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=GWLJAuXqpukC&printsec=frontcover&dq=intitle:Apaixonados:+Hist%C3%B3rias+de+amor+de+Fallen+inauthor:Lauren+Kate&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=GWLJAuXqpukC&dq=intitle:Apaixonados:+Hist%C3%B3rias+de+amor+de+Fallen+inauthor:Lauren+Kate&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Paix%C3%A3o_Vol_3_Fallen.html?hl=&id=GWLJAuXqpukC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Paix%C3%A3o_Vol_3_Fallen-sample-epub.acsm?id=GWLJAuXqpukC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Paix%C3%A3o_Vol_3_Fallen-sample-pdf.acsm?id=GWLJAuXqpukC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=GWLJAuXqpukC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Ultrapassando a impressionante marca de 150 mil exemplares vendidos apenas no Brasil, traduzido para mais de 30 países e em breve nas telas pelos estúdios Disney, que comprou os direitos para o cinema, o extraordinário romance entre Luce ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "NSSbAwAAQBAJ",
+      "etag": "7ttV6IEoO5M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/NSSbAwAAQBAJ",
+      "volumeInfo": {
+        "title": "Teardrop",
+        "authors": [
+          "Lauren Kate"
+        ],
+        "publisher": "cbt Verlag",
+        "publishedDate": "2014-08-25",
+        "description": "Der großartige Auftakt zu Lauren Kates neuer Serie »Vergieße nie eine einzige Träne!« Dieses Versprechen musste Eureka ihrer Mutter geben und siebzehn Jahre lang hat sie sich daran gehalten. Selbst als ihre Mutter bei einem Autounfall starb. Doch dann trifft sie Ander, einen attraktiven und äußerst mysteriösen Jungen. Er bringt sie so durcheinander, dass sie eine Träne vergießt – und Ander fängt sie mit seiner Fingerspitze auf. Auch er scheint zu wissen, dass Eureka nicht weinen darf. Doch was ist ihr großes Geheimnis? Warum wissen alle anderen davon, nur sie nicht? Und warum verhält sich ihr bester Freund, Brooks, plötzlich so aggressiv ihr gegenüber? Waren sie nicht kurz davor, ein Paar zu werden? Wem kann Eureka noch vertrauen?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9783641124403"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "3641124409"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 429,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.18.19.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=NSSbAwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=NSSbAwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "de",
+        "previewLink": "http://books.google.com/books?id=NSSbAwAAQBAJ&printsec=frontcover&dq=intitle:Apaixonados:+Hist%C3%B3rias+de+amor+de+Fallen+inauthor:Lauren+Kate&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=NSSbAwAAQBAJ&dq=intitle:Apaixonados:+Hist%C3%B3rias+de+amor+de+Fallen+inauthor:Lauren+Kate&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Teardrop.html?hl=&id=NSSbAwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Teardrop-sample-epub.acsm?id=NSSbAwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Teardrop-sample-pdf.acsm?id=NSSbAwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=NSSbAwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Der großartige Auftakt zu Lauren Kates neuer Serie »Vergieße nie eine einzige Träne!« Dieses Versprechen musste Eureka ihrer Mutter geben und siebzehn Jahre lang hat sie sich daran gehalten."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "X4qapwAACAAJ",
+      "etag": "N1oJUzMnscs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/X4qapwAACAAJ",
+      "volumeInfo": {
+        "title": "Fallen in love / druk 1",
+        "subtitle": "Hoe het allemaal begon",
+        "authors": [
+          "Lauren Kate"
+        ],
+        "publishedDate": "2012-04",
+        "description": "Vier romantische verhalen uit eerdere levens van de belangrijkste personages uit de serie 'Fallen'. Vanaf ca. 15 jaar.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "900030704X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789000307043"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 176,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "nl",
+        "previewLink": "http://books.google.com/books?id=X4qapwAACAAJ&dq=intitle:Apaixonados:+Hist%C3%B3rias+de+amor+de+Fallen+inauthor:Lauren+Kate&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=X4qapwAACAAJ&dq=intitle:Apaixonados:+Hist%C3%B3rias+de+amor+de+Fallen+inauthor:Lauren+Kate&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fallen_in_love_druk_1.html?hl=&id=X4qapwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=X4qapwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Analytische annotatie (jeugd): Vier romantische verhalen uit eerdere levens van de belangrijkste personages uit de serie &#39;Fallen&#39;. Vanaf ca. 15 jaar."
+      }
+    }
+  ]
+}

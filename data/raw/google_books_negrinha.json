@@ -1,0 +1,1377 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "31ykEAAAQBAJ",
+      "etag": "iXNY/aBMKQ0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/31ykEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Negrinha – Conto",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publisher": "Biblioteca Azul",
+        "description": "Publicado em 1923, após o sucesso de Urupês, o livro de contos Negrinha, através de seus personagens, forma um retrato da população brasileira do início do século XX, com os quais Lobato denuncia os bastidores de uma sociedade patriarcal. É uma forte crítica que deixa transparecer os vestígios de uma persistente mentalidade escravocrata da sociedade, mesmo décadas após a abolição.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525068170"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525068179"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 14,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=31ykEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=31ykEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=31ykEAAAQBAJ&printsec=frontcover&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=31ykEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=31ykEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=31ykEAAAQBAJ&rdid=book-31ykEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Negrinha_Conto-sample-epub.acsm?id=31ykEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Negrinha_Conto-sample-pdf.acsm?id=31ykEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=31ykEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Publicado em 1923, após o sucesso de Urupês, o livro de contos Negrinha, através de seus personagens, forma um retrato da população brasileira do início do século XX, com os quais Lobato denuncia os bastidores de uma sociedade ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "1HkZQwAACAAJ",
+      "etag": "DJaWncVFJqQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1HkZQwAACAAJ",
+      "volumeInfo": {
+        "title": "Obras completas de Monteiro Lobato",
+        "subtitle": "Literatura geral. Negrinha",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1976",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:311837772"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=1HkZQwAACAAJ&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=1HkZQwAACAAJ&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_completas_de_Monteiro_Lobato.html?hl=&id=1HkZQwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1HkZQwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "2SPgrQEACAAJ",
+      "etag": "j5ukGrQ/mYk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2SPgrQEACAAJ",
+      "volumeInfo": {
+        "title": "Negrinha",
+        "subtitle": "(contos)",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1923",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:15536387"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 224,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=2SPgrQEACAAJ&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=2SPgrQEACAAJ&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Negrinha.html?hl=&id=2SPgrQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2SPgrQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "G6P0oAEACAAJ",
+      "etag": "z7m6h9CtyA8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/G6P0oAEACAAJ",
+      "volumeInfo": {
+        "title": "Negrinha",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publisher": "Editora Brasiliense",
+        "publishedDate": "2000",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8511180389"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788511180381"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 261,
+        "printType": "BOOK",
+        "categories": [
+          "Short stories, Brazilian"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=G6P0oAEACAAJ&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=G6P0oAEACAAJ&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Negrinha.html?hl=&id=G6P0oAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=G6P0oAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-NLXGwAACAAJ",
+      "etag": "w0+SiHBCLoc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-NLXGwAACAAJ",
+      "volumeInfo": {
+        "title": "Negrinha",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1959",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:20289556"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 298,
+        "printType": "BOOK",
+        "categories": [
+          "Portuguese fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=-NLXGwAACAAJ&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=-NLXGwAACAAJ&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Negrinha.html?hl=&id=-NLXGwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-NLXGwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "RZEkEAAAQBAJ",
+      "etag": "B0fTswmWWDw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/RZEkEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Negrinha e outros contos",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publisher": "Principis",
+        "publishedDate": "2021-03-18",
+        "description": "Com viés realista e bastante forte, Negrinha e outros contos denuncia o caráter da população brasileira do início do século XX. Drama, farsa, sarcasmo e tragédia estão marcados em meio as personagens de Negrinha, O bugio moqueado e O jardineiro Timóteo. Monteiro Lobato retrata a transição de uma mentalidade escravocrata que ainda perdura, mesmo após o fim legal da escravidão.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555523935"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "655552393X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 189,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=RZEkEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=RZEkEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=RZEkEAAAQBAJ&printsec=frontcover&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=RZEkEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=RZEkEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=RZEkEAAAQBAJ&rdid=book-RZEkEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Negrinha_e_outros_contos-sample-epub.acsm?id=RZEkEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Negrinha_e_outros_contos-sample-pdf.acsm?id=RZEkEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=RZEkEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Monteiro Lobato retrata a transição de uma mentalidade escravocrata que ainda perdura, mesmo após o fim legal da escravidão."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8cADLAAACAAJ",
+      "etag": "h/F6NR75EMM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8cADLAAACAAJ",
+      "volumeInfo": {
+        "title": "Obras completas",
+        "subtitle": "v.3 - Negrinha",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publishedDate": "1946",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:46753743"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=8cADLAAACAAJ&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=8cADLAAACAAJ&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_completas.html?hl=&id=8cADLAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8cADLAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "hc3uAAAAMAAJ",
+      "etag": "NmynMqayfxE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hc3uAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Negrinha (contos)",
+        "subtitle": "1. milheiro",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1920",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "IND:30000006694990"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 140,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.6.8.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=hc3uAAAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=hc3uAAAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=hc3uAAAAMAAJ&printsec=frontcover&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&cd=8&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=hc3uAAAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=hc3uAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=hc3uAAAAMAAJ&rdid=book-hc3uAAAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Negrinha_contos.epub?id=hc3uAAAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hc3uAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "p7FOAQAAIAAJ",
+      "etag": "ozZe/VAPWbM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/p7FOAQAAIAAJ",
+      "volumeInfo": {
+        "title": "Negrinha",
+        "subtitle": "contos",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1920",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105048447275"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 174,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.11.11.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=p7FOAQAAIAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=p7FOAQAAIAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=p7FOAQAAIAAJ&printsec=frontcover&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&cd=9&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=p7FOAQAAIAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=p7FOAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=p7FOAQAAIAAJ&rdid=book-p7FOAQAAIAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Negrinha.epub?id=p7FOAQAAIAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=p7FOAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Ps3uAAAAMAAJ",
+      "etag": "hvbHyQMPe1Y",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Ps3uAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Negrinha",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1946",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "IND:30000006695005"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 320,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "3.6.5.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Ps3uAAAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Ps3uAAAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=Ps3uAAAAMAAJ&printsec=frontcover&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&cd=10&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Ps3uAAAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Ps3uAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=Ps3uAAAAMAAJ&rdid=book-Ps3uAAAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Negrinha.epub?id=Ps3uAAAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Ps3uAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7qyapwAACAAJ",
+      "etag": "bjIgaXtZx5c",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7qyapwAACAAJ",
+      "volumeInfo": {
+        "title": "Obras completas de Monteiro Lobato: Urupês. 2. Cidades mortas. 3. Negrinha. 4. Idéias de Jéca Tatu. 5. A Onda verde e o presidente negro. 6. Na Antevéspera. 7. O Escândalo do petróleo e ferro. 8. Mr. Slang e o Brasil e problema vital. 9. América. 10. Mundo da lua e miscelânea. 11, 12. A Barca de Gleyre, tomo 1-2. 13. Prefácios e entrevistas. 14. Literatura do Minarete. 15. Conferências, artigos e crônicas. 16, 17. Cartas escolhidas, tomo 1-2. 18. Cartas de amor",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1964",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:33027530"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=7qyapwAACAAJ&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=7qyapwAACAAJ&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_completas_de_Monteiro_Lobato_Urup.html?hl=&id=7qyapwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7qyapwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "wHVVAAAAMAAJ",
+      "etag": "BTfjyiYtPsQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wHVVAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Urupês. v. 2. Cidades mortas. v. 3. Negrinha. v. 4. Idéas de Jéca Tatú. v. 5. A onda verde. O presidente negro. v. 6. Na antevespera. v. 7. O escandalo do petroleo. Ferro. v. 8. Mr. Slang e o Brasil. Problema vital. v. 9. America. v. 10. Mundo da lua. Miscelanea. v. 11-12. A barca de Gleyre; quarenta anos de correspondencia literaria entre Monteiro Lobato e Godofredo Rangel. v. 13. Prefacios e entrevistas",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1946",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173023936443"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 330,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.8.5.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=wHVVAAAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=wHVVAAAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=wHVVAAAAMAAJ&printsec=frontcover&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&cd=12&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=wHVVAAAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=wHVVAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=wHVVAAAAMAAJ&rdid=book-wHVVAAAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Urup%C3%AAs_v_2_Cidades_mortas_v_3_Negrinha.epub?id=wHVVAAAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wHVVAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "2D0jzgEACAAJ",
+      "etag": "SgT4rmkbEo0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2D0jzgEACAAJ",
+      "volumeInfo": {
+        "title": "Negrinha - Centenary Bilingual Edition: & the 1920 First Edition Facsimile",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publisher": "Ywg Publishing House",
+        "publishedDate": "2020-12-29",
+        "description": "Raised under the knuckles of Mistress Ignacia, the abused, dehumanised leading character in this story is a seven-year-old who, unnamed throughout the story, trusts her real name is Negrinha-a Portuguese word that means little black girl.It's December and the child has a cheerful encounter that changes her take on life.Although it was published for the first time in 1920, Negrinha is a story set some thirty years earlier. The titlecharacter was born free, but to a slave mother, after the Free Womb Law on the 28 September 1871. By the time she is fourand her mother dies, the Abolition of Slavery on the 13 May 1888 has already happened, to the dismay of hypocrite Ignacia, the former slave owner. Ignacia refuses to get used to, in her own words, 'the new regimen where blacks and whites areequal' and releases her anger on the child.Tender and raw, sarcastic and candid, Negrinha, historical fiction probably based on real people and stories, belongs in the tearjerker genre too. It is on the list of the 100 best short stories in Brazil, where it is also one of the bestknown stories, having sold 15,000 copies on the first year of its release.This centenary bilingual edition brings for the first time Negrinha translated into English, together with thePortuguese text in the latest grammatical convention, and a facsimile of the original pages of the first edition of 1920, withthe spellings of its time.In the two modern versions, some words were put in Italics to mark sarcasm, irony and some of the figurative speec",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1913475999"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781913475994"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 60,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=2D0jzgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=2D0jzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=2D0jzgEACAAJ&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=2D0jzgEACAAJ&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Negrinha_Centenary_Bilingual_Edition_the.html?hl=&id=2D0jzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2D0jzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Raised under the knuckles of Mistress Ignacia, the abused, dehumanised leading character in this story is a seven-year-old who, unnamed throughout the story, trusts her real name is Negrinha-a Portuguese word that means little black girl."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "SlpVAAAAMAAJ",
+      "etag": "bQgYtOvdCfs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/SlpVAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Contos leves",
+        "subtitle": "Cidades mortas, Negrinha e Macaco que se fez homem",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1941",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173023936261"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 332,
+        "printType": "BOOK",
+        "categories": [
+          "Short stories"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.9.5.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=SlpVAAAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=SlpVAAAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=SlpVAAAAMAAJ&printsec=frontcover&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&cd=14&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=SlpVAAAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=SlpVAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=SlpVAAAAMAAJ&rdid=book-SlpVAAAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Contos_leves.epub?id=SlpVAAAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=SlpVAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8FlVAAAAMAAJ",
+      "etag": "Hhc+DSEj+Jc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8FlVAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Contos pesados",
+        "subtitle": "(Urupês, Negrinha e o Macaco se fez homem)",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1940",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173023936272"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 376,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.8.5.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=8FlVAAAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=8FlVAAAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=8FlVAAAAMAAJ&printsec=frontcover&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&cd=15&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=8FlVAAAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=8FlVAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=8FlVAAAAMAAJ&rdid=book-8FlVAAAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Contos_pesados.epub?id=8FlVAAAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8FlVAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "z5FLAAAAMAAJ",
+      "etag": "x/XhLvy+EqQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/z5FLAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Contos pesados (Urupês, Negrinha e O macaco que se fez homem) Edição definitiva",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1940",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015012102730"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 376,
+        "printType": "BOOK",
+        "categories": [
+          "Brazilian fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.8.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=z5FLAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=z5FLAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=z5FLAAAAMAAJ&q=intitle:Negrinha+inauthor:Monteiro+Lobato&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=z5FLAAAAMAAJ&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Contos_pesados_Urup%C3%AAs_Negrinha_e_O_maca.html?hl=&id=z5FLAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=z5FLAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "wpEtAAAAYAAJ",
+      "etag": "/LCteBCWX38",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wpEtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "pt.2]. Cidades mortas. pt.3. Negrinha. pt.4. O macaco que se fez homen",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1948",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059172102898593"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 308,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.2.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=wpEtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=wpEtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=wpEtAAAAYAAJ&printsec=frontcover&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&cd=17&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=wpEtAAAAYAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=wpEtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=wpEtAAAAYAAJ&rdid=book-wpEtAAAAYAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/pt_2_Cidades_mortas_pt_3_Negrinha_pt_4_O.epub?id=wpEtAAAAYAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wpEtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "qHghEAAAQBAJ",
+      "etag": "h9jwLrxoM8M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qHghEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Negrinha",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publisher": "EDITORA PANDORGA",
+        "publishedDate": "2021-03-04",
+        "description": "Negrinha é um conto escrito pelo renomado autor Monteiro Lobato, contido no livro homônimo. Sua narrativa possui grande apelo emocional e a história é narrada em terceira pessoa. Presente no período de pré-modernismo no Brasil, o contexto histórico do livro deve ser considerado na hora de interpretar o enredo: a obra foi publicada em 1920, época em que a sociedade brasileira vivenciava o ínterim entre o fim da escravidão. Portanto, a segregação racial e o preconceito eram fortemente enraizados no dia a dia da população...",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788584423866"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8584423869"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 224,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.6.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=qHghEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=qHghEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=qHghEAAAQBAJ&pg=PT118&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&cd=18&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=qHghEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=qHghEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=qHghEAAAQBAJ&rdid=book-qHghEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Negrinha-sample-epub.acsm?id=qHghEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Negrinha-sample-pdf.acsm?id=qHghEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qHghEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Monteiro \u003cb\u003eLobato\u003c/b\u003e. Bonito moço da cidade . Bem - falante , maneiroso uma sedução ! Como são belos os gaviões caçadores de inocências ... Deixou - se ficar a semana inteira . Contava coisas maravilhosas . O pai esquecia a roça para ouvi&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Q5PU_6qdibYC",
+      "etag": "5c3PbVsV9xg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Q5PU_6qdibYC",
+      "volumeInfo": {
+        "title": "Negrinha",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1963",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OSU:32435003648003"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 320,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Q5PU_6qdibYC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Q5PU_6qdibYC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Q5PU_6qdibYC&pg=PA151&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&cd=19&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Q5PU_6qdibYC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Q5PU_6qdibYC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=Q5PU_6qdibYC&rdid=book-Q5PU_6qdibYC&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Negrinha.epub?id=Q5PU_6qdibYC&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Q5PU_6qdibYC&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "José Bento Monteiro \u003cb\u003eLobato\u003c/b\u003e. Y R ! ال en t ve 0 0 Ah , meu caro , a natureza está inçada de coisas assim , que para nós são misterios . Com certeza houve um períperí que por acaso fez isso uma primeira vez , e como deu certo ensinou a&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "RZEkEAAAQBAJ",
+      "etag": "VXHQQL32eug",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/RZEkEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Negrinha e outros contos",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publisher": "Principis",
+        "publishedDate": "2021-03-18",
+        "description": "Com viés realista e bastante forte, Negrinha e outros contos denuncia o caráter da população brasileira do início do século XX. Drama, farsa, sarcasmo e tragédia estão marcados em meio as personagens de Negrinha, O bugio moqueado e O jardineiro Timóteo. Monteiro Lobato retrata a transição de uma mentalidade escravocrata que ainda perdura, mesmo após o fim legal da escravidão.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555523935"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "655552393X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 189,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=RZEkEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=RZEkEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=RZEkEAAAQBAJ&pg=PT3&dq=intitle:Negrinha+inauthor:Monteiro+Lobato&hl=&cd=20&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=RZEkEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=RZEkEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=RZEkEAAAQBAJ&rdid=book-RZEkEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Negrinha_e_outros_contos-sample-epub.acsm?id=RZEkEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Negrinha_e_outros_contos-sample-pdf.acsm?id=RZEkEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=RZEkEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Monteiro \u003cb\u003eLobato\u003c/b\u003e. NEGRINHA. Negrinha era uma pobre órfã de sete anos. Preta? Não; fusca, mulatinha escura, de cabelos ruços e olhos assustados. Nascera na senzala, de mãe escrava, e seus primeiros anos vivera- os pelos cantos escuros da&nbsp;..."
+      }
+    }
+  ]
+}

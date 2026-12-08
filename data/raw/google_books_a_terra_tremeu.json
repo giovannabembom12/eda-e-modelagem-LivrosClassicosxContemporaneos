@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "cS6TLW_V4LsC",
+      "etag": "oDRfXlk89iU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/cS6TLW_V4LsC",
+      "volumeInfo": {
+        "title": "Did the Earth Move?",
+        "authors": [
+          "Carmen Reid"
+        ],
+        "publisher": "Random House",
+        "publishedDate": "2007",
+        "description": "Roman.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780552155809"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0552155802"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 420,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.14.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=cS6TLW_V4LsC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=cS6TLW_V4LsC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=cS6TLW_V4LsC&dq=intitle:A+terra+tremeu%3F+inauthor:Carmen+Reid&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=cS6TLW_V4LsC&dq=intitle:A+terra+tremeu%3F+inauthor:Carmen+Reid&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Did_the_Earth_Move.html?hl=&id=cS6TLW_V4LsC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=cS6TLW_V4LsC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Roman."
+      }
+    }
+  ]
+}

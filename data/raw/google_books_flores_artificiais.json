@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "Oe2nBAAAQBAJ",
+      "etag": "kzXZpwiPtJw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Oe2nBAAAQBAJ",
+      "volumeInfo": {
+        "title": "Flores artificiais",
+        "authors": [
+          "Luiz Ruffato"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2014-05-29",
+        "description": "O escritor Luiz Ruffato recebe em sua casa a correspondência de um desconhecido. Trata-se de um manuscrito, uma compilação de memórias que Dório Finetto, funcionário graduado do Banco Mundial, redigiu a partir de suas muitas viagens de trabalho. Como consultor de projetos na área de infraestrutura, Finetto percorreu meio mundo numa sucessão de simpósios, reuniões e congressos. A mente de engenheiro, no entanto, esconde um observador arguto e sensível, uma dessas pessoas capazes de se misturar com naturalidade num grupo de desconhecidos. De Beirute a Havana, passando por Hamburgo, Timor Leste, Buenos Aires e incontáveis lugares mundo afora, Finetto colecionou grandes histórias e pequenos acontecimentos. Foi tão capaz de se misturar à vida local quanto de saber a hora exata em que o prudente é tomar distância e não se envolver. Por alguns momentos, fez parte da vida dessas pessoas. Em outros, foi protagonista involuntário do drama alheio. Às vezes, assistiu a essas realidades quase como de um periscópio. Foi a partir dessas observações que Finetto compôs seu Viagens à terra alheia, o manuscrito que mandou ao conterrâneo Luiz Ruffato. E é este livro dentro do livro que Ruffato irá transformar no romance Flores artificiais. Partindo de um esqueleto ficcional, Ruffato - o autor, e não o personagem do próprio livro - irá embaralhar as fronteiras entre ficção e realidade, sem jamais perder de vista a força literária que é a grande marca de sua obra.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543800387"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8543800382"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 133,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.12.12.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Oe2nBAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Oe2nBAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Oe2nBAAAQBAJ&dq=intitle:Flores+artificiais+inauthor:Luiz+Ruffato&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Oe2nBAAAQBAJ&dq=intitle:Flores+artificiais+inauthor:Luiz+Ruffato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Flores_artificiais.html?hl=&id=Oe2nBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Oe2nBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Foi a partir dessas observações que Finetto compôs seu Viagens à terra alheia, o manuscrito que mandou ao conterrâneo Luiz Ruffato. E é este livro dentro do livro que Ruffato irá transformar no romance Flores artificiais."
+      }
+    }
+  ]
+}

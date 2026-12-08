@@ -1,0 +1,70 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "k9YeAQAAIAAJ",
+      "etag": "JiMUmyHmjcU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/k9YeAQAAIAAJ",
+      "volumeInfo": {
+        "title": "Rosália Roseiral",
+        "authors": [
+          "Maria Guimarães Sampaio"
+        ],
+        "publishedDate": "2008",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105132091302"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 288,
+        "printType": "BOOK",
+        "categories": [
+          "Music"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.6.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=k9YeAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=k9YeAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=k9YeAQAAIAAJ&q=intitle:ROS%C3%81LIA+ROSEIRAL+inauthor:Maria+Guimar%C3%A3es+Sampaio&dq=intitle:ROS%C3%81LIA+ROSEIRAL+inauthor:Maria+Guimar%C3%A3es+Sampaio&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=k9YeAQAAIAAJ&dq=intitle:ROS%C3%81LIA+ROSEIRAL+inauthor:Maria+Guimar%C3%A3es+Sampaio&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ros%C3%A1lia_Roseiral.html?hl=&id=k9YeAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=k9YeAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

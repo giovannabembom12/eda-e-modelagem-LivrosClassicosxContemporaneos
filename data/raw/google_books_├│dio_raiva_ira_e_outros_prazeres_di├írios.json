@@ -1,0 +1,202 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "F1pQDAAAQBAJ",
+      "etag": "shEeSqEdNj4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/F1pQDAAAQBAJ",
+      "volumeInfo": {
+        "title": "Ódio, raiva, ira e outros prazeres diários",
+        "authors": [
+          "Mentor Muniz Neto"
+        ],
+        "publisher": "Dash editora",
+        "publishedDate": "2016-03-09",
+        "description": "Com cerca de 40 \"pequenas histórias do cotidiano\" e ilustrações, o livro traz em suas 200 páginas um tanto da personalidade que Neto vai mostrando em análises divertidas, mordazes, críticas mais ácidas ou generosas a questões sobre as quais não nos debruçamos com tanta atenção. Ou, como a jornalista Cora Rónai definiu no texto da quarta capa do livro, \"[Neto] transita entre a ternura e a crueldade com desenvoltura e um senso de humor infalível. Não sei como classificar seus textos. Não sei se são contos, crônicas ou pequenas fábulas urbanas.Só sei que estão entre as melhores coisas que já li em muito, muito tempo\".",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788565056793"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8565056791"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 189,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.8.8.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=F1pQDAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=F1pQDAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=F1pQDAAAQBAJ&printsec=frontcover&dq=intitle:%C3%93dio,+raiva,+Ira+e+outros+prazeres+di%C3%A1rios+inauthor:Mentor+Muniz+Neto&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=F1pQDAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=F1pQDAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=F1pQDAAAQBAJ&rdid=book-F1pQDAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/%C3%93dio_raiva_ira_e_outros_prazeres_di%C3%A1ri-sample-epub.acsm?id=F1pQDAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/%C3%93dio_raiva_ira_e_outros_prazeres_di%C3%A1ri-sample-pdf.acsm?id=F1pQDAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=F1pQDAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Com cerca de 40 &quot;pequenas histórias do cotidiano&quot; e ilustrações, o livro traz em suas 200 páginas um tanto da personalidade que Neto vai mostrando em análises divertidas, mordazes, críticas mais ácidas ou generosas a questões sobre ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "F1pQDAAAQBAJ",
+      "etag": "taKtJvjyfp4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/F1pQDAAAQBAJ",
+      "volumeInfo": {
+        "title": "Ódio, raiva, ira e outros prazeres diários",
+        "authors": [
+          "Mentor Muniz Neto"
+        ],
+        "publisher": "Dash editora",
+        "publishedDate": "2016-03-09",
+        "description": "Com cerca de 40 \"pequenas histórias do cotidiano\" e ilustrações, o livro traz em suas 200 páginas um tanto da personalidade que Neto vai mostrando em análises divertidas, mordazes, críticas mais ácidas ou generosas a questões sobre as quais não nos debruçamos com tanta atenção. Ou, como a jornalista Cora Rónai definiu no texto da quarta capa do livro, \"[Neto] transita entre a ternura e a crueldade com desenvoltura e um senso de humor infalível. Não sei como classificar seus textos. Não sei se são contos, crônicas ou pequenas fábulas urbanas.Só sei que estão entre as melhores coisas que já li em muito, muito tempo\".",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788565056793"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8565056791"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 189,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.8.8.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=F1pQDAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=F1pQDAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=F1pQDAAAQBAJ&pg=PT1&dq=intitle:%C3%93dio,+raiva,+Ira+e+outros+prazeres+di%C3%A1rios+inauthor:Mentor+Muniz+Neto&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=F1pQDAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=F1pQDAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=F1pQDAAAQBAJ&rdid=book-F1pQDAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/%C3%93dio_raiva_ira_e_outros_prazeres_di%C3%A1ri-sample-epub.acsm?id=F1pQDAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/%C3%93dio_raiva_ira_e_outros_prazeres_di%C3%A1ri-sample-pdf.acsm?id=F1pQDAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=F1pQDAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Mentor \u003cb\u003eMuniz Neto\u003c/b\u003e. Ódio , \u003cb\u003eRaiva\u003c/b\u003e , \u003cb\u003eIra e outros Prazeres Diários\u003c/b\u003e Copyright © Mentor \u003cb\u003eMuniz Neto\u003c/b\u003e , 2015 Proibida a reprodução. Mentor \u003cb\u003eMuniz Neto\u003c/b\u003e dasheditora®"
+      }
+    }
+  ]
+}

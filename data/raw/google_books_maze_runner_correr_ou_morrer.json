@@ -1,0 +1,963 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 14,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "_OMllwEACAAJ",
+      "etag": "eszMg2pDSVA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_OMllwEACAAJ",
+      "volumeInfo": {
+        "title": "Maze runner",
+        "subtitle": "correr ou morrer",
+        "authors": [
+          "James Dashner"
+        ],
+        "publishedDate": "2012",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9722348507"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789722348508"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 397,
+        "printType": "BOOK",
+        "categories": [
+          "Amnesiacs"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=_OMllwEACAAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=_OMllwEACAAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Maze_runner.html?hl=&id=_OMllwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_OMllwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "aQ-DAgAAQBAJ",
+      "etag": "326Wrdfng9U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/aQ-DAgAAQBAJ",
+      "volumeInfo": {
+        "title": "Maze Runner: Arquivos",
+        "subtitle": "Livro complementar",
+        "authors": [
+          "James Dashner"
+        ],
+        "publisher": "Vergara e Riba Editoras S/A",
+        "publishedDate": "2014-01-05",
+        "description": "Neste volume você terá acesso a documentos altamente confidenciais: e-mails entre os funcionários do CRUEL, memorandos que deveriam ter sido destruídos logo após serem lidos e uma seleção das lembranças de alguns Clareanos. Todos esses arquivos compõe mais uma obra escrita por James Dashner e ilustrada por Marcelo Orsi Blanco, que oferece um olhar único para o universo de Maze Runnere uma leitura obrigatória para fãs da saga. Logo que tiver acesso a estas informações, você saberá claramente se o CRUEL é bom ou não... #Livro best-seller do New York Times #Sucesso também nos cinemas #Autor referência em livros para Jovens Leitores #Sucesso de vendas no Brasil",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788576836575"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8576836572"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 82,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.9.11.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=aQ-DAgAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=aQ-DAgAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=aQ-DAgAAQBAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=aQ-DAgAAQBAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Maze_Runner_Arquivos.html?hl=&id=aQ-DAgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=aQ-DAgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Todos esses arquivos compõe mais uma obra escrita por James Dashner e ilustrada por Marcelo Orsi Blanco, que oferece um olhar único para o universo de Maze Runnere uma leitura obrigatória para fãs da saga."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "dyuPAQAACAAJ",
+      "etag": "Gbmt351ITKo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/dyuPAQAACAAJ",
+      "volumeInfo": {
+        "title": "Maze runner",
+        "subtitle": "correr o morir",
+        "authors": [
+          "James Dashner"
+        ],
+        "publishedDate": "2014",
+        "description": "Al despertar dentro de un oscuro elevador en movimiento, lo único que Thomas logra recordar es su nombre. No sabe quién es. Tampoco hacia dónde va. Pero no está solo: cuando la caja llega a su destino, las puertas se abren y se ve rodeado por un grupo de jóvenes. “Bienvenido al Área, Novicio.” El Área. Un espacio abierto cercado por muros gigantescos. Al igual que Thomas, ninguno de ellos sabe cómo ha llegado allí. Ni por qué. De lo que están seguros es de que cada mañana las puertas de piedra del laberinto que los rodea se abren y por la noche, se cierran. Y que cada treinta días alguien nuevo es entregado por el elevador. Un hecho altera de forma radical la rutina del lugar: llega una chica, la primera enviada al Área. Y más sorprendente todavía es el mensaje que trae. Thomas será más importante de lo que imagina. Pero para eso deberá descubrir los sombríos secretos guardados en su mente. Por alguna razón, sabe que para lograrlo debe correr. Correr será la clave. O morirá.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "607754762X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786077547624"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 398,
+        "printType": "BOOK",
+        "categories": [
+          "American fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=dyuPAQAACAAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=dyuPAQAACAAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Maze_runner.html?hl=&id=dyuPAQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=dyuPAQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Al despertar dentro de un oscuro elevador en movimiento, lo único que Thomas logra recordar es su nombre."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "djfv0QEACAAJ",
+      "etag": "fNgYKpfRuDY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/djfv0QEACAAJ",
+      "volumeInfo": {
+        "title": "The maze runner",
+        "authors": [
+          "James Dashner"
+        ],
+        "publishedDate": "2017",
+        "description": "\"When Thomas wakes up in the lift, the only thing he can remember is his first name. He has no recollection of his parents, his home, or how he got where he is. His memory is empty. But he's not alone. When the lift's doors open, Thomas finds himself surrounded by kids who welcome him to the Glade, a large expanse enclosed by stone walls. Just like Thomas, the Gladers don't know why or how they got to the Glade. All they know is that every morning, for as long as anyone can remember, the stone doors to the maze that surrounds them have opened. Every night, for just as long, they've closed tight. Every thirty days a new boy is delivered in the lift. And no one wants to be stuck in the maze after dark. The Gladers were expecting Thomas's arrival. But the next day, a girl is sent up -- the first girl ever to arrive in the Glade. And more surprising yet is the message she delivers. The Gladers have always been convinced that if they can solve the maze that surrounds the Glade, they might find their way home ... wherever that may be. But it's looking more and more as if the Maze is unsolvable. And something about the girl's arrival is starting to make Thomas feel different. Something is telling him that he just might have some answers -- if he can only find a way to retrieve the dark secrets locked within his own mind.\" -- Cover.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1579804667"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Amnesia"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=djfv0QEACAAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=djfv0QEACAAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_maze_runner.html?hl=&id=djfv0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=djfv0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;When Thomas wakes up in the lift, the only thing he can remember is his first name."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "XVaOzwEACAAJ",
+      "etag": "cIlfhfdJGFo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/XVaOzwEACAAJ",
+      "volumeInfo": {
+        "title": "The Scorch Trials Movie Tie-in Edition",
+        "subtitle": "Maze Runner, Book Two",
+        "authors": [
+          "James Dashner"
+        ],
+        "publishedDate": "2015",
+        "description": "Read the second book in the #1 New York Times bestselling Maze Runner series that is soon to be a motion picture, hitting theaters September 18, 2015, and is perfect for fans of The Hunger Games and Divergent. This special movie tie-in edition features an eight-page full-color insert with photos from the film. The first book, The Maze Runner, is now a movie featuring the star of MTV's Teen Wolf, Dylan O'Brien; Kaya Scodelario; Aml Ameen; Will Poulter; and Thomas Brodie-Sangster! Also look for James Dashner's newest series: the Mortality Doctrine that includes The Eye of Minds and The Rule of Thoughts. Solving the Maze was supposed to be the end. Thomas was sure that escape from the Maze would mean freedom for him and the Gladers. But WICKED isn't done yet. Phase Two has just begun. The Scorch. There are no rules. There is no help. You either make it or you die. The Gladers have two weeks to cross through the Scorch--the most burned-out section of the world. And WICKED has made sure to adjust the variables and stack the odds against them. Friendships will be tested. Loyalties will be broken. All bets are off. There are others now. Their survival depends on the Gladers' destruction--and they're determined to survive. Praise for the Maze Runner series: A #1 New York Times Bestselling Series A USA Today Bestseller A Book Sense Bestseller An Indie Next List Selection A Kirkus Reviews Best Teen Book of the Year An ALA-YASLA Best Fiction for Young Adults Book An ALA-YALSA Quick Pick \"[A] mysterious survival saga that passionate fans describe as a fusion of Lord of the Flies, The Hunger Games, and Lost.\"--EW.com \"Wonderful action writing--fast-paced ... but smart and well observed.\"-Newsday \"[A] nail-biting must-read.\"-Seventeen.com \"Breathless, cinematic action.\"-Publishers Weekly \"Heart-pounding to the very last moment.\"-Kirkus Reviews \"Exclamation-worthy.\"-Romantic Times [STAR] \"James Dashner's illuminating prequel [The Kill Order] will thrill fans of this Maze Runner [series] and prove just as exciting for readers new to the series.\"-Shelf Awareness, Starred",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1760271500"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781760271503"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Children's stories"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=XVaOzwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=XVaOzwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=XVaOzwEACAAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=XVaOzwEACAAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Scorch_Trials_Movie_Tie_in_Edition.html?hl=&id=XVaOzwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=XVaOzwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;-Kirkus Reviews &quot;Exclamation-worthy.&quot;-Romantic Times [STAR] &quot;James Dashner&#39;s illuminating prequel [The Kill Order] will thrill fans of this Maze Runner [series] and prove just as exciting for readers new to the series."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "TPDW0AEACAAJ",
+      "etag": "KcuSvvCdp/g",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/TPDW0AEACAAJ",
+      "volumeInfo": {
+        "title": "Maze runner",
+        "authors": [
+          "James Dashner"
+        ],
+        "publishedDate": "2010",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1395405652"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=TPDW0AEACAAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=TPDW0AEACAAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Maze_runner.html?hl=&id=TPDW0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=TPDW0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "kHg4S2C0br8C",
+      "etag": "641FOqrSztU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kHg4S2C0br8C",
+      "volumeInfo": {
+        "title": "The Maze Runner Files",
+        "subtitle": "Classified Records and Concelaed Information",
+        "authors": [
+          "James Dashner"
+        ],
+        "publisher": "Delacorte Press",
+        "publishedDate": "2013-08-13",
+        "description": "Over fifty pages of classified files from the world of the #1 New York Times bestselling Maze Runner series, perfect for fans of The Hunger Games and Divergent. The first book, The Maze Runner, and its sequel, The Scorch Trials, are now major motion pictures featuring the star of MTV's Teen Wolf, Dylan O’Brien; Kaya Scodelario; Aml Ameen; Will Poulter; and Thomas Brodie-Sangster! Also look for James Dashner’s newest novels, The Eye of Minds and The Rule of Thoughts, the first two books in the Mortality Doctrine series. Praise for the Maze Runner series: A #1 New York Times Bestselling Series A USA Today Bestseller A Kirkus Reviews Best Teen Book of the Year An ALA-YASLA Best Fiction for Young Adults Book An ALA-YALSA Quick Pick \"[A] mysterious survival saga that passionate fans describe as a fusion of Lord of the Flies, The Hunger Games, and Lost.\"—EW.com “Wonderful action writing—fast-paced…but smart and well observed.”—Newsday “[A] nail-biting must-read.”—Seventeen.com “Breathless, cinematic action.”—Publishers Weekly “Heart pounding to the very last moment.”—Kirkus Reviews “Exclamation-worthy.”—Romantic Times [STAR] “James Dashner’s illuminating prequel [The Kill Order] will thrill fans of this Maze Runner [series] and prove just as exciting for readers new to the series.”—Shelf Awareness, Starred \"Take a deep breath before you start any James Dashner book.\"-Deseret News",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780385385411"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0385385412"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 101,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 3,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.17.19.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=kHg4S2C0br8C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=kHg4S2C0br8C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=kHg4S2C0br8C&printsec=frontcover&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&cd=7&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=kHg4S2C0br8C&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=kHg4S2C0br8C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=kHg4S2C0br8C&rdid=book-kHg4S2C0br8C&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/The_Maze_Runner_Files-sample-epub.acsm?id=kHg4S2C0br8C&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kHg4S2C0br8C&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Praise for the Maze Runner series: A #1 New York Times Bestselling Series A USA Today Bestseller A Kirkus Reviews Best Teen Book of the Year An ALA-YASLA Best Fiction for Young Adults Book An ALA-YALSA Quick Pick &quot;[A] mysterious survival ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "cNIb0AEACAAJ",
+      "etag": "QYM2oNXNHBE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/cNIb0AEACAAJ",
+      "volumeInfo": {
+        "title": "The Maze Runner Series",
+        "authors": [
+          "James Dashner"
+        ],
+        "publishedDate": "2013",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1393579753"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=cNIb0AEACAAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=cNIb0AEACAAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Maze_Runner_Series.html?hl=&id=cNIb0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=cNIb0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Jc9yjwEACAAJ",
+      "etag": "Wmab3JjDvK8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Jc9yjwEACAAJ",
+      "volumeInfo": {
+        "title": "The Maze Runner Prequel: The Fever Code",
+        "authors": [
+          "James Dashner"
+        ],
+        "publishedDate": "2016-09-27",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1524700819"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781524700812"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Jc9yjwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Jc9yjwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=Jc9yjwEACAAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Jc9yjwEACAAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Maze_Runner_Prequel_The_Fever_Code.html?hl=&id=Jc9yjwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Jc9yjwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "All will be revealed."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "rb1JAQAAQBAJ",
+      "etag": "ptNBJBr3MMk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/rb1JAQAAQBAJ",
+      "volumeInfo": {
+        "title": "Maze Runner Complete Collection",
+        "authors": [
+          "James Dashner"
+        ],
+        "publisher": "Scholastic Australia",
+        "publishedDate": "2013-01-01",
+        "description": "All four books of the Maze Runner series, The Maze Runner, The Scorch Trials, and The Death Cureand the prequel, The Kill Order. Action-packed, edge-of-your-seat, dystopian adventures for readers young and old. A must for fans of The Hunger Games.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781925063363"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1925063364"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 1570,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=rb1JAQAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=rb1JAQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=rb1JAQAAQBAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=rb1JAQAAQBAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Maze_Runner_Complete_Collection.html?hl=&id=rb1JAQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=rb1JAQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "All four books of the Maze Runner series, The Maze Runner, The Scorch Trials, and The Death Cureand the prequel, The Kill Order."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "V4TbnQEACAAJ",
+      "etag": "JygGiPe+edE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/V4TbnQEACAAJ",
+      "volumeInfo": {
+        "title": "Maze Runner",
+        "subtitle": "Virus Letal",
+        "authors": [
+          "James Dashner"
+        ],
+        "publisher": "V&R",
+        "publishedDate": "2013",
+        "description": "Discover what led to the Maze in this prequel to the popular series. It explains just how civilization collapsed to become the violent, lawless world Thomas is thrust into.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9876125656"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789876125659"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 364,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=V4TbnQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=V4TbnQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=V4TbnQEACAAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=V4TbnQEACAAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Maze_Runner.html?hl=&id=V4TbnQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=V4TbnQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "La se?al lucha para tener sentido de su nuevo, el mundo de postdesastre en este prequel al Corredor de Laberinto."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_tWp0AEACAAJ",
+      "etag": "3fP9B3qCvNw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_tWp0AEACAAJ",
+      "volumeInfo": {
+        "title": "MAZE RUNNER SERIES - 5 BOOK COLLECTION.",
+        "authors": [
+          "JAMES. DASHNER"
+        ],
+        "publishedDate": "2018",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1911490273"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781911490272"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=_tWp0AEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=_tWp0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=_tWp0AEACAAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=_tWp0AEACAAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/MAZE_RUNNER_SERIES_5_BOOK_COLLECTION.html?hl=&id=_tWp0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_tWp0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "I7pxswEACAAJ",
+      "etag": "jksGBBvdjHo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/I7pxswEACAAJ",
+      "volumeInfo": {
+        "title": "Scorch Trials, The",
+        "publishedDate": "2015",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:993962621"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "vi",
+        "previewLink": "http://books.google.com/books?id=I7pxswEACAAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=I7pxswEACAAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Scorch_Trials_The.html?hl=&id=I7pxswEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=I7pxswEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Vietnamese edition of The Scorch Trials (Maze Runner, Book 2) voted YALSA Best Fiction for Young Adults 2011, and touted as one of the best 100 novel for teens."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "CpkQnwEACAAJ",
+      "etag": "o5bl9yMqA4I",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/CpkQnwEACAAJ",
+      "volumeInfo": {
+        "title": "Correr o morir",
+        "authors": [
+          "James Dashner"
+        ],
+        "publisher": "Vergara & Riba",
+        "publishedDate": "2010-01-01",
+        "description": "\"Al despertar dentro de un oscuro elevador en movimiento, lo único que Thomas logra recordar es su nombre. No sabe quién es. Tampoco hacia dónde va. Pero no está solo: cuando la caja llega a su destino, las puertas se abren y se ve rodeado por un grupo de jóvenes. \"Bienvenido al Área, Novicio.\" El Área. Un espacio abierto cercado por muros gigantescos. Al igual que Thomas, ninguno de ellos sabe cómo ha llegado allí. Ni por qué. De lo que están seguros es de que cada mañana las puertas de piedra del laberinto que los rodea se abren y por la noche, se cierran. Y que cada treinta días alguien nuevo es entregado por el elevador. Un hecho altera de forma radical la rutina del lugar: llega una chica, la primera enviada al Área. Y más sorprendente todavía es el mensaje que trae. Thomas será más importante de lo que imagina. Pero para eso deberá descubrir los sombríos secretos guardados en su mente. Por alguna razón, sabe que para lograrlo debe correr. Correr será la clave. O morirá.\"--P. [4] of cover.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9876122673"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789876122672"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 398,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=CpkQnwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=CpkQnwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=CpkQnwEACAAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=CpkQnwEACAAJ&dq=intitle:Maze+Runner:+correr+ou+morrer+inauthor:James+Dashner&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Correr_o_morir.html?hl=&id=CpkQnwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=CpkQnwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Al despertar dentro de un oscuro elevador en movimiento, lo único que Thomas logra recordar es su nombre."
+      }
+    }
+  ]
+}

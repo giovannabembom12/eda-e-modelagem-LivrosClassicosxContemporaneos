@@ -1,0 +1,200 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "ou-nEAAAQBAJ",
+      "etag": "gToR3ETE9Rg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ou-nEAAAQBAJ",
+      "volumeInfo": {
+        "title": "A segunda morte",
+        "authors": [
+          "Roberto Taddei"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2023-03-27",
+        "description": "Um homem deixa misteriosamente sua vida pregressa rumo a uma comunidade litorânea. Relato incisivo sobre a desagregação física, familiar e social, A segunda morte traz uma singular descrição da velhice e do encontro humano com a morte. \"Ele vê a mata escura da serra acender no retrovisor, rajada pelo vermelho das luzes quando pisa no freio, e outra vez o mundo atrás de si desaparece no breu.\" Assim começa este breve romance, numa descida, espécie também de fuga, com um personagem que deixa uma vida para trás. Na direção do mar, uma vila de pescadores do litoral, é para onde ruma Gustavo, um homem de quase oitenta anos, na companhia apenas do peso lento do próprio declínio. Com uma prosa direta, Roberto Taddei nos conduz ao território da finitude e do poder masculino devastado. Se é na doença que o corpo percebe mais profundamente a si mesmo, A segunda morte é a narrativa de uma sensibilidade aguçada, que aos poucos vai sendo tocada por tudo ao redor — da umidade da vegetação costeira às luzes fracas dos barcos no mar; da interação com os habitantes locais à atmosfera misteriosa das trilhas por rochas e encostas. Em suas páginas, o realismo — e a consciência humana — se desfaz num tom mágico, de estranhamento. Uma queda e uma ascensão. A dissolução da vida no grande mistério. \"Com uma escrita vigorosa, Roberto Taddei nos apresenta uma espécie de estudo lúcido e honesto sobre a finitude. Trata-se de uma investigação profunda da condição humana e de nossa precariedade diante da vida.\" — Jeferson Tenório \"Gosto da maneira como o autor omite informações que, ainda que pareçam fundamentais, a rigor seriam supérfluas — o motivo que leva o protagonista a querer desaparecer é uma delas. O livro é muito bom.\" — Paulo Henriques Britto",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557828427"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557828428"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 137,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ou-nEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ou-nEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ou-nEAAAQBAJ&printsec=frontcover&dq=intitle:A+segunda+morte+inauthor:Roberto+Taddei&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=ou-nEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ou-nEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.38,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=ou-nEAAAQBAJ&rdid=book-ou-nEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5380000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_segunda_morte-sample-epub.acsm?id=ou-nEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ou-nEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Com uma prosa direta, Roberto Taddei nos conduz ao território da finitude e do poder masculino devastado."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ou-nEAAAQBAJ",
+      "etag": "W9KziCdMcJ8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ou-nEAAAQBAJ",
+      "volumeInfo": {
+        "title": "A segunda morte",
+        "authors": [
+          "Roberto Taddei"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2023-03-27",
+        "description": "Um homem deixa misteriosamente sua vida pregressa rumo a uma comunidade litorânea. Relato incisivo sobre a desagregação física, familiar e social, A segunda morte traz uma singular descrição da velhice e do encontro humano com a morte. \"Ele vê a mata escura da serra acender no retrovisor, rajada pelo vermelho das luzes quando pisa no freio, e outra vez o mundo atrás de si desaparece no breu.\" Assim começa este breve romance, numa descida, espécie também de fuga, com um personagem que deixa uma vida para trás. Na direção do mar, uma vila de pescadores do litoral, é para onde ruma Gustavo, um homem de quase oitenta anos, na companhia apenas do peso lento do próprio declínio. Com uma prosa direta, Roberto Taddei nos conduz ao território da finitude e do poder masculino devastado. Se é na doença que o corpo percebe mais profundamente a si mesmo, A segunda morte é a narrativa de uma sensibilidade aguçada, que aos poucos vai sendo tocada por tudo ao redor — da umidade da vegetação costeira às luzes fracas dos barcos no mar; da interação com os habitantes locais à atmosfera misteriosa das trilhas por rochas e encostas. Em suas páginas, o realismo — e a consciência humana — se desfaz num tom mágico, de estranhamento. Uma queda e uma ascensão. A dissolução da vida no grande mistério. \"Com uma escrita vigorosa, Roberto Taddei nos apresenta uma espécie de estudo lúcido e honesto sobre a finitude. Trata-se de uma investigação profunda da condição humana e de nossa precariedade diante da vida.\" — Jeferson Tenório \"Gosto da maneira como o autor omite informações que, ainda que pareçam fundamentais, a rigor seriam supérfluas — o motivo que leva o protagonista a querer desaparecer é uma delas. O livro é muito bom.\" — Paulo Henriques Britto",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557828427"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557828428"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 137,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ou-nEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ou-nEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ou-nEAAAQBAJ&pg=PP1&dq=intitle:A+segunda+morte+inauthor:Roberto+Taddei&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=ou-nEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ou-nEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.38,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=ou-nEAAAQBAJ&rdid=book-ou-nEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5380000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_segunda_morte-sample-epub.acsm?id=ou-nEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ou-nEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Roberto \u003cb\u003eTaddei\u003c/b\u003e. COMPANHIA DAS LETRAS ROBERTO \u003cb\u003eTADDEI\u003c/b\u003e A \u003cb\u003eSEGUNDA MORTE\u003c/b\u003e ROBERTO \u003cb\u003eTADDEI\u003c/b\u003e A \u003cb\u003esegunda morte\u003c/b\u003e COMPANHIA DAS LETRAS. Front Cover."
+      }
+    }
+  ]
+}

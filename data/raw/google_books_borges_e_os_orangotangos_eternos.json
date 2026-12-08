@@ -1,0 +1,202 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "BJGbEAAAQBAJ",
+      "etag": "YP7O2CD+h14",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/BJGbEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Borges e os orangotangos eternos (Nova edição)",
+        "authors": [
+          "Luis Fernando Verissimo"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2023-01-11",
+        "description": "Volgestein, um cinquentão solitário que sempre viveu protegido entre os livros de sua biblioteca, recebe inesperadamente a oportunidade de ir a Buenos Aires para um congresso sobre Edgar Allan Poe. Ali, ele tem o privilégio de conhecer seu ídolo — Jorge Luis Borges —, mas logo se verá envolvido no centro de um crime. Publicado originalmente em 2000, Borges e os orangotangos eternos foi o sexto volume da coleção Literatura ou Morte, em que a Companhia das Letras convidou escritores para escreverem sobre outros escritores célebres da literatura mundial — Luis Fernando Verissimo escolheu Jorge Luis Borges. O resultado é uma verdadeira ode à literatura e à ficção policial, escrita por um de nossos grandes mestres. A história é narrada por Vogelstein, que tem sua pacata vida sacudida pelo destino quando é convidado para um congresso da Israfel Society, formada por especialistas em Edgar Allan Poe. Desta vez a sociedade se reunirá em Buenos Aires, onde, para sua surpresa, Vogelstein conhecerá ninguém menos que Jorge Luis Borges. E, por circunstâncias criadas aparentemente pelo amor à literatura, ele se verá no centro de um crime rocambolesco envolvendo demônios arcanos e os mistérios da cabala. Sem querer, alguém poderá pronunciar certas palavras mágicas e pôr em risco a existência do mundo dos homens... \"Cada texto de Verissimo apreende misteriosamente a aura da cultura coletiva que nos dá sentido, valor, olhar crítico e humor, esse jeito de ver e de sintetizar as coisas de uma vida comum que só os bons poetas e raros prosadores têm.\" — Cristóvão Tezza \"Verissimo possui a rara arte de tornar simples e fácil aquilo que é complexo e obscuro.\" — Mia Couto",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557827987"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557827987"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 118,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=BJGbEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=BJGbEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=BJGbEAAAQBAJ&printsec=frontcover&dq=intitle:Borges+e+os+orangotangos+eternos+inauthor:Luis+Fernando+Verissimo&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=BJGbEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=BJGbEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 3.03,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=BJGbEAAAQBAJ&rdid=book-BJGbEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 3030000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Borges_e_os_orangotangos_eternos_Nova_ed-sample-epub.acsm?id=BJGbEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Borges_e_os_orangotangos_eternos_Nova_ed-sample-pdf.acsm?id=BJGbEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=BJGbEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Publicado originalmente em 2000, Borges e os orangotangos eternos foi o sexto volume da coleção Literatura ou Morte, em que a Companhia das Letras convidou escritores para escreverem sobre outros escritores célebres da literatura mundial ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "BJGbEAAAQBAJ",
+      "etag": "MsmQ9yytIvQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/BJGbEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Borges e os orangotangos eternos (Nova edição)",
+        "authors": [
+          "Luis Fernando Verissimo"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2023-01-11",
+        "description": "Volgestein, um cinquentão solitário que sempre viveu protegido entre os livros de sua biblioteca, recebe inesperadamente a oportunidade de ir a Buenos Aires para um congresso sobre Edgar Allan Poe. Ali, ele tem o privilégio de conhecer seu ídolo — Jorge Luis Borges —, mas logo se verá envolvido no centro de um crime. Publicado originalmente em 2000, Borges e os orangotangos eternos foi o sexto volume da coleção Literatura ou Morte, em que a Companhia das Letras convidou escritores para escreverem sobre outros escritores célebres da literatura mundial — Luis Fernando Verissimo escolheu Jorge Luis Borges. O resultado é uma verdadeira ode à literatura e à ficção policial, escrita por um de nossos grandes mestres. A história é narrada por Vogelstein, que tem sua pacata vida sacudida pelo destino quando é convidado para um congresso da Israfel Society, formada por especialistas em Edgar Allan Poe. Desta vez a sociedade se reunirá em Buenos Aires, onde, para sua surpresa, Vogelstein conhecerá ninguém menos que Jorge Luis Borges. E, por circunstâncias criadas aparentemente pelo amor à literatura, ele se verá no centro de um crime rocambolesco envolvendo demônios arcanos e os mistérios da cabala. Sem querer, alguém poderá pronunciar certas palavras mágicas e pôr em risco a existência do mundo dos homens... \"Cada texto de Verissimo apreende misteriosamente a aura da cultura coletiva que nos dá sentido, valor, olhar crítico e humor, esse jeito de ver e de sintetizar as coisas de uma vida comum que só os bons poetas e raros prosadores têm.\" — Cristóvão Tezza \"Verissimo possui a rara arte de tornar simples e fácil aquilo que é complexo e obscuro.\" — Mia Couto",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557827987"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557827987"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 118,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=BJGbEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=BJGbEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=BJGbEAAAQBAJ&pg=PT38&dq=intitle:Borges+e+os+orangotangos+eternos+inauthor:Luis+Fernando+Verissimo&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=BJGbEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=BJGbEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 3.03,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=BJGbEAAAQBAJ&rdid=book-BJGbEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 3030000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Borges_e_os_orangotangos_eternos_Nova_ed-sample-epub.acsm?id=BJGbEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Borges_e_os_orangotangos_eternos_Nova_ed-sample-pdf.acsm?id=BJGbEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=BJGbEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Luis \u003cb\u003eFernando Verissimo\u003c/b\u003e. pela pista dada pelo morto . Se é que o X se referia a Xavier Urquiza . Mesmo se Urquiza tivesse acesso à chave da porta que ligava seu quarto ao quarto de Rotkopf , que só era usada no caso de alguém ocupar os&nbsp;..."
+      }
+    }
+  ]
+}

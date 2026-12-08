@@ -1,0 +1,156 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "ToA086RWkLYC",
+      "etag": "ljR+dHP09TU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ToA086RWkLYC",
+      "volumeInfo": {
+        "title": "Mulher perdigueira",
+        "authors": [
+          "Fabrício Carpinejar"
+        ],
+        "publisher": "Editora Bertrand Brasil",
+        "publishedDate": "2012-04-24",
+        "description": "Em páginas delicadas de dor, de amor, de silêncio e prazer, Carpinejar faz o que parece impossível: se define. Depois de receber o Prêmio Jabuti 2009, categoria Contos e Crônicas, e surpreender os leitores com o livro vanguardista de tweets, Fabricio Carpinejar apresenta sua nova coletânea de crônicas: Mulher Perdigueira. Na obra, o autor cria sentido para o que não se vê. Aquilo que não tem cor, mas colore, que não tem peso, mas bate, que não tem forma, mas gosto. Aquilo que é o que faz as pessoas diferentes, que rasga histórias, que aproxima beijos, que enlaça almas, que constrói e destrói inversamente. Fabrício fala daquilo que importa.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788528615890"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8528615898"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 297,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.28.29.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ToA086RWkLYC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ToA086RWkLYC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ToA086RWkLYC&printsec=frontcover&dq=intitle:Mulher+perdigueira+inauthor:Fabr%C3%ADcio+Carpinejar&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ToA086RWkLYC&dq=intitle:Mulher+perdigueira+inauthor:Fabr%C3%ADcio+Carpinejar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Mulher_perdigueira.html?hl=&id=ToA086RWkLYC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Mulher_perdigueira-sample-epub.acsm?id=ToA086RWkLYC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Mulher_perdigueira-sample-pdf.acsm?id=ToA086RWkLYC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ToA086RWkLYC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Depois de receber o Prêmio Jabuti 2009, categoria Contos e Crônicas, e surpreender os leitores com o livro vanguardista de tweets, Fabricio Carpinejar apresenta sua nova coletânea de crônicas: Mulher Perdigueira."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ToA086RWkLYC",
+      "etag": "cyFbOkMiOZM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ToA086RWkLYC",
+      "volumeInfo": {
+        "title": "Mulher perdigueira",
+        "authors": [
+          "Fabrício Carpinejar"
+        ],
+        "publisher": "Editora Bertrand Brasil",
+        "publishedDate": "2012-04-24",
+        "description": "Em páginas delicadas de dor, de amor, de silêncio e prazer, Carpinejar faz o que parece impossível: se define. Depois de receber o Prêmio Jabuti 2009, categoria Contos e Crônicas, e surpreender os leitores com o livro vanguardista de tweets, Fabricio Carpinejar apresenta sua nova coletânea de crônicas: Mulher Perdigueira. Na obra, o autor cria sentido para o que não se vê. Aquilo que não tem cor, mas colore, que não tem peso, mas bate, que não tem forma, mas gosto. Aquilo que é o que faz as pessoas diferentes, que rasga histórias, que aproxima beijos, que enlaça almas, que constrói e destrói inversamente. Fabrício fala daquilo que importa.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788528615890"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8528615898"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 297,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.28.29.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ToA086RWkLYC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ToA086RWkLYC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ToA086RWkLYC&pg=PT81&dq=intitle:Mulher+perdigueira+inauthor:Fabr%C3%ADcio+Carpinejar&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ToA086RWkLYC&dq=intitle:Mulher+perdigueira+inauthor:Fabr%C3%ADcio+Carpinejar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Mulher_perdigueira.html?hl=&id=ToA086RWkLYC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Mulher_perdigueira-sample-epub.acsm?id=ToA086RWkLYC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Mulher_perdigueira-sample-pdf.acsm?id=ToA086RWkLYC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ToA086RWkLYC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Fabrício \u003cb\u003eCarpinejar\u003c/b\u003e. Dependendo da paciência, comento sobre futebol, apesar de não descobrir para qual time ele torce, o que prejudica a passionalidade dos comentários. Mas, naquela manhã, retirei uma nota de R$ 2 da carteira, no impulso&nbsp;..."
+      }
+    }
+  ]
+}

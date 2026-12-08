@@ -1,0 +1,220 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "R_CyLuemTVcC",
+      "etag": "YGawtVN8aMk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/R_CyLuemTVcC",
+      "volumeInfo": {
+        "title": "Se eu fechar os olhos agora",
+        "authors": [
+          "Edney Silvestre"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2011-02-15",
+        "description": "Depois de três livros em que reúne crônicas, memórias e entrevistas, além de textos incluídos em coletâneas, o escritor e jornalista Edney Silvestre estréia na ficção com um romance pungente e emocionante. Com o olhar experiente e a sensibilidade de quem já cobriu alguns dos eventos mais marcantes da história mundial recente – dos atentados de 11 de setembro às torres gêmeas do World Trade Center em Nova York à histórica visita do Papa João Paulo II a Cuba, passando por uma série de reportagens sobre o Iraque antes da derrubada de Saddam Hussein –, o autor combina lirismo e registro histórico em SE EU FECHAR OS OLHOS AGORA, ao narrar a investigação de um crime brutal durante um dos períodos mais importantes da história brasileira.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501093196"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "850109319X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 277,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.46.48.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=R_CyLuemTVcC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=R_CyLuemTVcC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=R_CyLuemTVcC&printsec=frontcover&dq=intitle:Se+eu+fechar+os+olhos+agora+inauthor:Edney+Silvestre&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=R_CyLuemTVcC&dq=intitle:Se+eu+fechar+os+olhos+agora+inauthor:Edney+Silvestre&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Se_eu_fechar_os_olhos_agora.html?hl=&id=R_CyLuemTVcC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Se_eu_fechar_os_olhos_agora-sample-epub.acsm?id=R_CyLuemTVcC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Se_eu_fechar_os_olhos_agora-sample-pdf.acsm?id=R_CyLuemTVcC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=R_CyLuemTVcC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Com o olhar experiente e a sensibilidade de quem já cobriu alguns dos eventos mais marcantes da história mundial recente – dos atentados de 11 de setembro às torres gêmeas do World Trade Center em Nova York à histórica visita do ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "qBYWQgAACAAJ",
+      "etag": "XyToCpKZ8Jk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qBYWQgAACAAJ",
+      "volumeInfo": {
+        "title": "Se eu fechar os olhos agora",
+        "subtitle": "romance",
+        "authors": [
+          "Edney Silvestre"
+        ],
+        "publishedDate": "2009",
+        "description": "Numa pequena cidade da antiga zona do café fluminense, em abril de 1961, dois meninos de 12 anos encontram o corpo de uma linda mulher, que foi morta e mutilada, às margens de um lago onde vão fazer gazeta. Eles não aceitam a explicação oficial do crime, segundo a qual o culpado seria o marido, o dentista da cidadezinha, motivado por ciúme. Começam uma investigação, ajudados por um velho que mora no asilo da cidade, um ex-preso político da ditadura Vargas, que acaba se tornando um terrível caminho de amadurecimento para chegar à vida adulta.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8501088102"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501088109"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 301,
+        "printType": "BOOK",
+        "averageRating": 4,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=qBYWQgAACAAJ&dq=intitle:Se+eu+fechar+os+olhos+agora+inauthor:Edney+Silvestre&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=qBYWQgAACAAJ&dq=intitle:Se+eu+fechar+os+olhos+agora+inauthor:Edney+Silvestre&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Se_eu_fechar_os_olhos_agora.html?hl=&id=qBYWQgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qBYWQgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A novel."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "R_CyLuemTVcC",
+      "etag": "JgBDxJ1a1nc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/R_CyLuemTVcC",
+      "volumeInfo": {
+        "title": "Se eu fechar os olhos agora",
+        "authors": [
+          "Edney Silvestre"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2011-02-15",
+        "description": "Depois de três livros em que reúne crônicas, memórias e entrevistas, além de textos incluídos em coletâneas, o escritor e jornalista Edney Silvestre estréia na ficção com um romance pungente e emocionante. Com o olhar experiente e a sensibilidade de quem já cobriu alguns dos eventos mais marcantes da história mundial recente – dos atentados de 11 de setembro às torres gêmeas do World Trade Center em Nova York à histórica visita do Papa João Paulo II a Cuba, passando por uma série de reportagens sobre o Iraque antes da derrubada de Saddam Hussein –, o autor combina lirismo e registro histórico em SE EU FECHAR OS OLHOS AGORA, ao narrar a investigação de um crime brutal durante um dos períodos mais importantes da história brasileira.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501093196"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "850109319X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 277,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.46.48.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=R_CyLuemTVcC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=R_CyLuemTVcC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=R_CyLuemTVcC&pg=PP1&dq=intitle:Se+eu+fechar+os+olhos+agora+inauthor:Edney+Silvestre&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=R_CyLuemTVcC&dq=intitle:Se+eu+fechar+os+olhos+agora+inauthor:Edney+Silvestre&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Se_eu_fechar_os_olhos_agora.html?hl=&id=R_CyLuemTVcC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Se_eu_fechar_os_olhos_agora-sample-epub.acsm?id=R_CyLuemTVcC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Se_eu_fechar_os_olhos_agora-sample-pdf.acsm?id=R_CyLuemTVcC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=R_CyLuemTVcC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... originou a minissérie da TV Globo se \u003cb\u003eeu fechar os olhos\u003c/b\u003e PRÊMIO JABUTI MELHOR ROMANCE PRÊMIO SÃO PAULO DE LITERATURA MELHOR LIVRO DE AUTOR ESTREANTE \u003cb\u003eagora\u003c/b\u003e Edney \u003cb\u003eSilvestre\u003c/b\u003e RECORD Edney \u003cb\u003eSilvestre\u003c/b\u003e Se \u003cb\u003eeu fechar os olhos agora\u003c/b\u003e. Front Cover."
+      }
+    }
+  ]
+}

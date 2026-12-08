@@ -1,0 +1,344 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 4,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "dfkoAAAAQBAJ",
+      "etag": "IHYql+LTM7U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/dfkoAAAAQBAJ",
+      "volumeInfo": {
+        "title": "Sob a redoma",
+        "authors": [
+          "Stephen King"
+        ],
+        "publisher": "Suma",
+        "publishedDate": "2013-07-24",
+        "description": "Em Sob a redoma, em um dia como outro qualquer em Chester's Mill, no Maine, a pequena cidade é subitamente isolada do resto do mundo por um campo de força invisível. Aviões explodem quando tentam atravessá-lo e pessoas trabalhando em cidades vizinhas são separadas de suas famílias. Ninguém consegue entender o que é essa barreira, de onde ela veio e quando – ou se – ela irá desaparecer. Os moradores de Chester's Mill percebem que terão de lutar por sua sobrevivência. Pessoas morrem e aparelhos eletrônicos entram em pane ao se aproximar da redoma, e a questão só se agrava quando a cidade se vê exposta às graves consequências ecológicas da barreira. Para piorar a situação, James \"Big Jim\" Rennie, político dissimulado e um dos três membros do conselho executivo da cidade, usa a redoma como um meio de dominar a cidade. Big Jim está disposto até a matar para continuar no poder, apoiado por seu filho, que guarda um segredo a sete chaves. Mas os efeitos da redoma e das manobras políticas de Jim Rennie não são as únicas preocupações dos habitantes. O isolamento expõe os medos e as ambições de cada um, até os sentimentos mais reprimidos. Assim, enquanto correm contra o pouco tempo que têm para descobrir a origem da redoma e uma forma de desfazê-la, ainda terão de combater a crueldade humana em sua forma mais primitiva.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788581051703"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8581051707"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 1025,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.16.17.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=dfkoAAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=dfkoAAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=dfkoAAAAQBAJ&pg=PT4&dq=intitle:Sob+a+redoma+inauthor:Stephen+King%3B+Maria+Beatriz+de+Medina&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=dfkoAAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=dfkoAAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.15,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=dfkoAAAAQBAJ&rdid=book-dfkoAAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6150000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Sob_a_redoma-sample-epub.acsm?id=dfkoAAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Sob_a_redoma-sample-pdf.acsm?id=dfkoAAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=dfkoAAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Stephen \u003cb\u003eKing\u003c/b\u003e. Copyright © 2009 by Stephen \u003cb\u003eKing\u003c/b\u003e Publicado mediante acordo com autor através de Ralph M. Vicinanza, Ltd ... \u003cb\u003eMaria Beatriz de Medina\u003c/b\u003e. - 1. ed. - Rio de Janeiro: Objetiva, 2013. 832 p., recurso digital Tradução de: Under&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "dfkoAAAAQBAJ",
+      "etag": "SJXFErWXT/Y",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/dfkoAAAAQBAJ",
+      "volumeInfo": {
+        "title": "Sob a redoma",
+        "authors": [
+          "Stephen King"
+        ],
+        "publisher": "Suma",
+        "publishedDate": "2013-07-24",
+        "description": "Em Sob a redoma, em um dia como outro qualquer em Chester's Mill, no Maine, a pequena cidade é subitamente isolada do resto do mundo por um campo de força invisível. Aviões explodem quando tentam atravessá-lo e pessoas trabalhando em cidades vizinhas são separadas de suas famílias. Ninguém consegue entender o que é essa barreira, de onde ela veio e quando – ou se – ela irá desaparecer. Os moradores de Chester's Mill percebem que terão de lutar por sua sobrevivência. Pessoas morrem e aparelhos eletrônicos entram em pane ao se aproximar da redoma, e a questão só se agrava quando a cidade se vê exposta às graves consequências ecológicas da barreira. Para piorar a situação, James \"Big Jim\" Rennie, político dissimulado e um dos três membros do conselho executivo da cidade, usa a redoma como um meio de dominar a cidade. Big Jim está disposto até a matar para continuar no poder, apoiado por seu filho, que guarda um segredo a sete chaves. Mas os efeitos da redoma e das manobras políticas de Jim Rennie não são as únicas preocupações dos habitantes. O isolamento expõe os medos e as ambições de cada um, até os sentimentos mais reprimidos. Assim, enquanto correm contra o pouco tempo que têm para descobrir a origem da redoma e uma forma de desfazê-la, ainda terão de combater a crueldade humana em sua forma mais primitiva.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788581051703"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8581051707"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 1025,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.16.17.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=dfkoAAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=dfkoAAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=dfkoAAAAQBAJ&printsec=frontcover&dq=intitle:Sob+a+redoma+inauthor:Stephen+King%3B+Maria+Beatriz+de+Medina&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=dfkoAAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=dfkoAAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.15,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=dfkoAAAAQBAJ&rdid=book-dfkoAAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6150000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Sob_a_redoma-sample-epub.acsm?id=dfkoAAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Sob_a_redoma-sample-pdf.acsm?id=dfkoAAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=dfkoAAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em Sob a redoma, em um dia como outro qualquer em Chester&#39;s Mill, no Maine, a pequena cidade é subitamente isolada do resto do mundo por um campo de força invisível."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Sr8K0AEACAAJ",
+      "etag": "290rxrFhKFw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Sr8K0AEACAAJ",
+      "volumeInfo": {
+        "title": "Holly (Spanish Edition)",
+        "authors": [
+          "Stephen King"
+        ],
+        "publisher": "Vintage Espanol",
+        "publishedDate": "2023-10-24",
+        "description": "La nueva novela del Rey del Terror recuerda a joyas como Misery y cuenta con un personaje muy querido por sus fans: Holly Gibney, la detective privada que, por primera vez, protagoniza una novela en solitario. Cuando Penny Dahl contacta con Finders Keepers para que la ayuden a encontrar a su hija, algo en la voz desesperada de la mujer hace que Holly Gibney se vea obligada a aceptar el trabajo. A poca distancia del lugar en el que Bonnie Dahl desapareció, viven los profesores Rodney y Emily Harris. Son la quintaesencia de la respetabilidad burguesa: un matrimonio octogenario y dedicado de académicos semiretirados. Nadie diría que, en el sótano de su impecable casa forrada de libros, esconden un secreto directamente relacionado con la desaparición de Bonnie. Son astutos, pacientes y despiadados, y obligarán a Holly a emplear sus habilidades al máximo y a arriesgarlo todo si quiere cerrar el caso más oscuro al que se ha enfrentado jamás. ENGLISH DESCRIPTION Holly Gibney, one of Stephen King's most compelling and ingeniously resourceful characters, returns in this thrilling novel to solve the gruesome truth behind multiple disappearances in a midwestern town. \"Sometimes the universe throws you a rope.\"--BILL HODGES Stephen King's Holly marks the triumphant return of beloved King character Holly Gibney. Audiences have witnessed Holly's gradual transformation from a shy (but also brave and ethical) recluse in Mr. Mercedes to Bill Hodges's partner in Finders Keepers to a full-fledged, smart, and occasionally tough private detective in The Outsider. In King's new novel, Holly is on her own, and up against a pair of unimaginably depraved and brilliantly disguised adversaries. When Penny Dahl calls the Finders Keepers detective agency hoping for help locating her missing daughter, Holly is reluctant to accept the case. Her partner, Pete, has Covid. Her (very complicated) mother has just died. And Holly is meant to be on leave. But something in Penny Dahl's desperate voice makes it impossible for Holly to turn her down. Mere blocks from where Bonnie Dahl disappeared live Professors Rodney and Emily Harris. They are the picture of bourgeois respectability: married octogenarians, devoted to each other, and semi-retired lifelong academics. But they are harboring an unholy secret in the basement of their well-kept, book-lined home, one that may be related to Bonnie's disappearance. And it will prove nearly impossible to discover what they are up to: they are savvy, they are patient, and they are ruthless. Holly must summon all her formidable talents to outthink and outmaneuver the shockingly twisted professors in this chilling new masterwork from Stephen King. \"I could never let Holly Gibney go. She was supposed to be a walk-on character in Mr. Mercedes and she just kind of stole the book and stole my heart. Holly is all her.\"--STEPHEN KING",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1644739410"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781644739419"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Sr8K0AEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Sr8K0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=Sr8K0AEACAAJ&dq=intitle:Sob+a+redoma+inauthor:Stephen+King%3B+Maria+Beatriz+de+Medina&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Sr8K0AEACAAJ&dq=intitle:Sob+a+redoma+inauthor:Stephen+King%3B+Maria+Beatriz+de+Medina&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Holly_Spanish_Edition.html?hl=&id=Sr8K0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Sr8K0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;La nueva novela del Rey del Terror recuerda a joyas como Misery y cuenta con un personaje muy querido por sus fans: Holly Gibney, la detective privada que, por primera vez, protagoniza una novela en solitario."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "SS94PwAACAAJ",
+      "etag": "qvbgj0h+D2A",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/SS94PwAACAAJ",
+      "volumeInfo": {
+        "title": "Rose Madder",
+        "authors": [
+          "Stephen King"
+        ],
+        "publisher": "LGF/Le Livre de Poche",
+        "publishedDate": "2005",
+        "description": "Quatorze ans de mariage, quatorze ans de mauvais traitements : toute la vie de Rosie. Un enfer ! Doublé d'une obsession : fuir son tortionnaire de mari, flic jaloux, bourreau sadique, prêt à la massacrer à la première occasion. 900 kilomètres suffiront-ils à la préserver de Norman ? Qui donc pourrait lui venir en aide ? Personne en ce monde. Mais il existe un autre monde. Celui de Rose Madder. Cette femme n'est peut-être qu'un personnage de tableau, une hallucination. Elle possède pourtant un pouvoir étrange. Un pouvoir dont Rosie pourrait profiter. À moins qu'en traversant la toile, elle ne déchaîne l'apocalypse... Après Jessie et Christine, le plus génial explorateur des zones obscures de notre inconscient se glisse une fois encore dans la peau d'une femme à l'âme fêlée, habitée par la peur. Cette peur qui conduit aux actes les plus fous, aux passions les plus noires.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "225315153X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9782253151531"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 762,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=SS94PwAACAAJ&dq=intitle:Sob+a+redoma+inauthor:Stephen+King%3B+Maria+Beatriz+de+Medina&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=SS94PwAACAAJ&dq=intitle:Sob+a+redoma+inauthor:Stephen+King%3B+Maria+Beatriz+de+Medina&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Rose_Madder.html?hl=&id=SS94PwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=SS94PwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Qui donc pourrait lui venir en aide ? Personne en ce monde. Mais il existe un autre monde. Celui de Rose Madder. Cette femme n&#39;est peut-ètre qu&#39;un personnage de tableau, une hallucination. Elle possède pourtant un pouvoir étrange."
+      }
+    }
+  ]
+}

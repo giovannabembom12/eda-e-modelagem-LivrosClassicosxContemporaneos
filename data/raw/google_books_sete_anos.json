@@ -1,0 +1,137 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "Z6LXBAAAQBAJ",
+      "etag": "jAGGGGBCG7I",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Z6LXBAAAQBAJ",
+      "volumeInfo": {
+        "title": "Sete anos",
+        "authors": [
+          "Fernanda Torres"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2014-10-16",
+        "description": "Depois do sucesso do romance Fim, Fernanda Torres lança coletânea de crônicas marcadas pelo humor e pelo tom confessional. Desde 2007, Fernanda tem mantido assídua relação com a imprensa. Estreou na revista piauí, com \"No Dorso Instável de um Tigre\", um relato bem-humorado sobre o medo do ator ao entrar em cena. O texto fez sucesso na época e rendeu a Fernanda o convite para manter uma coluna quinzenal na Veja Rio, de onde saíram alguns textos presentes na coletânea, como \"Dercy\" e \"A Dança da Morte\". Pouco depois, voltou a escrever para a piauí. Os perfis de Bráulio Mantovani e Hany Abu-Assad nasceram por encomenda da revista. O divertido texto sobre o filme Kuarup, que narra as agruras vividas durante os dois meses e meio de filmagem no meio da selva, também saiu na revista. Em 2010, Fernanda iniciou colaboração com o caderno Poder da Folha de S.Paulo. Sua missão era escrever sobre as eleições para a presidência. Muitos dos textos sobre política incluídos em Sete anos tiveram origem nesse período. Depois das eleições, Fernanda passou a manter uma coluna mensal no caderno de cultura do mesmo jornal. Mas há um texto inédito. É o pungente \"Despedida\", que trata da morte de seu pai. Por pudor, Fernanda preferira não publicá-lo à época, mas agora decidiu compartilhar a experiência dolorosa com seus leitores. \"As crônicas aqui reunidas foram escritas ao longo de sete anos e contam a história do meu noviciado\", diz a autora na apresentação do livro. \"Desenvolver uma ideia dentro de um espaço determinado de linhas, falar de temas de interesse comum sem abrir mão do tom pessoal e dar valor à concisão são algumas lições que tomei do jornalismo.\"",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543801827"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8543801826"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 172,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.13.14.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Z6LXBAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Z6LXBAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Z6LXBAAAQBAJ&dq=intitle:Sete+anos+inauthor:Fernanda+Torres&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Z6LXBAAAQBAJ&dq=intitle:Sete+anos+inauthor:Fernanda+Torres&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sete_anos.html?hl=&id=Z6LXBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Z6LXBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Depois do sucesso do romance Fim, Fernanda Torres lança coletânea de crônicas marcadas pelo humor e pelo tom confessional. Desde 2007, Fernanda tem mantido assídua relação com a imprensa."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "DyolrgEACAAJ",
+      "etag": "0Ba92nH0YzU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/DyolrgEACAAJ",
+      "volumeInfo": {
+        "title": "Sete anos",
+        "subtitle": "crônicas",
+        "authors": [
+          "Fernanda Torres"
+        ],
+        "publishedDate": "2014",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8535924604"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535924602"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 192,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=DyolrgEACAAJ&dq=intitle:Sete+anos+inauthor:Fernanda+Torres&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=DyolrgEACAAJ&dq=intitle:Sete+anos+inauthor:Fernanda+Torres&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sete_anos.html?hl=&id=DyolrgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=DyolrgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

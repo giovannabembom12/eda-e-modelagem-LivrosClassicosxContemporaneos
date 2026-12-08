@@ -1,0 +1,148 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "4nLAk3pcvEQC",
+      "etag": "mBM0f7FpatY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/4nLAk3pcvEQC",
+      "volumeInfo": {
+        "title": "O discreto charme das partículas elementares.",
+        "authors": [
+          "Maria Cristina Batoni Abdalla"
+        ],
+        "publisher": "UNESP",
+        "publishedDate": "2006",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8571396418"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788571396418"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 352,
+        "printType": "BOOK",
+        "averageRating": 4,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.6.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=4nLAk3pcvEQC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=4nLAk3pcvEQC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=4nLAk3pcvEQC&dq=intitle:O+discreto+charme+das+part%C3%ADculas+elementares+inauthor:MARIA+CRISTINA+BATONI+ABDALLA&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=4nLAk3pcvEQC&dq=intitle:O+discreto+charme+das+part%C3%ADculas+elementares+inauthor:MARIA+CRISTINA+BATONI+ABDALLA&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_discreto_charme_das_part%C3%ADculas_elemen.html?hl=&id=4nLAk3pcvEQC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=4nLAk3pcvEQC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "YGwBwZnfDEwC",
+      "etag": "0LQRpk6DsVA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/YGwBwZnfDEwC",
+      "volumeInfo": {
+        "title": "Novas Janelas Para O Universo",
+        "authors": [
+          "Maria Cristina Batoni Abdalla",
+          "Thyrso Villela Neto"
+        ],
+        "publisher": "UNESP",
+        "publishedDate": "2005-11-28",
+        "description": "Estamos vivendo uma era de descobertas astronômicas fabulosas. Percebemos, a cada dia, o quanto ainda nos resta descobrir sobre o cosmos e o quanto as novas tecnologias têm nos ajudado nessa aventura do descobrimento, permitindo a abertura de novas janelas pelas quais podemos apreciar a beleza do Universo. Este volume da Coleção Paradidáticos tem por objetivo fazer que o leitor se sinta entusiasmado a participar dessa aventura e a aprender, cada vez mais, sobre o meio ambiente que nos cerca, que inclui, além do ar, dos mares, dos riso e das florestas, também o Sol, a lua, os planetas, as estrelas, as galáxias, os aglomerados de galáxias, os quasares, os pulsares, os buracos negros... Ou seja, descobrir o Universo com o auxílio de algumas ferramentas tecnológicas de que o Homem dispõe.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788571395732"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "857139573X"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 121,
+        "printType": "BOOK",
+        "categories": [
+          "Science"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=YGwBwZnfDEwC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=YGwBwZnfDEwC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=YGwBwZnfDEwC&printsec=frontcover&dq=intitle:O+discreto+charme+das+part%C3%ADculas+elementares+inauthor:MARIA+CRISTINA+BATONI+ABDALLA&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=YGwBwZnfDEwC&dq=intitle:O+discreto+charme+das+part%C3%ADculas+elementares+inauthor:MARIA+CRISTINA+BATONI+ABDALLA&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Novas_Janelas_Para_O_Universo.html?hl=&id=YGwBwZnfDEwC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Novas_Janelas_Para_O_Universo-sample-pdf.acsm?id=YGwBwZnfDEwC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=YGwBwZnfDEwC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

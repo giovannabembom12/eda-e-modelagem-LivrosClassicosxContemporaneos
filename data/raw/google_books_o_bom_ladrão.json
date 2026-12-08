@@ -1,0 +1,385 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 6,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "r5SukQEACAAJ",
+      "etag": "RAjSN1CedI8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/r5SukQEACAAJ",
+      "volumeInfo": {
+        "title": "O bom ladrão",
+        "authors": [
+          "Fernando Sabino"
+        ],
+        "publishedDate": "1991",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8508038801"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788508038800"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 88,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=r5SukQEACAAJ&dq=intitle:O+bom+ladr%C3%A3o+inauthor:Fernando+Sabino&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=r5SukQEACAAJ&dq=intitle:O+bom+ladr%C3%A3o+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_bom_ladr%C3%A3o.html?hl=&id=r5SukQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=r5SukQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "a3m0PgAACAAJ",
+      "etag": "5xMeVxdX/Mw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/a3m0PgAACAAJ",
+      "volumeInfo": {
+        "title": "O bom ladrão",
+        "authors": [
+          "Fernando Tavares Sabino"
+        ],
+        "publishedDate": "2003",
+        "description": "Que motivos podem levar alguém a roubar, além da necessidade e da cobiça? Que caprichos podem estimular um ladrão? Estamos longe de saber a resposta, principalmente quando a ação das pessoas é coberta por um ar de segredo e dissimulação. 'O Bom Ladrão' envolve o leitor nessa aura de mistério, e sua trama acaba despertando uma curiosidade especial - conhecer o que há de humano, o lado bom e o lado ruim, em cada personagem.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8508086199"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788508086191"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 93,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=a3m0PgAACAAJ&dq=intitle:O+bom+ladr%C3%A3o+inauthor:Fernando+Sabino&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=a3m0PgAACAAJ&dq=intitle:O+bom+ladr%C3%A3o+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_bom_ladr%C3%A3o.html?hl=&id=a3m0PgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=a3m0PgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "WpEtAAAAYAAJ",
+      "etag": "DnhloGXYC9c",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WpEtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "O homem feito",
+        "authors": [
+          "Fernando Tavares Sabino"
+        ],
+        "publishedDate": "2000",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173006519563"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 88,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=WpEtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=WpEtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=WpEtAAAAYAAJ&pg=PA80&dq=intitle:O+bom+ladr%C3%A3o+inauthor:Fernando+Sabino&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=WpEtAAAAYAAJ&dq=intitle:O+bom+ladr%C3%A3o+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_homem_feito.html?hl=&id=WpEtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WpEtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "hYItAAAAYAAJ",
+      "etag": "Iz6hnosIVTE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hYItAAAAYAAJ",
+      "volumeInfo": {
+        "title": "O tabuleiro de damas",
+        "authors": [
+          "Fernando Tavares Sabino"
+        ],
+        "publisher": "Record Books (NJ)",
+        "publishedDate": "1988",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173022876233"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 194,
+        "printType": "BOOK",
+        "categories": [
+          "Authors, Brazilian"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=hYItAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=hYItAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=hYItAAAAYAAJ&q=intitle:O+bom+ladr%C3%A3o+inauthor:Fernando+Sabino&dq=intitle:O+bom+ladr%C3%A3o+inauthor:Fernando+Sabino&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=hYItAAAAYAAJ&dq=intitle:O+bom+ladr%C3%A3o+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_tabuleiro_de_damas.html?hl=&id=hYItAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hYItAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Fernando Tavares \u003cb\u003eSabino\u003c/b\u003e. Falei linhas atrás nas &quot; exigências técnicas &quot; do romance . Esse , por exemplo , é escrito ... \u003cb\u003ebom ladrão\u003c/b\u003e . Acredito que escrever seja , basicamente , cortar . Cortar o supérfluo . Eliminar repetições , ecos&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "6I8tAAAAYAAJ",
+      "etag": "qDoOkPfGxBc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6I8tAAAAYAAJ",
+      "volumeInfo": {
+        "title": "O galo músico",
+        "authors": [
+          "Fernando Tavares Sabino"
+        ],
+        "publishedDate": "1998",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173008066448"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 232,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Criticism"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=6I8tAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=6I8tAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=6I8tAAAAYAAJ&q=intitle:O+bom+ladr%C3%A3o+inauthor:Fernando+Sabino&dq=intitle:O+bom+ladr%C3%A3o+inauthor:Fernando+Sabino&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=6I8tAAAAYAAJ&dq=intitle:O+bom+ladr%C3%A3o+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_galo_m%C3%BAsico.html?hl=&id=6I8tAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6I8tAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Fernando Tavares \u003cb\u003eSabino\u003c/b\u003e. DO AUTOR OS GRILOS NÃO CANTAM MAIS , contos , Pongetti , 1941 ; Record , 3a ... \u003cb\u003eBOM LADRÃO\u003c/b\u003e , novela , Ática , 7a edição , 1997 . AQUI ESTAMOS TODOS NUS ... \u003cb\u003eSabino\u003c/b\u003e O galo músico EDITORA RIO DE JANEIRO RECORD."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "DO4bAQAAMAAJ",
+      "etag": "koOEjBeSabk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/DO4bAQAAMAAJ",
+      "volumeInfo": {
+        "title": "O encontro marcado",
+        "authors": [
+          "Fernando Tavares Sabino"
+        ],
+        "publishedDate": "1997",
+        "description": "\"Esta é a história de um jovem em desesperada procura de si mesmo e da verdadeira razão de sua vida. Quase absorvido por uma brilhante boêmia intelectual, seu drama interior evolui subterraneamente, expondo os equívocos fundamentais que vinham frustrando sua existência e sufocando sua vocação. O encontro marcado é a história de Fernando Sabino? Sim, mas não se trata de uma autobiografia. É a história atormentada de toda uma geração, naquilo que ela tem de essencialmente dramático. Em meio às confusões da vida, procura-se um valor que dê sentido à desconcertante experiência pessoal de quem trava um duelo de morte com a vocação furtiva. História de adolescência e juventude, de prazeres fugidios, desespero, cinismo, desencanto, melancolia, tédio, que se acumulam no espírito do jovem escritor Eduardo Marciano, um homem que amadurece num mundo desorientado. Ele vê seu matrimônio quebrar-se quando já não pode abdicar; por força de sua própria experiência, o suicídio deixa de ser uma solução. Nessa paisagem atormentada, ele deve renunciar a si mesmo, para comparecer ao encontro com uma antiga verdade.\"--",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "IND:30000115610978"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 344,
+        "printType": "BOOK",
+        "categories": [
+          "Authors"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=DO4bAQAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=DO4bAQAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=DO4bAQAAMAAJ&q=intitle:O+bom+ladr%C3%A3o+inauthor:Fernando+Sabino&dq=intitle:O+bom+ladr%C3%A3o+inauthor:Fernando+Sabino&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=DO4bAQAAMAAJ&dq=intitle:O+bom+ladr%C3%A3o+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_encontro_marcado.html?hl=&id=DO4bAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=DO4bAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Fernando Tavares \u003cb\u003eSabino\u003c/b\u003e. DO AUTOR - Os grilos não cantam mais , contos A marca , novela - A cidade vazia , crônicas ... \u003cb\u003ebom ladrão\u003c/b\u003e , novela Os restos mortais , novela A nudez da - - verdade , novela O outro gume da faca 333 DO AUTOR ..."
+      }
+    }
+  ]
+}

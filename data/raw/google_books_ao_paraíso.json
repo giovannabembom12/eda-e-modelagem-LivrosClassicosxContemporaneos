@@ -1,0 +1,178 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "rgCBEAAAQBAJ",
+      "etag": "VTLlgANPnhw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/rgCBEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Ao paraíso",
+        "authors": [
+          "Hanya Yanagihara"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2022-09-09",
+        "description": "Da autora do clássico Uma vida pequena, um romance ousado e brilhante sobre amantes, família, perda e a promessa fugaz da utopia, abrangendo três séculos e três versões diferentes do experimento americano. Em uma versão alternativa dos Estados Unidos de 1893, Nova York integra os Estados Livres, onde as pessoas podem amar quem quiserem (pelo menos é o que parece). Um jovem herdeiro de uma família renomada resiste ao noivado com o pretendente escolhido por seu avô, após cair nas graças de um charmoso professor de música com parcos recursos. Em uma Manhattan de 1993, assolada pela epidemia de aids, um jovem havaiano vive com seu companheiro muito mais velho e endinheirado, escondendo sua infância conturbada e a história de seu pai. E, em 2093, num mundo devastado por pandemias e sob um governo autoritário, a neta traumatizada de um cientista poderoso tenta viver sem ele — e solucionar o mistério dos sumiços do marido. Essas três seções se combinam em uma sinfonia fascinante e engenhosa à medida que temas recorrentes se aprofundam e se relacionam: uma casa em Washington Square Park em Greenwich Village; doenças e tratamentos com custos enormes; riqueza e miséria; a oposição entre fracos e fortes; raça; a definição de família e de nação; os perigos da justiça dos poderosos e dos revolucionários; o desejo de encontrar um paraíso terreno e a percepção gradual de que algo do tipo é impossível. O que une tanto os personagens como esses diferentes Estados Unidos é o ajuste de contas com aquilo que nos torna humanos: o medo, o amor, a vergonha, a falta e a solidão. Ao paraíso é um exemplo formidável de técnica literária, mas acima de tudo é um romance genial na forma como aborda as emoções. Sua grande força resulta da percepção de Yanagihara sobre o desejo angustiante de proteger aqueles que amamos — companheiros, amantes, filhos, amigos e até nossos concidadãos — e sobre a dor que sentimos quando isso não é possível.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557826195"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557826190"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 974,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=rgCBEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=rgCBEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=rgCBEAAAQBAJ&printsec=frontcover&dq=intitle:Ao+para%C3%ADso+inauthor:Hanya+Yanagihara&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=rgCBEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=rgCBEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=rgCBEAAAQBAJ&rdid=book-rgCBEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ao_para%C3%ADso-sample-epub.acsm?id=rgCBEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=rgCBEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Ao paraíso é um exemplo formidável de técnica literária, mas acima de tudo é um romance genial na forma como aborda as emoções."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "NKnMEQAAQBAJ",
+      "etag": "F00tyLTs+38",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/NKnMEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Ao Paraíso",
+        "authors": [
+          "Hanya Yanagihara"
+        ],
+        "publisher": "Editorial Presença",
+        "publishedDate": "2023-12-06",
+        "description": "Ao Paraíso é um romance que atravessa três séculos, nos mostra três versões da identidade norte-americana e nos convida a viver - uma, duas, três vezes - a experiência do amor, da família, do luto e da busca pela mais esquiva promessa: a utopia. Numa América alternativa, em 1893, Nova Iorque faz parte dos Estados Livres, onde cada um pode amar quem quiser (ou assim parece). Em vésperas de aceitar uma proposta de casamento que lhe trará proteção, o jovem e vulnerável herdeiro de uma família antiga e respeitada deixa-se seduzir por um professor de música paupérrimo. Em 1993, numa Manhattan que enfrenta o pesadelo da sida, um jovem havaiano partilha a sua vida com o companheiro rico e bastante mais velho, mas esconde-lhe uma infância traumática e o destino do pai. Em 2093, num mundo devastado pela doença e refém de regimes totalitários, a neta de um cientista famoso tenta aprender a viver sem o avô - e resolver o mistério das ausências do marido. São estas três histórias que se unem para criar uma partitura engenhosa, em que as notas se repetem e os temas se aprofundam a cada trecho: uma casa de cidade em Washington Square Park, na Greenwich Village; a doença, a cura e o preço a pagar; a riqueza e a penúria; a força e a fraqueza; a raça; as definições de família e de nacionalidade; a perigosa superioridade moral de poderosos e revolucionários; o desejo de encontrar o Paraíso na Terra e a perceção de que pode não existir. Em Ao Paraíso, reencontramos uma autora que narra como ninguém o nosso desesperado anseio de proteger quem amamos - companheiros, amantes, filhos, amigos ou família - e a dor que nos atinge com o fracasso. Tradução de Miguel Romeira",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789722373104"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9722373102"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 596,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=NKnMEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=NKnMEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=NKnMEQAAQBAJ&pg=PT462&dq=intitle:Ao+para%C3%ADso+inauthor:Hanya+Yanagihara&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=NKnMEQAAQBAJ&dq=intitle:Ao+para%C3%ADso+inauthor:Hanya+Yanagihara&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ao_Para%C3%ADso.html?hl=&id=NKnMEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ao_Para%C3%ADso-sample-epub.acsm?id=NKnMEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ao_Para%C3%ADso-sample-pdf.acsm?id=NKnMEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=NKnMEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Hanya \u003cb\u003eYanagihara\u003c/b\u003e. estudou . Ora , eu não lhe podia fazer ver nada disto , porque , mais do que irrelevante , a minha opinião é indesejada . Tendo dito para comigo o que ia fazer , voltei para a mesa . Desculpem - disse . E , para o meu&nbsp;..."
+      }
+    }
+  ]
+}

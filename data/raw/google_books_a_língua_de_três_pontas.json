@@ -1,0 +1,139 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "Gw_zAAAAMAAJ",
+      "etag": "H/UBKlq4dSs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Gw_zAAAAMAAJ",
+      "volumeInfo": {
+        "title": "A língua de três pontas",
+        "subtitle": "crónicas e citações sobre a arte de falar mal",
+        "authors": [
+          "Moacyr Scliar"
+        ],
+        "publishedDate": "2001",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "IND:30000088076611"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 178,
+        "printType": "BOOK",
+        "categories": [
+          "Quotations, Portuguese"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.10.4.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Gw_zAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Gw_zAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Gw_zAAAAMAAJ&q=intitle:A+l%C3%ADngua+de+tr%C3%AAs+pontas+inauthor:Moacyr+Scliar&dq=intitle:A+l%C3%ADngua+de+tr%C3%AAs+pontas+inauthor:Moacyr+Scliar&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Gw_zAAAAMAAJ&dq=intitle:A+l%C3%ADngua+de+tr%C3%AAs+pontas+inauthor:Moacyr+Scliar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_l%C3%ADngua_de_tr%C3%AAs_pontas.html?hl=&id=Gw_zAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Gw_zAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Gw_zAAAAMAAJ",
+      "etag": "ptGO7rdUEkg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Gw_zAAAAMAAJ",
+      "volumeInfo": {
+        "title": "A língua de três pontas",
+        "subtitle": "crónicas e citações sobre a arte de falar mal",
+        "authors": [
+          "Moacyr Scliar"
+        ],
+        "publishedDate": "2001",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "IND:30000088076611"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 178,
+        "printType": "BOOK",
+        "categories": [
+          "Quotations, Portuguese"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.10.4.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Gw_zAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Gw_zAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Gw_zAAAAMAAJ&q=intitle:A+l%C3%ADngua+de+tr%C3%AAs+pontas+inauthor:Moacyr+Scliar&dq=intitle:A+l%C3%ADngua+de+tr%C3%AAs+pontas+inauthor:Moacyr+Scliar&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Gw_zAAAAMAAJ&dq=intitle:A+l%C3%ADngua+de+tr%C3%AAs+pontas+inauthor:Moacyr+Scliar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_l%C3%ADngua_de_tr%C3%AAs_pontas.html?hl=&id=Gw_zAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Gw_zAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "crónicas e citações sobre a arte de falar mal Moacyr \u003cb\u003eScliar\u003c/b\u003e. ma que uma determinada atriz está grávida , o mari- do desta atriz tomará todas as providências para confirmar a new notícia &quot; . &quot; Gossip is the pornography &quot; , a fofoca é a&nbsp;..."
+      }
+    }
+  ]
+}

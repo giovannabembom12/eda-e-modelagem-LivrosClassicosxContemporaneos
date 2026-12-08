@@ -1,0 +1,64 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "4xp7PgAACAAJ",
+      "etag": "Kx6kUqZRKqQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/4xp7PgAACAAJ",
+      "volumeInfo": {
+        "title": "Machado de Assis para principiantes",
+        "authors": [
+          "Marcos Bagno, 1961-"
+        ],
+        "publishedDate": "1998",
+        "description": "Organizado por Marcos Bagno, este livro reúne trechos selecionados de romances e crônicas e ainda dez contos integrais de Machado de Assis, organizados por tema.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8508071914"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788508071913"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 182,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=4xp7PgAACAAJ&dq=intitle:Machado+de+Assis+para+principiantes+inauthor:Marcos+Bagno&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=4xp7PgAACAAJ&dq=intitle:Machado+de+Assis+para+principiantes+inauthor:Marcos+Bagno&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Machado_de_Assis_para_principiantes.html?hl=&id=4xp7PgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=4xp7PgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

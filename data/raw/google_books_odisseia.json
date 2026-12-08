@@ -1,0 +1,1103 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 15,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "atl7DwAAQBAJ",
+      "etag": "Ho4+mwtiszs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/atl7DwAAQBAJ",
+      "volumeInfo": {
+        "title": "Odisseia",
+        "authors": [
+          "Homero"
+        ],
+        "publisher": "Ubu Editora LTDA - ME",
+        "publishedDate": "2018-11-27",
+        "description": "A Odisseia traça a volta de Odisseu, herói da Guerra de Troia, à sua terra natal, depois de vinte anos e o fim do combate. A narrativa se divide em três tempos principais: a situação de Penélope e de seu filho, Telêmaco, em Ítaca e a viagem de Telêmaco; a narração das aventuras de Odisseu (a estadia com Calipso, o canto das sereias, o encontro com o ciclope e a passagem pelo reino dos mortos); e a chegada de Odisseu em Ítaca, com a morte dos pretendentes. A edição da Ubu conta com a tradução e uma introdução do livre-docente de língua e literatura grega Christian Werner; uma apresentação do homerista americano Richard Martin; um posfácio do escritor e professor de filosofia Luiz Alfredo Garcia-Roza; o texto \"O silêncio das sereias\", de Franz Kafka e um poema de Konstantínos Kaváfis, como apêndices; e um glossário de nomes próprios. Sobre o diferencial da tradução de Werner, Guilherme Gontijo Flores disse em um artigo para a Folha de S.Paulo: \"A tradução ainda preza por dois fatores importantíssimos da poética homérica, até hoje pouco explorados na maioria das traduções: as repetições de expressões e estruturas, que marcam a oralidade original do texto em suas fórmulas, e os efeitos que decorrem da sintaxe do texto, sobretudo nos casos de 'enjambement' (quebras de verso) e dos posicionamentos fixos de certas estruturas\". Com textos de Christian Werner, Richard Martin, Luiz Alfredo Garcia-Roza, Franz Kafka e Konstantínos Kaváfis.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788592886141"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8592886147"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 600,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=atl7DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=atl7DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=atl7DwAAQBAJ&printsec=frontcover&dq=intitle:Odisseia+inauthor:HOMERO&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=atl7DwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=atl7DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 15.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 15.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=atl7DwAAQBAJ&rdid=book-atl7DwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 15990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 15990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Odisseia-sample-epub.acsm?id=atl7DwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Odisseia-sample-pdf.acsm?id=atl7DwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=atl7DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A Odisseia traça a volta de Odisseu, herói da Guerra de Troia, à sua terra natal, depois de vinte anos e o fim do combate."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "WxofEAAAQBAJ",
+      "etag": "d6mmQd+R8I4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WxofEAAAQBAJ",
+      "volumeInfo": {
+        "title": "A Odisseia",
+        "authors": [
+          "Homero"
+        ],
+        "publisher": "Principis",
+        "publishedDate": "2021-02-19",
+        "description": "Um dos principais poemas épicos da Grécia Antiga, a obra A Odisseia é consagrada ao retorno do rei Ulisses ou Odisseu , que durante dez anos enfrentou perigos na terra e no mar até conseguir chegar ao reino de Ítaca. Herói da Guerra de Troia, Ulisses ficou preso em uma ilha durante anos, até finalmente partir com seus doze navios e homens, em uma espetacular jornada repleta de obstáculos, para encontrar a mulher Penélope e o filho Telêmaco. A batalha contra o Ciclope, o sedutor canto das sereias e a fúria de Netuno, deus dos mares, são alguns dos episódios fabulosos dessa obra, retratados em versos ao mesmo tempo dramáticos e poéticos.Como se diz na proposição, A Odisseia é a história do herói de mil estratagemas que tanto vagueou, depois de ter destruído a cidadela sagrada de Troia, que viu cidades e conheceu costumes de muitos homens e que no mar padeceu mil tormentos, enquanto lutava pela vida e pelo regresso dos seus companheiros. Texto de Clóvis de Barros Filho.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555523560"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555523565"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 371,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=WxofEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=WxofEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=WxofEAAAQBAJ&printsec=frontcover&dq=intitle:Odisseia+inauthor:HOMERO&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=WxofEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=WxofEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=WxofEAAAQBAJ&rdid=book-WxofEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Odisseia-sample-epub.acsm?id=WxofEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Odisseia-sample-pdf.acsm?id=WxofEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WxofEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Um dos principais poemas épicos da Grécia Antiga, a obra A Odisseia é consagrada ao retorno do rei Ulisses ou Odisseu , que durante dez anos enfrentou perigos na terra e no mar até conseguir chegar ao reino de Ítaca."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "LPKyUG4OmlsC",
+      "etag": "BzRgN7HAQFo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/LPKyUG4OmlsC",
+      "volumeInfo": {
+        "title": "Odisseia",
+        "subtitle": "Texto Integral",
+        "authors": [
+          "Homero"
+        ],
+        "publisher": "L&PM Editores",
+        "publishedDate": "2007-04-25",
+        "description": "Surgida no século IX a.C., a \"Odisseia\" é considerada umas das mais importantes obras da literatura ocidental. Em seus 24 cantos, ela conta as histórias e aventuras de Odisseu (em latim, Ulisses), após sua participação na Guerra de Troia e as peripécias por que passou ao voltar para casa, na ilha grega de Ítaca, para junto da mulher e do filho. O herói vive uma série de aventuras fabulosas pelo caminho, enfrenta inimigos, encontra feiticeiros, ninfas e conhece diversos lugares. Donaldo Schüler, um dos maiores helenistas e tradutores brasileiros, ao verter a obra homérica do original grego para o português, logrou o êxito de manter a sonoridade original, aliando as falas à linguagem coloquial.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525422903"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525422908"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 484,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.34.39.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=LPKyUG4OmlsC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=LPKyUG4OmlsC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=LPKyUG4OmlsC&printsec=frontcover&dq=intitle:Odisseia+inauthor:HOMERO&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=LPKyUG4OmlsC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=LPKyUG4OmlsC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=LPKyUG4OmlsC&rdid=book-LPKyUG4OmlsC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Odisseia-sample-epub.acsm?id=LPKyUG4OmlsC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Odisseia-sample-pdf.acsm?id=LPKyUG4OmlsC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=LPKyUG4OmlsC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Surgida no século IX a.C., a &quot;Odisseia&quot; é considerada umas das mais importantes obras da literatura ocidental."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "VNRcEQAAQBAJ",
+      "etag": "hFtSbOLC29Y",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/VNRcEQAAQBAJ",
+      "volumeInfo": {
+        "title": "A odisseia - Adaptado",
+        "authors": [
+          "Homero"
+        ],
+        "publisher": "Papillon",
+        "publishedDate": "2025-05-12",
+        "description": "Após anos de guerra, Odisseu só quer voltar para casa, mas criaturas misteriosas, ilhas traiçoeiras e inimigos poderosos tentam impedi-lo de alcançar seu destino. Com inteligência e determinação, ele enfrenta cada obstáculo, lutando para reencontrar sua família. Enquanto isso, em Ítaca, seu filho Telêmaco cresce sob a sombra de um pai ausente. Pressionado pelos pretendentes de sua mãe, que tomaram o palácio e desejam usurpar o trono, ele parte em sua própria jornada, em busca de pistas sobre o paradeiro do pai. Com uma narrativa envolvente, um toque de fantasia e uma linguagem leve, esta adaptação reconta a épica jornada de Odisseu, repleta de desafios e perigos inesquecíveis.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786583763006"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6583763001"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 219,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=VNRcEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=VNRcEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=VNRcEQAAQBAJ&printsec=frontcover&dq=intitle:Odisseia+inauthor:HOMERO&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=VNRcEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=VNRcEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=VNRcEQAAQBAJ&rdid=book-VNRcEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_odisseia_Adaptado-sample-epub.acsm?id=VNRcEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_odisseia_Adaptado-sample-pdf.acsm?id=VNRcEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=VNRcEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Após anos de guerra, Odisseu só quer voltar para casa, mas criaturas misteriosas, ilhas traiçoeiras e inimigos poderosos tentam impedi-lo de alcançar seu destino."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xtbQSAAACAAJ",
+      "etag": "c8xV6nx4+Ao",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xtbQSAAACAAJ",
+      "volumeInfo": {
+        "title": "Odisseia",
+        "authors": [
+          "Homero",
+          "Cascais Franco"
+        ],
+        "publishedDate": "1944",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9721038202"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789721038202"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 312,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=xtbQSAAACAAJ&dq=intitle:Odisseia+inauthor:HOMERO&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=xtbQSAAACAAJ&dq=intitle:Odisseia+inauthor:HOMERO&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Odisseia.html?hl=&id=xtbQSAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xtbQSAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "CqetEAAAQBAJ",
+      "etag": "UYaEVTATr30",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/CqetEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Odisseia (Edição comentada)",
+        "authors": [
+          "Homero"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2023-04-04",
+        "description": "Em edição comentada, o leitor revisitará os mais de doze mil versos do grande épico de Homero na tradução premiada do helenista português Frederico Lourenço. A narrativa do regresso de Ulisses a sua terra natal é uma obra de importância sem paralelos na tradição literária ocidental — sua influência atravessa os séculos e se espalha por todas as formas de arte, dos primórdios do teatro e da ópera até a produção cinematográfica recente. Odisseia se tornou um substantivo comum, que denomina jornadas marcadas por perigos e eventos inesperados, e Homérico um adjetivo usado para relatar feitos grandiosos. Os episódios e personagens da epopeia são parte integrante e indelével de nosso repertório cultural. O enredo pode ser resumido em poucas palavras. Em seu tratado conhecido como Poética, Aristóteles escreve: \"Um homem encontra-se no estrangeiro há muitos anos; está sozinho e o deus Posêidon o mantém sob vigilância hostil. Em casa, os pretendentes à mão de sua mulher estão esgotando seus recursos e conspirando para matar seu filho. Então, após enfrentar tempestades e sofrer um naufrágio, ele volta para casa, dá-se a conhecer e ataca os pretendentes: ele sobrevive e os pretendentes são exterminados\".",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559215492"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6559215490"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 833,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=CqetEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=CqetEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=CqetEAAAQBAJ&dq=intitle:Odisseia+inauthor:HOMERO&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=CqetEAAAQBAJ&dq=intitle:Odisseia+inauthor:HOMERO&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Odisseia_Edi%C3%A7%C3%A3o_comentada.html?hl=&id=CqetEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=CqetEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em edição comentada, o leitor revisitará os mais de doze mil versos do grande épico de Homero na tradução premiada do helenista português Frederico Lourenço."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "tvHUzgEACAAJ",
+      "etag": "rmj//PgPHNQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/tvHUzgEACAAJ",
+      "volumeInfo": {
+        "title": "Odisseia",
+        "authors": [
+          "Homero"
+        ],
+        "publishedDate": "1994",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9721038202"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789721038202"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 308,
+        "printType": "BOOK",
+        "categories": [
+          "Authors, Greek"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=tvHUzgEACAAJ&dq=intitle:Odisseia+inauthor:HOMERO&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=tvHUzgEACAAJ&dq=intitle:Odisseia+inauthor:HOMERO&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Odisseia.html?hl=&id=tvHUzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=tvHUzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "fPp10QEACAAJ",
+      "etag": "vQEJAVLvYII",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/fPp10QEACAAJ",
+      "volumeInfo": {
+        "title": "A odisseia de Homero",
+        "authors": [
+          "João de Barros"
+        ],
+        "publishedDate": "1993",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9725622197"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789725622193"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=fPp10QEACAAJ&dq=intitle:Odisseia+inauthor:HOMERO&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=fPp10QEACAAJ&dq=intitle:Odisseia+inauthor:HOMERO&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_odisseia_de_Homero.html?hl=&id=fPp10QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=fPp10QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Knl1wgEACAAJ",
+      "etag": "VGjrHYstRfk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Knl1wgEACAAJ",
+      "volumeInfo": {
+        "title": "Odisséia",
+        "authors": [
+          "Homer"
+        ],
+        "publishedDate": "1957",
+        "description": "Relato das aventuras pelas quais o herói Odisseu passou após a guerra de Tróia e da tentativa de reaver sua esposa Penélope das mãos dos seus pretendentes.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8576661454"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788576661450"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 422,
+        "printType": "BOOK",
+        "categories": [
+          "Odysseus (Greek mythology)"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Knl1wgEACAAJ&dq=intitle:Odisseia+inauthor:HOMERO&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Knl1wgEACAAJ&dq=intitle:Odisseia+inauthor:HOMERO&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Odiss%C3%A9ia.html?hl=&id=Knl1wgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Knl1wgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "UHiCCwAAQBAJ",
+      "etag": "ilYItCqv5Qc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UHiCCwAAQBAJ",
+      "volumeInfo": {
+        "title": "Odisseia em quadrinhos",
+        "authors": [
+          "Homero"
+        ],
+        "publisher": "Editora Peirópolis LTDA",
+        "publishedDate": "2015-12-22",
+        "description": "Com cerca de 2.700 anos, a Odisseia continua sedutora, vigorosa e surpreendente. Nesta tradução para os quadrinhos, o texto grego, que está na origem da literatura, se apresenta ainda mais tenaz, oferecendo ideias, imagens, versos, personagens, mecanismos e estratagemas inventivos que reúnem, em uma grande ciranda, o contexto grego de partida e os muitos outros a que a narrativa chegou.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788575963975"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "857596397X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 90,
+        "printType": "BOOK",
+        "categories": [
+          "Comics & Graphic Novels"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.7.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=UHiCCwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=UHiCCwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=UHiCCwAAQBAJ&printsec=frontcover&dq=intitle:Odisseia+inauthor:HOMERO&hl=&cd=10&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=UHiCCwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=UHiCCwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=UHiCCwAAQBAJ&rdid=book-UHiCCwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Odisseia_em_quadrinhos-sample-epub.acsm?id=UHiCCwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Odisseia_em_quadrinhos-sample-pdf.acsm?id=UHiCCwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UHiCCwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Com cerca de 2.700 anos, a Odisseia continua sedutora, vigorosa e surpreendente."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "gANcxgEACAAJ",
+      "etag": "8aQYaByk+2A",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/gANcxgEACAAJ",
+      "volumeInfo": {
+        "title": "Odisseia",
+        "authors": [
+          "Homero"
+        ],
+        "publishedDate": "1972",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:878142958"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 367,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=gANcxgEACAAJ&dq=intitle:Odisseia+inauthor:HOMERO&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=gANcxgEACAAJ&dq=intitle:Odisseia+inauthor:HOMERO&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Odisseia.html?hl=&id=gANcxgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=gANcxgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "2S2HZwEACAAJ",
+      "etag": "P47YRkthAsA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2S2HZwEACAAJ",
+      "volumeInfo": {
+        "title": "Odisseia",
+        "authors": [
+          "Sec. 8/9 A. c Homero",
+          "Mederic Dufour",
+          "Jeanne Raison"
+        ],
+        "publishedDate": "1960",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:683358939"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 338,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=2S2HZwEACAAJ&dq=intitle:Odisseia+inauthor:HOMERO&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=2S2HZwEACAAJ&dq=intitle:Odisseia+inauthor:HOMERO&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Odisseia.html?hl=&id=2S2HZwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2S2HZwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "hYx00QEACAAJ",
+      "etag": "1MgeQv8P+cY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hYx00QEACAAJ",
+      "volumeInfo": {
+        "title": "A chegada de Ulisses ao país dos Feaces: Odisseia, canto VI",
+        "authors": [
+          "Homero"
+        ],
+        "publishedDate": "1996",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9728127340"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789728127343"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=hYx00QEACAAJ&dq=intitle:Odisseia+inauthor:HOMERO&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=hYx00QEACAAJ&dq=intitle:Odisseia+inauthor:HOMERO&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_chegada_de_Ulisses_ao_pa%C3%ADs_dos_Feaces.html?hl=&id=hYx00QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hYx00QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "45rNwAEACAAJ",
+      "etag": "OORCsaSCBV8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/45rNwAEACAAJ",
+      "volumeInfo": {
+        "title": "Odisseia",
+        "subtitle": "livro sesto",
+        "authors": [
+          "Homero"
+        ],
+        "publishedDate": "1955",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:959055340"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 40,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=45rNwAEACAAJ&dq=intitle:Odisseia+inauthor:HOMERO&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=45rNwAEACAAJ&dq=intitle:Odisseia+inauthor:HOMERO&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Odisseia.html?hl=&id=45rNwAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=45rNwAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vaMzMwEACAAJ",
+      "etag": "Tt04ek2UlHk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vaMzMwEACAAJ",
+      "volumeInfo": {
+        "title": "Omeroi Ilias kai Odisseia ...",
+        "subtitle": "Homeri Ilias & Odyssea, et in easdem scholia, sive interpretatio veterum ... ; accedunt Batrachomyomachia, Hymni & Epigrammata, unà cum fragmentis ...",
+        "authors": [
+          "Homero"
+        ],
+        "publishedDate": "1711",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:740399484"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 939,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "la",
+        "previewLink": "http://books.google.com/books?id=vaMzMwEACAAJ&dq=intitle:Odisseia+inauthor:HOMERO&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=vaMzMwEACAAJ&dq=intitle:Odisseia+inauthor:HOMERO&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Omeroi_Ilias_kai_Odisseia.html?hl=&id=vaMzMwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vaMzMwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

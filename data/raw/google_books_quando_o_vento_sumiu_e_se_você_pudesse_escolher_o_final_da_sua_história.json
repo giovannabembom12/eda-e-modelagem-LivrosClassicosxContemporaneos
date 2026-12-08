@@ -1,0 +1,157 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "ELXkDwAAQBAJ",
+      "etag": "CIhnHsYy8wI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ELXkDwAAQBAJ",
+      "volumeInfo": {
+        "title": "O Final da nossa história",
+        "authors": [
+          "Graciela Mayrink"
+        ],
+        "publisher": "Editora Bambolê",
+        "publishedDate": "2022-03-31",
+        "description": "'Mônica era a única garota da escola que não fazia questão de ser amiga do egocêntrico João Carlos. Ao tentar conquistá-la, ele descobre que ambos são fãs de super-heróis e Star Wars, e o caminho para o coração de Mônica parece cada vez mais fácil.Após alguns meses de tentativa, ele atinge seu objetivo, e o namoro dura dois anos, até João se mudar com os pais para os Estados Unidos para estudar e perseguir seu sonho de ter uma carreira como pintor.O namoro não resiste à distância e a um erro de João, e eles terminam. João se torna uma celebridade no mundo todo após um de seus quadros aparecer em um popular reality show. Apesar de toda fama, ele sente que sua felicidade não está completa com o sucesso, pois lhe falta a mulher que ele ama.Agora, João volta ao Brasil para uma exposição no Rio de Janeiro e com o objetivo de reconquistar o amor da sua vida. Será que o reencontro dos dois irá reabrir algumas feridas ou ainda é possível reviver este grande amor?'",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786586749007"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "658674900X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 274,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.8.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ELXkDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ELXkDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ELXkDwAAQBAJ&printsec=frontcover&dq=intitle:Quando+o+vento+sumiu:+e+se+voc%C3%AA+pudesse+escolher+o+final+da+sua+hist%C3%B3ria%3F+inauthor:Graciela+Mayrink&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=ELXkDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ELXkDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3.8,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 3.8,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=ELXkDwAAQBAJ&rdid=book-ELXkDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3800000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 3800000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ELXkDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&#39;Mônica era a única garota da escola que não fazia questão de ser amiga do egocêntrico João Carlos."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "bXh7jwEACAAJ",
+      "etag": "OJwVSPN6VyU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/bXh7jwEACAAJ",
+      "volumeInfo": {
+        "title": "A namorada do meu amigo",
+        "subtitle": "você trocaria seu amigo pelo amor da sua vida",
+        "publishedDate": "2014",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8581635636"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788581635637"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 334,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=bXh7jwEACAAJ&dq=intitle:Quando+o+vento+sumiu:+e+se+voc%C3%AA+pudesse+escolher+o+final+da+sua+hist%C3%B3ria%3F+inauthor:Graciela+Mayrink&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=bXh7jwEACAAJ&dq=intitle:Quando+o+vento+sumiu:+e+se+voc%C3%AA+pudesse+escolher+o+final+da+sua+hist%C3%B3ria%3F+inauthor:Graciela+Mayrink&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_namorada_do_meu_amigo.html?hl=&id=bXh7jwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=bXh7jwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

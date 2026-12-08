@@ -1,0 +1,224 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "YQdO4Fi6uzIC",
+      "etag": "TEsmhLVRQv0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/YQdO4Fi6uzIC",
+      "volumeInfo": {
+        "title": "Antes de dormir",
+        "authors": [
+          "S.J. Watson"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2012-02-15",
+        "description": "Todos as manhãs, Christine acorda sem saber onde está. Suas memórias desaparecem todas as vezes que ela dorme. Seu marido, Ben, é um estranho. Todos os dias ele tem de recontar a vida deles e o misterioso acidente que tornou Christine uma amnésica. Encorajada por um médico, ela começa a escrever um diário para ajudá-la a reconstruir suas memórias mas acaba descobrindo que a única pessoa em quem confia talvez esteja contando apenas parte da história.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501099198"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501099198"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 325,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.32.34.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=YQdO4Fi6uzIC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=YQdO4Fi6uzIC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=YQdO4Fi6uzIC&pg=PT306&dq=intitle:Antes+de+dormir+inauthor:WATSON,+S.+J.&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=YQdO4Fi6uzIC&dq=intitle:Antes+de+dormir+inauthor:WATSON,+S.+J.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Antes_de_dormir.html?hl=&id=YQdO4Fi6uzIC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Antes_de_dormir-sample-epub.acsm?id=YQdO4Fi6uzIC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Antes_de_dormir-sample-pdf.acsm?id=YQdO4Fi6uzIC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=YQdO4Fi6uzIC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "\u003cb\u003eS.J.\u003c/b\u003e Watson. Claire , ela tentou ligar \u003cb\u003epara\u003c/b\u003e você , mas só tinha o número \u003cb\u003edo\u003c/b\u003e celular que eu tinha lhe dado , e Mike o havia confiscado também . Eu devia ter percebido que havia algo \u003cb\u003ede\u003c/b\u003e errado quando liguei \u003cb\u003epara\u003c/b\u003e você naquele número e você&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "YQdO4Fi6uzIC",
+      "etag": "IuSB0EHLZxA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/YQdO4Fi6uzIC",
+      "volumeInfo": {
+        "title": "Antes de dormir",
+        "authors": [
+          "S.J. Watson"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2012-02-15",
+        "description": "Todos as manhãs, Christine acorda sem saber onde está. Suas memórias desaparecem todas as vezes que ela dorme. Seu marido, Ben, é um estranho. Todos os dias ele tem de recontar a vida deles e o misterioso acidente que tornou Christine uma amnésica. Encorajada por um médico, ela começa a escrever um diário para ajudá-la a reconstruir suas memórias mas acaba descobrindo que a única pessoa em quem confia talvez esteja contando apenas parte da história.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501099198"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501099198"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 325,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.32.34.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=YQdO4Fi6uzIC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=YQdO4Fi6uzIC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=YQdO4Fi6uzIC&printsec=frontcover&dq=intitle:Antes+de+dormir+inauthor:WATSON,+S.+J.&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=YQdO4Fi6uzIC&dq=intitle:Antes+de+dormir+inauthor:WATSON,+S.+J.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Antes_de_dormir.html?hl=&id=YQdO4Fi6uzIC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Antes_de_dormir-sample-epub.acsm?id=YQdO4Fi6uzIC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Antes_de_dormir-sample-pdf.acsm?id=YQdO4Fi6uzIC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=YQdO4Fi6uzIC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Todos as manhãs, Christine acorda sem saber onde está."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "w-r-zwEACAAJ",
+      "etag": "mzMQJDrucbk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/w-r-zwEACAAJ",
+      "volumeInfo": {
+        "title": "Antes de dormir (Edição econômica)",
+        "authors": [
+          "S. J. Watson"
+        ],
+        "publishedDate": "2012-02-23",
+        "description": "O livro que originou o filme estrelado por Nicole Kidman. Christine acorda numa cama estranha, ao lado de um homem com uma aliança no dedo. Sua primeira reação é pensar que se envolveu com um homem casado na noite anterior. Enquanto se esforça para lembrar o que aconteceu, pensando numa provável esposa traída, ela finalmente se olha no espelho. E não reconhece o reflexo. Pelo menos vinte anos mais velho do que esperava encontrar. Então o homem lhe revela algo perturbador: todos os dias, sua memória se apaga sempre que ela dorme. O estranho, seu marido Ben, é obrigado a recontar a vida deles todas as manhãs. Encorajada por seu médico, ela começa a escrever um diário para ajudá-la a recuperar suas lembranças. Certa manhã, ela o abre e se depara com quatro palavras assustadoras: “Não confie em Ben”. E passa a se perguntar... Que acidente a fez ficar assim? Em quem ela pode confiar? Mantendo o ritmo de suspense do início ao fim, Antes de dormir é um inteligente e instigante romance sobre memória e identidade. E sobre o quanto podemos confiar em quem está perto de nós.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8501302481"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501302489"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=w-r-zwEACAAJ&dq=intitle:Antes+de+dormir+inauthor:WATSON,+S.+J.&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=w-r-zwEACAAJ&dq=intitle:Antes+de+dormir+inauthor:WATSON,+S.+J.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Antes_de_dormir_Edi%C3%A7%C3%A3o_econ%C3%B4mica.html?hl=&id=w-r-zwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=w-r-zwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O livro que originou o filme estrelado por Nicole Kidman."
+      }
+    }
+  ]
+}

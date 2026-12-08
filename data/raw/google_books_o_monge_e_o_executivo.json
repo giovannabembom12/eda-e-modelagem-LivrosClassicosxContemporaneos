@@ -1,0 +1,461 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 5,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "7lgqhG40iFUC",
+      "etag": "L6tIOGYc2Cg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7lgqhG40iFUC",
+      "volumeInfo": {
+        "title": "O monge e o executivo",
+        "subtitle": "Uma história sobre a essência da liderança",
+        "authors": [
+          "James C. Hunter"
+        ],
+        "publisher": "Sextante",
+        "publishedDate": "2010-12-15",
+        "description": "\"Um livro fascinante que você não vai conseguir largar. O Monge e o Executivo contém tesouros que irão transformar a sua vida.\" – Joe Weller, ex-presidente da Nestlé americana Você está convidado a juntar-se a um grupo que durante uma semana vai estudar com um dos maiores especialistas em liderança dos Estados Unidos. Leonard Hoffman, um famoso empresário que abandonou sua brilhante carreira para se tornar monge em um mosteiro beneditino, é o personagem central desta envolvente história criada por James C. Hunter para ensinar de forma clara e agradável os princípios fundamentais dos verdadeiros líderes. Se você tem dificuldade em fazer com que sua equipe dê o melhor de si no trabalho e gostaria de se relacionar melhor com sua família e seus amigos, vai encontrar neste livro personagens, ideias e discussões que vão abrir um novo horizonte em sua forma de lidar com os outros. É impossível ler esse livro sem sair transformado. O monge e o executivo é, sobretudo, uma lição sobre como se tornar uma pessoa melhor.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788575425749"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8575425749"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 144,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 5,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.93.82.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=7lgqhG40iFUC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=7lgqhG40iFUC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=7lgqhG40iFUC&printsec=frontcover&dq=intitle:O+monge+e+o+executivo+inauthor:James+C.+Hunter&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=7lgqhG40iFUC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=7lgqhG40iFUC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.15,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=7lgqhG40iFUC&rdid=book-7lgqhG40iFUC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6150000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_monge_e_o_executivo-sample-epub.acsm?id=7lgqhG40iFUC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_monge_e_o_executivo-sample-pdf.acsm?id=7lgqhG40iFUC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7lgqhG40iFUC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O monge e o executivo é, sobretudo, uma lição sobre como se tornar uma pessoa melhor."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "b8YABAAAQBAJ",
+      "etag": "iH4teLg9SjA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/b8YABAAAQBAJ",
+      "volumeInfo": {
+        "title": "De volta ao mosteiro",
+        "subtitle": "O monge e o executivo falam de liderança e trabalho em equipe",
+        "authors": [
+          "James C. Hunter"
+        ],
+        "publisher": "Sextante",
+        "publishedDate": "2014-08-06",
+        "description": "De volta ao mosteiro é a história do reencontro do monge e do executivo que deram título ao grande sucesso editorial de James C. Hunter, que se mantém há dez anos nas listas de livros mais vendidos do Brasil. Dois anos depois do retiro sobre liderança servidora que os aproximou, Simeão e John estão novamente frente a frente. De um lado, temos a sabedoria e a humildade do monge Simeão, um empresário brilhante que abandonou a carreira à procura de um sentido para sua vida. De outro, as angústias do executivo John, que saiu do primeiro seminário certo de que conseguiria mudar, mas logo recaiu em velhos hábitos e agora enfrenta sérios problemas em casa e no trabalho. O regresso de John e dos cinco participantes do retiro anterior ao mosteiro serve de pano de fundo para um livro provocante, que parte de uma premissa simples e forte: as pessoas e os relacionamentos são o que há de mais importante na vida. O mérito deste livro é nos fazer pensar em nosso papel e em nossa postura frente aos outros, seja como pais, filhos, amigos, chefes, funcionários ou colegas de trabalho. Estamos sendo bem-sucedidos em nossos relacionamentos? Como podemos criar vínculos reais com as pessoas? Se um grande líder é aquele capaz de exercer uma influência positiva sobre aqueles à sua volta, nós passaríamos no teste? Precisamos responder sinceramente a essas questões, assim como buscar saber o que os outros acham de nós. Com esse feedback, poderemos seguir as estratégias propostas por Hunter para superar nossas barreiras pessoais e profissionais. O objetivo maior deste livro é pavimentar o caminho para a formação de equipes de alto desempenho, grupos em que todos são líderes e estão unidos por uma cultura de excelência. Para dar esse passo adicional, é fundamental que haja confiança, companheirismo e que as pessoas sejam capazes de respeitar suas diferenças. Ao entender o processo de construção dessas \"comunidades\", você verá que é preciso vontade e empenho para levar as relações e a dinâmica de trabalho a outro nível – mas o resultado compensa.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543101286"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "854310128X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 182,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.76.67.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=b8YABAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=b8YABAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=b8YABAAAQBAJ&printsec=frontcover&dq=intitle:O+monge+e+o+executivo+inauthor:James+C.+Hunter&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=b8YABAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=b8YABAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.15,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=b8YABAAAQBAJ&rdid=book-b8YABAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6150000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/De_volta_ao_mosteiro-sample-epub.acsm?id=b8YABAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/De_volta_ao_mosteiro-sample-pdf.acsm?id=b8YABAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=b8YABAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "De volta ao mosteiro é a história do reencontro do monge e do executivo que deram título ao grande sucesso editorial de James C. Hunter, que se mantém há dez anos nas listas de livros mais vendidos do Brasil."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "o1lREQAAQBAJ",
+      "etag": "aHydyaE9YiQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/o1lREQAAQBAJ",
+      "volumeInfo": {
+        "title": "De Volta Ao Mosteiro",
+        "authors": [
+          "James C. Hunterjames C. Hunter"
+        ],
+        "publisher": "Clube de Autores",
+        "publishedDate": "2025-03-22",
+        "description": "De volta ao mosteiro é a história do reencontro do monge e do executivo que deram título ao grande sucesso editorial de James C. Hunter, que se mantém há dez anos nas listas de livros mais vendidos do Brasil. Dois anos depois do retiro sobre liderança servidora que os aproximou, Simeão e John estão novamente frente a frente. De um lado, temos a sabedoria e a humildade do monge Simeão, um empresário brilhante que abandonou a carreira à procura de um sentido para sua vida. De outro, as angústias do executivo John, que saiu do primeiro seminário certo de que conseguiria mudar, mas logo recaiu em velhos hábitos e agora enfrenta sérios problemas em casa e no trabalho. O regresso de John e dos cinco participantes do retiro anterior ao mosteiro serve de pano de fundo para um livro provocante, que parte de uma premissa simples e forte: as pessoas e os relacionamentos são o que há de mais importante na vida. O mérito deste livro é nos fazer pensar em nosso papel e em nossa postura frente aos outros, seja como pais, filhos, amigos, chefes, funcionários ou colegas de trabalho. Estamos sendo bem-sucedidos em nossos relacionamentos? Como podemos criar vínculos reais com as pessoas? Se um grande líder é aquele capaz de exercer uma influência positiva sobre aqueles à sua volta, nós passaríamos no teste? Precisamos responder sinceramente a essas questões, assim como buscar saber o que os outros acham de nós. Com esse feedback, poderemos seguir as estratégias propostas por Hunter para sup",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "EAN:3410007909133"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Social Science"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=o1lREQAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=o1lREQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=o1lREQAAQBAJ&dq=intitle:O+monge+e+o+executivo+inauthor:James+C.+Hunter&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=o1lREQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=o1lREQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.65,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.65,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=o1lREQAAQBAJ&rdid=book-o1lREQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6650000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6650000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=o1lREQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "De volta ao mosteiro é a história do reencontro do monge e do executivo que deram título ao grande sucesso editorial de James C. Hunter, que se mantém há dez anos nas listas de livros mais vendidos do Brasil."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "goKiDwAAQBAJ",
+      "etag": "oSMjZdBGzFk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/goKiDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Como se tornar um líder servidor",
+        "subtitle": "Os princípios de liderança de O monge e o executivo",
+        "authors": [
+          "James C. Hunter"
+        ],
+        "publisher": "Sextante",
+        "publishedDate": "2019-07-19",
+        "description": "Como se tornar um líder servidor já vendeu mais de 600 mil exemplares no Brasil. \"O êxito do livro é um bom termômetro da mudança do perfil de profissional que as empresas procuram para ocupar cargos estratégicos: alguém com valores mais humanistas, percepção holística de gestão e estímulo à cooperação no lugar da competitividade desenfreada.\" – Folha de S. Paulo Com 3,6 milhões de exemplares vendidos, O monge e o executivo se tornou um dos mais influentes livros sobre liderança já publicados no Brasil, disseminando conceitos inovadores que estão sendo debatidos e adotados por empresas, universidades, escolas, famílias e indivíduos em todo o país. O novo livro de James C. Hunter, Como se tornar um líder servidor, tem dois objetivos: o primeiro é compilar de maneira simples, concisa e clara os princípios da liderança servidora apresentados em seu livro anterior. O segundo é proporcionar um guia que facilite a aplicação desses princípios em sua vida e no trabalho. O autor acredita que liderar não é ser \"chefe\". Liderar é servir. Embora \"servir\" tenha uma conotação de fraqueza para alguns, a liderança servidora pode ter um impacto positivo em nosso desempenho como pais, treinadores, cônjuges, professores, pastores ou gerentes. Afinal, todos querem se tornar os líderes de que as pessoas precisam – e que merecem. Para Hunter, muitos têm consciência de que estão falhando com suas equipes: \"Eles reconhecem que os antigos métodos de comando e controle, na base do grito e da ameaça, são ineficientes quando se lida com uma força de trabalho diversificada, formada por gerações muito diferentes, que cresceram desconfiando de quem tem o poder.\" Falando sobre sua própria experiência e citando clientes e personalidades tão diferentes quanto Jesus, Gandhi e Jack Welch, James C. Hunter sustenta que liderar é inspirar e influenciar pessoas a fazerem a coisa certa, de preferência entusiasticamente e visando o bem comum. Esse livro mostra que o desenvolvimento da liderança e a construção do caráter são a mesma coisa – ambos exigem mudança. Os princípios da liderança servidora podem ser aprendidos e aplicados por quem tem a vontade e a intenção de mudar, crescer e melhorar.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543108353"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8543108357"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 143,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.52.45.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=goKiDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=goKiDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=goKiDwAAQBAJ&printsec=frontcover&dq=intitle:O+monge+e+o+executivo+inauthor:James+C.+Hunter&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=goKiDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=goKiDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.15,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=goKiDwAAQBAJ&rdid=book-goKiDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6150000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Como_se_tornar_um_l%C3%ADder_servidor-sample-epub.acsm?id=goKiDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Como_se_tornar_um_l%C3%ADder_servidor-sample-pdf.acsm?id=goKiDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=goKiDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O novo livro de James C. Hunter, Como se tornar um líder servidor, tem dois objetivos: o primeiro é compilar de maneira simples, concisa e clara os princípios da liderança servidora apresentados em seu livro anterior."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "OsAKMwAACAAJ",
+      "etag": "vMfcIlnSWEo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/OsAKMwAACAAJ",
+      "volumeInfo": {
+        "title": "Como se tornar um líder servidor",
+        "subtitle": "os princípios de lideranças de o monge e o executivo",
+        "authors": [
+          "James C. Hunter"
+        ],
+        "publishedDate": "2006",
+        "description": "Sobre liderança; Sobre poder e autoridade; Sobre lderança e amor; Sobre gentileza e responsabilidade; Sobre natureza humana; Sobre o caratér e a mudança humana; Sobre inteligência emocional e liderança; Sobre motivação e outras coisas fundamentais.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8575422103"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788575422106"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 136,
+        "printType": "BOOK",
+        "averageRating": 4.5,
+        "ratingsCount": 4,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=OsAKMwAACAAJ&dq=intitle:O+monge+e+o+executivo+inauthor:James+C.+Hunter&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=OsAKMwAACAAJ&dq=intitle:O+monge+e+o+executivo+inauthor:James+C.+Hunter&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Como_se_tornar_um_l%C3%ADder_servidor.html?hl=&id=OsAKMwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=OsAKMwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Sobre liderança; Sobre poder e autoridade; Sobre lderança e amor; Sobre gentileza e responsabilidade; Sobre natureza humana; Sobre o caratér e a mudança humana; Sobre inteligência emocional e liderança; Sobre motivação e outras ..."
+      }
+    }
+  ]
+}

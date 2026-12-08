@@ -1,0 +1,104 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "Cd4FEQAAQBAJ",
+      "etag": "Ap2764HCIcQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Cd4FEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Ancestral Energy Healing",
+        "subtitle": "A Guidebook",
+        "authors": [
+          "Shelley A. Kaehr"
+        ],
+        "publisher": "Llewellyn Worldwide",
+        "publishedDate": "2025-08-05",
+        "description": "Heal Inherited Family Trauma with All-New Techniques Expanding upon Shelley A. Kaehr's award-winning international bestseller Heal Your Ancestors to Heal Your Life, this book features hands-on workings from her revolutionary Ancestral Healing and Genealogical Regression practice. In addition to examples from her case studies, Shelley presents nearly fifty exercises and nearly fifty journal prompts designed to help you connect with immediate family lineages and repair troubled relationships. Discover the profound healing potential of rituals, meditations, trance work, and other practices as you overcome challenging chapters in your genetic heritage. These exercises help you meet your spirit guides, embrace your soul gifts, and reimagine difficult ancestral events by creating a new experience and narrative. Shelley also teaches you how to send love and support to future generations and receive your ancestors' wisdom so you can make better decisions in the present. Includes a foreword by Cyndi Dale, bestselling author of Energy Work for the Everyday to Elite Athlete",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780738777757"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0738777757"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 176,
+        "printType": "BOOK",
+        "categories": [
+          "Self-Help"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Cd4FEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Cd4FEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=Cd4FEQAAQBAJ&printsec=frontcover&dq=intitle:Cure+seus+ancestrais+para+curar+sua+vida+inauthor:Kaehr,+PhD.+Shelley+A.&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Cd4FEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Cd4FEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 17.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 17.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Cd4FEQAAQBAJ&rdid=book-Cd4FEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 17990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 17990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ancestral_Energy_Healing-sample-epub.acsm?id=Cd4FEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Cd4FEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Heal Inherited Family Trauma with All-New Techniques Expanding upon Shelley A. Kaehr&#39;s award-winning international bestseller Heal Your Ancestors to Heal Your Life, this book features hands-on workings from her revolutionary Ancestral ..."
+      }
+    }
+  ]
+}

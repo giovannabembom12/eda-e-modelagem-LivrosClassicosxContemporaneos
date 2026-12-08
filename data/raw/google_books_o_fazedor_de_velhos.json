@@ -1,0 +1,207 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "34AqAQAAIAAJ",
+      "etag": "pyGLXIrcgCQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/34AqAQAAIAAJ",
+      "volumeInfo": {
+        "title": "O fazedor de velhos",
+        "authors": [
+          "Rodrigo Lacerda"
+        ],
+        "publisher": "Cosac & Naify",
+        "publishedDate": "2008",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105132941357"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 148,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=34AqAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=34AqAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=34AqAQAAIAAJ&q=intitle:O+fazedor+de+velhos+inauthor:Rodrigo+Lacerda&dq=intitle:O+fazedor+de+velhos+inauthor:Rodrigo+Lacerda&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=34AqAQAAIAAJ&dq=intitle:O+fazedor+de+velhos+inauthor:Rodrigo+Lacerda&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_fazedor_de_velhos.html?hl=&id=34AqAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=34AqAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "McYYAAAAQBAJ",
+      "etag": "GytLpIdQ5ZY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/McYYAAAAQBAJ",
+      "volumeInfo": {
+        "title": "O fazedor de velhos",
+        "authors": [
+          "Rodrigo Lacerda"
+        ],
+        "publisher": "Editora Cosac Naify",
+        "publishedDate": "2014-10-08",
+        "description": "Este livro narra a passagem de Pedro para a vida adulta e como ele encontrou na literatura um caminho para buscar suas respostas. Neste romance de formação, as dúvidas de Pedro o levam a pensar em desistir da faculdade de História. Eis que conhece Nabuco, um professor que o auxilia na difícil tarefa de se colocar no mundo. A prosa dialoga com leitores de todas as idades.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788540504431"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "854050443X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 181,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.6.7.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=McYYAAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=McYYAAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=McYYAAAAQBAJ&dq=intitle:O+fazedor+de+velhos+inauthor:Rodrigo+Lacerda&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=McYYAAAAQBAJ&dq=intitle:O+fazedor+de+velhos+inauthor:Rodrigo+Lacerda&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_fazedor_de_velhos.html?hl=&id=McYYAAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=McYYAAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Este livro narra a passagem de Pedro para a vida adulta e como ele encontrou na literatura um caminho para buscar suas respostas."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "NUE4zQEACAAJ",
+      "etag": "2szLQAzZY4Q",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/NUE4zQEACAAJ",
+      "volumeInfo": {
+        "title": "O Fazedor De Velhos 5.0",
+        "authors": [
+          "Rodrigo Lacerda",
+          "Raul Loureiro"
+        ],
+        "publishedDate": "2020-02-28",
+        "description": "Mais de uma década depois da publicação do aclamado O fazedor de velhos, Rodrigo Lacerda retoma a história de Pedro nesta sequência extraordinária. Um sensível e brilhante romance de formação. Prestes a completar cinquenta anos, parte da vida adulta de Pedro já se passou, e, como costuma acontecer, incluiu um punhado de tristezas e fracassos. Seu casamento com Mayumi não correu como o esperado, mas eles tiveram três filhos: Carlos, o mais velho, é também o mais problemático; Estela, a do meio, é uma estudante universitária, politicamente engajada e confrontada com um grande desafio de amadurecimento; e André, o caçula, é, nas palavras do pai, “uma mistura química de resultados imprevisíveis”. A eles se juntam novos e incríveis personagens, como Filomena, uma milionária excêntrica, de coração ainda maior do que sua conta bancária; Rodolfinho “Puccini”, um editor e colecionador de arte; e, por fim, José Roberto, o namorado de Estela, líder estudantil em um cenário político conturbado, que guarda ecos das manifestações de 2013 e de tudo que o Brasil viveu desde então. Embora este O Fazedor de Velhos 5.0 seja independente do livro anterior, o leitor terá a chance de constatar, não sem ternura, que a autodescoberta e o amadurecimento se dão em todas as idades. Nunca cessamos de aprender e de mudar — é o que parece nos dizer a todo momento este romance emocionante, escrito por um dos principais autores da literatura contemporânea brasileira.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8535931104"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535931105"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 368,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=NUE4zQEACAAJ&dq=intitle:O+fazedor+de+velhos+inauthor:Rodrigo+Lacerda&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=NUE4zQEACAAJ&dq=intitle:O+fazedor+de+velhos+inauthor:Rodrigo+Lacerda&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_Fazedor_De_Velhos_5_0.html?hl=&id=NUE4zQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=NUE4zQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

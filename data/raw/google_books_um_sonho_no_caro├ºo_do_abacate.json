@@ -1,0 +1,216 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "eLwtAAAAYAAJ",
+      "etag": "EnxWDTyppEI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/eLwtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Um sonho no caroço do abacate",
+        "authors": [
+          "Moacyr Scliar"
+        ],
+        "publishedDate": "1995",
+        "description": "Mardoqueu Stern, filho de judeus lituanos, de uma família simples, conhece Carlos no Colégio Padre Juvêncio, frequentado por filhos de fazendeiros e de industriais. Carlos era negro. Como eu, Carlos fora admitido graças ao padre Otero. O pai dele, consultor jurídico de uma grande estatal, tinha sido transferido de Salvador para São Paulo. Era um homem que ganhava bem, e queria colocar o filho num bom colégio, mas encontrava dificuldades – por razões óbvias. Entre os dois nasce uma grande amizade. Porém, juntos, enfrentam a discriminação, a injustiça e a incompreensão. A respeito dessa comovente história, o autor, Moacyr Scliar, descendente de emigrantes judeus russos, comenta: Minha infância e minha juventude foram marcadas pela sombra do preconceito. Não estou só me referindo à cor da pele. Estou me referindo a ideias, a sentimentos, a emoções. Deseja, assim, compartilhar com os jovens leitores uma história sobre esperança, amizade e amor.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173001341023"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 88,
+        "printType": "BOOK",
+        "categories": [
+          "Children's stories, Brazilian"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.4.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=eLwtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=eLwtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=eLwtAAAAYAAJ&q=intitle:Um+sonho+no+caro%C3%A7o+do+abacate+inauthor:Moacyr+Scliar&dq=intitle:Um+sonho+no+caro%C3%A7o+do+abacate+inauthor:Moacyr+Scliar&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=eLwtAAAAYAAJ&dq=intitle:Um+sonho+no+caro%C3%A7o+do+abacate+inauthor:Moacyr+Scliar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Um_sonho_no_caro%C3%A7o_do_abacate.html?hl=&id=eLwtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=eLwtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "c6dcBAAAQBAJ",
+      "etag": "iKFXjDE4g68",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/c6dcBAAAQBAJ",
+      "volumeInfo": {
+        "title": "Um sonho no caroço de abacate",
+        "authors": [
+          "Moacyr Scliar"
+        ],
+        "publisher": "Global Editora e Distribuidora Ltda",
+        "publishedDate": "2015-09-04",
+        "description": "Mardoqueu Stern, filho de judeus lituanos, de uma família simples, conhece Carlos no Colégio Padre Juvêncio, frequentado por filhos de fazendeiros e de industriais. Carlos era negro. Como eu, Carlos fora admitido graças ao padre Otero. O pai dele, consultor jurídico de uma grande estatal, tinha sido transferido de Salvador para São Paulo. Era um homem que ganhava bem, e queria colocar o filho num bom colégio, mas encontrava dificuldades - por razões óbvias. Entre os dois nasce uma grande amizade. Porém, juntos, enfrentam a discriminação, a injustiça e a incompreensão. A respeito desta comovente história, o autor, Moacyr Scliar, descendente de emigrantes judeus russos, comenta: \"Minha infância e minha juventude foram marcadas pela sombra do preconceito. (...) Não estou só me referindo a cor da pele. Estou me referindo a ideias, a sentimentos, a emoções.\" Deseja, assim, compartilhar com os jovens leitores uma história sobre esperança, amizade e amor.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788526015678"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8526015672"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 75,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "3.418.340.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=c6dcBAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=c6dcBAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=c6dcBAAAQBAJ&dq=intitle:Um+sonho+no+caro%C3%A7o+do+abacate+inauthor:Moacyr+Scliar&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=c6dcBAAAQBAJ&dq=intitle:Um+sonho+no+caro%C3%A7o+do+abacate+inauthor:Moacyr+Scliar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Um_sonho_no_caro%C3%A7o_de_abacate.html?hl=&id=c6dcBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=c6dcBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A respeito desta comovente história, o autor, Moacyr Scliar, descendente de emigrantes judeus russos, comenta: &quot;Minha infância e minha juventude foram marcadas pela sombra do preconceito. (...) Não estou só me referindo a cor da pele."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "eLwtAAAAYAAJ",
+      "etag": "0uVgf/qXgvg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/eLwtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Um sonho no caroço do abacate",
+        "authors": [
+          "Moacyr Scliar"
+        ],
+        "publishedDate": "1995",
+        "description": "Mardoqueu Stern, filho de judeus lituanos, de uma família simples, conhece Carlos no Colégio Padre Juvêncio, frequentado por filhos de fazendeiros e de industriais. Carlos era negro. Como eu, Carlos fora admitido graças ao padre Otero. O pai dele, consultor jurídico de uma grande estatal, tinha sido transferido de Salvador para São Paulo. Era um homem que ganhava bem, e queria colocar o filho num bom colégio, mas encontrava dificuldades – por razões óbvias. Entre os dois nasce uma grande amizade. Porém, juntos, enfrentam a discriminação, a injustiça e a incompreensão. A respeito dessa comovente história, o autor, Moacyr Scliar, descendente de emigrantes judeus russos, comenta: Minha infância e minha juventude foram marcadas pela sombra do preconceito. Não estou só me referindo à cor da pele. Estou me referindo a ideias, a sentimentos, a emoções. Deseja, assim, compartilhar com os jovens leitores uma história sobre esperança, amizade e amor.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173001341023"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 88,
+        "printType": "BOOK",
+        "categories": [
+          "Children's stories, Brazilian"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.4.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=eLwtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=eLwtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=eLwtAAAAYAAJ&q=intitle:Um+sonho+no+caro%C3%A7o+do+abacate+inauthor:Moacyr+Scliar&dq=intitle:Um+sonho+no+caro%C3%A7o+do+abacate+inauthor:Moacyr+Scliar&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=eLwtAAAAYAAJ&dq=intitle:Um+sonho+no+caro%C3%A7o+do+abacate+inauthor:Moacyr+Scliar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Um_sonho_no_caro%C3%A7o_do_abacate.html?hl=&id=eLwtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=eLwtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Moacyr \u003cb\u003eScliar\u003c/b\u003e. PQ 9698.29 C54 S64 1995 \u003cb\u003eSCLIAR\u003c/b\u003e , MOACYR . \u003cb\u003eSONHO NO CAROCO DO ABACATE\u003c/b\u003e LAC UNIVERSITY OF TEXAS AT AUSTIN - GEN LIBS 3001341023 0. Front Cover."
+      }
+    }
+  ]
+}

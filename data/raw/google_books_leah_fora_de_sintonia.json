@@ -1,0 +1,202 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "KG9gDwAAQBAJ",
+      "etag": "hvCkCw+7NOI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/KG9gDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Leah fora de sintonia",
+        "authors": [
+          "Becky Albertalli"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2018-07-20",
+        "description": "Sequência do sucesso Com amor, Simon. Leah odeia demonstrações públicas de afeto. Odeia clichês adolescentes. Odeia quem odeia Harry Potter. Odeia o novo namorado da mãe. Odeia pessoas fofas e felizes. Ela odeia muitas coisas e não tem o menor problema em expor suas opiniões. Mas, ultimamente, ela tem se sentido estranha, como se algo em sua vida estivesse fora de sintonia. No último ano do colégio, em poucas semanas vai ter que se despedir dos amigos, da mãe, da banda em que toca bateria, de tudo que conhece. E, para completar, seus amigos não fazem ideia de que ela pode estar apaixonada por alguém que até então odiava, uma garota que não sai de sua cabeça. Nesta sequência do sucesso Com amor, Simon, vamos mergulhar na vida e nas dúvidas da melhor amiga de Simon Spier. Em um livro só dela, mas com participações mais do que especiais dos personagens do primeiro livro, vamos acompanhar Leah em sua luta para se encontrar e saber com quem dividir suas verdades e seus sentimentos mais profundos. Em Leah fora de sintonia, Becky Albertalli mostra por que é uma das vozes mais importantes e necessárias de sua geração. Sem nunca soar didática, a escritora lança mão dos mesmos ingredientes que tornaram Com amor, Simon um sucesso mundial: a leveza, o senso de humor, a representatividade e a certeza de que vale a pena contar histórias sobre jovens que podem até estar perdidos, mas estão determinados a encontrar seu caminho.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551003800"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8551003801"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 302,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "3.18.18.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=KG9gDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=KG9gDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=KG9gDwAAQBAJ&printsec=frontcover&dq=intitle:Leah+fora+de+sintonia+inauthor:Becky+Albertalli&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=KG9gDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=KG9gDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=KG9gDwAAQBAJ&rdid=book-KG9gDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Leah_fora_de_sintonia-sample-epub.acsm?id=KG9gDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Leah_fora_de_sintonia-sample-pdf.acsm?id=KG9gDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=KG9gDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em Leah fora de sintonia, Becky Albertalli mostra por que é uma das vozes mais importantes e necessárias de sua geração."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "KG9gDwAAQBAJ",
+      "etag": "jDSc3/g/Avs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/KG9gDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Leah fora de sintonia",
+        "authors": [
+          "Becky Albertalli"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2018-07-20",
+        "description": "Sequência do sucesso Com amor, Simon. Leah odeia demonstrações públicas de afeto. Odeia clichês adolescentes. Odeia quem odeia Harry Potter. Odeia o novo namorado da mãe. Odeia pessoas fofas e felizes. Ela odeia muitas coisas e não tem o menor problema em expor suas opiniões. Mas, ultimamente, ela tem se sentido estranha, como se algo em sua vida estivesse fora de sintonia. No último ano do colégio, em poucas semanas vai ter que se despedir dos amigos, da mãe, da banda em que toca bateria, de tudo que conhece. E, para completar, seus amigos não fazem ideia de que ela pode estar apaixonada por alguém que até então odiava, uma garota que não sai de sua cabeça. Nesta sequência do sucesso Com amor, Simon, vamos mergulhar na vida e nas dúvidas da melhor amiga de Simon Spier. Em um livro só dela, mas com participações mais do que especiais dos personagens do primeiro livro, vamos acompanhar Leah em sua luta para se encontrar e saber com quem dividir suas verdades e seus sentimentos mais profundos. Em Leah fora de sintonia, Becky Albertalli mostra por que é uma das vozes mais importantes e necessárias de sua geração. Sem nunca soar didática, a escritora lança mão dos mesmos ingredientes que tornaram Com amor, Simon um sucesso mundial: a leveza, o senso de humor, a representatividade e a certeza de que vale a pena contar histórias sobre jovens que podem até estar perdidos, mas estão determinados a encontrar seu caminho.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551003800"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8551003801"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 302,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "3.18.18.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=KG9gDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=KG9gDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=KG9gDwAAQBAJ&pg=PT13&dq=intitle:Leah+fora+de+sintonia+inauthor:Becky+Albertalli&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=KG9gDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=KG9gDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=KG9gDwAAQBAJ&rdid=book-KG9gDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Leah_fora_de_sintonia-sample-epub.acsm?id=KG9gDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Leah_fora_de_sintonia-sample-pdf.acsm?id=KG9gDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=KG9gDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Becky \u003cb\u003eAlbertalli\u003c/b\u003e. Entro no carro \u003cb\u003ede\u003c/b\u003e Simon e me acomodo no banco do carona , enquanto Nora , no \u003cb\u003ede\u003c/b\u003e trás , revira a mochila . Ela usa uma calça jeans toda suja \u003cb\u003ede\u003c/b\u003e tinta e com a barra enrolada , e seus cachos estão presos em um coque&nbsp;..."
+      }
+    }
+  ]
+}

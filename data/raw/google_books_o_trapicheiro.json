@@ -1,0 +1,892 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 15,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "es1JNwAACAAJ",
+      "etag": "jwDjgLTH+fM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/es1JNwAACAAJ",
+      "volumeInfo": {
+        "title": "O trapicheiro [por] Marques Rebêlo",
+        "authors": [
+          "Marques Rebelo"
+        ],
+        "publishedDate": "1959",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:225400314"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 471,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=es1JNwAACAAJ&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=es1JNwAACAAJ&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_trapicheiro_por_Marques_Reb%C3%AAlo.html?hl=&id=es1JNwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=es1JNwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "siWMsQ8N--sC",
+      "etag": "Kn4+uNVkoPI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/siWMsQ8N--sC",
+      "volumeInfo": {
+        "title": "O trapicheiro",
+        "authors": [
+          "Marques Rebelo"
+        ],
+        "publishedDate": "1959",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OSU:32435008615452"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 480,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.0.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=siWMsQ8N--sC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=siWMsQ8N--sC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=siWMsQ8N--sC&q=intitle:O+Trapicheiro+inauthor:rebelo,+marques&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=siWMsQ8N--sC&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_trapicheiro.html?hl=&id=siWMsQ8N--sC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=siWMsQ8N--sC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Nq_nQgAACAAJ",
+      "etag": "ZW4+h8LajtU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Nq_nQgAACAAJ",
+      "volumeInfo": {
+        "title": "O Trapicheiro",
+        "authors": [
+          "Eddy Dias da Cruz",
+          "Marques Rebelo"
+        ],
+        "publishedDate": "1959",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:221892466"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 471,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=Nq_nQgAACAAJ&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Nq_nQgAACAAJ&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_Trapicheiro.html?hl=&id=Nq_nQgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Nq_nQgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "UMjuAAAAMAAJ",
+      "etag": "icFfX757fEI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UMjuAAAAMAAJ",
+      "volumeInfo": {
+        "title": "O espelho partido: O trapicheiro.-t. 2. A mudança",
+        "authors": [
+          "Marques Rebelo"
+        ],
+        "publishedDate": "1959",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "IND:32000004744316"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 488,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "5.12.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=UMjuAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=UMjuAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=UMjuAAAAMAAJ&q=intitle:O+Trapicheiro+inauthor:rebelo,+marques&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=UMjuAAAAMAAJ&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_espelho_partido_O_trapicheiro_t_2_A_mu.html?hl=&id=UMjuAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UMjuAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "e4AMrgEACAAJ",
+      "etag": "bUElfM1j7cY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/e4AMrgEACAAJ",
+      "volumeInfo": {
+        "title": "O trapicheiro",
+        "authors": [
+          "Marques Rebelo (pseud. van Edi Dias da Cruz)"
+        ],
+        "publishedDate": "1959",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:902529660"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 471,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=e4AMrgEACAAJ&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=e4AMrgEACAAJ&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_trapicheiro.html?hl=&id=e4AMrgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=e4AMrgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "siWMsQ8N--sC",
+      "etag": "7i+4cgj0kqI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/siWMsQ8N--sC",
+      "volumeInfo": {
+        "title": "O trapicheiro",
+        "authors": [
+          "Marques Rebelo"
+        ],
+        "publishedDate": "1959",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OSU:32435008615452"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 480,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.0.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=siWMsQ8N--sC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=siWMsQ8N--sC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=siWMsQ8N--sC&q=intitle:O+Trapicheiro+inauthor:rebelo,+marques&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=siWMsQ8N--sC&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_trapicheiro.html?hl=&id=siWMsQ8N--sC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=siWMsQ8N--sC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "\u003cb\u003eMarques\u003c/b\u003e Rebelo. demais ? Você não acha , Turquinha , que estão tendo filhos O rosto se ilumina de uma alegria plácida , generosa , celestial : Não ! Eu acho ótimo . Admito . Mas um por ano é exagero . Depaupera , envelhece e você é tão&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "qkamZwEACAAJ",
+      "etag": "jZEWURYh66A",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qkamZwEACAAJ",
+      "volumeInfo": {
+        "title": "O trapicheiro",
+        "subtitle": "O Espelho partido",
+        "authors": [
+          "Marques Rebêlo"
+        ],
+        "publishedDate": "2011",
+        "description": "A presente obra traça um panorama da vida carioca entre os anos de 1936 e 1938, através de pequenos flagrantes da vida cotidiana nos subúrbios. Romance autobiográfico, traz em suas páginas figuras da literatura e da política da época, cautelosamente protegidos por nomes fictícios.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8503010321"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788503010320"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 511,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=qkamZwEACAAJ&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=qkamZwEACAAJ&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_trapicheiro.html?hl=&id=qkamZwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qkamZwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "UMjuAAAAMAAJ",
+      "etag": "rW1RDCxFoaw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UMjuAAAAMAAJ",
+      "volumeInfo": {
+        "title": "O espelho partido: O trapicheiro.-t. 2. A mudança",
+        "authors": [
+          "Marques Rebelo"
+        ],
+        "publishedDate": "1959",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "IND:32000004744316"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 488,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "5.12.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=UMjuAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=UMjuAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=UMjuAAAAMAAJ&q=intitle:O+Trapicheiro+inauthor:rebelo,+marques&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=UMjuAAAAMAAJ&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_espelho_partido_O_trapicheiro_t_2_A_mu.html?hl=&id=UMjuAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UMjuAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "\u003cb\u003eMarques\u003c/b\u003e Rebelo. demais ? Você não acha , Turquinha , que estão tendo filhos O rosto se ilumina de uma alegria plácida , generosa , celestial : Não ! Eu acho ótimo . Admito . Mas um por ano é exagero . Depaupera , envelhece e você é tão&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "eWQtAAAAYAAJ",
+      "etag": "DOZSdeq/qd0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/eWQtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "O espelho partido",
+        "authors": [
+          "Marques Rebelo"
+        ],
+        "publishedDate": "1959",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173022852756"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 516,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.8.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=eWQtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=eWQtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=eWQtAAAAYAAJ&q=intitle:O+Trapicheiro+inauthor:rebelo,+marques&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=eWQtAAAAYAAJ&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_espelho_partido.html?hl=&id=eWQtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=eWQtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "\u003cb\u003eMarques\u003c/b\u003e Rebelo. O \u003cb\u003eTRAPICHEIRO\u003c/b\u003e PRIMEIRO TOMO DE O ESPELHO PARTIDO \u003cb\u003eMARQUES\u003c/b\u003e REBELO O \u003cb\u003eTRAPICHEIRO\u003c/b\u003e / PRIMEIRO TOMO DE O ESPELHO."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "3mQtAAAAYAAJ",
+      "etag": "9H71Xk2uyHw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3mQtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "O espelho partido: A mudança",
+        "authors": [
+          "Marques Rebelo"
+        ],
+        "publishedDate": "1984",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059172144870091"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 608,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=3mQtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=3mQtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=3mQtAAAAYAAJ&q=intitle:O+Trapicheiro+inauthor:rebelo,+marques&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=3mQtAAAAYAAJ&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_espelho_partido_A_mudan%C3%A7a.html?hl=&id=3mQtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3mQtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "\u003cb\u003eMarques\u003c/b\u003e Rebelo. A mudança , segundo tomo de O espelho partido , apresenta a ... \u003cb\u003etrapicheiro\u003c/b\u003e , um grande painel da vida brasileira num período de séria crise ... \u003cb\u003eMarques\u003c/b\u003e Rebelo leia também : O \u003cb\u003etrapicheiro\u003c/b\u003e ( O espelho partido - Tomo&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "TmUtAAAAYAAJ",
+      "etag": "ylo4rOVGF0g",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/TmUtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "O espelho partido: A guerra está em nós",
+        "authors": [
+          "Marques Rebelo"
+        ],
+        "publishedDate": "1968",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173022852847"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 626,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.8.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=TmUtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=TmUtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=TmUtAAAAYAAJ&q=intitle:O+Trapicheiro+inauthor:rebelo,+marques&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=TmUtAAAAYAAJ&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_espelho_partido_A_guerra_est%C3%A1_em_n%C3%B3s.html?hl=&id=TmUtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=TmUtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "\u003cb\u003eMarques\u003c/b\u003e Rebelo. cubro que as esquadrias externas da nossa casa no \u003cb\u003eTrapicheiro\u003c/b\u003e , com bolas de vidro na varanda , eram de granito , que a pia do banheiro era de louça com florezinhas roxas , a torneira repre- sentando um golfinho , e que o&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "sjbCtAEACAAJ",
+      "etag": "wgnEmuhNXXE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/sjbCtAEACAAJ",
+      "volumeInfo": {
+        "title": "Os melhores contos de Marques Rebelo",
+        "authors": [
+          "Eddy D. da Cruz"
+        ],
+        "publishedDate": "1984",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:633385095"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 216,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=sjbCtAEACAAJ&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=sjbCtAEACAAJ&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Os_melhores_contos_de_Marques_Rebelo.html?hl=&id=sjbCtAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=sjbCtAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8agfAAAAMAAJ",
+      "etag": "KcdshCXiXLo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8agfAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Cenas da vida brasileira. v. 14. Cortina de ferro",
+        "authors": [
+          "Marques Rebelo"
+        ],
+        "publishedDate": "1951",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015028342254"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 164,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.7.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=8agfAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=8agfAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=8agfAAAAMAAJ&q=intitle:O+Trapicheiro+inauthor:rebelo,+marques&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=8agfAAAAMAAJ&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Cenas_da_vida_brasileira_v_14_Cortina_de.html?hl=&id=8agfAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8agfAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "PJm7NQAACAAJ",
+      "etag": "Oo1ErxyJQw8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/PJm7NQAACAAJ",
+      "volumeInfo": {
+        "title": "A estrêla sobe [por] Marques Rebêlo",
+        "subtitle": "Apresentação: Francisco de Assis Barboossa. Introdução: Adonias Filho. Ilustrações: E.P. Sigaud",
+        "authors": [
+          "Marques Rebelo"
+        ],
+        "publishedDate": "1966",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:222830381"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 247,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=PJm7NQAACAAJ&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=PJm7NQAACAAJ&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_estr%C3%AAla_sobe_por_Marques_Reb%C3%AAlo.html?hl=&id=PJm7NQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=PJm7NQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "0pdOXwAACAAJ",
+      "etag": "eDSc2g0m028",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0pdOXwAACAAJ",
+      "volumeInfo": {
+        "title": "O falar da Glória do Ribatejo",
+        "authors": [
+          "Idalina Serrão Garcia Duarte Rebelo"
+        ],
+        "publishedDate": "1979",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:493696343"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 329,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=0pdOXwAACAAJ&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=0pdOXwAACAAJ&dq=intitle:O+Trapicheiro+inauthor:rebelo,+marques&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_falar_da_Gl%C3%B3ria_do_Ribatejo.html?hl=&id=0pdOXwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0pdOXwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

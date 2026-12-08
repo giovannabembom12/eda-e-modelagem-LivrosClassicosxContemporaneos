@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "WjcqDwAAQBAJ",
+      "etag": "KC94ze2a40E",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WjcqDwAAQBAJ",
+      "volumeInfo": {
+        "title": "O rei da noite",
+        "authors": [
+          "João Ubaldo Ribeiro"
+        ],
+        "publisher": "Objetiva",
+        "publishedDate": "2013-07-31",
+        "description": "Em \"O Rei da Noite\", João Ubaldo Ribeiro se vale da inteligência dos que já viram de tudo para louvar o que é eterno (a beleza das mulheres, a amizade) e reduzir a pó aberrações como bicicletas ergométricas, suco de espinafre e restaurantes macrobióticos. Basta ler algumas crônicas, todas ambientadas em seus folclóricos e antológicos tempos de boemia alcoólica, para chegar à conclusão de que Ubaldo não perdeu o bom humor. Nem a majestade.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788539002818"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8539002817"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 130,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.2.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=WjcqDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=WjcqDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=WjcqDwAAQBAJ&dq=intitle:O+rei+da+noite+inauthor:Jo%C3%A3o+Ubaldo+Ribeiro&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=WjcqDwAAQBAJ&dq=intitle:O+rei+da+noite+inauthor:Jo%C3%A3o+Ubaldo+Ribeiro&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_rei_da_noite.html?hl=&id=WjcqDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WjcqDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em &quot;O Rei da Noite&quot;, João Ubaldo Ribeiro se vale da inteligência dos que já viram de tudo para louvar o que é eterno (a beleza das mulheres, a amizade) e reduzir a pó aberrações como bicicletas ergométricas, suco de espinafre e ..."
+      }
+    }
+  ]
+}

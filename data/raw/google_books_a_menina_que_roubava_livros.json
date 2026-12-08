@@ -1,0 +1,747 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 8,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "-_MMbijUmTEC",
+      "etag": "AJsaKGPSPTo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-_MMbijUmTEC",
+      "volumeInfo": {
+        "title": "A menina que roubava livros",
+        "authors": [
+          "Markus Zusak"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2012-11-13",
+        "description": "A trajetória de Liesel Meminger é contada por uma narradora mórbida, surpreendentemente simpática. Ao perceber que a pequena ladra de livros lhe escapa, a Morte afeiçoa-se à menina e rastreia suas pegadas de 1939 a 1943. Traços de uma sobrevivente: a mãe comunista, perseguida pelo nazismo, envia Liesel e o irmão para o subúrbio pobre de uma cidade alemã, onde um casal se dispõe a adotá-los por dinheiro. O garoto morre no trajeto e é enterrado por um coveiro que deixa cair um livro na neve. É o primeiro de uma série que a menina vai surrupiar ao longo dos anos. O único vínculo com a família é esta obra, que ela ainda não sabe ler. Assombrada por pesadelos, ela compensa o medo e a solidão das noites com a conivência do pai adotivo, um pintor de parede bonachão que lhe dá lições de leitura. Alfabetizada sob vistas grossas da madrasta, Liesel canaliza urgências para a literatura. Em tempos de livros incendiados, ela os furta, ou os lê na biblioteca do prefeito da cidade. A vida ao redor é a pseudo-realidade criada em torno do culto a Hitler na Segunda Guerra. Ela assiste à eufórica celebração do aniversário do Führer pela vizinhança. Teme a dona da loja da esquina, colaboradora do Terceiro Reich. Faz amizade com um garoto obrigado a integrar a Juventude Hitlerista. E ajuda o pai a esconder no porão um judeu que escreve livros artesanais para contar a sua parte naquela História. A Morte, perplexa diante da violência humana, dá um tom leve e divertido à narrativa deste duro confronto entre a infância perdida e a crueldade do mundo adulto, um sucesso absoluto - e raro - de crítica e público. Best-seller da Veja",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580570182"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580570182"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 556,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 8,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.21.25.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-_MMbijUmTEC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-_MMbijUmTEC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=-_MMbijUmTEC&printsec=frontcover&dq=intitle:A+menina+que+roubava+livros+inauthor:Zusak+Markus&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=-_MMbijUmTEC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=-_MMbijUmTEC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=-_MMbijUmTEC&rdid=book--_MMbijUmTEC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_menina_que_roubava_livros-sample-epub.acsm?id=-_MMbijUmTEC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_menina_que_roubava_livros-sample-pdf.acsm?id=-_MMbijUmTEC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-_MMbijUmTEC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A trajetória de Liesel Meminger é contada por uma narradora mórbida, surpreendentemente simpática."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-_MMbijUmTEC",
+      "etag": "ModaH5kGIIE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-_MMbijUmTEC",
+      "volumeInfo": {
+        "title": "A menina que roubava livros",
+        "authors": [
+          "Markus Zusak"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2012-11-13",
+        "description": "A trajetória de Liesel Meminger é contada por uma narradora mórbida, surpreendentemente simpática. Ao perceber que a pequena ladra de livros lhe escapa, a Morte afeiçoa-se à menina e rastreia suas pegadas de 1939 a 1943. Traços de uma sobrevivente: a mãe comunista, perseguida pelo nazismo, envia Liesel e o irmão para o subúrbio pobre de uma cidade alemã, onde um casal se dispõe a adotá-los por dinheiro. O garoto morre no trajeto e é enterrado por um coveiro que deixa cair um livro na neve. É o primeiro de uma série que a menina vai surrupiar ao longo dos anos. O único vínculo com a família é esta obra, que ela ainda não sabe ler. Assombrada por pesadelos, ela compensa o medo e a solidão das noites com a conivência do pai adotivo, um pintor de parede bonachão que lhe dá lições de leitura. Alfabetizada sob vistas grossas da madrasta, Liesel canaliza urgências para a literatura. Em tempos de livros incendiados, ela os furta, ou os lê na biblioteca do prefeito da cidade. A vida ao redor é a pseudo-realidade criada em torno do culto a Hitler na Segunda Guerra. Ela assiste à eufórica celebração do aniversário do Führer pela vizinhança. Teme a dona da loja da esquina, colaboradora do Terceiro Reich. Faz amizade com um garoto obrigado a integrar a Juventude Hitlerista. E ajuda o pai a esconder no porão um judeu que escreve livros artesanais para contar a sua parte naquela História. A Morte, perplexa diante da violência humana, dá um tom leve e divertido à narrativa deste duro confronto entre a infância perdida e a crueldade do mundo adulto, um sucesso absoluto - e raro - de crítica e público. Best-seller da Veja",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580570182"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580570182"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 556,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 8,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.21.25.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-_MMbijUmTEC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-_MMbijUmTEC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=-_MMbijUmTEC&pg=PT215&dq=intitle:A+menina+que+roubava+livros+inauthor:Zusak+Markus&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=-_MMbijUmTEC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=-_MMbijUmTEC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=-_MMbijUmTEC&rdid=book--_MMbijUmTEC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_menina_que_roubava_livros-sample-epub.acsm?id=-_MMbijUmTEC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_menina_que_roubava_livros-sample-pdf.acsm?id=-_MMbijUmTEC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-_MMbijUmTEC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "\u003cb\u003eMarkus\u003c/b\u003e Zusak. Quando Max saiu, segurava o Mein Kampf. Na chegada, oferecera- o de volta a Hans Hubermann, mas ouvira que podia ficar com ele. Naturalmente, enquanto segurava o jantar, Liesel não conseguia tirar os olhos do \u003cb\u003elivro\u003c/b\u003e. Já o&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "UifhJn4z6WYC",
+      "etag": "0OmxhEb2HjM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UifhJn4z6WYC",
+      "volumeInfo": {
+        "title": "A garota que eu quero",
+        "authors": [
+          "Markus Zusak"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2013-07-10",
+        "description": "Cameron Wolfe é o caçula de três irmãos, e o mais quieto da família. Não é nada parecido com Steve, o irmão mais velho e astro do futebol, nem com Rube, o do meio, cheio de charme e coragem e que a cada semana está com uma garota nova. Cameron daria tudo para se aproximar de uma garota daquelas, para amá-la e tratá-la bem, e gosta especialmente da mais recente namorada de Rube, Octavia, com suas ideias brilhantes e olhos verde-mar. Cameron e Rube sempre foram leais um com o outro, mas isso é colocado à prova quando Cam se apaixona por Octavia. Mas por que alguém como ela se interessaria por um perdedor como ele? Octavia, porém, sabe que Cameron é mais interessante do que pensa. Talvez ele tenha algo a dizer, e talvez suas palavras mudem tudo: as vitórias, os amores, as derrotas, a família Wolfe e até ele mesmo. “A história de Zusak sobre o primeiro amor se transforma em um retrato complexo e autêntico dos desejos e das dores comuns de um garoto.” Publishers Weekly",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580573725"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580573726"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 187,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.9.10.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=UifhJn4z6WYC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=UifhJn4z6WYC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=UifhJn4z6WYC&pg=PT185&dq=intitle:A+menina+que+roubava+livros+inauthor:Zusak+Markus&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=UifhJn4z6WYC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=UifhJn4z6WYC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.15,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=UifhJn4z6WYC&rdid=book-UifhJn4z6WYC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6150000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_garota_que_eu_quero-sample-epub.acsm?id=UifhJn4z6WYC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_garota_que_eu_quero-sample-pdf.acsm?id=UifhJn4z6WYC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UifhJn4z6WYC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003emenina que roubava livros\u003c/b\u003e , best - seller internacional que figurou por mais de um ano nas listas de mais vendidos do Brasil . CONHEÇA OUTROS \u003cb\u003eLIVROS\u003c/b\u003e DO AUTOR \u003cb\u003emenina\u003c/b\u003e qroubava \u003cb\u003elivros\u003c/b\u003e i \u003cb\u003eMARKUS\u003c/b\u003e. \u003cb\u003eMARKUS\u003c/b\u003e ZUSAK nasceu em Sydney, em 1975, filho ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "UifhJn4z6WYC",
+      "etag": "HlieJKN4yEw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UifhJn4z6WYC",
+      "volumeInfo": {
+        "title": "A garota que eu quero",
+        "authors": [
+          "Markus Zusak"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2013-07-10",
+        "description": "Cameron Wolfe é o caçula de três irmãos, e o mais quieto da família. Não é nada parecido com Steve, o irmão mais velho e astro do futebol, nem com Rube, o do meio, cheio de charme e coragem e que a cada semana está com uma garota nova. Cameron daria tudo para se aproximar de uma garota daquelas, para amá-la e tratá-la bem, e gosta especialmente da mais recente namorada de Rube, Octavia, com suas ideias brilhantes e olhos verde-mar. Cameron e Rube sempre foram leais um com o outro, mas isso é colocado à prova quando Cam se apaixona por Octavia. Mas por que alguém como ela se interessaria por um perdedor como ele? Octavia, porém, sabe que Cameron é mais interessante do que pensa. Talvez ele tenha algo a dizer, e talvez suas palavras mudem tudo: as vitórias, os amores, as derrotas, a família Wolfe e até ele mesmo. “A história de Zusak sobre o primeiro amor se transforma em um retrato complexo e autêntico dos desejos e das dores comuns de um garoto.” Publishers Weekly",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580573725"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580573726"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 187,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.9.10.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=UifhJn4z6WYC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=UifhJn4z6WYC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=UifhJn4z6WYC&printsec=frontcover&dq=intitle:A+menina+que+roubava+livros+inauthor:Zusak+Markus&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=UifhJn4z6WYC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=UifhJn4z6WYC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.15,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=UifhJn4z6WYC&rdid=book-UifhJn4z6WYC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6150000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_garota_que_eu_quero-sample-epub.acsm?id=UifhJn4z6WYC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_garota_que_eu_quero-sample-pdf.acsm?id=UifhJn4z6WYC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UifhJn4z6WYC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Talvez ele tenha algo a dizer, e talvez suas palavras mudem tudo: as vitórias, os amores, as derrotas, a família Wolfe e até ele mesmo. “A história de Zusak sobre o primeiro amor se transforma em um retrato complexo e autêntico dos ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ZQVZiz8zzaIC",
+      "etag": "YutwJK6RcZM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZQVZiz8zzaIC",
+      "volumeInfo": {
+        "title": "A Menina que Roubava Livros",
+        "publisher": "Allan Alvaro Jr Santos",
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "averageRating": 4.5,
+        "ratingsCount": 112,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ZQVZiz8zzaIC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ZQVZiz8zzaIC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ZQVZiz8zzaIC&dq=intitle:A+menina+que+roubava+livros+inauthor:Zusak+Markus&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ZQVZiz8zzaIC&dq=intitle:A+menina+que+roubava+livros+inauthor:Zusak+Markus&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_Menina_que_Roubava_Livros.html?hl=&id=ZQVZiz8zzaIC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZQVZiz8zzaIC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "HCOdEQAAQBAJ",
+      "etag": "ZrbuBURIG9s",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/HCOdEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Três cães selvagens (e a verdade)",
+        "subtitle": "Memórias",
+        "authors": [
+          "Markus Zusak"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2026-02-02",
+        "description": "O que acontece quando a família Zusak abre as portas de seu lar para três cães enormes, selvagens e durões que foram resgatados da rua? Reuben é mais um lobo que um cão de caça; Archer é dourado, bonito e destrutivo; e Frosty, sorridente e rancoroso, move-se como uma tempestade de trovões. Só há uma resposta possível: caos. A família se vê envolvida em episódios de brigas na rua, confusões no parque, constrangimentos públicos, danos a propriedades, machucados, idas ao hospital e ao veterinário, visitas da polícia, comédia pura, tragédias chocantes e derrotas caóticas. É ler para crer. A narrativa é uma soma de faltas e falhas, força de vontade e o mais importante: uma explosão de amor, além da alegria e do reconhecimento do que significa família. Três cães selvagens (e a verdade) é um livro de memórias delicado, multifacetado e com uma escrita extremamente tocante sobre a necessidade humana de conexão e desordem. É uma carta de amor aos animais que trazem graça e beleza — assim como a verdade visceral da natureza — direto à nossa porta e à nossa vida e nos mudam para sempre.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551016510"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8551016512"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 227,
+        "printType": "BOOK",
+        "categories": [
+          "Biography & Autobiography"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=HCOdEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=HCOdEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=HCOdEQAAQBAJ&pg=PT146&dq=intitle:A+menina+que+roubava+livros+inauthor:Zusak+Markus&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=HCOdEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=HCOdEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=HCOdEQAAQBAJ&rdid=book-HCOdEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Tr%C3%AAs_c%C3%A3es_selvagens_e_a_verdade-sample-epub.acsm?id=HCOdEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Tr%C3%AAs_c%C3%A3es_selvagens_e_a_verdade-sample-pdf.acsm?id=HCOdEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=HCOdEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003emenina que roubava livros\u003c/b\u003e foi um esforço tremendo que pareceu tão descomplicado , O construtor de pontes exigia dedicação do leitor . Lógico , combinava com Clay , meu protagonista , cuja luta era grande e linda , mas não combinava com&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "9gViHHjVS1sC",
+      "etag": "cFpqz89ztBM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9gViHHjVS1sC",
+      "volumeInfo": {
+        "title": "Eu sou o mensageiro",
+        "authors": [
+          "Markus Zusak"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2012-11-13",
+        "description": "Seu emprego: taxista. Sua filiação: um pai morto pela birita e uma mãe amarga, ranzinza. Sua companhia constante: um cachorro fedorento e um punhado de amigos fracassados. Sua missão: algo de muito importante, com o potencial de mudar algumas vidas. Por quê? Determinado por quem? Isso nem ele sabe. Markus Zusak, autor do best-seller A Menina que Roubava Livros, nos fornece essas respostas bem aos poucos neste incomum romance de suspense, escrito antes do seu maior sucesso. O que se sabe é que Ed, um dia, teve a coragem de impedir um assalto a banco. E que, um pouco depois disso, começou a receber cartas anônimas. O conteúdo: invariavelmente, uma carta de baralho, um ou mais endereços e... só. Fazer o que nesses lugares? Procurar quem? Isso ele só saberá se for. Se tentar descobrir. E, com o misto de destemor e resignação dos mais clássicos anti-heróis, daqueles que sabem não ter mesmo nada a perder nesse mundo, é o que ele faz. Ed conhecerá novas pessoas nessa jornada. Conhecerá melhor algumas pessoas nem tão novas assim. Mas, acima de tudo, a sua missão é de autoconhecimento. Ao final dela, ele entenderá melhor seu potencial no mundo e em que consiste ser um mensageiro.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580570984"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580570980"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 439,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.12.14.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=9gViHHjVS1sC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=9gViHHjVS1sC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=9gViHHjVS1sC&printsec=frontcover&dq=intitle:A+menina+que+roubava+livros+inauthor:Zusak+Markus&hl=&cd=7&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=9gViHHjVS1sC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=9gViHHjVS1sC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=9gViHHjVS1sC&rdid=book-9gViHHjVS1sC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Eu_sou_o_mensageiro-sample-epub.acsm?id=9gViHHjVS1sC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Eu_sou_o_mensageiro-sample-pdf.acsm?id=9gViHHjVS1sC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9gViHHjVS1sC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Por quê? Determinado por quem? Isso nem ele sabe. Markus Zusak, autor do best-seller A Menina que Roubava Livros, nos fornece essas respostas bem aos poucos neste incomum romance de suspense, escrito antes do seu maior sucesso."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "HCOdEQAAQBAJ",
+      "etag": "Vj1ebM6bxFM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/HCOdEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Três cães selvagens (e a verdade)",
+        "subtitle": "Memórias",
+        "authors": [
+          "Markus Zusak"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2026-02-02",
+        "description": "O que acontece quando a família Zusak abre as portas de seu lar para três cães enormes, selvagens e durões que foram resgatados da rua? Reuben é mais um lobo que um cão de caça; Archer é dourado, bonito e destrutivo; e Frosty, sorridente e rancoroso, move-se como uma tempestade de trovões. Só há uma resposta possível: caos. A família se vê envolvida em episódios de brigas na rua, confusões no parque, constrangimentos públicos, danos a propriedades, machucados, idas ao hospital e ao veterinário, visitas da polícia, comédia pura, tragédias chocantes e derrotas caóticas. É ler para crer. A narrativa é uma soma de faltas e falhas, força de vontade e o mais importante: uma explosão de amor, além da alegria e do reconhecimento do que significa família. Três cães selvagens (e a verdade) é um livro de memórias delicado, multifacetado e com uma escrita extremamente tocante sobre a necessidade humana de conexão e desordem. É uma carta de amor aos animais que trazem graça e beleza — assim como a verdade visceral da natureza — direto à nossa porta e à nossa vida e nos mudam para sempre.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551016510"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8551016512"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 227,
+        "printType": "BOOK",
+        "categories": [
+          "Biography & Autobiography"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=HCOdEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=HCOdEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=HCOdEQAAQBAJ&printsec=frontcover&dq=intitle:A+menina+que+roubava+livros+inauthor:Zusak+Markus&hl=&cd=8&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=HCOdEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=HCOdEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=HCOdEQAAQBAJ&rdid=book-HCOdEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Tr%C3%AAs_c%C3%A3es_selvagens_e_a_verdade-sample-epub.acsm?id=HCOdEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Tr%C3%AAs_c%C3%A3es_selvagens_e_a_verdade-sample-pdf.acsm?id=HCOdEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=HCOdEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Três cães selvagens (e a verdade) é um livro de memórias delicado, multifacetado e com uma escrita extremamente tocante sobre a necessidade humana de conexão e desordem. É uma carta de amor aos animais que trazem graça e beleza — ..."
+      }
+    }
+  ]
+}

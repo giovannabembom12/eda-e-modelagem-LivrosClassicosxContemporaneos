@@ -1,0 +1,104 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "2CKoBAAAQBAJ",
+      "etag": "tTBo6xaYVnw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2CKoBAAAQBAJ",
+      "volumeInfo": {
+        "title": "A cabeça do santo",
+        "authors": [
+          "Socorro Acioli"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2014-02-19",
+        "description": "Desenvolvido na oficina de Gabriel García Márquez, o romance de Socorro Acioli conta a história de um jovem que descobre possuir o fantástico dom de ouvir as preces das mulheres para santo Antônio. Pouco antes de morrer, a mãe de Samuel lhe faz um último pedido: que ele vá encontrar a avó e o pai que nunca conheceu. Mesmo contrariado, o rapaz cumpre a promessa e faz a pé o caminho de Juazeiro do Norte até a pequena cidade de Candeia, sofrendo todas as agruras do sol impiedoso do sertão do Ceará. Ao chegar àquela cidade quase fantasma, ele encontra abrigo num lugar curioso: a cabeça oca e gigantesca de uma estátua inacabada de santo Antônio, que jazia separada do resto do corpo. Mas as estranhezas não param aí: Samuel começa a escutar uma confusão de vozes femininas apenas quando está dentro da cabeça. Assustado, se dá conta de que aquilo são as preces que as mulheres fazem ao santo falando de amor. Seu primeiro contato na cidade será com Francisco, um rapaz de quem logo fica amigo e que resolve ajudá-lo a explorar comercialmente o seu dom da escuta, promovendo casamentos e outras artimanhas amorosas. Antes parada no tempo, a cidade aos poucos volta à vida, à medida que vai sendo tomada por fiéis de todos os cantos, atraídos pelo poder inaudito de Samuel. Em meio a esse tumulto, ele ainda irá se apaixonar por uma voz misteriosa que se destaca entre as tantas outras que ecoam na cabeça do santo. Já consagrada por seus livros infantojuvenis, a escritora Socorro Acioli apresenta este seu primeiro romance dirigido ao público adulto, desenvolvido na oficina Como Contar um Conto, promovida por Gabriel García Márquez em Cuba. \"Há muito que não lia com tanto prazer uma história que evocasse, com tão fina elegância , um universo que muito mais que o das crenças rurais nos remete a nossa diversidade interior e a inesgotável necessidade de nos encantarmos.\" – Mia Couto \"O primeiro romance de Socorro Accioli é uma festa, um divertido exercício de imaginação, partindo de uma ideia que parece roubada aos melhores sonhos de Gabriel Garcia Marquez e desenvolvendo-a até ao final com elegância e mestria.\" – José Eduardo Agualusa",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580869354"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580869358"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 151,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.13.12.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=2CKoBAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=2CKoBAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=2CKoBAAAQBAJ&printsec=frontcover&dq=intitle:A+cabe%C3%A7a+do+santo+inauthor:SOCORRO+ACIOLI&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=2CKoBAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=2CKoBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.61,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=2CKoBAAAQBAJ&rdid=book-2CKoBAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4610000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_cabe%C3%A7a_do_santo-sample-epub.acsm?id=2CKoBAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_cabe%C3%A7a_do_santo-sample-pdf.acsm?id=2CKoBAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2CKoBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Desenvolvido na oficina de Gabriel García Márquez, o romance de Socorro Acioli conta a história de um jovem que descobre possuir o fantástico dom de ouvir as preces das mulheres para santo Antônio."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1624 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "e96tEQAAQBAJ",
+      "etag": "iW4nnmJVmWQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/e96tEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Mulher em queda",
+        "authors": [
+          "Colleen Hoover"
+        ],
+        "publisher": "Galera",
+        "publishedDate": "2026-01-13",
+        "description": "Com mais de seis milhões de exemplares vendidos no Brasil, Colleen Hoover está de volta! Neste thriller viciante e cheio de reviravoltas, uma escritora em ruínas encontra um detetive enigmático que pode ser sua salvação... ou sua perdição. Petra Rose já arrebatou multidões e dominou as listas de livros mais vendidos. Mas, após a reação devastadora a uma adaptação de uma de suas obras, ela perdeu tudo: credibilidade, público e até a vontade de escrever. O ódio viral da internet a transformou em alvo fácil, e cada página em branco é mais um lembrete de que sua carreira pode estar chegando ao fim. Desesperada para se reerguer, Petra se refugia em uma cabana à beira de um lago, determinada a concluir o suspense que pode salvar sua vida profissional. Só que ela não vai ficar sozinha por muito tempo. Nathaniel Saint, um detetive misterioso, surge com notícias perturbadoras — o que desperta em Petra uma criatividade feroz, quase obsessiva. Conforme suas palavras ganham vida, a fronteira entre ficção e realidade começa a se dissolver. O personagem escrito por ela não apenas se assemelha demais com o homem que a inspira... como também parece estar assumindo o controle da história. Cada conversa, cada toque, cada segredo compartilhado intensifica a conexão entre eles. Mas a inspiração tem um preço, e Petra logo percebe que o caos que trouxe de volta sua voz pode também destruí-la. O que é real? O que é invenção? E até onde uma escritora está disposta a ir para recuperar a própria narrativa?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559817085"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6559817083"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 272,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=e96tEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=e96tEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=e96tEQAAQBAJ&printsec=frontcover&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=e96tEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=e96tEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=e96tEQAAQBAJ&rdid=book-e96tEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Mulher_em_queda-sample-epub.acsm?id=e96tEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Mulher_em_queda-sample-pdf.acsm?id=e96tEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=e96tEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Com mais de seis milhões de exemplares vendidos no Brasil, Colleen Hoover está de volta!"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "nbY80QEACAAJ",
+      "etag": "NYZbNwxXwPg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nbY80QEACAAJ",
+      "volumeInfo": {
+        "title": "Colleen Hoover Collection [Binge Reads]",
+        "authors": [
+          "Colleen Hoover"
+        ],
+        "publishedDate": "2014",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1507427415"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Man-woman relationships"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=nbY80QEACAAJ&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=nbY80QEACAAJ&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Colleen_Hoover_Collection_Binge_Reads.html?hl=&id=nbY80QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nbY80QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "peTPCgAAQBAJ",
+      "etag": "apJYkCrWXZg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/peTPCgAAQBAJ",
+      "volumeInfo": {
+        "title": "It Ends with Us",
+        "subtitle": "A Novel",
+        "authors": [
+          "Colleen Hoover"
+        ],
+        "publisher": "Simon and Schuster",
+        "publishedDate": "2016-08-02",
+        "description": "From the #1 New York Times bestselling author of Reminders of Him and It Starts with Us, a “brave and heartbreaking novel that digs its claws into you and doesn’t let go, long after you’ve finished it” (Anna Todd, New York Times bestselling author) about a young woman in a new relationship who can’t stop thinking about her first love. Lily hasn’t always had it easy, but that’s never stopped her from working hard for the life she wants. She’s come a long way from the small town where she grew up—she graduated from college, moved to Boston, and started her own business. And when she feels a spark with a gorgeous neurosurgeon named Ryle Kincaid, everything in Lily’s life seems too good to be true. Ryle is assertive, stubborn, maybe even a little arrogant. He’s also sensitive, brilliant, and has a total soft spot for Lily. And the way he looks in scrubs certainly doesn’t hurt. Lily can’t get him out of her head. But Ryle’s complete aversion to relationships is disturbing. Even as Lily finds herself becoming the exception to his “no dating” rule, she can’t help but wonder what made him that way in the first place. As questions about her new relationship overwhelm her, so do thoughts of Atlas Corrigan—her first love and a link to the past she left behind. He was her kindred spirit, her protector. When Atlas suddenly reappears, everything Lily has built with Ryle is threatened. An honest, evocative, and tender novel, It Ends with Us is “a glorious and touching read, a forever keeper. The kind of book that gets handed down” (USA TODAY).",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781501110375"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1501110373"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 384,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 3,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.47.34.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=peTPCgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=peTPCgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=peTPCgAAQBAJ&printsec=frontcover&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=peTPCgAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=peTPCgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=peTPCgAAQBAJ&rdid=book-peTPCgAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/It_Ends_with_Us-sample-epub.acsm?id=peTPCgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=peTPCgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "An honest, evocative, and tender novel, It Ends with Us is “a glorious and touching read, a forever keeper. The kind of book that gets handed down” (USA TODAY)."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ZCXCsgEACAAJ",
+      "etag": "DV4I93TeisU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZCXCsgEACAAJ",
+      "volumeInfo": {
+        "title": "Never Never",
+        "authors": [
+          "Colleen Hoover",
+          "Tarryn Fisher"
+        ],
+        "publishedDate": "2015",
+        "description": "Part two in the Never Never series, by Colleen Hoover and Tarryn Fisher.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1311051155"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781311051158"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "categories": [
+          "Amnesia"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=ZCXCsgEACAAJ&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ZCXCsgEACAAJ&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Never_Never.html?hl=&id=ZCXCsgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZCXCsgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Part two in the Never Never series, by Colleen Hoover and Tarryn Fisher."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "qRu2EAAAQBAJ",
+      "etag": "URgAK12Di9c",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qRu2EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Kit Slammed",
+        "authors": [
+          "Colleen Hoover"
+        ],
+        "publisher": "Galera",
+        "publishedDate": "2023-04-17",
+        "description": "Da autora best-seller mundial de É assim que acaba, Colleen Hoover, a série Slammed é best-seller do NYT e contém seu romance de estreia, Métrica. Pela primeira vez em um kit, confira a série completa com capas inéditas no Brasil. Em Métrica, Hoover captura de maneira inesquecível toda a magia e as incertezas do primeiro amor, enquanto duas pessoas formam uma conexão improvável, antes de descobrirem que o destino possui outros planos. Em Pausa, Layken e Will precisarão passar por muitas dificuldades para talvez entenderem que duas pessoas precisam se afastar, para perceber o quanto realmente pertencem juntas. Em Essa Garota, último volume da série, os leitores irão descobrir que há dois lados para toda história de amor. Will conta a história do complicado relacionamento dos dois a partir do seu ponto de vista. O futuro depende de como eles irão lidar com o passado na conclusão da série Slammed.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559812936"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6559812936"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 957,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=qRu2EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=qRu2EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=qRu2EAAAQBAJ&printsec=frontcover&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=qRu2EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=qRu2EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 12.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 12.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=qRu2EAAAQBAJ&rdid=book-qRu2EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 12990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 12990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Kit_Slammed-sample-epub.acsm?id=qRu2EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Kit_Slammed-sample-pdf.acsm?id=qRu2EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qRu2EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Da autora best-seller mundial de É assim que acaba, Colleen Hoover, a série Slammed é best-seller do NYT e contém seu romance de estreia, Métrica."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "2zRxEAAAQBAJ",
+      "etag": "iwH9E/sJSUE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2zRxEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Finding Perfect",
+        "subtitle": "A Novella",
+        "authors": [
+          "Colleen Hoover"
+        ],
+        "publisher": "Simon and Schuster",
+        "publishedDate": "2022-06-21",
+        "description": "\"This novella focuses on characters in both Finding Cinderella and All Your Perfects. This will make more sense once you've read both of the novels that this novella ties together. For the best reading experience, the correct order is Hopeless, Losing Hope, Finding Cinderella, All Your Perfects, and then Finding Perfect. Please note that All Your Perfects can also be read as a standalone.\"--Note to the Reader, page vii.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781668013380"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "166801338X"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 96,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=2zRxEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=2zRxEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=2zRxEAAAQBAJ&printsec=frontcover&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=2zRxEAAAQBAJ&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Finding_Perfect.html?hl=&id=2zRxEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2zRxEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This will make more sense once you&#39;ve read both of the novels that this novella ties together. For the best reading experience, the correct order is Hopeless, Losing Hope, Finding Cinderella, All Your Perfects, and then Finding Perfect."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "TyqdEAAAQBAJ",
+      "etag": "H7OHJpBMYtE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/TyqdEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Colleen Hoover Ebook Boxed Set Hopeless Series",
+        "subtitle": "Hopeless, Losing Hope, Finding Cinderella, All Your Perfects, and Finding Perfect",
+        "authors": [
+          "Colleen Hoover"
+        ],
+        "publisher": "Simon and Schuster",
+        "publishedDate": "2022-11-22",
+        "description": "From the #1 New York Times bestselling author of Regretting You, It Ends with Us, and It Starts with Us, an exclusive ebook collection of the spellbinding Hopeless series, exploring how learning the truth can sometimes leave you more hopeless than believing the lies. In Hopeless, readers are introduced to Sky Davis, a troubled girl who falls for an equally troubled classmate, Dean Holder. The two embark on a passionate, intriguing journey to discover lessons of life, love, trust, and above all, the healing power only truth can bring. In Losing Hope, readers learn the truth about Dean and how sometimes, in order to move forward, one must first face the past. In Finding Cinderella, a novella about the search for happily ever after, a chance encounter in the dark leads Daniel and the girl who stumbles across him to profess their love each other—for just one hour, but it’s only make-believe… And Finding Perfect brings together all the beloved characters from both the Hopeless series and All Your Perfects—Daniel, Six, Holder, Sky, and Breckin with Quinn and Graham—to deliver the heartwarming conclusion that fans have been hoping for, and illustrates the power of following a difficult journey through to the end to discover what comes next.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781668026977"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "166802697X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 1078,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.12.11.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=TyqdEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=TyqdEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=TyqdEAAAQBAJ&printsec=frontcover&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&cd=7&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=TyqdEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=TyqdEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 43.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 43.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=TyqdEAAAQBAJ&rdid=book-TyqdEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 43990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 43990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Colleen_Hoover_Ebook_Boxed_Set_Hopeless-sample-epub.acsm?id=TyqdEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=TyqdEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "From the #1 New York Times bestselling author of Regretting You, It Ends with Us, and It Starts with Us, an exclusive ebook collection of the spellbinding Hopeless series, exploring how learning the truth can sometimes leave you more ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "o8um0QEACAAJ",
+      "etag": "3eLFD41+LuY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/o8um0QEACAAJ",
+      "volumeInfo": {
+        "title": "Woman Down",
+        "authors": [
+          "Colleen Hoover"
+        ],
+        "publisher": "Thorndike Press Large Print",
+        "publishedDate": "2026-02-25",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1420533444"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781420533446"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=o8um0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=o8um0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=o8um0QEACAAJ&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=o8um0QEACAAJ&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Woman_Down.html?hl=&id=o8um0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=o8um0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "In this twisty thriller from New York Times bestselling author Colleen Hoover, a frustrated author looks for her muse in a remote hideaway, but what she finds defies all expectations and reality."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "i96WEQAAQBAJ",
+      "etag": "7xfat3KJpYw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/i96WEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Kit Thrillers Colleen Hoover: Verity + Layla",
+        "authors": [
+          "Colleen Hoover"
+        ],
+        "publisher": "Galera",
+        "publishedDate": "2025-11-17",
+        "description": "Prepare-se para mergulhar nas reviravoltas dos dois thrillers psicológicos da autora best-seller Colleen Hoover! Reunidos em um único kit, Verity e Layla prometem prender o leitor do começo ao fim, misturando suspense, sensualidade e mistério na medida certa. Verity (320 págs.) Verity Crawford, autora best-seller de uma série de sucesso, tem a carreira interrompida por um súbito e terrível acidente. Lowen Ashleigh, uma escritora à beira da falência é convidada a escrever, sob um pseudônimo, os três livros restantes da já consolidada série. Ao se instalar na casa dos Crawford para mergulhar no processo criativo de Verity, Lowen encontra um manuscrito perturbador que mistura memórias íntimas, confissões obscuras e relatos das tragédias familiares da autora, levando-a a se enredar em uma teia de segredos, mentiras e manipulações, enquanto sua atração por Jeremy, marido de Verity, a coloca diante de uma escolha impossível: revelar verdades sombrias que podem destruir tudo ou guardar silêncio e se perder no mesmo jogo psicológico que domina aquela casa. Layla (368 págs.) Quando Leeds conhece Layla, ele tem certeza de que passará o resto da vida com ela, mas um ataque inesperado coloca Layla entre a vida e a morte. Após semanas no hospital, ela se recupera fisicamente, embora as cicatrizes mentais e emocionais tenham alterado significativamente a mulher por quem Leeds se apaixonou. Na tentativa de resgatar o relacionamento e reviver a conexão perdida, Leeds a leva de volta à pousada onde se conheceram, na esperança de que o lugar desperte os sentimentos de antes. Mas, em vez disso, acontecimentos estranhos começam a se multiplicar e o comportamento de Layla se torna cada vez mais inquietante. Sentindo-se a cada dia mais distante de Layla, Leeds encontra consolo em Willow, uma hóspede com quem estabelece uma rápida e intensa conexão, a ponto de preferir a companhia da mulher à de Layla. No entanto, à medida que sua curiosidade por Willow cresce, aumentam também os riscos à segurança e bem-estar de Layla. Logo ele entende que precisa fazer uma escolha, e depressa. No entanto, uma decisão errada pode prejudicar a todos. Classificação etária: 18 anos.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559817023"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6559817024"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 691,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=i96WEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=i96WEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=i96WEQAAQBAJ&printsec=frontcover&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=i96WEQAAQBAJ&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Kit_Thrillers_Colleen_Hoover_Verity_+_La.html?hl=&id=i96WEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Kit_Thrillers_Colleen_Hoover_Verity_+_La-sample-epub.acsm?id=i96WEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Kit_Thrillers_Colleen_Hoover_Verity_+_La-sample-pdf.acsm?id=i96WEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=i96WEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Prepare-se para mergulhar nas reviravoltas dos dois thrillers psicológicos da autora best-seller Colleen Hoover!"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "K_Hf0AEACAAJ",
+      "etag": "C5CZZO5UhkI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/K_Hf0AEACAAJ",
+      "volumeInfo": {
+        "title": "Cuộc tình vụng trộm",
+        "authors": [
+          "Colleen Hoover"
+        ],
+        "publisher": "Thanh Nien",
+        "publishedDate": "2024-03-29",
+        "description": "\"Jonah ♥ Jenny, Chris ♥ Morgan. Jonah - Chris là hai người bạn thân. Jenny - Morgan là hai chị em ruột. Họ đã trở thành hai cặp đôi hạnh phúc. Nếu Chris và Jenny luôn ồn ào nhiệt huyết thì Jonah và Morgan lại sâu lắng và kiệm lời. Sau buổi dạ hội cuối cấp, Morgan thông báo mình có thai với Chris. Và cũng vào ngày hôm ấy, Jonal nói lời chia tay Jenny và rời đi. Sau 17 năm không liên lạc, đột nhiên một ngày, Jenny thông báo đã có thai, và cho biết cha của đứa trẻ là Jonah và anh trở về để chuẩn bị làm đám cưới với cô. Liệu sự trở về ấy sẽ mang lại cuộc đoàn tụ hạnh phúc cho những người bạn sau 17 năm xa cách và liệu sự mất tích của Jonah 17 năm trước còn ẩn chứa những uẩn khúc gì?\" --",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6044124134"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786044124131"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=K_Hf0AEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=K_Hf0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "vi",
+        "previewLink": "http://books.google.com/books?id=K_Hf0AEACAAJ&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=K_Hf0AEACAAJ&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Cu%E1%BB%99c_t%C3%ACnh_v%E1%BB%A5ng_tr%E1%BB%99m.html?hl=&id=K_Hf0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=K_Hf0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "New York Times Best-selling Author Colleen Hoover - Regretting You."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Rn6BEAAAQBAJ",
+      "etag": "ZkMtBtLgisI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Rn6BEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Heart Bones",
+        "subtitle": "A Novel",
+        "authors": [
+          "Colleen Hoover"
+        ],
+        "publisher": "Simon and Schuster",
+        "publishedDate": "2022-10-04",
+        "description": "From the #1 New York Times bestselling author of Reminders of Him, It Ends with Us, and It Starts with Us! Moving, passionate, and unforgettable, Colleen Hoover's novel follows two young adults from completely different backgrounds embarking on a tentative romance, unaware of what the future holds. After a childhood filled with poverty and neglect, Beyah Grim finally has her hard-earned ticket out of Kentucky with a full ride to Penn State. But two months before she’s finally free to change her life for the better, an unexpected death leaves her homeless and forced to spend the remainder of her summer in Texas with a father she barely knows. Devastated and anxious for the summer to go by quickly, Beyah has no time or patience for Samson, the wealthy, brooding guy next door. Yet, the connection between them is too intense to ignore. But with their upcoming futures sending them to opposite ends of the country, the two decide to maintain only a casual summer fling. Too bad neither has any idea that a rip current is about to drag both their hearts out to sea.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781668021927"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1668021927"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 368,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.21.16.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Rn6BEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Rn6BEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=Rn6BEAAAQBAJ&printsec=frontcover&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&cd=11&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Rn6BEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Rn6BEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 12.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 12.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Rn6BEAAAQBAJ&rdid=book-Rn6BEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 12990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 12990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Heart_Bones-sample-epub.acsm?id=Rn6BEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Rn6BEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "From the #1 New York Times bestselling author of Reminders of Him, It Ends with Us, and It Starts with Us! Moving, passionate, and unforgettable, Colleen Hoover&#39;s novel follows two young adults from completely different backgrounds ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xuTYEAAAQBAJ",
+      "etag": "Zi1wRaXFe3E",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xuTYEAAAQBAJ",
+      "volumeInfo": {
+        "title": "The Thriller Collection",
+        "authors": [
+          "Colleen Hoover"
+        ],
+        "publisher": "Grand Central Publishing",
+        "publishedDate": "2023-11-14",
+        "description": "From #1 New York Times bestselling author Colleen Hoover comes the heart-pounding Thriller Collection, each story centered on a woman discovering a dangerous truth that will change her life … for better or worse. In VERITY struggling writer, Lowen Ashleigh, takes a life-changing job from Jeremy Crawford, the husband of bestselling author Verity Crawford, to complete her unfinished series, but she discovers a hidden and disturbing autobiography that could shatter their relationship. In TOO LATE Sloan, navigating a desperate situation to care for her brother, becomes entangled with the alluring but dangerous drug trafficker Asa Jackson, while an unexpected attraction to undercover DEA agent Carter puts them on a perilous path toward escape.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781538768891"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1538768895"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 630,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.5.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xuTYEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xuTYEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=xuTYEAAAQBAJ&printsec=frontcover&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&cd=12&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=xuTYEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=xuTYEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 25.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 25.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=xuTYEAAAQBAJ&rdid=book-xuTYEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 25990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 25990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/The_Thriller_Collection-sample-epub.acsm?id=xuTYEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xuTYEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "From #1 New York Times bestselling author Colleen Hoover comes the heart-pounding Thriller Collection, each story centered on a woman discovering a dangerous truth that will change her life … for better or worse."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "lXg-AAAAQBAJ",
+      "etag": "qi4q8wmL9ek",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lXg-AAAAQBAJ",
+      "volumeInfo": {
+        "title": "This Girl",
+        "subtitle": "A Novel",
+        "authors": [
+          "Colleen Hoover"
+        ],
+        "publisher": "Simon and Schuster",
+        "publishedDate": "2013-08-13",
+        "description": "\"Layken and Will's love has managed to withstand the toughest of circumstances, and the young lovers, now married, are beginning to feel safe and secure in their union. As much as Layken relishes their new life together, she finds herself wanting to know everything there is to know about her husband, even though Will makes it clear he prefers to keep the painful memories of the past where they belong...In \"This Girl,\" Will tells the story of their complicated relationship from \"his\" point of view. Their future rests on how well they deal with the past in this final installment of the beloved Slammed series.\"--Provided by publisher.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781476746531"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1476746532"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 304,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.6.4.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=lXg-AAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=lXg-AAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=lXg-AAAAQBAJ&printsec=frontcover&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=lXg-AAAAQBAJ&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/This_Girl.html?hl=&id=lXg-AAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lXg-AAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "In &quot;This Girl,&quot; Will tells the story of their complicated relationship from &quot;his&quot; point of view. Their future rests on how well they deal with the past in this final installment of the beloved Slammed series.&quot;--Provided by publisher."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "9w3YDwAAQBAJ",
+      "etag": "HsJ8Ef0cdqo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9w3YDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Colleen Hoover - Kit",
+        "authors": [
+          "Colleen Hoover"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2020-03-20",
+        "description": "3 ebooks juntos de Colleen Hoover: Novembro, 9, É assim que acaba e Tarde demais. Novembro, 9: Fallon conhece Ben, um aspirante a escritor, bem no dia da sua mudança de Los Angeles para Nova York. A química instantânea entre os dois faz com que passem o dia inteiro juntos – a vida atribulada de Fallon se torna uma grande inspiração para o romance que Ben pretende escrever. A mudança de Fallon é inevitável, mas eles prometem se encontrar todo ano, sempre no mesmo dia. Até que Fallon começa a suspeitar que o conto de fadas do qual faz parte pode ser uma fabricação de Ben em nome do enredo perfeito. Será que o relacionamento de Ben com Fallon, e o livro que nasce dele, pode ser considerado uma história de amor mesmo se terminar em corações partidos? É assim que acaba: Lily nem sempre teve uma vida fácil, mas isso nunca a impediu de trabalhar arduamente para conquistar a vida tão sonhada. Ela percorreu um longo caminho desde a infância, em uma cidadezinha no Maine: se formou em marketing, mudou para Boston e abriu a própria loja. Então, quando se sente atraída por um lindo neurocirurgião chamado Ryle Kincaid, tudo parece perfeito demais para ser verdade. Ryle é confiante, teimoso, talvez até um pouco arrogante. Ele também é sensível, brilhante e se sente atraído por Lily. Porém, sua grande aversão a relacionamentos é perturbadora. Além de estar sobrecarregada com as questões sobre seu novo relacionamento, Lily não consegue tirar Atlas Corrigan da cabeça — seu primeiro amor e a ligação com o passado que ela deixou para trás. Ele era seu protetor, alguém com quem tinha grande afinidade. Quando Atlas reaparece de repente, tudo que Lily construiu com Ryle fica em risco. Tarde demais: Para proteger o irmão, Sloan foi ao inferno e fez dele seu lar. Ela está presa em um relacionamento com Asa Jackson, um perigoso traficante, e quanto mais os dias passam, mais parece impossível enxergar uma saída. Imersa em uma casa incontrolável que mais parece um quartel general, rodeada por homens que ela teme e sem um minuto de silêncio, também parece impossível encontrar qualquer motivo para se sentir bem. Até Carter surgir em sua vida. Sloan é a melhor coisa que já aconteceu a Asa. E se você perguntasse ao rapaz, ele diria que também é a melhor coisa que já aconteceu a Sloan. Apesar de a garota não aprovar seu arriscado estilo de vida, Asa faz o que é preciso para permanecer sempre um passo a frente em seu negócio e proteger sua garota. Até Carter surgir em sua vida. A chegada de Carter pode afetar o frágil equilíbrio que Sloan lutou tanto para conquistar, mas também pode significar sua única saída de uma situação que está ficando insustentável.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555870060"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555870060"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 1106,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.11.11.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=9w3YDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=9w3YDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=9w3YDwAAQBAJ&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=9w3YDwAAQBAJ&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Colleen_Hoover_Kit.html?hl=&id=9w3YDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9w3YDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "3 ebooks juntos de Colleen Hoover: Novembro, 9, É assim que acaba e Tarde demais."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "eWrT0AEACAAJ",
+      "etag": "JSNtgWV/9wE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/eWrT0AEACAAJ",
+      "volumeInfo": {
+        "title": "Untitled Colleen Hoover",
+        "authors": [
+          "Colleen Hoover"
+        ],
+        "publishedDate": "2023",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1408726904"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781408726907"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=eWrT0AEACAAJ&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=eWrT0AEACAAJ&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Untitled_Colleen_Hoover.html?hl=&id=eWrT0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=eWrT0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "eIjXzwEACAAJ",
+      "etag": "lV/FA8Dp9m8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/eIjXzwEACAAJ",
+      "volumeInfo": {
+        "title": "It Starts with Us",
+        "authors": [
+          "Colleen Hoover"
+        ],
+        "publishedDate": "2023-07",
+        "description": "Before It Ends with Us, it started with Atlas. Multi-million copy bestselling author Colleen Hoover tells fan favourite Atlas's side of the story and shares what comes next in this long-anticipated sequel to the #1 Sunday Times bestseller It Ends with Us Lily and her ex-husband, Ryle, have just settled into a civil co-parenting rhythm when she suddenly bumps into her first love, Atlas, again. After nearly two years separated, she is elated that for once, time is on their side, and she immediately says yes when Atlas asks her on a date. But her excitement is quickly hampered by the knowledge that, though they are no longer married, Ryle is still very much a part of her life--and Atlas Corrigan is the one man he will hate being in his ex-wife and daughter's life. Switching between the perspectives of Lily and Atlas, It Starts with Us picks up right where the epilogue for the bestselling phenomenon It Ends with Us left off. Experience the romantic and satisfying conclusion to Colleen Hoover's powerful global bestselling novel, It Ends with Us.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1398518204"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781398518209"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Family & Relationships"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=eIjXzwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=eIjXzwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=eIjXzwEACAAJ&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=eIjXzwEACAAJ&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/It_Starts_with_Us.html?hl=&id=eIjXzwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=eIjXzwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Multi-million copy bestselling author Colleen Hoover tells fan favourite Atlas&#39;s side of the story and shares what comes next in this long-anticipated sequel to the #1 Sunday Times bestseller It Ends with Us Lily and her ex-husband, Ryle, ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7qyY0AEACAAJ",
+      "etag": "Tzq+UdfeR2I",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7qyY0AEACAAJ",
+      "volumeInfo": {
+        "title": "Colleen Hoover 3-Book Boxed Set: Reminders of Him, Layla, Regretting You",
+        "authors": [
+          "Colleen Hoover"
+        ],
+        "publishedDate": "2023",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1662514174"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781662514173"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=7qyY0AEACAAJ&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=7qyY0AEACAAJ&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Colleen_Hoover_3_Book_Boxed_Set_Reminder.html?hl=&id=7qyY0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7qyY0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "WuNgEAAAQBAJ",
+      "etag": "X8HfuYPXJuY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WuNgEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Colleen Hoover Ebook Boxed Set It Ends with Us Series",
+        "subtitle": "It Ends with Us, It Starts with Us",
+        "authors": [
+          "Colleen Hoover"
+        ],
+        "publisher": "Simon and Schuster",
+        "publishedDate": "2022-12-27",
+        "description": "From the author of Regretting You comes the #1 New York Times bestselling, emotionally raw It Ends with Us—now a major motion picture—and its powerful sequel It Starts with Us, now together in this collection that is perfect for new and longtime fans of the evocative story of Lily, Ryle, and Atlas. In the “brave and heartbreaking” (Anna Todd, New York Times bestselling author) #1 New York Times bestselling TikTok sensation It Ends with Us, Lily is overwhelmed with passion for the inflexible and proud Ryle. But her too-good-to-be-true romance is suddenly a lot more complicated when her first love, Atlas, suddenly comes back into her life. Then, in It Starts with Us, read Atlas’s side of the story as Colleen Hoover explores more of Atlas’s past and what comes next for him, Lily, and Ryle.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781668009918"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1668009919"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 584,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.5.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=WuNgEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=WuNgEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=WuNgEAAAQBAJ&printsec=frontcover&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&cd=18&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=WuNgEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=WuNgEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 25.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 25.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=WuNgEAAAQBAJ&rdid=book-WuNgEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 25990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 25990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Colleen_Hoover_Ebook_Boxed_Set_It_Ends_w-sample-epub.acsm?id=WuNgEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WuNgEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "From the author of Regretting You comes the #1 New York Times bestselling, emotionally raw It Ends with Us—now a major motion picture—and its powerful sequel It Starts with Us, now together in this collection that is perfect for new and ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "rdQPAQAAQBAJ",
+      "etag": "OcxYByMfP+A",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/rdQPAQAAQBAJ",
+      "volumeInfo": {
+        "title": "Losing Hope Signed Limited Edition",
+        "subtitle": "A Novel",
+        "authors": [
+          "Colleen Hoover"
+        ],
+        "publisher": "Simon and Schuster",
+        "publishedDate": "2013-10-08",
+        "description": "\"In Hopeless, Sky left no secret unearthed, no feeling unshared and no memory forgotten, but Holder's past remains a mystery. He is haunted by the little girl he let walk away from him and he has spent his entire life searching for her. He had hoped that he would finally gain closure and be able to rid himself of his guilt the moment they were reconnected. But he could not have anticipated that the exact opposite would occur and even more guilt and regret would be thrust upon him. Sometimes in life, if we wish to move forward we must first dig deep into our past and make amends with it. In Losing Hope, readers will learn what was going on inside Holder's head during all those moments that left him feeling hopeless and see whether he can perhaps gain the peace he desperately needs\"--",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781476763521"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1476763526"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 336,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=rdQPAQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=rdQPAQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=rdQPAQAAQBAJ&printsec=frontcover&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=rdQPAQAAQBAJ&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Losing_Hope_Signed_Limited_Edition.html?hl=&id=rdQPAQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=rdQPAQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;In Hopeless, Sky left no secret unearthed, no feeling unshared and no memory forgotten, but Holder&#39;s past remains a mystery."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "rKdbEQAAQBAJ",
+      "etag": "CzWhtIdYPHY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/rKdbEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Talvez agora",
+        "authors": [
+          "Colleen Hoover"
+        ],
+        "publisher": "Galera",
+        "publishedDate": "2025-06-09",
+        "description": "O que é mais importante: amizade, lealdade ou amor? Quando Maggie decide realizar as aventuras de uma antiga lista de desejos \"talvez um dia desses\", a proximidade entre ela e Ridge acaba interferindo no novo relacionamento dele com Sydney. Da autora best-seller mundial e fenômeno editorial Colleen Hoover, Talvez agora é a conclusão da envolvente série Talvez, em novas edições com capas inéditas. Sydney e Ridge finalmente conseguiram ficar juntos sem serem consumidos pela culpa. Mas enquanto os dois aproveitam a recém-conquistada liberdade no amor, seus amigos continuam com a vida tão agitada como sempre, e Maggie precisa enfrentar novos desafios lidando com a própria doença. Embora não tenha superado totalmente o que aconteceu, Maggie resolve seguir em frente. Ao encontrar uma antiga lista de desejos, ela decide viver intensamente e realizar todos os sonhos que um dia colocou no papel. Mantém Ridge atualizado sobre todas as suas aventuras, enquanto Sydney começa a ficar desconfiada da proximidade entre os dois. Ridge é tudo que Sydney sempre sonhou em um homem e a química entre os dois é inegável. Mas, para que o relacionamento dê certo, ela precisa superar o ciúme e aceitar que Maggie sempre fará parte da vida dos dois... ou pode acabar perdendo o homem que tanto ama.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559816484"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6559816486"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 131,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=rKdbEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=rKdbEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=rKdbEQAAQBAJ&printsec=frontcover&dq=intitle:Mulher+em+queda+inauthor:Colleen+Hoover&hl=&cd=20&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=rKdbEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=rKdbEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=rKdbEQAAQBAJ&rdid=book-rKdbEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Talvez_agora-sample-epub.acsm?id=rKdbEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Talvez_agora-sample-pdf.acsm?id=rKdbEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=rKdbEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Da autora best-seller mundial e fenômeno editorial Colleen Hoover, Talvez agora é a conclusão da envolvente série Talvez, em novas edições com capas inéditas."
+      }
+    }
+  ]
+}

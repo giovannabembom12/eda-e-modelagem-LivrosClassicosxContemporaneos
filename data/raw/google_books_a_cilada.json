@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "P0EZDQAAQBAJ",
+      "etag": "0fXG6vjRFOw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/P0EZDQAAQBAJ",
+      "volumeInfo": {
+        "title": "A Cilada",
+        "authors": [
+          "Daniel Polansky"
+        ],
+        "publisher": "Geração Editorial",
+        "publishedDate": "2014-06-13",
+        "description": "A distopia, marca registrada de livros de ficção científica nos anos recentes, é a antiutopia por excelência, mostrando um futuro em que os valores humanos estão destruídos e as metrópoles gigantescas são autênticos infernos multirraciais e multiétnicos, povoados por multidões sujeitas a rígidas divisões de classe, corrupção, policiais tão indignos de fé quanto os bandidos, drogas, marginalidade descontrolada e desespero. É num cenário assim que se situa a cidade de Rigus, suntuosa, gigantesca e rica, onde a Cidade Baixa é a parte sombria, escura, por onde vagam os dejetos sociais mais imprevisíveis e perigosos. É na Cidade Baixa que circula o Guardião, ex-combatente de guerra, ex-agente secreto e policial da Casa Negra, negociante de drogas e também dependente delas para atenuar o tédio e o desgosto, morando num quarto acima de um bar imundo. Nesse mundo do Guardião, tal como nos melhores livros de detetives noir ao estilo de Raymond Chandler, Dashiel Hammett e James M. Cain, ninguém é digno de confiança, nem mesmo o próprio detetive, um compêndio ambulante dos mesmos defeitos que encontra nos outros, mas com uma vantagem: a lucidez. É devido à lucidez com que enxerga o mundo que ele se torna capaz de narrá-lo com precisão e também um humor negro desesperado...",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788581302126"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8581302122"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 370,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.6.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=P0EZDQAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=P0EZDQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=P0EZDQAAQBAJ&dq=intitle:A+Cilada+inauthor:Daniel+Polansky&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=P0EZDQAAQBAJ&dq=intitle:A+Cilada+inauthor:Daniel+Polansky&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_Cilada.html?hl=&id=P0EZDQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=P0EZDQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A distopia, marca registrada de livros de ficção científica nos anos recentes, é a antiutopia por excelência, mostrando um futuro em que os valores humanos estão destruídos e as metrópoles gigantescas são autênticos infernos ..."
+      }
+    }
+  ]
+}

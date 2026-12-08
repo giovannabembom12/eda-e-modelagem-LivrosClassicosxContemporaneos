@@ -1,0 +1,168 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "ZFPszgEACAAJ",
+      "etag": "hGAVIBRJPDU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZFPszgEACAAJ",
+      "volumeInfo": {
+        "title": "Tudo é Rio",
+        "authors": [
+          "Carla Madeira"
+        ],
+        "publishedDate": "2021",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6555871784"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555871784"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 209,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ZFPszgEACAAJ&dq=intitle:Tudo+%C3%A9+rio+inauthor:Carla+Madeira&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ZFPszgEACAAJ&dq=intitle:Tudo+%C3%A9+rio+inauthor:Carla+Madeira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Tudo_%C3%A9_Rio.html?hl=&id=ZFPszgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZFPszgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Tudo é rio é o livro de estreia de Carla Madeira."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "BCH3EAAAQBAJ",
+      "etag": "tU+oFMKppgA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/BCH3EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Tudo é Rio",
+        "authors": [
+          "Carla Madeira"
+        ],
+        "publisher": "Infinito Particular",
+        "publishedDate": "2023-06-16",
+        "description": "Suor, sangue, lágrimas, saliva, sémen. Tudo flui sem parar. Lucy é a prostituta mais concorrida da cidade. Dalva, por contraste, é de origem familiar e muito tradicional, mulher de Venâncio, senhor de uns ciúmes doentios. Lucy e o casal, Dalva e Venâncio, protagonizam um triângulo amoroso que se afasta dos lugares-comuns dos romances e nos faz questionar, sob formas surpreendentemente originais, quais os verdadeiros limites do perdão, até onde pode ir a intensidade de um amor, de que valores se reveste a importância da família e, acima de qualquer outra coisa nesta história, quão forte ou fraca pode ser a afeição entre mulheres. Neste seu impressionante primeiro livro, a escritora brasileira Carla Madeira socorre-se de uma linguagem sem pudores ou complexos, com uma narrativa madura, mas ao mesmo tempo poética e imagética; e dessa forma incorpora todos os extremos, sem ideias básicas de certo e errado, apresentando-nos o extraordinário mundo de mulheres fortes, fracas, com problemas e soluções, com sentimentos e desejos reais.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789898860880"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "989886088X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 189,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=BCH3EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=BCH3EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=BCH3EAAAQBAJ&pg=PT4&dq=intitle:Tudo+%C3%A9+rio+inauthor:Carla+Madeira&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=BCH3EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=BCH3EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=BCH3EAAAQBAJ&rdid=book-BCH3EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Tudo_%C3%A9_Rio-sample-epub.acsm?id=BCH3EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Tudo_%C3%A9_Rio-sample-pdf.acsm?id=BCH3EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=BCH3EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Carla \u003cb\u003eMadeira\u003c/b\u003e. TUDO É \u003cb\u003eRIO\u003c/b\u003e CARLA \u003cb\u003eMADEIRA\u003c/b\u003e * * particular Carla \u003cb\u003eMadeira\u003c/b\u003e , 2014 , 2021 em acordo. particular infinito particular Criatividade à medida info@particular.pt | www.particular.pt."
+      }
+    }
+  ]
+}

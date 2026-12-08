@@ -1,0 +1,170 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "4ny7wAEACAAJ",
+      "etag": "Tg5xuWnRk3Q",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/4ny7wAEACAAJ",
+      "volumeInfo": {
+        "title": "Encontro, O",
+        "authors": [
+          "Anne Enright"
+        ],
+        "publisher": "Editora Objetiva",
+        "publishedDate": "2008",
+        "description": "Em O encontro, a premiada escritora Anne Enright constrói um texto cheio de fúria e de poesia para narrar a história de uma família irlandesa que é obrigada a se reunir, após muito tempo afastada, para o funeral de um de seus membros. PElos olhos de Veronica - mãe de duas meninas e casada com um homem que lhe é cada vez mais distante -, conhecemos o passado da família Hegarty e os dramas que envolveram sua avó, Ada, sua mãe e seus tios, e finalmente seus incontáveis - e desajustados - irmãos.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8560281541"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788560281541"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 248,
+        "printType": "BOOK",
+        "categories": [
+          "Ireland"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=4ny7wAEACAAJ&dq=intitle:O+encontro+inauthor:Anne+Enright&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=4ny7wAEACAAJ&dq=intitle:O+encontro+inauthor:Anne+Enright&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Encontro_O.html?hl=&id=4ny7wAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=4ny7wAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "OHhU61fSOWcC",
+      "etag": "KmNp0rmIak8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/OHhU61fSOWcC",
+      "volumeInfo": {
+        "title": "El encuentro",
+        "authors": [
+          "Anne Enright"
+        ],
+        "publisher": "LUMEN",
+        "publishedDate": "2011-09-01",
+        "description": "Una novela sobre la memoria y el deseo, sobre el destino escrito en nuestro cuerpo. La aclamadísima novela, premio Booker de 2007, cuenta la oscura historia del clan Hegarty. Cuando sus nueve miembros se reúnen en Dublín para el velatorio de su hermano Liam, todo parece indicar que la bebida no fue la única causa de su muerte. Algo le ocurrió de niño en casa de su abuela, en el invierno de 1968. Algo que su hermana Verónica siempre supo pero nunca se atrevió a admitir hasta ahora...",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788426420374"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8426420370"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 226,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.22.21.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=OHhU61fSOWcC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=OHhU61fSOWcC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=OHhU61fSOWcC&printsec=frontcover&dq=intitle:O+encontro+inauthor:Anne+Enright&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=OHhU61fSOWcC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=OHhU61fSOWcC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 16.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 16.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=OHhU61fSOWcC&rdid=book-OHhU61fSOWcC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 16990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 16990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/El_encuentro-sample-epub.acsm?id=OHhU61fSOWcC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/El_encuentro-sample-pdf.acsm?id=OHhU61fSOWcC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=OHhU61fSOWcC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Una novela sobre la memoria y el deseo, sobre el destino escrito en nuestro cuerpo."
+      }
+    }
+  ]
+}

@@ -1,0 +1,588 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 6,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "IEQqEAAAQBAJ",
+      "etag": "kzxSehDa/W4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/IEQqEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Destruidor de mundos",
+        "authors": [
+          "Victoria Aveyard"
+        ],
+        "publisher": "Editora Seguinte",
+        "publishedDate": "2021-05-14",
+        "description": "Victoria Aveyard, autora da série best-seller A Rainha Vermelha, está de volta com uma nova fantasia de tirar o fôlego. Ano após ano, Corayne assiste sua mãe, uma célebre pirata, partir para o alto-mar e desbravar todos os reinos de Todala, sem jamais poder acompanhá-la. Quando um misterioso imortal e uma assassina de aluguel aparecem dizendo que ela é a última descendente viva de uma poderosa linhagem — e a única pessoa capaz de salvar o mundo de um perigo iminente —, ela aproveita a chance para ir em busca de sua própria aventura. O problema é que o perigo é muito maior do que ela imaginava: um homem sedento por poder, determinado a reabrir os portais que, no passado, levavam para outros mundos, povoados por criaturas sinistras. Com a ajuda de um grupo de bandidos e maltrapilhos, Corayne terá de provar que o heroísmo pode surgir até nos lugares mais inesperados.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557822265"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557822268"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 599,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=IEQqEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=IEQqEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=IEQqEAAAQBAJ&printsec=frontcover&dq=intitle:Destruidor+de+mundos+inauthor:Victoria+Aveyard&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=IEQqEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=IEQqEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.61,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=IEQqEAAAQBAJ&rdid=book-IEQqEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4610000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Destruidor_de_mundos-sample-epub.acsm?id=IEQqEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=IEQqEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Victoria Aveyard, autora da série best-seller A Rainha Vermelha, está de volta com uma nova fantasia de tirar o fôlego."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "IEQqEAAAQBAJ",
+      "etag": "ejOl4t7ZCsY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/IEQqEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Destruidor de mundos",
+        "authors": [
+          "Victoria Aveyard"
+        ],
+        "publisher": "Editora Seguinte",
+        "publishedDate": "2021-05-14",
+        "description": "Victoria Aveyard, autora da série best-seller A Rainha Vermelha, está de volta com uma nova fantasia de tirar o fôlego. Ano após ano, Corayne assiste sua mãe, uma célebre pirata, partir para o alto-mar e desbravar todos os reinos de Todala, sem jamais poder acompanhá-la. Quando um misterioso imortal e uma assassina de aluguel aparecem dizendo que ela é a última descendente viva de uma poderosa linhagem — e a única pessoa capaz de salvar o mundo de um perigo iminente —, ela aproveita a chance para ir em busca de sua própria aventura. O problema é que o perigo é muito maior do que ela imaginava: um homem sedento por poder, determinado a reabrir os portais que, no passado, levavam para outros mundos, povoados por criaturas sinistras. Com a ajuda de um grupo de bandidos e maltrapilhos, Corayne terá de provar que o heroísmo pode surgir até nos lugares mais inesperados.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557822265"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557822268"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 599,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=IEQqEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=IEQqEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=IEQqEAAAQBAJ&pg=PT156&dq=intitle:Destruidor+de+mundos+inauthor:Victoria+Aveyard&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=IEQqEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=IEQqEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.61,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=IEQqEAAAQBAJ&rdid=book-IEQqEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4610000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Destruidor_de_mundos-sample-epub.acsm?id=IEQqEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=IEQqEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Victoria \u003cb\u003eAveyard\u003c/b\u003e. — Sente-se, mamãe — ofereceu, praticamente pegando-a no colo para acomodá-la na cadeira perto da lareira. Valeri Trelland não discutiu. Embora alta, era uma mulher delicada, e se curvou ao sentar-se. Andry enrolou o&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "wFw3EQAAQBAJ",
+      "etag": "dTX23Fx6EKc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wFw3EQAAQBAJ",
+      "volumeInfo": {
+        "title": "Destruidor de destinos",
+        "authors": [
+          "Victoria Aveyard"
+        ],
+        "publisher": "Editora Seguinte",
+        "publishedDate": "2025-02-25",
+        "description": "No aguardado desfecho da trilogia épica Destruidor de Mundos, os Companheiros terão que se reencontrar para salvar o reino de uma vez por todas. Os reinos da Ala estão à beira da destruição. O exército de cadáveres de Taristan e da rainha Erida saiu vitorioso da última batalha. Corayne escapou por pouco, deixando para trás uma espada estilhaçada e seus aliados. Agora, ela caminha em direção a um futuro incerto, à procura dos Companheiros espalhados por toda a esfera. Enquanto isso, a rainha Erida continua sua expansão, anexando terras para formar o maior império que já se viu. E ela não será derrotada tão facilmente — ainda mais com um demônio ao seu lado. Mas nem tudo está perdido: Corayne leva consigo a última espada de Fuso. Sem ela, seu tio não será capaz de abrir novos portais para outros mundos. Sem ela, ele não será capaz de destruir Todala. Agora, uma aliança despedaçada precisará se reerguer das cinzas para derrotar um inimigo implacável. No último volume da série Destruidor de Mundos, Victoria Aveyard conclui uma obra-prima da fantasia épica, com um universo complexo povoado por personagens inesquecíveis.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788555343971"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8555343976"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 704,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=wFw3EQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=wFw3EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=wFw3EQAAQBAJ&printsec=frontcover&dq=intitle:Destruidor+de+mundos+inauthor:Victoria+Aveyard&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=wFw3EQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=wFw3EQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.61,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=wFw3EQAAQBAJ&rdid=book-wFw3EQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4610000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Destruidor_de_destinos-sample-epub.acsm?id=wFw3EQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wFw3EQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "No último volume da série Destruidor de Mundos, Victoria Aveyard conclui uma obra-prima da fantasia épica, com um universo complexo povoado por personagens inesquecíveis."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "wFw3EQAAQBAJ",
+      "etag": "eAobs0v5TG0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wFw3EQAAQBAJ",
+      "volumeInfo": {
+        "title": "Destruidor de destinos",
+        "authors": [
+          "Victoria Aveyard"
+        ],
+        "publisher": "Editora Seguinte",
+        "publishedDate": "2025-02-25",
+        "description": "No aguardado desfecho da trilogia épica Destruidor de Mundos, os Companheiros terão que se reencontrar para salvar o reino de uma vez por todas. Os reinos da Ala estão à beira da destruição. O exército de cadáveres de Taristan e da rainha Erida saiu vitorioso da última batalha. Corayne escapou por pouco, deixando para trás uma espada estilhaçada e seus aliados. Agora, ela caminha em direção a um futuro incerto, à procura dos Companheiros espalhados por toda a esfera. Enquanto isso, a rainha Erida continua sua expansão, anexando terras para formar o maior império que já se viu. E ela não será derrotada tão facilmente — ainda mais com um demônio ao seu lado. Mas nem tudo está perdido: Corayne leva consigo a última espada de Fuso. Sem ela, seu tio não será capaz de abrir novos portais para outros mundos. Sem ela, ele não será capaz de destruir Todala. Agora, uma aliança despedaçada precisará se reerguer das cinzas para derrotar um inimigo implacável. No último volume da série Destruidor de Mundos, Victoria Aveyard conclui uma obra-prima da fantasia épica, com um universo complexo povoado por personagens inesquecíveis.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788555343971"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8555343976"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 704,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=wFw3EQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=wFw3EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=wFw3EQAAQBAJ&pg=PT688&dq=intitle:Destruidor+de+mundos+inauthor:Victoria+Aveyard&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=wFw3EQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=wFw3EQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.61,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=wFw3EQAAQBAJ&rdid=book-wFw3EQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4610000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Destruidor_de_destinos-sample-epub.acsm?id=wFw3EQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wFw3EQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Victoria \u003cb\u003eAveyard\u003c/b\u003e. AGRADECIMENTOS Estou realmente atordoada por estar escrevendo estas palavras , porque escrevê - las significa que Destruidor de destinos chegou ao fim , e que a série Destruidor de \u003cb\u003eMundos\u003c/b\u003e terminou . Era de se esperar&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "hLx6EAAAQBAJ",
+      "etag": "58BdO47jqQ4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hLx6EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Destruidor de espadas",
+        "authors": [
+          "Victoria Aveyard"
+        ],
+        "publisher": "Editora Seguinte",
+        "publishedDate": "2022-09-05",
+        "description": "No segundo volume dessa fantasia épica viciante, Corayne chega mais perto de se tornar uma heroína — mas uma nova ameaça está à espreita. Corayne não imaginava o que vinha pela frente quando um imortal e uma assassina bateram à sua porta. Eles anunciaram que ela era a única capaz de deter Taristan, um homem sedento por poder que estava abrindo portais para outros mundos, lares de criaturas aterrorizantes. Desesperada por uma aventura, ela partiu determinada a cumprir essa missão, com a ajuda de uma espada especial e de um grupo improvável de aliados. Depois de uma batalha que quase lhes custou a vida, Corayne e os Companheiros conseguiram fechar um dos portais. Mas eles sabem que essa guerra está longe de acabar... Afinal, Taristan avança ao lado da rainha Erida, conquistando mais e mais territórios pelo caminho. Quando percebem que o cerco está se fechando, resta aos Companheiros formar seu próprio exército. Num esforço de unir reinos há muito tempo divididos, eles vão enfrentar assassinos ardilosos, feras terríveis e mares tempestuosos. Tudo isso enquanto descobrem da pior forma que Taristan libertou um perigo ancestral, capaz de colocar em risco até a vida dos guerreiros mais poderosos.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557826607"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557826603"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 590,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=hLx6EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=hLx6EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=hLx6EAAAQBAJ&pg=PT575&dq=intitle:Destruidor+de+mundos+inauthor:Victoria+Aveyard&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=hLx6EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=hLx6EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.61,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=hLx6EAAAQBAJ&rdid=book-hLx6EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4610000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Destruidor_de_espadas-sample-epub.acsm?id=hLx6EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hLx6EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Victoria \u003cb\u003eAveyard\u003c/b\u003e. AGRADECIMENTOS Sinto muita sorte por poder continuar escrevendo e ainda mais sorte por continuar esta série . Destruidor de \u003cb\u003eMundos\u003c/b\u003e é minha alegria em momentos difíceis . Como sempre , e para sempre , meu primeiro&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "hLx6EAAAQBAJ",
+      "etag": "e3BWrvh5ZWM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hLx6EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Destruidor de espadas",
+        "authors": [
+          "Victoria Aveyard"
+        ],
+        "publisher": "Editora Seguinte",
+        "publishedDate": "2022-09-05",
+        "description": "No segundo volume dessa fantasia épica viciante, Corayne chega mais perto de se tornar uma heroína — mas uma nova ameaça está à espreita. Corayne não imaginava o que vinha pela frente quando um imortal e uma assassina bateram à sua porta. Eles anunciaram que ela era a única capaz de deter Taristan, um homem sedento por poder que estava abrindo portais para outros mundos, lares de criaturas aterrorizantes. Desesperada por uma aventura, ela partiu determinada a cumprir essa missão, com a ajuda de uma espada especial e de um grupo improvável de aliados. Depois de uma batalha que quase lhes custou a vida, Corayne e os Companheiros conseguiram fechar um dos portais. Mas eles sabem que essa guerra está longe de acabar... Afinal, Taristan avança ao lado da rainha Erida, conquistando mais e mais territórios pelo caminho. Quando percebem que o cerco está se fechando, resta aos Companheiros formar seu próprio exército. Num esforço de unir reinos há muito tempo divididos, eles vão enfrentar assassinos ardilosos, feras terríveis e mares tempestuosos. Tudo isso enquanto descobrem da pior forma que Taristan libertou um perigo ancestral, capaz de colocar em risco até a vida dos guerreiros mais poderosos.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557826607"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557826603"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 590,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=hLx6EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=hLx6EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=hLx6EAAAQBAJ&printsec=frontcover&dq=intitle:Destruidor+de+mundos+inauthor:Victoria+Aveyard&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=hLx6EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=hLx6EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.61,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=hLx6EAAAQBAJ&rdid=book-hLx6EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4610000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Destruidor_de_espadas-sample-epub.acsm?id=hLx6EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hLx6EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "No segundo volume dessa fantasia épica viciante, Corayne chega mais perto de se tornar uma heroína — mas uma nova ameaça está à espreita."
+      }
+    }
+  ]
+}

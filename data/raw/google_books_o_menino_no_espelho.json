@@ -1,0 +1,554 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 8,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "hZEtAAAAYAAJ",
+      "etag": "MykqOu7zI6k",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hZEtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "O menino no espelho",
+        "subtitle": "romance",
+        "authors": [
+          "Fernando Tavares Sabino"
+        ],
+        "publishedDate": "1982",
+        "description": "Em 'O Menino no Espelho', o autor, Fernando Sabino, nos conta sobre sua infância em Belo Horizonte, na década de 20. Com sotaque mineiro, a criança Sabino nos narra de maneira bem fantasiosa todo o seu mundo imaginário e simples. Conta-nos como Odnanref, sua identidade secreta, aprendeu a voar como os pássaros, como ensinou uma galinha a falar, sobre sua visita ao Sítio do Pica Pau Amarelo, sobre seu cachorro Hidenburgo e seu coelho Pastoof. Fernando começa a brincadeira conversando com seu espelho, aos poucos o reflexo vai tomando forma e vida, tornando-se seu grande amigo e companheiro de todas as suas peripécias e aventuras de criança.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173022876255"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 208,
+        "printType": "BOOK",
+        "categories": [
+          "Belo Horizonte (Brazil)"
+        ],
+        "averageRating": 2.5,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=hZEtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=hZEtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=hZEtAAAAYAAJ&q=intitle:O+menino+no+espelho+inauthor:Fernando+Sabino&dq=intitle:O+menino+no+espelho+inauthor:Fernando+Sabino&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=hZEtAAAAYAAJ&dq=intitle:O+menino+no+espelho+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_menino_no_espelho.html?hl=&id=hZEtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hZEtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em &#39;O Menino no Espelho&#39;, o autor, Fernando Sabino, nos conta sobre sua infância em Belo Horizonte, na década de 20. Com sotaque mineiro, a criança Sabino nos narra de maneira bem fantasiosa todo o seu mundo imaginário e simples."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xoTvDwAAQBAJ",
+      "etag": "X0/xyy38W6s",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xoTvDwAAQBAJ",
+      "volumeInfo": {
+        "title": "O menino no espelho",
+        "authors": [
+          "Fernando Sabino"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2020-07-03",
+        "description": "A literatura brasileira ganha um novo personagem de Fernando Sabino. Tom Sawyer, Mogli, Alce, Gulliver, Pinóquio e o Pequeno Príncipe tem um companheiro entre nós: o menino Fernando, que vem a ser o próprio autor, a viver todas as fantasias de sua infância em aventuras mirabolantes. Ensina uma galinha a conversar, aprende a voar com os pássaros, fica invisível, encontra-se com Tarzã e Mandraze, visita o Sítio do Picapau Amarelo. E, no menino que se vê no espelho, descobre o melhor de si mesmo, a projeção do ideal de pureza que só uma criança pode alcançar – simbolizada, de maneira luminosa, na libertação dos passarinhos.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555870541"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555870540"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 169,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.5.5.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xoTvDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xoTvDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=xoTvDwAAQBAJ&dq=intitle:O+menino+no+espelho+inauthor:Fernando+Sabino&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=xoTvDwAAQBAJ&dq=intitle:O+menino+no+espelho+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_menino_no_espelho.html?hl=&id=xoTvDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xoTvDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A literatura brasileira ganha um novo personagem de Fernando Sabino."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "E8gXzQEACAAJ",
+      "etag": "VcXGXk1Tjr8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/E8gXzQEACAAJ",
+      "volumeInfo": {
+        "title": "O menino no espelho",
+        "subtitle": "romance",
+        "authors": [
+          "Fernando Sabino"
+        ],
+        "publishedDate": "1985",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:816757517"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 196,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=E8gXzQEACAAJ&dq=intitle:O+menino+no+espelho+inauthor:Fernando+Sabino&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=E8gXzQEACAAJ&dq=intitle:O+menino+no+espelho+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_menino_no_espelho.html?hl=&id=E8gXzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=E8gXzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "uMs_nQEACAAJ",
+      "etag": "+/LBMmQqgiE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/uMs_nQEACAAJ",
+      "volumeInfo": {
+        "title": "O menino no espelho",
+        "subtitle": "romance",
+        "authors": [
+          "Fernando Sabino"
+        ],
+        "publishedDate": "2008",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:817037536"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 196,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=uMs_nQEACAAJ&dq=intitle:O+menino+no+espelho+inauthor:Fernando+Sabino&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=uMs_nQEACAAJ&dq=intitle:O+menino+no+espelho+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_menino_no_espelho.html?hl=&id=uMs_nQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=uMs_nQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "5_XMPQAACAAJ",
+      "etag": "hwrTn3riFsc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5_XMPQAACAAJ",
+      "volumeInfo": {
+        "title": "O Menino no espello",
+        "subtitle": "o que você quer ser quando crescer?",
+        "authors": [
+          "Fernando Sabino"
+        ],
+        "publishedDate": "2001",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "848989695X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788489896956"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 159,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=5_XMPQAACAAJ&dq=intitle:O+menino+no+espelho+inauthor:Fernando+Sabino&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=5_XMPQAACAAJ&dq=intitle:O+menino+no+espelho+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_Menino_no_espello.html?hl=&id=5_XMPQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5_XMPQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "VP7tDwAAQBAJ",
+      "etag": "2mQPBqbdGSk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/VP7tDwAAQBAJ",
+      "volumeInfo": {
+        "title": "O grande mentecapto",
+        "authors": [
+          "Fernando Sabino"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2020-06-29",
+        "description": "Relato das aventuras e desventuras de Viramundo e de suas inenarráveis peregrinações Clássico de Fernando Sabino que mistura o riso e o patético, a sátira e a tragédia, a sanidade e loucura. Na linha da novela picaresca, em que o personagem desloca-se por um espaço indefinido, à cata dos conflitos para resolvê-los heroicamente, Viramundo vive uma seqüência de peripécias em Minas Gerais. Comporta-se sempre como o bem-intencionado, o puro, o ingênuo, mesmo submetido às artimanhas e maldades do mundo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555870626"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555870621"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 241,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.6.6.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=VP7tDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=VP7tDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=VP7tDwAAQBAJ&dq=intitle:O+menino+no+espelho+inauthor:Fernando+Sabino&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=VP7tDwAAQBAJ&dq=intitle:O+menino+no+espelho+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_grande_mentecapto.html?hl=&id=VP7tDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=VP7tDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Relato das aventuras e desventuras de Viramundo e de suas inenarráveis peregrinações Clássico de Fernando Sabino que mistura o riso e o patético, a sátira e a tragédia, a sanidade e loucura."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Y9nsDwAAQBAJ",
+      "etag": "P93UoKWu6D0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Y9nsDwAAQBAJ",
+      "volumeInfo": {
+        "title": "O encontro marcado",
+        "authors": [
+          "Fernando Sabino"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2020-06-23",
+        "description": "Ele faria da queda um passo de dança, do medo uma escada, do sono uma ponte, da procura um encontro Esta é a história de um jovem em desesperada procura de si mesmo e da verdadeira razão de sua vida. Quase absorvido por uma brilhante boêmia intelectual, seu drama interior evolui subterraneamente, expondo os equívocos fundamentais que vinham frustrando sua existência e sufocando sua vocação. O encontro marcado é a história de Fernando Sabino? Sim, mas não se trata de uma autobiografia. É a história atormentada de toda uma geração, naquilo que ela tem de essencialmente dramático. Em meio às confusões da vida, procura-se um valor que dê sentido à desconcertante experiência pessoal de quem trava um duelo de morte com a vocação furtiva. História de adolescência e juventude, de prazeres fugidios, desespero, cinismo, desencanto, melancolia, tédio, que se acumulam no espírito do jovem escritor Eduardo Marciano, um homem que amadurece num mundo desorientado. Ele vê seu matrimônio quebrar-se quando já não pode abdicar; por força de sua própria experiência, o suicídio deixa de ser uma solução. Nessa paisagem atormentada, ele deve renunciar a si mesmo, para comparecer ao encontro com uma antiga verdade.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555870534"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555870532"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 348,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.5.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Y9nsDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Y9nsDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Y9nsDwAAQBAJ&dq=intitle:O+menino+no+espelho+inauthor:Fernando+Sabino&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Y9nsDwAAQBAJ&dq=intitle:O+menino+no+espelho+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_encontro_marcado.html?hl=&id=Y9nsDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Y9nsDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O encontro marcado é a história de Fernando Sabino? Sim, mas não se trata de uma autobiografia. É a história atormentada de toda uma geração, naquilo que ela tem de essencialmente dramático."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "SHfiEQAAQBAJ",
+      "etag": "hpAplamjU5s",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/SHfiEQAAQBAJ",
+      "volumeInfo": {
+        "title": "O Menino que Enfrentou a Turma",
+        "authors": [
+          "Luis Fernando de Oliveira"
+        ],
+        "publisher": "Luis Fernando de Oliveira ",
+        "publishedDate": "2026-06-04",
+        "description": "O Menino que Enfrentou a Turma Lucas sempre foi um dos melhores alunos da escola. Mas, para seus colegas, só existia um verdadeiro gênio: Sandro. Inteligente, admirado e cercado por uma reputação quase lendária, ele parecia incapaz de cometer erros. Tudo muda quando uma simples questão de matemática coloca Lucas contra toda a turma. Convencido de que encontrou a resposta correta, ele se vê sozinho diante de colegas, professores e até do aluno mais brilhante da escola. Defender sua ideia significará enfrentar a pressão da maioria e descobrir se tem coragem para confiar em seu próprio raciocínio. Ao lado da curiosa e questionadora Claudia, Lucas embarca em uma jornada repleta de amizade, desafios e descobertas. Juntos, eles aprendem que muitas das \"verdades\" aceitas por todos nem sempre resistem a uma investigação cuidadosa. Emocionante, divertido e inspirador, O Menino que Enfrentou a Turma é uma história sobre autoconfiança, pensamento crítico, amizade e a coragem de defender aquilo que sabemos ser verdade, mesmo quando estamos sozinhos. Uma leitura envolvente para jovens leitores e para todos que acreditam que pensar por conta própria é uma das habilidades mais importantes da vida.",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 68,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=SHfiEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=SHfiEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=SHfiEQAAQBAJ&printsec=frontcover&dq=intitle:O+menino+no+espelho+inauthor:Fernando+Sabino&hl=&cd=8&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=SHfiEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=SHfiEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0.76,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0.76,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=SHfiEQAAQBAJ&rdid=book-SHfiEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 760000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 760000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_Menino_que_Enfrentou_a_Turma-sample-epub.acsm?id=SHfiEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_Menino_que_Enfrentou_a_Turma-sample-pdf.acsm?id=SHfiEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=SHfiEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O Menino que Enfrentou a Turma Lucas sempre foi um dos melhores alunos da escola."
+      }
+    }
+  ]
+}

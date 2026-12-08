@@ -1,0 +1,442 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 5,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "SQBhzQEACAAJ",
+      "etag": "07oVABnHMLc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/SQBhzQEACAAJ",
+      "volumeInfo": {
+        "title": "Textos cruéis demais para ler rapidamente Vol. 3",
+        "authors": [
+          "Igor Pires Da Silva"
+        ],
+        "publisher": "Globo Livros",
+        "publishedDate": "2021-03-11",
+        "description": "O terceiro livro do best-seller de poesia Textos cruéis demais para serem lidos rapidamente Após o sucesso absoluto dos dois volumes de Textos cruéis demais para serem lidos rapidamente, Igor Pires retorna em mais uma coletânea inédita de textos poéticos, desta vez sobre as características das complexas fases que percorrem os relacionamentos. Dividido em quatro partes, O fim em doses homeopáticas explora de modo sensível o inevitável fim. O livro conta ainda com as belas ilustrações de Anália Moraes (Casa Dobra).",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6580775149"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786580775149"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Foreign Language Study"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=SQBhzQEACAAJ&dq=intitle:Textos+cru%C3%A9is+demais+para+serem+lidos+rapidamente+%E2%80%93+Onde+dorme+o+amor+inauthor:Igor+Pires+da+Silva&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=SQBhzQEACAAJ&dq=intitle:Textos+cru%C3%A9is+demais+para+serem+lidos+rapidamente+%E2%80%93+Onde+dorme+o+amor+inauthor:Igor+Pires+da+Silva&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Textos_cru%C3%A9is_demais_para_ler_rapidamen.html?hl=&id=SQBhzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=SQBhzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O terceiro livro do best-seller de poesia Textos cruéis demais para serem lidos rapidamente Após o sucesso absoluto dos dois volumes de Textos cruéis demais para serem lidos rapidamente, Igor Pires retorna em mais uma coletânea inédita ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "GS-DDwAAQBAJ",
+      "etag": "X4p5YEhPEwI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/GS-DDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Textos cruéis demais para serem lidos rapidamente – Onde dorme o amor",
+        "authors": [
+          "Igor Pires",
+          "Gabriela Barreira",
+          "Leticia Nazareth",
+          "Malu Moreira"
+        ],
+        "publisher": "Alt",
+        "publishedDate": "2019-01-10",
+        "description": "O SEGUNDO LIVRO DA OBRA DE FICÇÃO MAIS VENDIDA EM 2018 O segundo livro do coletivo literário TCD mantém toda a poesia e sensibilidade que encantou milhares de leitores. Nesta coletânea de textos inéditos, os autores exploram o amor, o perdão e a cura em seus diversos aspectos, do modo poético e sensível que já lhes é característico. Prezando sempre pela pluralidade, Onde dorme o amor é um manifesto em prol do amor próprio e da aceitação, e esmiúça as nuances, delicadezas e vulnerabilidades que perpassam os relacionamentos humanos. Com as notáveis ilustrações de Júlio Almeida, este livro abraça todas as complexidades de ser, desconstruindo conceitos e lugares-comuns.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525068385"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525068381"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 188,
+        "printType": "BOOK",
+        "categories": [
+          "Poetry"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.5.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=GS-DDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=GS-DDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt",
+        "previewLink": "http://books.google.com/books?id=GS-DDwAAQBAJ&pg=PT233&dq=intitle:Textos+cru%C3%A9is+demais+para+serem+lidos+rapidamente+%E2%80%93+Onde+dorme+o+amor+inauthor:Igor+Pires+da+Silva&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=GS-DDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=GS-DDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.67,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.74,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=GS-DDwAAQBAJ&rdid=book-GS-DDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9670000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7740000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Textos_cru%C3%A9is_demais_para_serem_lidos_r-sample-epub.acsm?id=GS-DDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Textos_cru%C3%A9is_demais_para_serem_lidos_r-sample-pdf.acsm?id=GS-DDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=GS-DDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003ePires da Silva\u003c/b\u003e Capa e diagramação: Gabriela Barreira Ilustrações: Anália Moraes / Casa Dobra Texto fixado conforme as regras do Acordo Ortográfico da Língua Portuguesa (Decreto Legislativo no 54, de 1995). Conversão para e-book: Joana&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "14vVDwAAQBAJ",
+      "etag": "NOSt318HYlY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/14vVDwAAQBAJ",
+      "volumeInfo": {
+        "title": "O fim em doses homeopáticas – Textos cruéis demais",
+        "authors": [
+          "Igor Pires"
+        ],
+        "publisher": "Alt",
+        "publishedDate": "2020-03-27",
+        "description": "O terceiro livro do best-seller de poesia Textos cruéis demais para serem lidos rapidamente. \ufeffApós o sucesso absoluto dos dois volumes de Textos cruéis demais para serem lidos rapidamente, Igor Pires retorna em mais uma coletânea inédita de textos poéticos, desta vez sobre as características das complexas fases que percorrem os relacionamentos. Dividido em quatro partes, O fim em doses homeopáticas explora de modo sensível o inevitável fim. O livro conta ainda com as belas ilustrações de Anália Moraes (Casa Dobra).",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786580775118"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6580775114"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 254,
+        "printType": "BOOK",
+        "categories": [
+          "Poetry"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.6.5.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=14vVDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=14vVDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=14vVDwAAQBAJ&printsec=frontcover&dq=intitle:Textos+cru%C3%A9is+demais+para+serem+lidos+rapidamente+%E2%80%93+Onde+dorme+o+amor+inauthor:Igor+Pires+da+Silva&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=14vVDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=14vVDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.67,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.74,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=14vVDwAAQBAJ&rdid=book-14vVDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9670000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7740000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_fim_em_doses_homeop%C3%A1ticas_Textos_cru-sample-epub.acsm?id=14vVDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=14vVDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O terceiro livro do best-seller de poesia Textos cruéis demais para serem lidos rapidamente. \ufeffApós o sucesso absoluto dos dois volumes de Textos cruéis demais para serem lidos rapidamente, Igor Pires retorna em mais uma coletânea ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "cfElEAAAQBAJ",
+      "etag": "k3RfcIJFGic",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/cfElEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Todas as coisas que eu te escreveria se pudesse – Textos cruéis demais",
+        "authors": [
+          "Igor Pires"
+        ],
+        "publisher": "Globo Livros",
+        "publishedDate": "2021-04-26",
+        "description": "O novo livro de Igor Pires, autor da série best-seller Textos cruéis demais para serem lidos rapidamente, que já vendeu mais de 750 mil exemplares O autor nacional de ficção mais lido em 2020, Igor Pires lança o quarto livro da série Textos cruéis demais para serem lidos rapidamente. Em Todas as coisas que eu te escreveria se pudesse, Igor fala sobre amor, amar e deixar ir, ser intenso e abraçar a sua intensidade. Sobre dizer e sentir tudo sem gaguejar. Sobre enfrentar a dor e aceitar que a cura é um processo contínuo, imprevisível, não-linear. Escrita durante a pandemia, a obra é uma coleção de textos poéticos sobre todas as impressões que ficam quando alguém vai embora – ainda que esse alguém seja você mesmo. Além de toda a poesia e sensibilidade características do autor, o livro traz as coloridas ilustrações – que flertam com o surreal – de Jônatas Moreira.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786588131268"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6588131267"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 319,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=cfElEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=cfElEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=cfElEAAAQBAJ&printsec=frontcover&dq=intitle:Textos+cru%C3%A9is+demais+para+serem+lidos+rapidamente+%E2%80%93+Onde+dorme+o+amor+inauthor:Igor+Pires+da+Silva&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=cfElEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=cfElEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.67,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.74,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=cfElEAAAQBAJ&rdid=book-cfElEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9670000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7740000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Todas_as_coisas_que_eu_te_escreveria_se-sample-epub.acsm?id=cfElEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Todas_as_coisas_que_eu_te_escreveria_se-sample-pdf.acsm?id=cfElEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=cfElEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O novo livro de Igor Pires, autor da série best-seller Textos cruéis demais para serem lidos rapidamente, que já vendeu mais de 750 mil exemplares O autor nacional de ficção mais lido em 2020, Igor Pires lança o quarto livro da série ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "oY0mwQEACAAJ",
+      "etag": "SnZ+d/Z9gVE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/oY0mwQEACAAJ",
+      "volumeInfo": {
+        "title": "Textos cruéis demais para ler rapidamento Vol. 2",
+        "authors": [
+          "Igor Pires Da Silva"
+        ],
+        "publisher": "Globo Livros",
+        "publishedDate": "2021-03-11",
+        "description": "O SEGUNDO LIVRO DA OBRA DE FICÇÃO MAIS VENDIDA EM 2018 O segundo livro do coletivo literário TCD mantém toda a poesia e sensibilidade que encantou milhares de leitores. Nesta coletânea de textos inéditos, os autores exploram o amor, o perdão e a cura em seus diversos aspectos, do modo poético e sensível que já lhes é característico. Prezando sempre pela pluralidade, Onde dorme o amor é um manifesto em prol do amor próprio e da aceitação, e esmiúça as nuances, delicadezas e vulnerabilidades que perpassam os relacionamentos humanos. Com as notáveis ilustrações de Júlio Almeida, este livro abraça todas as complexidades de ser, desconstruindo conceitos e lugares-comuns.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8525066656"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525066657"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Poetry"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=oY0mwQEACAAJ&dq=intitle:Textos+cru%C3%A9is+demais+para+serem+lidos+rapidamente+%E2%80%93+Onde+dorme+o+amor+inauthor:Igor+Pires+da+Silva&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=oY0mwQEACAAJ&dq=intitle:Textos+cru%C3%A9is+demais+para+serem+lidos+rapidamente+%E2%80%93+Onde+dorme+o+amor+inauthor:Igor+Pires+da+Silva&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Textos_cru%C3%A9is_demais_para_ler_rapidamen.html?hl=&id=oY0mwQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=oY0mwQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O SEGUNDO LIVRO DA OBRA DE FICÇÃO MAIS VENDIDA EM 2018 O segundo livro do coletivo literário TCD mantém toda a poesia e sensibilidade que encantou milhares de leitores."
+      }
+    }
+  ]
+}

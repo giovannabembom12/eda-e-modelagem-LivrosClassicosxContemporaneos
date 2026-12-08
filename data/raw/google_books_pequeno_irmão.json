@@ -1,0 +1,134 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "tdR2zQEACAAJ",
+      "etag": "KavRtpXrW4U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/tdR2zQEACAAJ",
+      "volumeInfo": {
+        "title": "Little Brother",
+        "authors": [
+          "Cory Doctorow"
+        ],
+        "publishedDate": "2020",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "879323354X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788793233546"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "da",
+        "previewLink": "http://books.google.com/books?id=tdR2zQEACAAJ&dq=intitle:Pequeno+irm%C3%A3o+inauthor:Cory+Doctorow&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=tdR2zQEACAAJ&dq=intitle:Pequeno+irm%C3%A3o+inauthor:Cory+Doctorow&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Little_Brother.html?hl=&id=tdR2zQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=tdR2zQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "z9-PuAEACAAJ",
+      "etag": "D9MvP+8In/g",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/z9-PuAEACAAJ",
+      "volumeInfo": {
+        "title": "Little brother-Homeland",
+        "authors": [
+          "Cory Doctorow"
+        ],
+        "publishedDate": "2018",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8863554544"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788863554540"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 746,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=z9-PuAEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=z9-PuAEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "it",
+        "previewLink": "http://books.google.com/books?id=z9-PuAEACAAJ&dq=intitle:Pequeno+irm%C3%A3o+inauthor:Cory+Doctorow&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=z9-PuAEACAAJ&dq=intitle:Pequeno+irm%C3%A3o+inauthor:Cory+Doctorow&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Little_brother_Homeland.html?hl=&id=z9-PuAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=z9-PuAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

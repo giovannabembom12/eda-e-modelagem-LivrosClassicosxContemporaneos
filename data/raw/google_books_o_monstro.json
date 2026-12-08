@@ -1,0 +1,280 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 4,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "mfcuMwEACAAJ",
+      "etag": "A1OVTFX1PIA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mfcuMwEACAAJ",
+      "volumeInfo": {
+        "title": "O Caprichismo Polémico Do Sr. António Sérgio",
+        "authors": [
+          "António José SARAIVA",
+          "António SÉRGIO"
+        ],
+        "publishedDate": "1952",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:504766675"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=mfcuMwEACAAJ&dq=intitle:O+monstro+inauthor:S%C3%A9rgio+Sant%27Anna&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=mfcuMwEACAAJ&dq=intitle:O+monstro+inauthor:S%C3%A9rgio+Sant%27Anna&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_Caprichismo_Pol%C3%A9mico_Do_Sr_Ant%C3%B3nio_S.html?hl=&id=mfcuMwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mfcuMwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "baktAAAAYAAJ",
+      "etag": "m8PoYo3Ba+8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/baktAAAAYAAJ",
+      "volumeInfo": {
+        "title": "O monstro",
+        "subtitle": "três histórias de amor",
+        "authors": [
+          "Sérgio Sant'Anna"
+        ],
+        "publishedDate": "1994",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173020588704"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 160,
+        "printType": "BOOK",
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.9.4.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=baktAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=baktAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=baktAAAAYAAJ&q=intitle:O+monstro+inauthor:S%C3%A9rgio+Sant%27Anna&dq=intitle:O+monstro+inauthor:S%C3%A9rgio+Sant%27Anna&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=baktAAAAYAAJ&dq=intitle:O+monstro+inauthor:S%C3%A9rgio+Sant%27Anna&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_monstro.html?hl=&id=baktAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=baktAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "1sZxDwAAQBAJ",
+      "etag": "hsNLCRePtO8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1sZxDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Entrevista Com O Demônio",
+        "authors": [
+          "Sérgio Sulleyvan"
+        ],
+        "publisher": "Clube de Autores",
+        "publishedDate": "2012-12-08",
+        "description": "Ficção Evangélica em que um repórter ateu, tentando desmascarar o sobrenatural, faz uma pesquisa entre vários grupos religiosos. Depois de entrevistar um suposto satanista e endemoninhados numa igreja evangélica, entediado, procura aprofundar suas pesquisas e se depara com um tipo de manifestação diferente das que observou até então. Ele entrevista uma entidade que se apresenta em diversos corpos e de várias formas, tentando persuadi-lo a participar de um plano de implantação do reino do Anticristo. Ao tentar se afastar do mundo sobrenatural em que se envolveu, vê sua vida transformada em um verdadeiro inferno. A trama é fascinante, prendendo o leitor do início ao fim. Envolve aparições, sexo, anjos, demônios, lutas entre seres espirituais e citações de muitos fatos reais surpreendentes. Tudo temperado com mortes, visões sobre o futuro, raptos e planos de domínio montado por uma intrincada rede de agentes a serviço de Satanás. Na batalha de um homem contra demônios que manipulam seu mundo e sua alma, quem será o vencedor?",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "PKEY:CLDEAU18655"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 136,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.13.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=1sZxDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=1sZxDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=1sZxDwAAQBAJ&printsec=frontcover&dq=intitle:O+monstro+inauthor:S%C3%A9rgio+Sant%27Anna&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=1sZxDwAAQBAJ&dq=intitle:O+monstro+inauthor:S%C3%A9rgio+Sant%27Anna&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Entrevista_Com_O_Dem%C3%B4nio.html?hl=&id=1sZxDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Entrevista_Com_O_Dem%C3%B4nio-sample-pdf.acsm?id=1sZxDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1sZxDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Ficção Evangélica em que um repórter ateu, tentando desmascarar o sobrenatural, faz uma pesquisa entre vários grupos religiosos."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "6MrGEQAAQBAJ",
+      "etag": "d+4crFAZu/4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6MrGEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Legends World",
+        "authors": [
+          "Paulo Sérgio"
+        ],
+        "publisher": "Paulo Sérgio",
+        "publishedDate": "2026-03-06",
+        "description": "Um grupo de amigos conversavam sobre lendas urbanas no recreio escolar. Susumu, um adolescente ruivo com brinco de cruz, foi o mais cético e sarcástico deles. Mal sabia ele, que isso o levaria a um pesadelo interminável.",
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 372,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=6MrGEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=6MrGEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=6MrGEQAAQBAJ&printsec=frontcover&dq=intitle:O+monstro+inauthor:S%C3%A9rgio+Sant%27Anna&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=6MrGEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=6MrGEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=6MrGEQAAQBAJ&rdid=book-6MrGEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Legends_World-sample-pdf.acsm?id=6MrGEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6MrGEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Um grupo de amigos conversavam sobre lendas urbanas no recreio escolar. Susumu, um adolescente ruivo com brinco de cruz, foi o mais cético e sarcástico deles. Mal sabia ele, que isso o levaria a um pesadelo interminável."
+      }
+    }
+  ]
+}

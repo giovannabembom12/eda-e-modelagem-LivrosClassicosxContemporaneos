@@ -1,0 +1,158 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "c46bEAAAQBAJ",
+      "etag": "X5MYw0f2QqQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/c46bEAAAQBAJ",
+      "volumeInfo": {
+        "title": "O clube dos anjos (Nova edição)",
+        "authors": [
+          "Luis Fernando Verissimo"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2023-01-11",
+        "description": "Uma confraria de gourmets que não renuncia ao prazer da comida, ainda que isso possa significar sua própria morte. Um verdadeiro ensaio sobre a natureza humana, o clássico livro de Luis Fernando Verissimo é também uma insólita e bem-humorada celebração a um dos mais notórios pecados capitais: a gula. A história de um seleto grupo que, desde a juventude, se reúne para apreciar o prazer da gula em jantares luxuosos. Quando um misterioso cozinheiro aparece para reavivar os encontros da confraria, assassinatos começam a acontecer após cada refeição. E então o grupo entra numa espiral, em que a perspectiva da morte só aumenta o prazer da comida. O clube dos anjos, publicado originalmente em 1998, foi o terceiro volume da série Plenos Pecados, lançada pela editora Objetiva entre 1997 e 2002, em que sete autores escreveram sobre os pecados capitais. \"Não conheço ninguém, além do Luis Fernando Verissimo, capaz de reunir tantas condições de gênio: a inteligência, o senso de humor, a presença de espírito.\" — Zuenir Ventura \"Verissimo escreve como quem respira, mas esta respiração é sobretudo inspiração. De sua inteligência e cultura brotam sem cessar ideias originais, que alargam o horizonte cultural dos leitores. E, principalmente, fazem a nossa vida melhor.\" — Moacyr Scliar",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557827970"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557827979"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 129,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=c46bEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=c46bEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=c46bEAAAQBAJ&printsec=frontcover&dq=intitle:O+clube+dos+anjos+(gula)+inauthor:Luis+Fernando+Verissimo&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=c46bEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=c46bEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.38,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=c46bEAAAQBAJ&rdid=book-c46bEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5380000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_clube_dos_anjos_Nova_edi%C3%A7%C3%A3o-sample-epub.acsm?id=c46bEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_clube_dos_anjos_Nova_edi%C3%A7%C3%A3o-sample-pdf.acsm?id=c46bEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=c46bEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Um verdadeiro ensaio sobre a natureza humana, o clássico livro de Luis Fernando Verissimo é também uma insólita e bem-humorada celebração a um dos mais notórios pecados capitais: a gula."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "HTZZcgAACAAJ",
+      "etag": "qGx05NntXgg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/HTZZcgAACAAJ",
+      "volumeInfo": {
+        "title": "Gula",
+        "subtitle": "o Clube dos Anjos",
+        "authors": [
+          "Luis Fernando Verissimo"
+        ],
+        "publishedDate": "1998",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:635670028"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 130,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=HTZZcgAACAAJ&dq=intitle:O+clube+dos+anjos+(gula)+inauthor:Luis+Fernando+Verissimo&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=HTZZcgAACAAJ&dq=intitle:O+clube+dos+anjos+(gula)+inauthor:Luis+Fernando+Verissimo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Gula.html?hl=&id=HTZZcgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=HTZZcgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "mUHxugAACAAJ",
+      "etag": "ryYYYXBBJkc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mUHxugAACAAJ",
+      "volumeInfo": {
+        "title": "Espírito de época",
+        "authors": [
+          "Gastão Wagner de Sousa Campos"
+        ],
+        "publishedDate": "2012",
+        "description": "Romance escrito a quatro mãos - um autor tímido em peleja com o poderoso 'Espírito de sua Época'. Trata-se de uma história sobre jovens que experimentam viver segundo seus desejos e ideais. O escritor procurou explorar a faceta cômica e poética desse esforço heroico.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8564806045"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788564806047"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 483,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=mUHxugAACAAJ&dq=intitle:Esp%C3%ADrito+de+%C3%A9poca+inauthor:Gast%C3%A3o+Wagner+de+Sousa+Campos&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=mUHxugAACAAJ&dq=intitle:Esp%C3%ADrito+de+%C3%A9poca+inauthor:Gast%C3%A3o+Wagner+de+Sousa+Campos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Esp%C3%ADrito_de_%C3%A9poca.html?hl=&id=mUHxugAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mUHxugAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Romance escrito a quatro mãos - um autor tímido em peleja com o poderoso &#39;&#39;&#39;&#39;Espírito de sua Época&#39;&#39;&#39;&#39;. Trata-se de uma história sobre jovens que experimentam viver segundo seus desejos e ideais."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "L2AtAAAAYAAJ",
+      "etag": "7o7wnhYg3HU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/L2AtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Tomar a terra de assalto",
+        "authors": [
+          "Gastão Wagner de Sousa Campos"
+        ],
+        "publisher": "Editora Hucitec",
+        "publishedDate": "1999",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173004139029"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 204,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.7.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=L2AtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=L2AtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=L2AtAAAAYAAJ&q=intitle:Esp%C3%ADrito+de+%C3%A9poca+inauthor:Gast%C3%A3o+Wagner+de+Sousa+Campos&dq=intitle:Esp%C3%ADrito+de+%C3%A9poca+inauthor:Gast%C3%A3o+Wagner+de+Sousa+Campos&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=L2AtAAAAYAAJ&dq=intitle:Esp%C3%ADrito+de+%C3%A9poca+inauthor:Gast%C3%A3o+Wagner+de+Sousa+Campos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Tomar_a_terra_de_assalto.html?hl=&id=L2AtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=L2AtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

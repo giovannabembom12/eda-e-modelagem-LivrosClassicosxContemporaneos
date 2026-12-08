@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "gPods0dGz1wC",
+      "etag": "m9PRtBHmZFc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/gPods0dGz1wC",
+      "volumeInfo": {
+        "title": "Do fundo do poço se vê a lua",
+        "authors": [
+          "Joca Reiners Terron"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2010-05-21",
+        "description": "Do fundo do poço se vê a lua conta a história de Wilson e William, gêmeos nascidos em São Paulo nos anos finais da ditadura. Órfãos de mãe e criados pelo pai, ator, os meninos são treinados para atuarem juntos, mas as brincadeiras da infância, porém, revelam que a semelhança dos irmãos é apenas física. William é violento, taciturno e masculino, enquanto Wilson é feminino e dono de inteligência tão sagaz quanto compulsiva. A espinha dorsal do romance é a batalha de Wilson para livrar-se da imagem espelhada do irmão e se transformar numa figura feminina inspirada pelo objeto de sua obsessão, a rainha egípcia Cleópatra, sobretudo como encarnada no cinema por Elizabeth Taylor. Após uma tragédia que separa os gêmeos, uma trama surpreendente envolvendo trocas de sexo, assassinatos e perda de memória conduzirá a história até a enigmática cidade do Cairo. Incitado por um cartão-postal enviado pelo irmão desaparecido, William irá à sua procura e tentará resolver o mistério de seu paradeiro e de sua identidade. Com um estilo ao mesmo tempo cômico e violento, poético e rude, o autor revela aos poucos uma história sobre o amor fraterno buscando resistir à ameaça insistente do signo da morte.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580860436"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580860431"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 244,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.17.17.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=gPods0dGz1wC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=gPods0dGz1wC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=gPods0dGz1wC&dq=intitle:Do+fundo+do+po%C3%A7o+se+v%C3%AA+a+lua+inauthor:Joca+Reiners+Terron&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=gPods0dGz1wC&dq=intitle:Do+fundo+do+po%C3%A7o+se+v%C3%AA+a+lua+inauthor:Joca+Reiners+Terron&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Do_fundo_do_po%C3%A7o_se_v%C3%AA_a_lua.html?hl=&id=gPods0dGz1wC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=gPods0dGz1wC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Do fundo do poço se vê a lua conta a história de Wilson e William, gêmeos nascidos em São Paulo nos anos finais da ditadura. Órfãos de mãe e criados pelo pai, ator, os meninos são treinados para atuarem juntos, mas as brincadeiras ..."
+      }
+    }
+  ]
+}

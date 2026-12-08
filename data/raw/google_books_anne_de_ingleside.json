@@ -1,0 +1,1392 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "4tM7EQAAQBAJ",
+      "etag": "DrbERcyIle8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/4tM7EQAAQBAJ",
+      "volumeInfo": {
+        "title": "A Comprehensive Summary and Analysis of Anne of Ingleside by Lucy Maud Montgomery",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publisher": "Prabhat Prakashan",
+        "publishedDate": "2025-01-02",
+        "description": "Lucy Maud Montgomery’s Anne of Ingleside is a heartwarming and insightful exploration of family life, the enduring power of friendship, and the evolving meaning of home. Set against the backdrop of the charming Ingleside, the novel delves into the everyday lives of Anne Shirley Blythe, her husband Gilbert, and their ever-growing family. It is a narrative rich with relatable family dynamics, humorous anecdotes, and poignant reflections on life's joys and challenges. The story follows the Blythe family as they navigate the complexities of raising their children, dealing with eccentric relatives, and finding joy in the simple moments of their lives. The reader is drawn into their world, sharing in their laughter, their worries, and their quiet moments of reflection.",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 9,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=4tM7EQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=4tM7EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=4tM7EQAAQBAJ&printsec=frontcover&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=4tM7EQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=4tM7EQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0.12,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0.12,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=4tM7EQAAQBAJ&rdid=book-4tM7EQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 120000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 120000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Comprehensive_Summary_and_Analysis_of-sample-epub.acsm?id=4tM7EQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Comprehensive_Summary_and_Analysis_of-sample-pdf.acsm?id=4tM7EQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=4tM7EQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The story captures the dynamics of family life with rich character development and poignant reflections on love, growth, and change."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "WFHsAQAACAAJ",
+      "etag": "o8qBFcwGq10",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WFHsAQAACAAJ",
+      "volumeInfo": {
+        "title": "Anne of Ingleside",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publisher": "Createspace Independent Publishing Platform",
+        "publishedDate": "2017-02-21",
+        "description": "Anne of Ingleside By Lucy Maud Montgomery",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "154323951X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781543239515"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 280,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=WFHsAQAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=WFHsAQAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=WFHsAQAACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=WFHsAQAACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Ingleside.html?hl=&id=WFHsAQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WFHsAQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Anne Shirely has enough to worry about, what with five children, another on the way, and a prolongued visit from insufferable Aunt Mary Maria, without the additional worry that her husband Gilbert does not love her any longer."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FY9mzgEACAAJ",
+      "etag": "fsKw1Ra7f30",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FY9mzgEACAAJ",
+      "volumeInfo": {
+        "title": "Anne of Ingleside by Lucy Maud Montgomery",
+        "subtitle": "Illustrated Edition",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publishedDate": "2021-04-17",
+        "description": "Anne of Ingleside' is the sixth book in the 'Anne of Green Gables' series. Seven years on from 'Anne's House of Dreams' the Blythes have set up home in a house they affectionately name Ingleside. Anne and Gilbert now have several children who engage in a series of adventures and mishaps with the other local youngsters. Anne begins to worry that her husband no longer loves her but vows to make him fall for her again. This early work by Lucy Maud Montgomery was originally published in 1939 and we are now republishing it with a brand new introductory biography. Lucy Maud Montgomery was born on 30th November 1874, New London, in the Canadian province of Prince Edward Island. Her mother, Clara Woolner (Macneil), died before Lucy reached the age of two and so she was raised by her maternal grandparents in a family of wealthy Scottish immigrants. In 1908 Montgomery produced her first full-length novel, titled 'Anne of Green Gables'. It was an instant success, and following it up with several sequels, Montgomery became a regular on the best-seller list and an international household name. Montgomery died in Toronto on 24th April 1942.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798739433664"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 408,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=FY9mzgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=FY9mzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=FY9mzgEACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=FY9mzgEACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Ingleside_by_Lucy_Maud_Montgomer.html?hl=&id=FY9mzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FY9mzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This early work by Lucy Maud Montgomery was originally published in 1939 and we are now republishing it with a brand new introductory biography."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "sVGPzQEACAAJ",
+      "etag": "55VIikP5tHc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/sVGPzQEACAAJ",
+      "volumeInfo": {
+        "title": "Anne of Ingleside",
+        "subtitle": "Annotated",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publishedDate": "2020-03-09",
+        "description": "Lucy Maud Montgomery OBE (November 30, 1874 - April 24, 1942), published as L. M. Montgomery, was a Canadian author best known for a series of novels beginning in 1908 with Anne of Green Gables. The book was an immediate success. The central character, Anne Shirley, an orphaned girl, made Montgomery famous in her lifetime and gave her an international following.The first novel was followed by a series of sequels with Anne as the central character. Montgomery went on to publish 20 novels as well as 530 short stories, 500 poems, and 30 essays. Most of the novels were set in Prince Edward Island, and locations within Canada's smallest province became a literary landmark and popular tourist site - namely Green Gables farm, the genesis of Prince Edward Island National Park. She was made an officer of the Order of the British Empire in 1935.Montgomery's work, diaries and letters have been read and studied by scholars and readers worldwide.Also rest of the \"Anne Shirley Series\" is available on Amazon:Series#1 Anne of Green GablesSeries#2 Anne of AvonleaFollowing Anne of Green Gables (1908), the book covers the second chapter in the life of Anne Shirley. This book follows Anne from the age of 16 to 18, during the two years that she teaches at Avonlea school. It includes many of the characters from Anne of Green Gables, as well as new ones like Mr Harrison, Miss Lavendar Lewis, Paul Irving, and the twins Dora and Davy.Series#3 Anne of the IslandThis is the continuing story of Anne Shirley and the third book in the Anne of Green Gables series. Anne attends Redmond College in Kingsport, where she is studying for her BA. The book is dedicated to \"all the girls all over the world who have \"wanted more\" about ANNE.\" There was a gap of six years between the publications of Anne of Avonlea and the publication of this book.Series#4 Anne of Windy PoplarsSeries#5 Anne's House of DreamsSeries#6 Anne of InglesideSeries#7 Rainbow ValleySeries#8 Rilla of InglesideThis book has re-edited for correction of any kind of grammatical errors for your clear understanding at the time of when you read.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798622906138"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 283,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=sVGPzQEACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=sVGPzQEACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Ingleside.html?hl=&id=sVGPzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=sVGPzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Lucy Maud Montgomery OBE (November 30, 1874 - April 24, 1942), published as L. M. Montgomery, was a Canadian author best known for a series of novels beginning in 1908 with Anne of Green Gables. The book was an immediate success."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "3GdKMQAACAAJ",
+      "etag": "HctIwSxOaqU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3GdKMQAACAAJ",
+      "volumeInfo": {
+        "title": "Anne of Ingleside",
+        "subtitle": "By Lucy Maud Montgomery - Illustrated",
+        "authors": [
+          "Lucy Maud Lucy Maud Montgomery"
+        ],
+        "publishedDate": "2017-01-07",
+        "description": "Why buy our paperbacks? Printed in USA on High Quality Paper Standard Font size of 10 for all books Fulfilled by Amazon Expedited shipping 30 Days Money Back Guarantee Unabridged (100% Original content) BEWARE OF LOW-QUALITY SELLERS Don't buy cheap paperbacks just to save a few dollars. Most of them use low-quality papers & binding. Their pages fall off easily. Some of them even use very small font size of 6 or less to increase their profit margin. It makes their books completely unreadable. About Anne of Ingleside By Lucy Maud Montgomery Anne of Ingleside is a children's novel by Canadian author Lucy Maud Montgomery. It was first published in July 1939 by McClelland and Stewart (Toronto) and the Frederick A. Stokes Company (New York). It is the tenth of eleven books that feature the character of Anne Shirley, and Montgomery's final published novel. (Two novels that occur later in the Anne chronology were actually published years earlier. As well, the short story collection The Blythes Are Quoted, written in 1941/42, but not published until 2009, concludes the Anne chronology.)The novel is one of a series of books featuring the character Anne Shirley. Montgomery found her inspiration in a newspaper article about a couple who were mistakenly sent an orphan girl instead of a boy, yet decided to keep her. She also drew upon her own childhood experiences in rural Prince Edward Island, Canada. A photograph of Evelyn Nesbitt, clipped from an American magazine and pasted to the wall near the author's writing desk, was also used as a model for Anne",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1542334055"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781542334051"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 242,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=3GdKMQAACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=3GdKMQAACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Ingleside.html?hl=&id=3GdKMQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3GdKMQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "As well, the short story collection The Blythes Are Quoted, written in 1941/42, but not published until 2009, concludes the Anne chronology.)The novel is one of a series of books featuring the character Anne Shirley."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "EOwaEQAAQBAJ",
+      "etag": "MhNBiJba9s4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/EOwaEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Anne of Ingleside",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publisher": "Prabhat Prakashan",
+        "publishedDate": "2024-08-20",
+        "description": "Delight in the charming world of Lucy Maud Montgomery’s \"Anne of Ingleside,\" a beloved children’s novel that continues the adventures of Anne Shirley. In this delightful sequel, we follow Anne as she navigates the challenges and joys of family life at Ingleside, including the unexpected and extended visit of Gilbert’s disagreeable Aunt Mary Maria Blythe. In \"Anne of Ingleside,\" Montgomery brings to life the trials of a seemingly interminable visit from Aunt Mary Maria, whose presence was meant to be a brief two-week stay but extends for months. The family's patience is tested until Anne unwittingly offends her by organizing a surprise birthday party, much to everyone’s relief. The novel is a warm and engaging continuation of Anne’s story, filled with humor, heart, and the everyday trials of family life. How does Anne’s indomitable spirit cope with the trials of an unwelcome long-term guest? Can she maintain her optimism and manage the delicate dynamics of family life amidst the ongoing presence of Aunt Mary Maria? Discover how Anne navigates these challenges with her trademark charm and resilience. Explore the endearing and sometimes comical moments of life at Ingleside as Anne continues to bring warmth and joy to those around her. Montgomery’s storytelling offers a heartfelt glimpse into the everyday experiences and personal growth of her beloved characters. Ready to join Anne in her delightful and challenging adventures? Dive into \"Anne of Ingleside\" and experience the charm and wit of Lucy Maud Montgomery’s timeless storytelling. Don’t miss the opportunity to immerse yourself in this classic novel. Purchase \"Anne of Ingleside\" now and enjoy the enchanting continuation of Anne Shirley’s adventures.",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 282,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=EOwaEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=EOwaEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=EOwaEQAAQBAJ&printsec=frontcover&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=EOwaEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=EOwaEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0.36,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0.36,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=EOwaEQAAQBAJ&rdid=book-EOwaEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 360000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 360000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Anne_of_Ingleside-sample-epub.acsm?id=EOwaEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Anne_of_Ingleside-sample-pdf.acsm?id=EOwaEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=EOwaEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Dive into &quot;Anne of Ingleside&quot; and experience the charm and wit of Lucy Maud Montgomery’s timeless storytelling. Don’t miss the opportunity to immerse yourself in this classic novel."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xRLezgEACAAJ",
+      "etag": "XddUDqehqXo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xRLezgEACAAJ",
+      "volumeInfo": {
+        "title": "Anne of Ingleside by Lucy Maud Montgomery in Illustrated Edition",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publishedDate": "2021-07-24",
+        "description": "Anne of Ingleside' is the sixth book in the 'Anne of Green Gables' series. Seven years on from 'Anne's House of Dreams' the Blythes have set up home in a house they affectionately name Ingleside. Anne and Gilbert now have several children who engage in a series of adventures and mishaps with the other local youngsters. Anne begins to worry that her husband no longer loves her but vows to make him fall for her again. This early work by Lucy Maud Montgomery was originally published in 1939 and we are now republishing it with a brand new introductory biography. Lucy Maud Montgomery was born on 30th November 1874, New London, in the Canadian province of Prince Edward Island. Her mother, Clara Woolner (Macneil), died before Lucy reached the age of two and so she was raised by her maternal grandparents in a family of wealthy Scottish immigrants. In 1908 Montgomery produced her first full-length novel, titled 'Anne of Green Gables'. It was an instant success, and following it up with several sequels, Montgomery became a regular on the best-seller list and an international household name. Montgomery died in Toronto on 24th April 1942.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798542897356"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 344,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=xRLezgEACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=xRLezgEACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Ingleside_by_Lucy_Maud_Montgomer.html?hl=&id=xRLezgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xRLezgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This early work by Lucy Maud Montgomery was originally published in 1939 and we are now republishing it with a brand new introductory biography."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8hvG0QEACAAJ",
+      "etag": "Vh4NXL3cjDg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8hvG0QEACAAJ",
+      "volumeInfo": {
+        "title": "Anne's House of Dreams and Anne of Ingleside",
+        "authors": [
+          "Lucy Maud (L. M.) Montgomery"
+        ],
+        "publishedDate": "2026-05-12",
+        "description": "A new series of beautiful bind-ups with cover illustrations by Briana Corr Scott brings readers affordable collectors' editions of the beloved Anne of Green Gables novels. With a beautiful new cover by celebrated illustrator Briana Corr Scott, Lucy Maud Montgomery's fifth and sixth books in the classic Anne of Green Gables series, Anne's House of Dreams and Anne of Ingleside, are available together as the newest in our series of gorgeous new bind-up editions: L. M. Montgomery Kindred Classics. In Anne's House of Dreams, Anne finally marries her beloved, Gilbert Blythe. Together, they move to the quaint seaside town of Four Winds Harbour, where they settle into their first home surrounded by poplars and salty ocean air. Anne soon makes new friends and happily meddles in the lives of her neighbours, as only spirited Anne can. Everything seems perfect?until tragedy strikes, and Anne must lean on the support of those around her to overcome unexpected heartache. Seven years and five children later, Anne hardly knows a quiet moment in Anne of Ingleside. With a new baby on the way, an insufferable visitor overstaying her welcome, and the Blythe children's many adventures and misunderstandings, Anne's full life is a whirlwind of good chaos. With her rich imagination, now passed on to her children, Anne creates the happy childhood home that she always longed for as a young orphan.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1774715147"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781774715147"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=8hvG0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=8hvG0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=8hvG0QEACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=8hvG0QEACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_s_House_of_Dreams_and_Anne_of_Ingle.html?hl=&id=8hvG0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8hvG0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "With a beautiful new cover by celebrated illustrator Briana Corr Scott, Lucy Maud Montgomery&#39;s classic books Anne&#39;s House of Dreams and Anne of Ingleside are available together as the next installment in the L. M. Montgomery Kindred ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "3yogzgEACAAJ",
+      "etag": "HI+fdrHniyE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3yogzgEACAAJ",
+      "volumeInfo": {
+        "title": "Anne of Ingleside Illustrated",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publishedDate": "2020-12-24",
+        "description": "Anne of Ingleside is a children's novel by Canadian author Lucy Maud Montgomery. It was first published in July 1939 by McClelland and Stewart and the Frederick A. Stokes Company. It is the tenth of eleven books that feature the character of Anne Shirley, and Montgomery's final published novel.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798586053008"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 346,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=3yogzgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=3yogzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=3yogzgEACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=3yogzgEACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Ingleside_Illustrated.html?hl=&id=3yogzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3yogzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Anne of Ingleside is a children&#39;s novel by Canadian author Lucy Maud Montgomery."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "CCb8zQEACAAJ",
+      "etag": "Pkb6inJjygo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/CCb8zQEACAAJ",
+      "volumeInfo": {
+        "title": "Anne of Ingleside: a Children's Novel by Canadian Author Lucy Maud Montgomery Published in July 1939 and the Tenth of Eleven Books that F",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publishedDate": "2020-10-10",
+        "description": "Anne of Ingleside is a children's novel by Canadian author Lucy Maud Montgomery. It was first published in July 1939. It is the tenth of eleven books that feature the character of Anne Shirley, and Montgomery's final published novel.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "2382745312"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9782382745311"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 236,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=CCb8zQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=CCb8zQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=CCb8zQEACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=CCb8zQEACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Ingleside_a_Children_s_Novel_by.html?hl=&id=CCb8zQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=CCb8zQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Anne of Ingleside is a children&#39;s novel by Canadian author Lucy Maud Montgomery. It was first published in July 1939. It is the tenth of eleven books that feature the character of Anne Shirley, and Montgomery&#39;s final published novel."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "V7YzyQEACAAJ",
+      "etag": "B0eBMuXHdqw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/V7YzyQEACAAJ",
+      "volumeInfo": {
+        "title": "Anne of Ingleside",
+        "authors": [
+          "Lucy Montgomery"
+        ],
+        "publishedDate": "2019-04-04",
+        "description": "Anne of Ingleside is a children's novel by Canadian author Lucy Maud Montgomery.It was first published in July 1939 by McClelland and Stewart (Toronto) and the Frederick A. Stokes Company (New York).It is the tenth of eleven books that feature the character of Anne Shirley,and Montgomery's final published novel. (Two novels that occur later in the Anne chronology were actually published years earlier. As well, the short story collection The Blythes Are Quoted, written in 1941/42, but not published until 2009, concludes the Anne chronology.)The novel is one of a series of books featuring the character Anne Shirley. Montgomery found her inspiration in a newspaper article about a couple who were mistakenly sent an orphan girl instead of a boy, yet decided to keep her. She also drew upon her own childhood experiences in rural Prince Edward Island, Canada. A photograph of Evelyn Nesbitt, clipped from an American magazine and pasted to the wall near the author's writing desk, was also used as a model for Anne.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1092678298"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781092678292"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 243,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=V7YzyQEACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=V7YzyQEACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Ingleside.html?hl=&id=V7YzyQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=V7YzyQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "As well, the short story collection The Blythes Are Quoted, written in 1941/42, but not published until 2009, concludes the Anne chronology.)The novel is one of a series of books featuring the character Anne Shirley."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Ybb2zgEACAAJ",
+      "etag": "q9epGG/Q1vQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Ybb2zgEACAAJ",
+      "volumeInfo": {
+        "title": "Anne of Ingleside",
+        "subtitle": "(illustrated Edition)",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publisher": "Independently Published",
+        "publishedDate": "2022-02-19",
+        "description": "Anne of Ingleside' is the sixth book in the 'Anne of Green Gables' series. Seven years on from 'Anne's House of Dreams' the Blythes have set up home in a house they affectionately name Ingleside. Anne and Gilbert now have several children who engage in a series of adventures and mishaps with the other local youngsters. Anne begins to worry that her husband no longer loves her but vows to make him fall for her again. This early work by Lucy Maud Montgomery was originally published in 1939 and we are now republishing it with a brand new introductory biography. Lucy Maud Montgomery was born on 30th November 1874, New London, in the Canadian province of Prince Edward Island. Her mother, Clara Woolner (Macneil), died before Lucy reached the age of two and so she was raised by her maternal grandparents in a family of wealthy Scottish immigrants. In 1908 Montgomery produced her first full-length novel, titled 'Anne of Green Gables'. It was an instant success, and following it up with several sequels, Montgomery became a regular on the best-seller list and an international household name. Montgomery died in Toronto on 24th April 1942.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798419567887"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 408,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Ybb2zgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Ybb2zgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=Ybb2zgEACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Ybb2zgEACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Ingleside.html?hl=&id=Ybb2zgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Ybb2zgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Anne of Ingleside&#39; is the sixth book in the &#39;Anne of Green Gables&#39; series. Seven years on from &#39;Anne&#39;s House of Dreams&#39; the Blythes have set up home in a house they affectionately name Ingleside."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Ekn9zQEACAAJ",
+      "etag": "bhcm/pS2NlQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Ekn9zQEACAAJ",
+      "volumeInfo": {
+        "title": "Anne of Ingleside",
+        "subtitle": "unabridged edition",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publishedDate": "2020-10-13",
+        "description": "Anne of Ingleside Lucy Maud Montgomery. 1939 Anne of Ingleside is a children's novel by Canadian author Lucy Maud Montgomery. It was first published in July 1939 by McClelland and Stewart (Toronto) and the Frederick A. Stokes Company (New York). It is the tenth of eleven books that feature the character of Anne Shirley, and Montgomery's final published novel. (Two novels that occur later in the Anne chronology were actually published years earlier. As well, the short story collection The Blythes Are Quoted, written in 1941/42, but not published until 2009, concludes the Anne chronology. Seven years after Anne's House of Dreams, Anne visits Diana Wright and her daughter, Anne Cordelia, in Avonlea following the funeral of Gilbert's father. When she returns home to the old Morgan house, now named \"Ingleside\", she is greeted by her five children: James Matthew ('Jem'), the eldest, now aged seven Walter Cuthbert, who is about six and often thought to be a bit of a 'sissy' because of his love for poetry twins Anne ('Nan') and Diana ('Di'), who are five and look nothing alike, Nan with brown hair and hazel eyes, and Di with red hair and green eyes and finally Shirley, two years old and Susan Baker's favourite, as she took care of him as an infant while Anne was very sick following his birth.The book includes the dreadful, seemingly eternal visit of Gilbert's disagreeable, oversensitive aunt Mary Maria Blythe, whose visit was only supposed to last two weeks but stretches on for months and who only leaves when Anne unintentionally offends her by arranging a surprise birthday party, much to the relief of the family.During the novel, which spans a period of about four years, Anne and Gilbert's youngest child is born and is named Bertha Marilla Blythe. She is also called Roly-Poly, or, generally, 'Rilla'. The novel includes a series of adventures which spotlight one of Anne's children at a time as they engage in the misunderstandings and mishaps of youth. In many of the adventures, the honest Ingleside children are taken in by children who tell lies in order to seem more interesting: Nan is deceived by a lying schoolchild into thinking that she was actually switched at birth Walter is convinced by a school chum that his mother is dying and Di gets two stories, in both of which she makes friends with schoolgirls who deceive her. In other stories, oldest child Jem deals with the loss of a pet, and youngest child Rilla somehow gets the idea that it is shameful to be seen carrying a cake, and goes to great lengths to avoid doing so. The Blythes' third son Shirley is present in the book, but oddly gets no solo \"spotlight\" story of his own, which is also the case in Rainbow Valley, the next volume in the series.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "2382745320"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9782382745328"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 236,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Ekn9zQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Ekn9zQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=Ekn9zQEACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Ekn9zQEACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Ingleside.html?hl=&id=Ekn9zQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Ekn9zQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "She is also called Roly-Poly, or, generally, &#39;Rilla&#39;. The novel includes a series of adventures which spotlight one of Anne&#39;s children at a time as they engage in the misunderstandings and mishaps of youth."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Ok51RAAACAAJ",
+      "etag": "c9+7Si9Pncc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Ok51RAAACAAJ",
+      "volumeInfo": {
+        "title": "Anne of Ingleside",
+        "authors": [
+          "L. M. Montgomery"
+        ],
+        "publishedDate": "1976",
+        "description": "Anne, now a joyful wife and mother, returns to visit the fishing village of Avonlea in this portrayal of family life on picturesque Prince Edward Island.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0848811011"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780848811013"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 277,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=Ok51RAAACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Ok51RAAACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Ingleside.html?hl=&id=Ok51RAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Ok51RAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Anne, now a joyful wife and mother, returns to visit the fishing village of Avonlea in this portrayal of family life on picturesque Prince Edward Island."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "nIQ2tAEACAAJ",
+      "etag": "ZRCpAVQQObI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nIQ2tAEACAAJ",
+      "volumeInfo": {
+        "title": "Anne's House of Dreams",
+        "authors": [
+          "Lucy Maud Lucy Maud Montgomery"
+        ],
+        "publisher": "Createspace Independent Publishing Platform",
+        "publishedDate": "2018-03-05",
+        "description": "The only complete Anne of Green Gables box set! Makes a great gift and is a must-have for any longtime Anne fan or anyone excited about the new series streaming on Netflix! Favorites for nearly 100 years, these classic novels follow the adventures of the spirited redhead Anne Shirley, who comes to stay at Green Gables and wins the hearts of everyone she meets. Includes the following beloved eight titles: Anne of Green Gables Anne of the Island Anne of Avonlea Anne of Windy Poplar Anne's House of Dreams Anne of Ingleside Rainbow Valley Rilla of Ingleside",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1986117898"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781986117890"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 248,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=nIQ2tAEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=nIQ2tAEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=nIQ2tAEACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=nIQ2tAEACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_s_House_of_Dreams.html?hl=&id=nIQ2tAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nIQ2tAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Favorites for nearly 100 years, these classic novels follow the adventures of the spirited redhead Anne Shirley, who comes to stay at Green Gables and wins the hearts of everyone she meets."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Oh8cPwAACAAJ",
+      "etag": "ECWxPGezQDc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Oh8cPwAACAAJ",
+      "volumeInfo": {
+        "title": "Anne of Green Gables",
+        "subtitle": "Trilogy",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publisher": "Puffin",
+        "publishedDate": "2003",
+        "description": "Anne of Windy WillowsNow a young woman, Anne Shirley has left Redmond College behind to begin a new chapter of her life as Principal of Summerside High School. But Summerside is virtually ruled by the Pringle family - and they quickly let Anne know she is not the person they wanted as Principal of Summerside High School. It takes all Anne's courage and tact, and the comfort she draws from the eccentric household at Windy Willows, to overcome local prejudice and outface the dreaded Pringles.Also included is Anne's House of Dreams and Anne of Ingleside.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "014330139X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780143301394"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 944,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=Oh8cPwAACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Oh8cPwAACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Green_Gables.html?hl=&id=Oh8cPwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Oh8cPwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Anne of Windy WillowsNow a young woman, Anne Shirley has left Redmond College behind to begin a new chapter of her life as Principal of Summerside High School."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "k3FqzQEACAAJ",
+      "etag": "PCNKE72UHRg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/k3FqzQEACAAJ",
+      "volumeInfo": {
+        "title": "Rilla of Ingleside",
+        "subtitle": "Large Print",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publishedDate": "2020-03-11",
+        "description": "We are delighted to publish this classic book as part of our extensive Classic Library collection. Many of the books in our collection have been out of print for decades, and therefore have not been accessible to the general public. The aim of our publishing program is to facilitate rapid access to this vast reservoir of literature, and our view is that this is a significant literary work, which deserves to be brought back into print after many decades in its original form. The contents of the vast majority of titles in the Classic Library have been scanned from the original works. To ensure a high quality product, each title has been meticulously hand curated by our staff. Our philosophy has been guided by a desire to provide the reader with a book that is as close as possible to ownership of the original work. We hope that you will enjoy this wonderful classic work, and that for you it becomes an enriching experience.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798620847778"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 230,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=k3FqzQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=k3FqzQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=k3FqzQEACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=k3FqzQEACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Rilla_of_Ingleside.html?hl=&id=k3FqzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=k3FqzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "We are delighted to publish this classic book as part of our extensive Classic Library collection. Many of the books in our collection have been out of print for decades, and therefore have not been accessible to the general public."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ZQV7tgAACAAJ",
+      "etag": "6YSxp8b/8JM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZQV7tgAACAAJ",
+      "volumeInfo": {
+        "title": "Anne of Green Gables",
+        "authors": [
+          "Lucy Maud Montgomery",
+          "Lisa Moore"
+        ],
+        "publisher": "Viking",
+        "publishedDate": "2006",
+        "description": "With an introduction by LISA MOORE. This heartwarming story has drawn generations of readers into the world of Green Gables. Anne Shirley is a skinny redhead who never stops talking. The Cuthberts, who meant to adopt a boy to help on the farm, are both exasperated and entertained by Anne's constant chatter and romantic imagination, and don't know what to make of her. But they soon find it hard to remember what Green Gables was like without Anne Shirley. A much loved Canadian classic, L.M. Montgomery's \"Anne of Green Gables\" has sold millions of copies since it was first published in 1908 and has been translated into many other languages.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0670065072"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780670065073"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 291,
+        "printType": "BOOK",
+        "categories": [
+          "Country life"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ZQV7tgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ZQV7tgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=ZQV7tgAACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ZQV7tgAACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Green_Gables.html?hl=&id=ZQV7tgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZQV7tgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "With an introduction by LISA MOORE. This heartwarming story has drawn generations of readers into the world of Green Gables. Anne Shirley is a skinny redhead who never stops talking."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "S61FzgEACAAJ",
+      "etag": "7dJlI65YYgw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/S61FzgEACAAJ",
+      "volumeInfo": {
+        "title": "Rilla of Ingleside",
+        "subtitle": "The Eighth of Nine Books in the Anne of Green Gables Series by Lucy Maud Montgomery",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publisher": "Les Prairies Numeriques",
+        "publishedDate": "2020-11-27",
+        "description": "Rilla of Ingleside by Lucy Maud Montgomery Rilla of Ingleside (1921) is the eighth of nine books in the Anne of Green Gables series by Lucy Maud Montgomery, but was the sixth \"Anne\" novel in publication order. This book draws the focus back onto a single character, Anne and Gilbert's youngest daughter Bertha Marilla \"Rilla\" Blythe. It has a more serious tone, as it takes place during World War I and the three Blythe boys-Jem, Walter, and Shirley-along with Rilla's sweetheart Ken Ford, and playmates Jerry Meredith and Carl Meredith-end up fighting in Europe with the Canadian Expeditionary Force.The book is dedicated: \"To the memory of FREDERICA CAMPBELL MACFARLANE who went away from me when the dawn broke on January 25, 1919-a true friend, a rare personality, a loyal and courageous soul. \" Frederica, Maud's cousin and best friend, grew up in Park Corner, PEI, but died in the worldwide flu epidemic of 1918-19. Frederica may have been the model for Diana Barry, Anne of Green Gables' \"bosom friend\" both had unusual, non-Christian first names, and the fictional Diana's husband was named, perhaps not coincidentally, Fred.Rilla of Ingleside is the only Canadian novel written from a woman's perspective about the First World War by a contemporary. The novel is also groundbreaking as it is one of the first non-Australian texts to mention the Gallipoli campaign and the sacrifice made by the ANZACs.At some point after Montgomery's death in 1942, publishers quietly trimmed Rilla of Ingleside of a few thousand words, removing among other things passages containing historically accurate but now offensive anti-German sentiment. The trimmed version was the only available \"in print\" version for decades, until a new, restored and annotated edition of Rilla of Ingleside, edited by Benjamin Lefebvre (editor of Montgomery's The Blythes Are Quoted) and d McKenzie, was published by Viking Canada in October 2010. Set almost a decade after Rainbow Valley, Europe is on the brink of the First World War, and Anne's youngest daughter Rilla is an irrepressible almost-15-year-old, excited about her first adult party and blissfully unaware of the chaos that the Western world is about to enter. Her parents worry because Rilla seems not to have any ambition, is not interested in attending college, and is more concerned with having fun.Once the Continent descends into war, Jem Blythe and Jerry Meredith promptly enlist, upsetting Anne, Nan, and Faith Meredith (who Rilla suspects is engaged to Jem). Rilla's brother Walter, who is of age, does not enlist, ostensibly due to a recent bout with typhoid but truly because he fears the ugliness of war and death. He confides in Rilla that he feels he is a coward. Rilla was a bit happy because she was closer to Walter than to her brother Jem.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "2382745398"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9782382745397"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 230,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=S61FzgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=S61FzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=S61FzgEACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=S61FzgEACAAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Rilla_of_Ingleside.html?hl=&id=S61FzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=S61FzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Rilla of Ingleside by Lucy Maud Montgomery Rilla of Ingleside (1921) is the eighth of nine books in the Anne of Green Gables series by Lucy Maud Montgomery, but was the sixth &quot;Anne&quot; novel in publication order."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_sZNEAAAQBAJ",
+      "etag": "l55BJSopGu8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_sZNEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Anne of Ingleside",
+        "subtitle": "Enriched edition. A Heartwarming Tale of Family, Love, and Self-Discovery in Ingleside",
+        "authors": [
+          "Lucy Maud Montgomery"
+        ],
+        "publisher": "Good Press",
+        "publishedDate": "2021-11-09",
+        "description": "In \"Anne of Ingleside,\" Lucy Maud Montgomery continues the beloved saga of Anne Shirley, now a mother of five living in the picturesque Green Gables. This installment is characterized by its vivid portrayal of domestic life, the innocence of childhood, and the complexities of family dynamics. Montgomery's signature lyrical prose, infused with humor and warmth, invites readers back into the enchanting world of Avonlea, where the trials and tribulations of daily life coexist with moments of whimsical imagination. The narrative also reflects social changes in early 20th-century Canada, making it not just a story of personal growth but also a subtle commentary on shifting societal norms. Lucy Maud Montgomery, a Canadian author born in 1874, draws from her own experiences growing up in Prince Edward Island, a setting that profoundly influences her writing. Her affinity for storytelling began at an early age, and her profound connection to nature and community served as the foundation for her rich character development and depiction of rural life. Montgomery's work frequently explores themes of identity, resilience, and the pursuit of dreams, all of which are evident in Anne's continuing journey. Readers seeking a heartwarming and insightful exploration of motherhood and community will find \"Anne of Ingleside\" particularly rewarding. Montgomery's skillful narrative invites both nostalgia and reflection, making this book a cherished addition to the Anne series and a timeless read that resonates across generations. In this enriched edition, we have carefully created added value for your reading experience: - A succinct Introduction situates the work's timeless appeal and themes. - The Synopsis outlines the central plot, highlighting key developments without spoiling critical twists. - A detailed Historical Context immerses you in the era's events and influences that shaped the writing. - An Author Biography reveals milestones in the author's life, illuminating the personal insights behind the text. - A thorough Analysis dissects symbols, motifs, and character arcs to unearth underlying meanings. - Reflection questions prompt you to engage personally with the work's messages, connecting them to modern life. - Hand‐picked Memorable Quotes shine a spotlight on moments of literary brilliance. - Interactive footnotes clarify unusual references, historical allusions, and archaic phrases for an effortless, more informed read.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "EAN:4066338050809"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 343,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.7.6.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=_sZNEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=_sZNEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=_sZNEAAAQBAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=_sZNEAAAQBAJ&dq=intitle:Anne+de+Ingleside+inauthor:Lucy+Maud+Montgomery&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anne_of_Ingleside.html?hl=&id=_sZNEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_sZNEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Montgomery&#39;s skillful narrative invites both nostalgia and reflection, making this book a cherished addition to the Anne series and a timeless read that resonates across generations."
+      }
+    }
+  ]
+}

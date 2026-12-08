@@ -1,0 +1,268 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "_JzWEAAAQBAJ",
+      "etag": "EOxZ42Q4sFY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_JzWEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Vida ao Vivo",
+        "authors": [
+          "Ivan Angelo"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2023-10-26",
+        "description": "Escrito com maestria por Ivan Angelo, Vida ao Vivo é a mistura perfeita de humor e suspense, um romance repleto de alusões a personagens e eventos verdadeiros, por mais absurdos que sejam — cada uma de suas reviravoltas guarda questões mal resolvidas da história do Brasil. Como sabemos, cedo ou tarde elas cobram seu preço. Numa noite de novembro, os espectadores do maior canal de televisão do país esperam o primeiro capítulo da novela das nove. Mas no lugar da estreia de Frutos Proibidos surge apenas a imagem de um homem mais velho, corpulento, de roupão e camisa, sentado numa poltrona: Fernando Bandeira de Mello Aranha, o dono da emissora. Visivelmente debilitado, o empresário usa seu poder midiático para fazer uma denúncia e um apelo em rede nacional. Pouco tempo antes, passou muito perto da morte, ao ser infectado pelo vírus da covid-19. Ele acredita que a contaminação tenha sido uma tentativa deliberada de assassinato, já que há quase vinte anos reduziu seu círculo social a poucas pessoas e nunca sai de seu tríplex gigantesco no centro de São Paulo. Além da acusação, apresenta ao público uma fotografia antiga em que aparece ao lado de uma mulher desconhecida, por quem ficou obcecado — para reencontrá-la, está disposto a pagar uma enorme recompensa em dinheiro. Assim começa a trama rocambolesca de Vida ao Vivo. Enquanto mobiliza a discussão pública em torno da misteriosa personagem da foto e de tudo o que há de podre no reino dos Mello Aranha, o \"dr. Fernando\" tece comentários mordazes que abarcam desde a especulação imobiliária até os meios escusos pelos quais grandes negócios enriqueciam durante a ditadura militar. \"Romance ágil, vigoroso, desconcertante, irresistível e demolidor, Vida ao Vivo é também uma invenção formal inigualável. É arte. É ficção. É verdade. Tudo a ler.\" — Eugênio Bucci",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535936452"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8535936459"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 289,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=_JzWEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=_JzWEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=_JzWEAAAQBAJ&printsec=frontcover&dq=intitle:Vida+ao+Vivo+inauthor:Ivan+Angelo&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=_JzWEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=_JzWEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=_JzWEAAAQBAJ&rdid=book-_JzWEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Vida_ao_Vivo-sample-epub.acsm?id=_JzWEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_JzWEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Escrito com maestria por Ivan Angelo, Vida ao Vivo é a mistura perfeita de humor e suspense, um romance repleto de alusões a personagens e eventos verdadeiros, por mais absurdos que sejam — cada uma de suas reviravoltas guarda questões ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_JzWEAAAQBAJ",
+      "etag": "FyrLdbry8bk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_JzWEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Vida ao Vivo",
+        "authors": [
+          "Ivan Angelo"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2023-10-26",
+        "description": "Escrito com maestria por Ivan Angelo, Vida ao Vivo é a mistura perfeita de humor e suspense, um romance repleto de alusões a personagens e eventos verdadeiros, por mais absurdos que sejam — cada uma de suas reviravoltas guarda questões mal resolvidas da história do Brasil. Como sabemos, cedo ou tarde elas cobram seu preço. Numa noite de novembro, os espectadores do maior canal de televisão do país esperam o primeiro capítulo da novela das nove. Mas no lugar da estreia de Frutos Proibidos surge apenas a imagem de um homem mais velho, corpulento, de roupão e camisa, sentado numa poltrona: Fernando Bandeira de Mello Aranha, o dono da emissora. Visivelmente debilitado, o empresário usa seu poder midiático para fazer uma denúncia e um apelo em rede nacional. Pouco tempo antes, passou muito perto da morte, ao ser infectado pelo vírus da covid-19. Ele acredita que a contaminação tenha sido uma tentativa deliberada de assassinato, já que há quase vinte anos reduziu seu círculo social a poucas pessoas e nunca sai de seu tríplex gigantesco no centro de São Paulo. Além da acusação, apresenta ao público uma fotografia antiga em que aparece ao lado de uma mulher desconhecida, por quem ficou obcecado — para reencontrá-la, está disposto a pagar uma enorme recompensa em dinheiro. Assim começa a trama rocambolesca de Vida ao Vivo. Enquanto mobiliza a discussão pública em torno da misteriosa personagem da foto e de tudo o que há de podre no reino dos Mello Aranha, o \"dr. Fernando\" tece comentários mordazes que abarcam desde a especulação imobiliária até os meios escusos pelos quais grandes negócios enriqueciam durante a ditadura militar. \"Romance ágil, vigoroso, desconcertante, irresistível e demolidor, Vida ao Vivo é também uma invenção formal inigualável. É arte. É ficção. É verdade. Tudo a ler.\" — Eugênio Bucci",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535936452"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8535936459"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 289,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=_JzWEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=_JzWEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=_JzWEAAAQBAJ&pg=PT98&dq=intitle:Vida+ao+Vivo+inauthor:Ivan+Angelo&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=_JzWEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=_JzWEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=_JzWEAAAQBAJ&rdid=book-_JzWEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Vida_ao_Vivo-sample-epub.acsm?id=_JzWEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_JzWEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Ivan \u003cb\u003eAngelo\u003c/b\u003e. protagonizada pelo dono e presidente das Organizações RNT , Fernando Bandeira de Mello Aranha , não sabe como explicar essa apresentação . &#39; Acho muito estranho ele se abrir assim , com essa língua solta . Ele sempre foi um&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "1dgm0AEACAAJ",
+      "etag": "mhsg+GapLDg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1dgm0AEACAAJ",
+      "volumeInfo": {
+        "title": "Vida ao Vivo",
+        "authors": [
+          "Ivan Angelo"
+        ],
+        "publishedDate": "2023-10-26",
+        "description": "Escrito com maestria por Ivan Angelo, Vida ao Vivo é a mistura perfeita de humor e suspense, um romance repleto de alusões a personagens e eventos verdadeiros, por mais absurdos que sejam — cada uma de suas reviravoltas guarda questões mal resolvidas da história do Brasil. Como sabemos, cedo ou tarde elas cobram seu preço. Numa noite de novembro, os espectadores do maior canal de televisão do país esperam o primeiro capítulo da novela das nove. Mas no lugar da estreia de Frutos Proibidos surge apenas a imagem de um homem mais velho, corpulento, de roupão e camisa, sentado numa poltrona: Fernando Bandeira de Mello Aranha, o dono da emissora. Visivelmente debilitado, o empresário usa seu poder midiático para fazer uma denúncia e um apelo em rede nacional. Pouco tempo antes, passou muito perto da morte, ao ser infectado pelo vírus da covid-19. Ele acredita que a contaminação tenha sido uma tentativa deliberada de assassinato, já que há quase vinte anos reduziu seu círculo social a poucas pessoas e nunca sai de seu tríplex gigantesco no centro de São Paulo. Além da acusação, apresenta ao público uma fotografia antiga em que aparece ao lado de uma mulher desconhecida, por quem ficou obcecado — para reencontrá-la, está disposto a pagar uma enorme recompensa em dinheiro. Assim começa a trama rocambolesca de Vida ao Vivo. Enquanto mobiliza a discussão pública em torno da misteriosa personagem da foto e de tudo o que há de podre no reino dos Mello Aranha, o “dr. Fernando” tece comentários mordazes que abarcam desde a especulação imobiliária até os meios escusos pelos quais grandes negócios enriqueciam durante a ditadura militar. “Romance ágil, vigoroso, desconcertante, irresistível e demolidor, Vida ao Vivo é também uma invenção formal inigualável. É arte. É ficção. É verdade. Tudo a ler.” — Eugênio Bucci",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "853593569X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535935691"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=1dgm0AEACAAJ&dq=intitle:Vida+ao+Vivo+inauthor:Ivan+Angelo&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=1dgm0AEACAAJ&dq=intitle:Vida+ao+Vivo+inauthor:Ivan+Angelo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Vida_ao_Vivo.html?hl=&id=1dgm0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1dgm0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "In this novel, a powerful media mogul uses his television network to make a public appeal and accusation, claiming someone tried to kill him with COVID-19."
+      }
+    }
+  ]
+}

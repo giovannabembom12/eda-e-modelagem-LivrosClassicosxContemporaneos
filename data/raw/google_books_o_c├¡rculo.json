@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "17-nBAAAQBAJ",
+      "etag": "kInT7WAUhMM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/17-nBAAAQBAJ",
+      "volumeInfo": {
+        "title": "O círculo",
+        "authors": [
+          "Dave Eggers"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2014-08-26",
+        "description": "Nesta fábula distópica sobre um futuro muito próximo, Dave Eggers imagina uma poderosa empresa de tecnologia e as consequências de um mundo em que as informações são cada vez mais vigiadas. Encenado num futuro próximo indefinido, o engenhoso romance de Dave Eggers conta a história de Mae Holland, uma jovem profissional contratada para trabalhar na empresa de internet mais poderosa do mundo: O Círculo. Sediada num campus idílico na Califórnia, a companhia incorporou todas as empresas de tecnologia que conhecemos, conectando e-mail, mídias sociais, operações bancárias e sistemas de compras de cada usuário em um sistema operacional universal, que cria uma identidade on-line única em por consequência, uma nova era de civilidade e transparência. Mae mal pode acreditar na sorte de fazer parte de um lugar assim. A modernidade do Círculo aparece tanto na sua arquitetura quanto nos escritórios aprazíveis e convidativos. Os entusiasmados membros da empresa convivem no campus também nas horas vagas, seja em festas e shows que duram a noite toda ou em campeonatos esportivos e brunches glamorosos. A vida fora do trabalho, porém, vai ficando cada vez mais esquecida, à medida que o papel de Mae no Círculo torna-se mais e mais importante. O que começa como a trajetória entusiasmada da ambição e do idealismo de uma mulher logo se transforma em uma eletrizante trama de suspense que leva questões fundamentais sobre memória, história, privacidade, democracia e os limites do conhecimento humano.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543801308"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8543801303"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 436,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.13.13.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=17-nBAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=17-nBAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=17-nBAAAQBAJ&dq=intitle:O+c%C3%ADrculo+inauthor:Eggers:+Dave&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=17-nBAAAQBAJ&dq=intitle:O+c%C3%ADrculo+inauthor:Eggers:+Dave&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_c%C3%ADrculo.html?hl=&id=17-nBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=17-nBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Encenado num futuro próximo indefinido, o engenhoso romance de Dave Eggers conta a história de Mae Holland, uma jovem profissional contratada para trabalhar na empresa de internet mais poderosa do mundo: O Círculo."
+      }
+    }
+  ]
+}

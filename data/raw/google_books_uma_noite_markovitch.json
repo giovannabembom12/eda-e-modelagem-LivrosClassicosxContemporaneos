@@ -1,0 +1,895 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 11,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "rRFMDwAAQBAJ",
+      "etag": "LXM68h15qzo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/rRFMDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Uma noite, Markovitch",
+        "authors": [
+          "Ayelet Gundar-Goshen"
+        ],
+        "publisher": "Editora Todavia S.A",
+        "publishedDate": "2018-03-06",
+        "description": "Nova e brilhante voz da literatura israelense, Ayelet Gundar-Goshen é uma contadora de histórias fluente e dada ao realismo mágico. Traduzido para 14 idiomas, este seu romance de estreia recebeu aclamação internacional. Às vésperas da Segunda Guerra, um grupo de jovens vai da Palestina à Europa. Lá, jovens judias que nunca conheceram os esperam. O objetivo: casamentos fictícios com os quais as meninas poderão escapar da Europa sob Hitler e alcançar a futura pátria judaica, então sob o domínio britânico. Dois dos jovens são amigos íntimos, mas muito diferentes. Zeev Feinberg, um sujeito alto e musculoso, acostumado a ter mulheres a seus pés. O outro, Iaakov Markovitch, é um cara monótono e sem carisma. No entanto, é Markovitch quem fica com a mulher mais bonita, e, quando eles alcançam Israel e se recusa a se divorciar, com a esperança de que ela o amará algum dia.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788593828553"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8593828558"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 374,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.9.9.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=rRFMDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=rRFMDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=rRFMDwAAQBAJ&dq=intitle:Uma+noite,+Markovitch+inauthor:Ayelet+Gundar+Goshen&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=rRFMDwAAQBAJ&dq=intitle:Uma+noite,+Markovitch+inauthor:Ayelet+Gundar+Goshen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Uma_noite_Markovitch.html?hl=&id=rRFMDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=rRFMDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Nova e brilhante voz da literatura israelense, Ayelet Gundar-Goshen é uma contadora de histórias fluente e dada ao realismo mágico."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "tuPctAEACAAJ",
+      "etag": "jyOvNOFkUWs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/tuPctAEACAAJ",
+      "volumeInfo": {
+        "title": "Só uma noite, Markovitch",
+        "authors": [
+          "Ayelet Gundar-Goshen"
+        ],
+        "publishedDate": "2017",
+        "description": "Two men are crossing the sea to marry women they have never met, in order to help them escape war-torn Europe for the Jewish homeland. Zeev Feinberg - lover of many women and proud owner of a lustrous moustache - yearns to return home, to a girl whose skin is sweet with the smell of oranges. For Yaacov Markovitch, however, who no woman has ever looked at twice, his fake marriage is the beginning of a lifelong obsession. As he vows to make his beautiful bride, Bella, love him - and she determines to break free - their changing fortunes take them through war, upheaval, terrible secrets, tragedy, joy and loss. Vital, funny and tender, One Night, Markovitch brilliantly fuses personal lives and epic history in an unforgettable story of endless, hopeless longing and the desperate search for love.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9896167435"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789896167431"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 385,
+        "printType": "BOOK",
+        "categories": [
+          "Israel"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=tuPctAEACAAJ&dq=intitle:Uma+noite,+Markovitch+inauthor:Ayelet+Gundar+Goshen&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=tuPctAEACAAJ&dq=intitle:Uma+noite,+Markovitch+inauthor:Ayelet+Gundar+Goshen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/S%C3%B3_uma_noite_Markovitch.html?hl=&id=tuPctAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=tuPctAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Two men are crossing the sea to marry women they have never met, in order to help them escape war-torn Europe for the Jewish homeland."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "D6BvEAAAQBAJ",
+      "etag": "AvKjoXftEFQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/D6BvEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Outro lugar",
+        "authors": [
+          "Ayelet Gundar-Goshen"
+        ],
+        "publisher": "Todavia",
+        "publishedDate": "2022-06-07",
+        "description": "A israelense Lilach vive no Vale do Silício com o marido e o filho Adam. A vida deles parece perfeita, até que Jamal, colega de Adam, desmaia e morre em uma festa. À medida que os rumores sobre o relacionamento entre Jamal e Adam começam a surgir, Lilach se converte numa detetive compulsiva em busca de uma verdade que tem o poder devastador de arruiná-la para sempre. Esta é uma história sobre um choque entre o sonho americano e a identidade estrangeira.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556923000"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556923001"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 283,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=D6BvEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=D6BvEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=D6BvEAAAQBAJ&printsec=frontcover&dq=intitle:Uma+noite,+Markovitch+inauthor:Ayelet+Gundar+Goshen&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=D6BvEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=D6BvEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=D6BvEAAAQBAJ&rdid=book-D6BvEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Outro_lugar-sample-epub.acsm?id=D6BvEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Outro_lugar-sample-pdf.acsm?id=D6BvEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=D6BvEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em Outro lugar, a israelense Ayelet Gundar-Goshen constrói um thriller psicológico emocionante que é, ao mesmo tempo, um romance familiar e social sobre uma época em que, como nunca antes, as identidades culturais e raciais andam em ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vruLDAAAQBAJ",
+      "etag": "oph0Eq4LcYE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vruLDAAAQBAJ",
+      "volumeInfo": {
+        "title": "Une nuit, Markovitch",
+        "authors": [
+          "Ayelet Gundar-Goshen"
+        ],
+        "publisher": "Presses de la Cité",
+        "publishedDate": "2016-08-25",
+        "description": "\" Une nuit, Markovitch. Une seule et unique nuit, nous dormirons ensemble comme mari et femme. \" 1939. Zeev Feinberg et Yaacov Markovitch quittent leur petit village de Palestine, direction l'Allemagne, où ils ont pour mission d'épouser de jeunes Juives afin de les sauver des griffes des nazis. De retour chez eux, ils leur redonneront leur liberté en divorçant. Mais si Zeev a bien l'intention de retrouver la femme qu'il aime et son enivrant parfum d'orange, Yaacov, lui, ne tient pas à laisser partir Bella, \" la plus belle femme qu'il ait vue de sa vie \". Cette dernière est pourtant déterminée à se séparer de lui... \" Un premier roman luxuriant, qui n'est pas sans nous rappeler ceux de Gabriel García Márquez et d'Isabel Allende. \" The Guardian Lauréat du prix Wizo 2017",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9782258138520"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "2258138523"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 315,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=vruLDAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=vruLDAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=vruLDAAAQBAJ&dq=intitle:Uma+noite,+Markovitch+inauthor:Ayelet+Gundar+Goshen&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=vruLDAAAQBAJ&dq=intitle:Uma+noite,+Markovitch+inauthor:Ayelet+Gundar+Goshen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Une_nuit_Markovitch.html?hl=&id=vruLDAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vruLDAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot; Une nuit, Markovitch."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Ae_RDwAAQBAJ",
+      "etag": "7FF3SgOrnwE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Ae_RDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Despertar os leões",
+        "authors": [
+          "Ayelet Gundar-Goshen"
+        ],
+        "publisher": "Todavia",
+        "publishedDate": "2020-03-05",
+        "description": "O neurocirurgião Eitan Green parece ter a vida perfeita. Ele ama a esposa, Liat, uma policial. Ele adora seus dois meninos. Transferido com relutância de Tel Aviv para a poeirenta Beer Sheva, à beira do deserto, o médico compra um carro novo — um utilitário — para transitar pelas estradas tomadas pela areia. Certa ocasião, no entanto, quando retornava de seu cansativo turno no hospital, ele atropela alguém e foge do local. A vítima é um imigrante africano que, como muitos, está buscando uma nova vida em Israel. Quando a viúva da vítima bate à porta de Eitan no dia seguinte, portando sua carteira e afirmando saber tudo o que aconteceu, o médico descobre que o preço dela pelo silêncio não é dinheiro. É algo totalmente diferente e aterrador. Algo que irá solapar a sua existência segura e o conduzirá a um mundo de segredos e mentiras que ele nunca poderia ter imaginado. Enquanto a investigação acerca do atropelamento é confiada à sua própria esposa, o médico é arrastado para a voragem de uma vida dupla, num contexto de tráfico, violência e desejos vergonhosos. Mas também passa a conhecer um outro lado de seu país: a existência de toda uma população de imigrantes da África que chega a Israel com a esperança de encontrar um novo capítulo para suas vidas depois de enfrentarem a fome, a guerra e o preconceito. Um dos nomes mais importantes da literatura israelense contemporânea, Ayelet Gundar-Goshen constrói um suspense humanitário sobre dilemas morais que faz o leitor mergulhar em um mundo desconhecido e palpitante.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786580309979"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6580309970"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 366,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.6.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Ae_RDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Ae_RDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Ae_RDwAAQBAJ&dq=intitle:Uma+noite,+Markovitch+inauthor:Ayelet+Gundar+Goshen&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Ae_RDwAAQBAJ&dq=intitle:Uma+noite,+Markovitch+inauthor:Ayelet+Gundar+Goshen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Despertar_os_le%C3%B5es.html?hl=&id=Ae_RDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Ae_RDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Um dos nomes mais importantes da literatura israelense contemporânea, Ayelet Gundar-Goshen constrói um suspense humanitário sobre dilemas morais que faz o leitor mergulhar em um mundo desconhecido e palpitante. &quot;Corajoso e surpreendente."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "eV-5EAAAQBAJ",
+      "etag": "EiVsYETx9NE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/eV-5EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Onde o Lobo Espreita",
+        "authors": [
+          "Ayelet Gundar-Goshen"
+        ],
+        "publisher": "ELSINORE",
+        "publishedDate": "2023-04-14",
+        "description": "Da aclamada autora de Despertar os Leões eis um romance negro, repleto de suspense e mistério, sobre o medo e o questionamento das nossas certezas mais profundas. Longe da sua terra natal há quase duas décadas, Lilakh Schuster reconstruiu a sua vida em São Francisco, com o marido, Mikhael, e o filho, Adam. Vivem o sonho americano, alicerçado na segurança e na liberdade que Israel nunca lhes conseguiu oferecer. Porém, essa sensação de segurança vai dando lugar à suspeita e ao terror quando um colega de liceu de Adam aparece morto numa festa em circunstâncias pouco claras. Um acontecimento que abala toda a comunidade e sobretudo Lilakh, para quem o seu filho, acusado de ódio racial e alvo de uma investigação policial, se tornou um desconhecido. Exímia em avolumar densidade emocional e psicológica num enredo de suspense, Ayelet Gundar-Goshen regressa com um romance repleto de tensão construído à volta do medo — o medo do futuro e do outro, mas também daqueles que nos são mais próximos e que se podem tornar num estranho, num lobo à espreita. Os elogios da crítica: «Ayelet Gundar-Goshen desce habilmente aos abismos emocionais.» - The New York Times «[Ayelet Gundar-Goshen] recorre ao thriller para desenvolver temáticas políticas e morais de relevo, segredos, mentiras e raça... Estamos perante um novo género literário: o noir israelita.» - The Sunday Times «Uma das vozes mais importantes da literatura israelita contemporânea.» - Zeit Online",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789896239732"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9896239738"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 296,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.9.8.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=eV-5EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=eV-5EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=eV-5EAAAQBAJ&printsec=frontcover&dq=intitle:Uma+noite,+Markovitch+inauthor:Ayelet+Gundar+Goshen&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=eV-5EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=eV-5EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 15.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 15.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=eV-5EAAAQBAJ&rdid=book-eV-5EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 15990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 15990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Onde_o_Lobo_Espreita-sample-epub.acsm?id=eV-5EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Onde_o_Lobo_Espreita-sample-pdf.acsm?id=eV-5EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=eV-5EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Exímia em avolumar densidade emocional e psicológica num enredo de suspense, Ayelet Gundar-Goshen regressa com um romance repleto de tensão construído à volta do medo — o medo do futuro e do outro, mas também daqueles que nos são ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "TATfEAAAQBAJ",
+      "etag": "qqAB9fgAqfU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/TATfEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Una notte soltanto Markovitch",
+        "authors": [
+          "Ayelet Gundar-Goshen"
+        ],
+        "publisher": "Casa Editrice Giuntina",
+        "publishedDate": "2013-03-20",
+        "description": "Un romanzo sorprendente e profondo che mescola vicende intime ed eventi storici, capace di raccontare con sensualità e umorismo l’infinito desiderio d’amore che accompagna le vite di tutti noi; un desiderio di cui il destino spesso sembra farsi beffe, imbrogliando gli eventi, suscitando passioni non corrisposte, tramutando la felicità in disincanto. Lo scoprirà Yaakov Markovitch, dal volto troppo anonimo per suscitare emozioni, per il quale il matrimonio fittizio con l’incantevole Bella, celebrato solo per procurarle un permesso d’ingresso in Terra d’Israele, sarà l’inizio di un’ossessione amorosa coltivata caparbiamente per tutta la vita. Lo sperimenterà Zeev Feinberg, seduttore impenitente, ma legato da sentimenti fortissimi a Sonia, la sua donna tenace dalla pelle che profuma d’arancia, quando scoprirà il segreto che farà afflosciare anche i suoi celebri, rigogliosi baffi.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788880575818"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8880575813"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 338,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=TATfEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=TATfEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "it",
+        "previewLink": "http://books.google.com/books?id=TATfEAAAQBAJ&printsec=frontcover&dq=intitle:Uma+noite,+Markovitch+inauthor:Ayelet+Gundar+Goshen&hl=&cd=7&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=TATfEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=TATfEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 10.49,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 10.49,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=TATfEAAAQBAJ&rdid=book-TATfEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 10490000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 10490000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Una_notte_soltanto_Markovitch-sample-epub.acsm?id=TATfEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Una_notte_soltanto_Markovitch-sample-pdf.acsm?id=TATfEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=TATfEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Un romanzo sorprendente e profondo che mescola vicende intime ed eventi storici, capace di raccontare con sensualità e umorismo l’infinito desiderio d’amore che accompagna le vite di tutti noi; un desiderio di cui il destino spesso ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "uMveEAAAQBAJ",
+      "etag": "qyy2TQNshJM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/uMveEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Svegliare i leoni",
+        "authors": [
+          "Ayelet Gundar-Goshen"
+        ],
+        "publisher": "Casa Editrice Giuntina",
+        "publishedDate": "2020-04-05",
+        "description": "Il dottor Eitan Green è una persona onesta e un ottimo medico, impegnato a salvare vite. Una notte, guidando la sua jeep a tutta velocità nel deserto, investe un uomo, un migrante africano. L’uomo è ferito mortalmente e il dottor Green, preso dal panico, fugge. Questa decisione cambierà la sua esistenza. Il giorno dopo, una donna bella, misteriosa e dalla pelle nera bussa alla porta della casa di Eitan e gli porge il portafoglio perduto nel luogo dell’incidente. La donna lo ricatterà, ma non chiedendo soldi. Lo condurrà invece in luoghi, reali e interiori, che il dottor Green non avrebbe mai immaginato di dover esplorare. Svegliare i leoni è un romanzo che corre sul filo della suspense, coinvolgendo il lettore in una riflessione sulla fragilità dei princìpi morali, sulla vergogna e sui desideri proibiti che si celano in ognuno di noi; un testo potente, universale e intimo che guarda e fa luce nelle zone nebulose dell’anima ponendoci la domanda pressante: «E tu, che cosa avresti fatto?».",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788880576679"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8880576674"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 309,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=uMveEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=uMveEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "it",
+        "previewLink": "http://books.google.com/books?id=uMveEAAAQBAJ&printsec=frontcover&dq=intitle:Uma+noite,+Markovitch+inauthor:Ayelet+Gundar+Goshen&hl=&cd=8&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=uMveEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=uMveEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.49,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.49,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=uMveEAAAQBAJ&rdid=book-uMveEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11490000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11490000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Svegliare_i_leoni-sample-epub.acsm?id=uMveEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Svegliare_i_leoni-sample-pdf.acsm?id=uMveEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=uMveEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Svegliare i leoni è un romanzo che corre sul filo della suspense, coinvolgendo il lettore in una riflessione sulla fragilità dei princìpi morali, sulla vergogna e sui desideri proibiti che si celano in ognuno di noi; un testo potente, ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ut3zEAAAQBAJ",
+      "etag": "EAp6a9FEFzQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ut3zEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Une famille américaine",
+        "authors": [
+          "Ayelet Gundar-Goshen"
+        ],
+        "publisher": "Presses de la Cité",
+        "publishedDate": "2024-03-14",
+        "description": "Une femme retrace le fil des événements ayant conduit à la tragédie qui s'est abattue sur sa famille. Lilach a tout pour elle : une belle maison au coeur de la Silicon Valley, un mari aimant et riche et un fils adolescent, Adam. Le couple, d'origine israélienne, vit en Californie depuis si longtemps qu'il se sent presque américain. Mais un terrible attentat dans une synagogue voisine ébranle leur sentiment de sécurité et Adam, de nature introvertie et solitaire, rejoint bientôt le groupe de krav-maga du charismatique Ouri. Peu de temps après, la tragédie frappe de nouveau : un jeune homme noir meurt lors d'une fête. Adam, qui pourtant y assistait, prétend ne pas connaître la victime. Tandis que les tensions raciales s'enflamment au sein de la communauté, Lilach commence à remettre en question tout ce qu'elle croyait savoir sur son fils. Dans ce nouveau roman, Ayelet Gundar-Goshen analyse la complexité des relations au sein d'une famille, d'une communauté, d'un pays qui n'est pas le pays natal, et questionne une nouvelle fois le mensonge qui va mener ici à une terrible trahison.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9782258200692"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "2258200695"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 292,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ut3zEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ut3zEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=ut3zEAAAQBAJ&dq=intitle:Uma+noite,+Markovitch+inauthor:Ayelet+Gundar+Goshen&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ut3zEAAAQBAJ&dq=intitle:Uma+noite,+Markovitch+inauthor:Ayelet+Gundar+Goshen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Une_famille_am%C3%A9ricaine.html?hl=&id=ut3zEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ut3zEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Dans ce nouveau roman, Ayelet Gundar-Goshen analyse la complexité des relations au sein d&#39;une famille, d&#39;une communauté, d&#39;un pays qui n&#39;est pas le pays natal, et questionne une nouvelle fois le mensonge qui va mener ici à une terrible ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "cn2bDwAAQBAJ",
+      "etag": "1Lr+cqXYxCg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/cn2bDwAAQBAJ",
+      "volumeInfo": {
+        "title": "La menteuse et la ville",
+        "authors": [
+          "Ayelet Gundar-Goshen"
+        ],
+        "publisher": "Presses de la Cité",
+        "publishedDate": "2019-08-22",
+        "description": "\" Il y a des gens à qui sied la vérité et d'autres que le mensonge embellit. \" Nymphea porte un nom de fleur mais son quotidien est loin d'être rose. À dix-sept ans, elle traîne ses complexes et souffre d'une vie insignifiante, où rien ne lui arrive jamais. En vendant des glaces pendant l'été, elle espère enfin sentir souffler le vent de l'aventure. Mais rien ne se passe... Jusqu'au jour où Avishaï Milner, chanteur populaire sur le retour, franchit le seuil de son échoppe. Pressé et méprisant, le play-boy déchu agresse verbalement Nymphea, puis la poursuit dans l'arrière-cour où elle s'est enfuie. Lorsqu'il la saisit par le bras, elle hurle et, l'instant d'après, toute la ville est là. En quelques secondes, la jeune fille récrit l'histoire, et Avishaï se retrouve en garde à vue pour tentative de viol sur mineure. Quant à la pseudo-victime, elle est propulsée au rang d'icône, Cendrillon en croisade contre les violences masculines. Pendant ce temps, une autre femme est elle aussi entraînée dans un mensonge dont elle ne mesure pas encore les retombées : Raymonde, vieille juive issue de l'immigration marocaine en Israël, prend l'identité de Rivka, sa meilleure amie, rescapée des camps... Fidèle au thème qu'elle ne cesse de sonder de livre en livre – le mensonge et la façon dont il referme ses griffes sur des individus même dépourvus de mauvaises intentions –, Ayelet Gundar-Goshen signe ici une fable urbaine subversive, caustique et tendre à la fois, aux mille et un retournements de situation. Le témoignage d'une littérature israélienne vivace, libre et engagée.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9782258162594"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "2258162599"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 249,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=cn2bDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=cn2bDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=cn2bDwAAQBAJ&dq=intitle:Uma+noite,+Markovitch+inauthor:Ayelet+Gundar+Goshen&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=cn2bDwAAQBAJ&dq=intitle:Uma+noite,+Markovitch+inauthor:Ayelet+Gundar+Goshen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/La_menteuse_et_la_ville.html?hl=&id=cn2bDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=cn2bDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Pendant ce temps, une autre femme est elle aussi entraînée dans un mensonge dont elle ne mesure pas encore les retombées : Raymonde, vieille juive issue de l&#39;immigration marocaine en Israël, prend l&#39;identité de Rivka, sa meilleure amie ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7BtozgEACAAJ",
+      "etag": "XwEK7XRreSI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7BtozgEACAAJ",
+      "volumeInfo": {
+        "title": "Wo der Wolf lauert",
+        "authors": [
+          "Ayelet Gundar-Goshen"
+        ],
+        "publishedDate": "2021-07-13",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "3036958495"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9783036958491"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 352,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "de",
+        "previewLink": "http://books.google.com/books?id=7BtozgEACAAJ&dq=intitle:Uma+noite,+Markovitch+inauthor:Ayelet+Gundar+Goshen&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=7BtozgEACAAJ&dq=intitle:Uma+noite,+Markovitch+inauthor:Ayelet+Gundar+Goshen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Wo_der_Wolf_lauert.html?hl=&id=7BtozgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7BtozgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Der Schauplatz des neuen Romans von Ayelet Gundar-Goshen (zuletzt &quot;Lügnerin&quot;, ID-A 48/17), Jahrgang 1982, ist Kalifornien, wo die israelische Autorin und Psychologin selbst einige Zeit wohnte."
+      }
+    }
+  ]
+}

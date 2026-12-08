@@ -1,0 +1,136 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "nW-PDwAAQBAJ",
+      "etag": "2fhHYlXthsg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nW-PDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Agora e sempre",
+        "authors": [
+          "Judith McNaught"
+        ],
+        "publisher": "Editora Bertrand Brasil",
+        "publishedDate": "2019-04-15",
+        "description": "O premiado romance histórico da autora best-seller Judith McNaught com orelha assinada por Carina Rissi. Após perder os pais em um trágico acidente, Victoria Elizabeth Seaton é enviada para a Inglaterra, onde se espera que reivindique seu lugar de direito na sociedade inglesa. Assim que chega à suntuosa propriedade de Jason Fielding, ela é vista por seu tio Charles como a mulher perfeita para o sobrinho. Assustada com a má fama do marquês de Wakefield, Tory jamais pensaria que sob a frieza e a amargura de Jason haveria lembranças de um passado doloroso a atormentá-lo. Ele, por sua vez, acredita ser incapaz de amar de verdade, quem quer que seja. Juntos, Victoria e Jason descobrirão até que ponto se pode conter um coração que quer se entregar e todos os obstáculos que só um amor verdadeiro é capaz de vencer.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788528624052"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8528624056"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 430,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.6.6.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=nW-PDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=nW-PDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=nW-PDwAAQBAJ&dq=intitle:Agora+e+sempre+inauthor:Judith+Mcnaught&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=nW-PDwAAQBAJ&dq=intitle:Agora+e+sempre+inauthor:Judith+Mcnaught&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Agora_e_sempre.html?hl=&id=nW-PDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nW-PDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O premiado romance histórico da autora best-seller Judith McNaught com orelha assinada por Carina Rissi."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "0sOtGwAACAAJ",
+      "etag": "XLah+wVfv5k",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0sOtGwAACAAJ",
+      "volumeInfo": {
+        "title": "Agora e sempre",
+        "authors": [
+          "Judith McNaught"
+        ],
+        "publishedDate": "1998",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8571236232"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788571236233"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 351,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=0sOtGwAACAAJ&dq=intitle:Agora+e+sempre+inauthor:Judith+Mcnaught&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=0sOtGwAACAAJ&dq=intitle:Agora+e+sempre+inauthor:Judith+Mcnaught&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Agora_e_sempre.html?hl=&id=0sOtGwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0sOtGwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

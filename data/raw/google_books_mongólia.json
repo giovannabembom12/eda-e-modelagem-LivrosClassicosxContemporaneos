@@ -1,0 +1,203 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "hrddAAAAMAAJ",
+      "etag": "fno0tv2rUfI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hrddAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Mongólia",
+        "subtitle": "",
+        "authors": [
+          "Bernardo Carvalho"
+        ],
+        "publisher": "Companhia Das Letras",
+        "publishedDate": "2003",
+        "description": "Sobre Nove noites : \"Bernardo Carvalho confirma-se como grande mestre do romance.\" Wilson Martins - O Globo",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015061751783"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 204,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.5.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=hrddAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=hrddAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=hrddAAAAMAAJ&q=intitle:Mong%C3%B3lia+inauthor:Bernardo+Carvalho&dq=intitle:Mong%C3%B3lia+inauthor:Bernardo+Carvalho&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=hrddAAAAMAAJ&dq=intitle:Mong%C3%B3lia+inauthor:Bernardo+Carvalho&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Mong%C3%B3lia.html?hl=&id=hrddAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hrddAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Sobre Nove noites : &quot;Bernardo Carvalho confirma-se como grande mestre do romance.&quot; Wilson Martins - O Globo"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_rot0gEACAAJ",
+      "etag": "d8hRsdW277A",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_rot0gEACAAJ",
+      "volumeInfo": {
+        "title": "Mongólia",
+        "subtitle": "romance",
+        "authors": [
+          "Bernardo Carvalho"
+        ],
+        "publishedDate": "2003",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9727950728"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789727950720"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Mongolia"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=_rot0gEACAAJ&dq=intitle:Mong%C3%B3lia+inauthor:Bernardo+Carvalho&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=_rot0gEACAAJ&dq=intitle:Mong%C3%B3lia+inauthor:Bernardo+Carvalho&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Mong%C3%B3lia.html?hl=&id=_rot0gEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_rot0gEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "0PVkGQAACAAJ",
+      "etag": "BmBxPkR6cHw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0PVkGQAACAAJ",
+      "volumeInfo": {
+        "title": "Mongólia",
+        "subtitle": "Roman",
+        "authors": [
+          "Bernardo Carvalho"
+        ],
+        "publishedDate": "2007",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "3630871739"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9783630871738"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 220,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=0PVkGQAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=0PVkGQAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "de",
+        "previewLink": "http://books.google.com/books?id=0PVkGQAACAAJ&dq=intitle:Mong%C3%B3lia+inauthor:Bernardo+Carvalho&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=0PVkGQAACAAJ&dq=intitle:Mong%C3%B3lia+inauthor:Bernardo+Carvalho&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Mong%C3%B3lia.html?hl=&id=0PVkGQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0PVkGQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

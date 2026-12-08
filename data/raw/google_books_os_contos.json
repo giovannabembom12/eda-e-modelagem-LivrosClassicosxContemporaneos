@@ -1,0 +1,772 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 13,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "kFFyDwAAQBAJ",
+      "etag": "mvCmrL2x2uA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kFFyDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Os contos",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2018-12-10",
+        "description": "Os contos completos da grande escritora Lygia Fagundes Telles são reunidos pela primeira vez em um único volume. Lygia Fagundes Telles é considerada pela crítica uma das maiores escritoras brasileiras e, sobretudo, uma contista extraordinária. Pela primeira vez, o leitor tem acesso à mais completa antologia de contos da autora, em uma edição especial que inclui, além de suas principais coletâneas, diversos escritos esparsos, há tempos fora de catálogo. Dos primeiros contos, concebidos na juventude, até sua produção mais madura, Lygia exibe sua maestria na narrativa curta, sempre com sensibilidade e sutileza, em textos impecáveis. \"Lygia Fagundes Telles sempre teve o alto mérito de obter, no romance e no conto, a limpidez adequada a uma visão que penetra e revela, sem recurso a qualquer truque ou traço carregado, na linguagem ou na caracterização.\" — Antonio Candido \"Essas pequenas obras-primas, de tão fremente inquietação íntima e que exalam um desespero tão profundo, ganham a clássica serenidade das formas de arte definitivas.\" — Paulo Rónai",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788554513078"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "855451307X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 823,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=kFFyDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=kFFyDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=kFFyDwAAQBAJ&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=kFFyDwAAQBAJ&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Os_contos.html?hl=&id=kFFyDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kFFyDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Os contos completos da grande escritora Lygia Fagundes Telles são reunidos pela primeira vez em um único volume."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "XZJTNAEACAAJ",
+      "etag": "hiGYrcOLaGY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/XZJTNAEACAAJ",
+      "volumeInfo": {
+        "title": "Os melhores contos [de] Lygia Fagundes Telles",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1985",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:683975375"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 183,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=XZJTNAEACAAJ&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=XZJTNAEACAAJ&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Os_melhores_contos_de_Lygia_Fagundes_Tel.html?hl=&id=XZJTNAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=XZJTNAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "GJp1pwAACAAJ",
+      "etag": "wGuFBy0Q0/0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/GJp1pwAACAAJ",
+      "volumeInfo": {
+        "title": "Lygia Fagundes Telles",
+        "authors": [
+          "Lygia Fagundes Telles",
+          "Eduardo Portella"
+        ],
+        "publishedDate": "1985",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:721355426"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 183,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=GJp1pwAACAAJ&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=GJp1pwAACAAJ&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Lygia_Fagundes_Telles.html?hl=&id=GJp1pwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=GJp1pwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "UtzuAAAAMAAJ",
+      "etag": "g5TzJrSLUuE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UtzuAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Os melhores contos",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1983",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "IND:30000067358097"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 180,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=UtzuAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=UtzuAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=UtzuAAAAMAAJ&q=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=UtzuAAAAMAAJ&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Os_melhores_contos.html?hl=&id=UtzuAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UtzuAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Lygia \u003cb\u003eFagundes Telles\u003c/b\u003e Eduardo Portella. mc Melhores \u003cb\u003eContos\u003c/b\u003e Lygia \u003cb\u003eFagundes Telles\u003c/b\u003e 3 0000 067 358 097 &quot; A narrativa de Lygia \u003cb\u003eFagundes Telles\u003c/b\u003e cresceu , sem necessitar se alongar . Cresceu por dentro . Embora tenha demonstrado indiscutível&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "B10w0AEACAAJ",
+      "etag": "lnh31Wr2HME",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/B10w0AEACAAJ",
+      "volumeInfo": {
+        "title": "Lygia Fagundes Telles",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1997",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1035887578"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=B10w0AEACAAJ&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=B10w0AEACAAJ&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Lygia_Fagundes_Telles.html?hl=&id=B10w0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=B10w0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Ws_uAAAAMAAJ",
+      "etag": "T1NOpROcQyc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Ws_uAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Os mortos",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1963",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "IND:39000000296728"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 62,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Ws_uAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Ws_uAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Ws_uAAAAMAAJ&q=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Ws_uAAAAMAAJ&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Os_mortos.html?hl=&id=Ws_uAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Ws_uAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Lygia \u003cb\u003eFagundes Telles\u003c/b\u003e. LYGIA \u003cb\u003eFAGUNDES TELLES\u003c/b\u003e E A SUA OBRA Lygia \u003cb\u003eFagundes Telles\u003c/b\u003e ... \u003cb\u003econtos\u003c/b\u003e a operária acidentada que , no delirio da agonia , revia as tapas de ... \u003cb\u003econto\u003c/b\u003e , mas abordava muitas variantes do género , ( evitando apenas as&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "W9SywgEACAAJ",
+      "etag": "sHPi/x1/ExU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/W9SywgEACAAJ",
+      "volumeInfo": {
+        "title": "A caçada",
+        "subtitle": "e outros contos de Lygia Fagundes Telles",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "2016",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "LCCN:2018344607"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 162,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=W9SywgEACAAJ&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=W9SywgEACAAJ&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_ca%C3%A7ada.html?hl=&id=W9SywgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=W9SywgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7DRsmgEACAAJ",
+      "etag": "VA4G2E55iKU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7DRsmgEACAAJ",
+      "volumeInfo": {
+        "title": "Antes do baile verde",
+        "subtitle": "contos de Lygia Fagundes Telles",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1970",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:15111389"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 141,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=7DRsmgEACAAJ&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=7DRsmgEACAAJ&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Antes_do_baile_verde.html?hl=&id=7DRsmgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7DRsmgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "UtzuAAAAMAAJ",
+      "etag": "k8ELLQ+t5V0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UtzuAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Os melhores contos",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1983",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "IND:30000067358097"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 180,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=UtzuAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=UtzuAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=UtzuAAAAMAAJ&q=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=UtzuAAAAMAAJ&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Os_melhores_contos.html?hl=&id=UtzuAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UtzuAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "tRcm0QEACAAJ",
+      "etag": "iEu+iqoAzJg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/tRcm0QEACAAJ",
+      "volumeInfo": {
+        "title": "Lygia Fagundes Telles",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1980",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:816812208"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=tRcm0QEACAAJ&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=tRcm0QEACAAJ&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Lygia_Fagundes_Telles.html?hl=&id=tRcm0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=tRcm0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "He0rzAEACAAJ",
+      "etag": "S3C/+BKd5a0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/He0rzAEACAAJ",
+      "volumeInfo": {
+        "title": "Os melhores contos",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1988",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1126629460"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=He0rzAEACAAJ&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=He0rzAEACAAJ&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Os_melhores_contos.html?hl=&id=He0rzAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=He0rzAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vMgtAAAAYAAJ",
+      "etag": "WI9OkKveqaQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vMgtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Lygia Fagundes Telles",
+        "subtitle": "seleção de textos, notas, estudos biográfico, histórico e crítico e exercícios",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1980",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173027897831"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 116,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=vMgtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=vMgtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=vMgtAAAAYAAJ&q=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=vMgtAAAAYAAJ&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Lygia_Fagundes_Telles.html?hl=&id=vMgtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vMgtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "0jdbQwAACAAJ",
+      "etag": "g1bmcQbSN9g",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0jdbQwAACAAJ",
+      "volumeInfo": {
+        "title": "Lygia Fagundes Telles. O Jardim selvagem",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1965",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:460486241"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 189,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=0jdbQwAACAAJ&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=0jdbQwAACAAJ&dq=intitle:Os+contos+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Lygia_Fagundes_Telles_O_Jardim_selvagem.html?hl=&id=0jdbQwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0jdbQwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

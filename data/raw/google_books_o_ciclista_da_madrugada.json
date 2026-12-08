@@ -1,0 +1,67 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "7frRQgAACAAJ",
+      "etag": "Zh5yD/Hpx28",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7frRQgAACAAJ",
+      "volumeInfo": {
+        "title": "O ciclista da madrugada e outras crônicas",
+        "authors": [
+          "Arnaldo Bloch"
+        ],
+        "publishedDate": "2009",
+        "description": "Neste livro, Arnaldo Bloch descreve desde os detalhes mínimos do cotidiano às mais relevantes questões nacionais. Bloch tece uma rede de referências que resgatam uma importante função da crônica social - lembrar a todos o enorme valor do dia a dia.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8501089028"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501089021"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 221,
+        "printType": "BOOK",
+        "categories": [
+          "Short stories, Brazilian"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=7frRQgAACAAJ&dq=intitle:O+ciclista+da+madrugada+inauthor:Arnaldo+Bloch&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=7frRQgAACAAJ&dq=intitle:O+ciclista+da+madrugada+inauthor:Arnaldo+Bloch&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_ciclista_da_madrugada_e_outras_cr%C3%B4nic.html?hl=&id=7frRQgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7frRQgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

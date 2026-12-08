@@ -1,0 +1,337 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 4,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "UhHpDQAAQBAJ",
+      "etag": "mfgYiQGj1Vo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UhHpDQAAQBAJ",
+      "volumeInfo": {
+        "title": "A Cabana",
+        "authors": [
+          "William P. Young"
+        ],
+        "publisher": "Editora Arqueiro",
+        "publishedDate": "2017-03-10",
+        "description": "Durante uma viagem de fim de semana, a filha mais nova de Mack Allen Phillips é raptada e evidências de que ela foi brutalmente assassinada são encontradas numa velha cabana. Após quatro anos vivendo numa tristeza profunda causada pela culpa e pela saudade da menina, Mack recebe um estranho bilhete, aparentemente escrito por Deus, convidando-o a voltar à cabana onde acontecera a tragédia. Apesar de desconfiado, ele vai ao local numa tarde de inverno e adentra passo a passo o cenário de seu mais terrível pesadelo. Mas o que ele encontra lá muda o seu destino para sempre. Em um mundo cruel e injusto, A cabana levanta um questionamento atemporal: se Deus é tão poderoso, por que não faz nada para amenizar nosso sofrimento? As respostas que Mack encontra vão surpreender você e podem transformar sua vida de maneira tão profunda quanto transformaram a dele. Você vai querer partilhar esse livro com todas as pessoas que ama. Essa edição especial inclui um texto inédito do autor, relembrando os 10 anos de sucesso que marcaram a trajetória do livro e contando detalhes da gravação do filme. Além disso, traz um caderno de fotos com cenas da adaptação desta emocionante história para as telas do cinema.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580416916"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580416914"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 286,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.99.88.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=UhHpDQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=UhHpDQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=UhHpDQAAQBAJ&pg=PT10&dq=intitle:A+cabana+inauthor:William+P.+Young%3B+Alves+Calado&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=UhHpDQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=UhHpDQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.15,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=UhHpDQAAQBAJ&rdid=book-UhHpDQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6150000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Cabana-sample-epub.acsm?id=UhHpDQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UhHpDQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "William \u003cb\u003eP\u003c/b\u003e. \u003cb\u003eYoung\u003c/b\u003e. Y71c 16-38286 CIP - BRASIL . CATALOGAÇÃO NA PUBLICAÇÃO SINDICATO NACIONAL DOS EDITORES DE LIVROS , RJ \u003cb\u003eYoung\u003c/b\u003e , William \u003cb\u003ePaul\u003c/b\u003e , 1955- A \u003cb\u003eCabana\u003c/b\u003e [ recurso eletrônico ] / William \u003cb\u003ePaul Young\u003c/b\u003e ; [ tradução de \u003cb\u003eAlves Calado\u003c/b\u003e ]&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "845RPgAACAAJ",
+      "etag": "Hy+B7DiaKMk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/845RPgAACAAJ",
+      "volumeInfo": {
+        "title": "A Cabana",
+        "authors": [
+          "William P. Young",
+          "Alves Calado"
+        ],
+        "publisher": "amanda zogis",
+        "publishedDate": "2008",
+        "description": "A filha mais nova de Mackenzie Allen Philip foi raptada durante as férias em família e há evidências de que ela foi brutalmente assassinada e abandonada numa cabana. Quatro anos mais tarde, Mack recebe uma nota suspeita, aparentemente vinda de Deus, convidando-o para voltar àquela cabana e passar o fim de semana. Ignorando alertas de que poderia ser uma cilada, ele segue numa tarde de inverno e volta ao cenário de seu pior pesadelo. O que encontra lá pode mudar sua vida para sempre.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8599296361"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788599296363"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 236,
+        "printType": "BOOK",
+        "categories": [
+          "Life change events"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 22,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=845RPgAACAAJ&dq=intitle:A+cabana+inauthor:William+P.+Young%3B+Alves+Calado&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=845RPgAACAAJ&dq=intitle:A+cabana+inauthor:William+P.+Young%3B+Alves+Calado&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_Cabana.html?hl=&id=845RPgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=845RPgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "dw30zwEACAAJ",
+      "etag": "z4c076+PZDk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/dw30zwEACAAJ",
+      "volumeInfo": {
+        "title": "A cabana",
+        "authors": [
+          "William Paul Young"
+        ],
+        "publishedDate": "2017-02",
+        "description": "\"Best-seller mundial, A cabana já vendeu mais de 4 milhões de livros no Brasil. “Esta história deve ser lida como se fosse uma oração – a melhor forma de oração, cheia de ternura, amor, transparência e surpresas. Se você tiver que escolher apenas um livro de ficção para ler este ano, leia A cabana.” – Mike Morrell Publicado nos Estados Unidos por uma editora pequena, A cabana se revelou um desses livros raros que, a partir do entusiasmo e da indicação dos leitores, se tornam um fenômeno de público – com quase 20 milhões de exemplares vendidos no mundo – e de imprensa. Durante uma viagem de fim de semana, a filha mais nova de Mack Allen Phillips é raptada e evidências de que ela foi brutalmente assassinada são encontradas numa velha cabana. Após quatro anos vivendo numa tristeza profunda causada pela culpa e pela saudade da menina, Mack recebe um estranho bilhete, aparentemente escrito por Deus, convidando-o a voltar à cabana onde acontecera a tragédia. Apesar de desconfiado, ele vai ao local numa tarde de inverno e adentra passo a passo o cenário de seu mais terrível pesadelo. Mas o que ele encontra lá muda o seu destino para sempre. Em um mundo cruel e injusto, A cabana levanta um questionamento atemporal: se Deus é tão poderoso, por que não faz nada para amenizar nosso sofrimento? As respostas que Mack encontra vão surpreender você e podem transformar sua vida de maneira tão profunda quanto transformaram a dele. Você vai querer partilhar este livro com todas as pessoas que ama. Esta edição especial inclui um texto inédito do autor, relembrando os 10 anos de sucesso que marcaram a trajetória do livro e contando detalhes da gravação do filme. Além disso, traz um caderno de fotos com cenas da adaptação desta emocionante história para as telas do cinema.\"",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8580416345"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580416343"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=dw30zwEACAAJ&dq=intitle:A+cabana+inauthor:William+P.+Young%3B+Alves+Calado&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=dw30zwEACAAJ&dq=intitle:A+cabana+inauthor:William+P.+Young%3B+Alves+Calado&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_cabana.html?hl=&id=dw30zwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=dw30zwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Best-seller mundial, A cabana já vendeu mais de 4 milhões de livros no Brasil. “Esta história deve ser lida como se fosse uma oração – a melhor forma de oração, cheia de ternura, amor, transparência e surpresas."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "UhHpDQAAQBAJ",
+      "etag": "NqrCpnajxmo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UhHpDQAAQBAJ",
+      "volumeInfo": {
+        "title": "A Cabana",
+        "authors": [
+          "William P. Young"
+        ],
+        "publisher": "Editora Arqueiro",
+        "publishedDate": "2017-03-10",
+        "description": "Durante uma viagem de fim de semana, a filha mais nova de Mack Allen Phillips é raptada e evidências de que ela foi brutalmente assassinada são encontradas numa velha cabana. Após quatro anos vivendo numa tristeza profunda causada pela culpa e pela saudade da menina, Mack recebe um estranho bilhete, aparentemente escrito por Deus, convidando-o a voltar à cabana onde acontecera a tragédia. Apesar de desconfiado, ele vai ao local numa tarde de inverno e adentra passo a passo o cenário de seu mais terrível pesadelo. Mas o que ele encontra lá muda o seu destino para sempre. Em um mundo cruel e injusto, A cabana levanta um questionamento atemporal: se Deus é tão poderoso, por que não faz nada para amenizar nosso sofrimento? As respostas que Mack encontra vão surpreender você e podem transformar sua vida de maneira tão profunda quanto transformaram a dele. Você vai querer partilhar esse livro com todas as pessoas que ama. Essa edição especial inclui um texto inédito do autor, relembrando os 10 anos de sucesso que marcaram a trajetória do livro e contando detalhes da gravação do filme. Além disso, traz um caderno de fotos com cenas da adaptação desta emocionante história para as telas do cinema.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580416916"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580416914"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 286,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.99.88.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=UhHpDQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=UhHpDQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=UhHpDQAAQBAJ&printsec=frontcover&dq=intitle:A+cabana+inauthor:William+P.+Young%3B+Alves+Calado&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=UhHpDQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=UhHpDQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.15,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=UhHpDQAAQBAJ&rdid=book-UhHpDQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6150000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Cabana-sample-epub.acsm?id=UhHpDQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UhHpDQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Mas o que ele encontra lá muda o seu destino para sempre. Em um mundo cruel e injusto, A cabana levanta um questionamento atemporal: se Deus é tão poderoso, por que não faz nada para amenizar nosso sofrimento?"
+      }
+    }
+  ]
+}

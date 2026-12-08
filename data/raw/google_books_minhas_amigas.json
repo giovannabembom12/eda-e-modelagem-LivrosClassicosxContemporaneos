@@ -1,0 +1,204 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "06ZU8GR6-4QC",
+      "etag": "Q89So2900hQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/06ZU8GR6-4QC",
+      "volumeInfo": {
+        "title": "Minhas amigas",
+        "subtitle": "Retratos afetivos",
+        "authors": [
+          "Joaquim Ferreira dos Santos"
+        ],
+        "publisher": "Objetiva",
+        "publishedDate": "2012-05-02",
+        "description": "Cem amigas do cronista, reais ou ficcionais, são as protagonistas deste livro de retratos afetivos. A partir da anotação de histórias, recolhidas em almoços, jantares, happy hours, cafés ou encontros casuais, Joaquim Ferreira dos Santos traça aqui um panorama terno e divertido das mulheres que cativou. Daquela que tem pânico de usar a calcinha errada no encontro certo, à outra que, linda e cortejada até por presidente da República, mas que na verdade vive só, suas melhores amigas e conhecidas estão todas afetivamente retratadas aqui, com seus desejos e medos, alegrias e tristezas, comédias e dramas cotidianos.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788539003716"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8539003716"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 131,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.19.21.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=06ZU8GR6-4QC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=06ZU8GR6-4QC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=06ZU8GR6-4QC&dq=intitle:Minhas+amigas+inauthor:Joaquim+Ferreira+dos+Santos&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=06ZU8GR6-4QC&dq=intitle:Minhas+amigas+inauthor:Joaquim+Ferreira+dos+Santos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Minhas_amigas.html?hl=&id=06ZU8GR6-4QC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=06ZU8GR6-4QC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A partir da anotação de histórias, recolhidas em almoços, jantares, happy hours, cafés ou encontros casuais, Joaquim Ferreira dos Santos traça aqui um panorama terno e divertido das mulheres que cativou."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "O7h6zgEACAAJ",
+      "etag": "JZpzK15jxBc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/O7h6zgEACAAJ",
+      "volumeInfo": {
+        "title": "Meninas Do Rio",
+        "authors": [
+          "Joaquim Ferreira dos Santos"
+        ],
+        "publishedDate": "2016",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1249945502"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "categories": [
+          "Portrait photography"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=O7h6zgEACAAJ&dq=intitle:Minhas+amigas+inauthor:Joaquim+Ferreira+dos+Santos&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=O7h6zgEACAAJ&dq=intitle:Minhas+amigas+inauthor:Joaquim+Ferreira+dos+Santos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Meninas_Do_Rio.html?hl=&id=O7h6zgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=O7h6zgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "n2PzwAEACAAJ",
+      "etag": "/CYRQvSEty0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/n2PzwAEACAAJ",
+      "volumeInfo": {
+        "title": "Leila Diniz",
+        "authors": [
+          "Joaquim Ferreira dos Santos"
+        ],
+        "publishedDate": "2008",
+        "description": "A história da mulher brasileira não pode ser escrita sem um capítulo inteiro dedicado a Leila Diniz (1945-72). FIlha de um líder do Partido Comunista, ela foi protagonista da primeira produção de novela da Globo, em 1965; participou no cinema das comédias de Domingos Oliveira e dos filmes experimentais de Nelson Pereira dos Santos, no ciclo do desbunde. NO teatro, estava na revista tropicalista Tem banana na banda. Leila teve um currículo de realizações artísticas expressivas em sua curta trajetória de 27 anos, mas nada se compara à contribuição que deixou para a história do comportamento feminino. COm sua espontaneidade e alegria, convicta na dedicação de se mover apenas pelo prazer e pela liberdade, ela ajudou a traçar um novo papel para a mulher na sociedade brasileira. SEmpre sem discurso, sem palavras de ordem, sem colocar o homem como inimigo do projeto. É nesse contexto, de uma autêntica revolucionária, sobrevivente também de uma infância dramática, que o jornalista Joaquim Ferreira dos Santos apresenta a biografia da atriz, em um novo lançamento da coleção Perfis Brasileiros, coordenada por Elio Gaspari e Lilia M. SChwarcz. DEsde a adolescência, em que Leila perambula pelos bares de Copacabana e Ipanema, até os dias em que foi julgada, num programa de TV, e condenada como nociva à sociedade, o autor conta as grandes passagens da vida da atriz. Na célebre entrevista concedida ao Pasquim (1969), figura de toalha amarrada na cabeça, escandalizando a sociedade e o governo militar por seus inúmeros palavrões e suas posições avançadas sobre sexo e comportamento. EM 1971, grávida, mostra a barriga na praia, mudando a moda e os modos. NO teatro rebolado, vestia-se de vedete, maiô cheio de plumas. Abandonada pelas feministas, tachada de alienada pela esquerda e de vagabunda pela direita, Leila foi afastada da TV Globo, porque no entender da autora Janete Clair não havia papel de prostituta nas novelas seguintes. SEm trabalho, aceitou o convite para participar de um festival de cinema na Austrália. NA volta, morreu num acidente de avião, deixando uma filha de sete meses e o Brasil de luto. Um extenso caderno de fotos, e uma cronologia com os principais acontecimentos no Brasil e no mundo, mostram tudo sobre a \"moça que\", nas palavras de Carlos Drummond de Andrade, \"sem discurso nem requerimento soltou as mulheres de vinte anos presas ao tronco de uma especial escravidão\".",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8535913351"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535913354"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 286,
+        "printType": "BOOK",
+        "categories": [
+          "Actors"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=n2PzwAEACAAJ&dq=intitle:Minhas+amigas+inauthor:Joaquim+Ferreira+dos+Santos&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=n2PzwAEACAAJ&dq=intitle:Minhas+amigas+inauthor:Joaquim+Ferreira+dos+Santos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Leila_Diniz.html?hl=&id=n2PzwAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=n2PzwAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

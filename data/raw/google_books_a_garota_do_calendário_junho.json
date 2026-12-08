@@ -1,0 +1,81 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "kA3mDAAAQBAJ",
+      "etag": "Jt/DZZlLB7M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kA3mDAAAQBAJ",
+      "volumeInfo": {
+        "title": "A garota do calendário: Junho",
+        "authors": [
+          "Audrey Carlan"
+        ],
+        "publisher": "Verus Editora",
+        "publishedDate": "2016-08-19",
+        "description": "É o sexto mês de trabalho de Mia Saunders, o que significa que ela ainda precisa de dinheiro. Neste volume da surpreendente série que já vendeu mais de 3 milhões de exemplares nos Estados Unidos, ela vai passar junho em Washington com Warren, um coroa rico que precisa de uma mulher a seu lado para tratar com políticos e investidores. A missão de Mia é simples: apenas acompanhar o ricaço; o acordo deles não envolve sexo. Dinheiro fácil. Parte do plano é manter o coração selado e os olhos na recompensa. Ao menos era assim que deveria ser... até Mia conhecer Aaron, o filho de seu cliente.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788576865490"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8576865491"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 176,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.24.25.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=kA3mDAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=kA3mDAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=kA3mDAAAQBAJ&pg=PT2&dq=intitle:A+garota+do+calend%C3%A1rio:+Junho+inauthor:Audrey+Carlan%3B+Andreia+Barboza&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=kA3mDAAAQBAJ&dq=intitle:A+garota+do+calend%C3%A1rio:+Junho+inauthor:Audrey+Carlan%3B+Andreia+Barboza&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_garota_do_calend%C3%A1rio_Junho.html?hl=&id=kA3mDAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_garota_do_calend%C3%A1rio_Junho-sample-epub.acsm?id=kA3mDAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_garota_do_calend%C3%A1rio_Junho-sample-pdf.acsm?id=kA3mDAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kA3mDAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Audrey \u003cb\u003eCarlan\u003c/b\u003e. Editora Raïssa Castro Coordenadora editorial Ana Paula Gomes Copidesque Lígia Alves Revisão Maria Lúcia A. Maier Capa e projeto gráfico André S. Tavares da Silva Diagramação Daiane Cristina ... \u003cb\u003eBarboza\u003c/b\u003e, \u003cb\u003eAndréia\u003c/b\u003e. II."
+      }
+    }
+  ]
+}

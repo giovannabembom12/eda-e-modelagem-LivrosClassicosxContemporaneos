@@ -1,0 +1,373 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 6,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "HSw0swEACAAJ",
+      "etag": "Zf/fzqx7ASg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/HSw0swEACAAJ",
+      "volumeInfo": {
+        "title": "O Homem Nu",
+        "authors": [
+          "Fernando Tavares Sabino"
+        ],
+        "publishedDate": "1960",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1003196225"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 190,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=HSw0swEACAAJ&dq=intitle:O+homem+nu+inauthor:Fernando+Sabino&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=HSw0swEACAAJ&dq=intitle:O+homem+nu+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_Homem_Nu.html?hl=&id=HSw0swEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=HSw0swEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "4BYKAQAAIAAJ",
+      "etag": "Nf1P0+lOJPY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/4BYKAQAAIAAJ",
+      "volumeInfo": {
+        "title": "O homem nu",
+        "authors": [
+          "Fernando Tavares Sabino"
+        ],
+        "publishedDate": "1977",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UCAL:B3173168"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 204,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=4BYKAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=4BYKAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=4BYKAQAAIAAJ&q=intitle:O+homem+nu+inauthor:Fernando+Sabino&dq=intitle:O+homem+nu+inauthor:Fernando+Sabino&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=4BYKAQAAIAAJ&dq=intitle:O+homem+nu+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_homem_nu.html?hl=&id=4BYKAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=4BYKAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eSabino\u003c/b\u003e , Fernando , 1923 S121h O \u003cb\u003eHomem Nu\u003c/b\u003e . 15a ed . Rio de Janeiro , Re- cord | 1977 | 76-0543 189p . 21cm . 1. Crônicas brasileiras . I. Título CDD - 869.93 CDU - 869.0 ( 81 ) -94 DISTRIBUIDORA RECORD DE SERVIÇOS DE IMPRENSA S / A&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "etkQAQAAMAAJ",
+      "etag": "ZuMuXGR1874",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/etkQAQAAMAAJ",
+      "volumeInfo": {
+        "title": "O homen nu",
+        "authors": [
+          "Fernando Tavares Sabino"
+        ],
+        "publishedDate": "1968",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "WISC:89005547849"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 210,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=etkQAQAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=etkQAQAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=etkQAQAAMAAJ&q=intitle:O+homem+nu+inauthor:Fernando+Sabino&dq=intitle:O+homem+nu+inauthor:Fernando+Sabino&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=etkQAQAAMAAJ&dq=intitle:O+homem+nu+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_homen_nu.html?hl=&id=etkQAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=etkQAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Fernando Tavares \u003cb\u003eSabino\u003c/b\u003e. ГЕПNADO \u003cb\u003eSABINO HOMEM NU\u003c/b\u003e 7a EDIÇÃO O \u003cb\u003eHOMEM NU\u003c/b\u003e Um \u003cb\u003ehomem\u003c/b\u003e que se vê do lado."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "NKFWmQEACAAJ",
+      "etag": "ij5LLWzoKdc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/NKFWmQEACAAJ",
+      "volumeInfo": {
+        "title": "O homem nu",
+        "authors": [
+          "Fernando Sabino"
+        ],
+        "publishedDate": "1971",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:6660753"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 189,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=NKFWmQEACAAJ&dq=intitle:O+homem+nu+inauthor:Fernando+Sabino&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=NKFWmQEACAAJ&dq=intitle:O+homem+nu+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_homem_nu.html?hl=&id=NKFWmQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=NKFWmQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "WpEtAAAAYAAJ",
+      "etag": "Iimbskxilk0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WpEtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "O homem feito",
+        "authors": [
+          "Fernando Tavares Sabino"
+        ],
+        "publishedDate": "2000",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173006519563"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 88,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=WpEtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=WpEtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=WpEtAAAAYAAJ&pg=PA77&dq=intitle:O+homem+nu+inauthor:Fernando+Sabino&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=WpEtAAAAYAAJ&dq=intitle:O+homem+nu+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_homem_feito.html?hl=&id=WpEtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WpEtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xMPuAAAAMAAJ",
+      "etag": "zYoZH/kXi1s",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xMPuAAAAMAAJ",
+      "volumeInfo": {
+        "title": "O gato sou eu",
+        "authors": [
+          "Fernando Tavares Sabino"
+        ],
+        "publishedDate": "1983",
+        "description": "\" O melhor da safra de Fernando Sabino, no gênero em que se tornou mestre. Em O gato sou eu desfilam crônicas e histórias engraçadas, pitorescas ou comoventes, capazes de arrancar risadas de alegria ou mesmo uma lágrima de ternura, muitas delas vividas pelo próprio autor por este mundo de Deus. \"\"... Sonhei que estava acordado na cama, e, ao lado, sentado na cadeira, tinha um gato me olhando. – A que você associa essa imagem? – Associo a um gato. – Eu sei: aparentemente se trata de um gato. Mas no sonho o gato é uma projeção do seu subconsciente. No caso, é a representação de alguém que está buscando desvendar o seu mais íntimo segredo. Quem pode ser? Você deitado aí nesse divã como na cama em seu sonho, eu aqui nessa poltrona, o gato na cadeira... Evidentemente esse gato sou eu. – Essa não, doutor. A ser alguém, neste caso o gato sou eu.\"\" \"",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "IND:39000000523899"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 208,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.10.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xMPuAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xMPuAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=xMPuAAAAMAAJ&q=intitle:O+homem+nu+inauthor:Fernando+Sabino&dq=intitle:O+homem+nu+inauthor:Fernando+Sabino&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=xMPuAAAAMAAJ&dq=intitle:O+homem+nu+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_gato_sou_eu.html?hl=&id=xMPuAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xMPuAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Fernando Tavares \u003cb\u003eSabino\u003c/b\u003e. DO AUTOR OS GRILOS NÃO CANTAM MAIS , contos , 1941 . A MARCA , novela , 1944 . A CIDADE ... \u003cb\u003eHOMEM NU\u003c/b\u003e , contos e crônicas , 1960 ; Círculo do Livro , 1978 ; 22a edição ... \u003cb\u003eSabino\u003c/b\u003e O Gato Sou Eu PQ 9697 518 13."
+      }
+    }
+  ]
+}

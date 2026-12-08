@@ -1,0 +1,383 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 6,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "kV8RAQAAIAAJ",
+      "etag": "9oH7ZraY3z8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kV8RAQAAIAAJ",
+      "volumeInfo": {
+        "title": "Com a graça de Deus",
+        "authors": [
+          "Fernando Tavares Sabino"
+        ],
+        "publishedDate": "1994",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105016476819"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 284,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "3.5.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=kV8RAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=kV8RAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=kV8RAQAAIAAJ&pg=PA2&dq=intitle:A+nudez+da+verdade+inauthor:Fernando+Sabino&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=kV8RAQAAIAAJ&dq=intitle:A+nudez+da+verdade+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Com_a_gra%C3%A7a_de_Deus.html?hl=&id=kV8RAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kV8RAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "b-IMQgAACAAJ",
+      "etag": "wNUrT6/hmTQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/b-IMQgAACAAJ",
+      "volumeInfo": {
+        "title": "A nudez da verdade",
+        "authors": [
+          "Fernando Tavares Sabino"
+        ],
+        "publishedDate": "1994",
+        "description": "Um homem nu corre pelas ruas da cidade. Sua aparição causa surpresa, escândalo e muita confusão. O leitor é levado a entrar nessa corrida através da história bem-humorada e surpreendente de Fernando Sabino.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8508048629"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788508048625"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 86,
+        "printType": "BOOK",
+        "averageRating": 5,
+        "ratingsCount": 3,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=b-IMQgAACAAJ&dq=intitle:A+nudez+da+verdade+inauthor:Fernando+Sabino&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=b-IMQgAACAAJ&dq=intitle:A+nudez+da+verdade+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_nudez_da_verdade.html?hl=&id=b-IMQgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=b-IMQgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-JEtAAAAYAAJ",
+      "etag": "Jr3/dBTgT5c",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-JEtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "A outro gume da faca",
+        "authors": [
+          "Fernando Tavares Sabino"
+        ],
+        "publishedDate": "1996",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173011881071"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 112,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-JEtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-JEtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=-JEtAAAAYAAJ&pg=PA103&dq=intitle:A+nudez+da+verdade+inauthor:Fernando+Sabino&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=-JEtAAAAYAAJ&dq=intitle:A+nudez+da+verdade+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_outro_gume_da_faca.html?hl=&id=-JEtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-JEtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "QZItAAAAYAAJ",
+      "etag": "MhkDH1ELa3U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/QZItAAAAYAAJ",
+      "volumeInfo": {
+        "title": "A volta por cima",
+        "authors": [
+          "Fernando Tavares Sabino"
+        ],
+        "publishedDate": "1990",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059172119398835"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 216,
+        "printType": "BOOK",
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.8.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=QZItAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=QZItAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=QZItAAAAYAAJ&q=intitle:A+nudez+da+verdade+inauthor:Fernando+Sabino&dq=intitle:A+nudez+da+verdade+inauthor:Fernando+Sabino&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=QZItAAAAYAAJ&dq=intitle:A+nudez+da+verdade+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_volta_por_cima.html?hl=&id=QZItAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=QZItAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Fernando Tavares \u003cb\u003eSabino\u003c/b\u003e. Foi quando a outra , num golpe baixo que desper ... \u003cb\u003eda\u003c/b\u003e tradição indígena usar como &quot; ves- timenta &quot; um barbante amarrado ao ... \u003cb\u003enudez\u003c/b\u003e forte \u003cb\u003eda verdade\u003c/b\u003e sob o man- to diáfano \u003cb\u003eda\u003c/b\u003e fantasia . Enquanto divago&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "HNkQAQAAMAAJ",
+      "etag": "qpfLs4Fofuw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/HNkQAQAAMAAJ",
+      "volumeInfo": {
+        "title": "A cidade vazia",
+        "subtitle": "crônica",
+        "authors": [
+          "Fernando Tavares Sabino"
+        ],
+        "publishedDate": "1958",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "WISC:89012448916"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 298,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.4.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=HNkQAQAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=HNkQAQAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=HNkQAQAAMAAJ&q=intitle:A+nudez+da+verdade+inauthor:Fernando+Sabino&dq=intitle:A+nudez+da+verdade+inauthor:Fernando+Sabino&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=HNkQAQAAMAAJ&dq=intitle:A+nudez+da+verdade+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_cidade_vazia.html?hl=&id=HNkQAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=HNkQAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "crônica Fernando Tavares \u003cb\u003eSabino\u003c/b\u003e. - Se , contudo , você não ouve meu ... \u003cb\u003enudez\u003c/b\u003e bem tratada de seu corpo até que a polícia o prenda . Beije nos olhos ... \u003cb\u003everdade\u003c/b\u003e são empregados \u003cb\u003eda\u003c/b\u003e casa . Essa assistência também lhe despertará&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "2dNVAAAAMAAJ",
+      "etag": "0UFw23+KEDA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2dNVAAAAMAAJ",
+      "volumeInfo": {
+        "title": "A inglêsa deslumbrada",
+        "authors": [
+          "Fernando Tavares Sabino"
+        ],
+        "publishedDate": "1967",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173023435812"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 252,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.12.5.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=2dNVAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=2dNVAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=2dNVAAAAMAAJ&q=intitle:A+nudez+da+verdade+inauthor:Fernando+Sabino&dq=intitle:A+nudez+da+verdade+inauthor:Fernando+Sabino&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=2dNVAAAAMAAJ&dq=intitle:A+nudez+da+verdade+inauthor:Fernando+Sabino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_ingl%C3%AAsa_deslumbrada.html?hl=&id=2dNVAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2dNVAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eda\u003c/b\u003e longa vida . É possível que , ao longo dos anos , mais de uma donzela haja estremecido em sonhos ao receber no corpo a carí- cia estranhamente angulosa do luar . Mas , nos dias de hoje , sòmente a mim a lua se oferecia em tôda a sua&nbsp;..."
+      }
+    }
+  ]
+}

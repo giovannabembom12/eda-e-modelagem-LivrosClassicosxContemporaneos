@@ -1,0 +1,206 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "NNYtAAAAYAAJ",
+      "etag": "FTgYg8noS04",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/NNYtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Sonho de uma noite de verão",
+        "authors": [
+          "Adriana Falcão"
+        ],
+        "publisher": "Editora Objetiva",
+        "publishedDate": "2006",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173022557701"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 156,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=NNYtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=NNYtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=NNYtAAAAYAAJ&dq=intitle:Sonho+de+uma+noite+de+ver%C3%A3o+inauthor:Adriana+Falc%C3%A3o&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=NNYtAAAAYAAJ&dq=intitle:Sonho+de+uma+noite+de+ver%C3%A3o+inauthor:Adriana+Falc%C3%A3o&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sonho_de_uma_noite_de_ver%C3%A3o.html?hl=&id=NNYtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=NNYtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "NNYtAAAAYAAJ",
+      "etag": "l9dm11GzBQ8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/NNYtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Sonho de uma noite de verão",
+        "authors": [
+          "Adriana Falcão"
+        ],
+        "publisher": "Editora Objetiva",
+        "publishedDate": "2006",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173022557701"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 156,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=NNYtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=NNYtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=NNYtAAAAYAAJ&pg=PA56&dq=intitle:Sonho+de+uma+noite+de+ver%C3%A3o+inauthor:Adriana+Falc%C3%A3o&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=NNYtAAAAYAAJ&dq=intitle:Sonho+de+uma+noite+de+ver%C3%A3o+inauthor:Adriana+Falc%C3%A3o&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sonho_de_uma_noite_de_ver%C3%A3o.html?hl=&id=NNYtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=NNYtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "LGaPEQAAQBAJ",
+      "etag": "JgUDzZ8ThVs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/LGaPEQAAQBAJ",
+      "volumeInfo": {
+        "title": "O Doido Da Garrafa",
+        "subtitle": "Crônicas",
+        "authors": [
+          "Adriana Falcão"
+        ],
+        "publisher": "Moderna",
+        "publishedDate": "2025-09-19",
+        "description": "\"Ele não era mais doido do que as outras pessoas do mundo, mas as outras pessoas do mundo insistiam em dizer que ele era doido. Depois que se apaixonou por uma garrafa de plástico de se carregar na bicicleta e passou a andar sempre com ela pendurada na cintura, virou o Doido da Garrafa. O Doido da Garrafa fazia passarinhos de papel como ninguém, mas era especialista mesmo em construir barquinhos com palitos.\" As doidices do cotidiano, as patologias amorosas e os labirintos do pensamento. O que é comum a todos e considerado anormal por muitos em crônicas construídas com palavras que, quando combinadas, causam voltas que se reviram e nos emocionam. Coisas de Adriana Falcão.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788552728597"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8552728591"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 106,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=LGaPEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=LGaPEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=LGaPEQAAQBAJ&printsec=frontcover&dq=intitle:Sonho+de+uma+noite+de+ver%C3%A3o+inauthor:Adriana+Falc%C3%A3o&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=LGaPEQAAQBAJ&dq=intitle:Sonho+de+uma+noite+de+ver%C3%A3o+inauthor:Adriana+Falc%C3%A3o&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_Doido_Da_Garrafa.html?hl=&id=LGaPEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_Doido_Da_Garrafa-sample-epub.acsm?id=LGaPEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_Doido_Da_Garrafa-sample-pdf.acsm?id=LGaPEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=LGaPEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O Doido da Garrafa fazia passarinhos de papel como ninguém, mas era especialista mesmo em construir barquinhos com palitos.&quot; As doidices do cotidiano, as patologias amorosas e os labirintos do pensamento."
+      }
+    }
+  ]
+}

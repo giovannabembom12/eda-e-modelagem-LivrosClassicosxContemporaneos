@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "9yCoBAAAQBAJ",
+      "etag": "pdj7QYnej0o",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9yCoBAAAQBAJ",
+      "volumeInfo": {
+        "title": "O ladrão do tempo",
+        "authors": [
+          "John Boyne"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2014-01-22",
+        "description": "O prodigioso primeiro romance de John Boyne, autor dos best-sellers O menino do pijama listrado e O palácio de inverno, conta a história de um homem que há mais de dois séculos parou de envelhecer. John Boyne tornou-se um escritor célebre no mundo inteiro depois do estrondoso sucesso de seu romance O menino do pijama listrado, mas agora o leitor brasileiro tem o privilégio de conhecer O ladrão do tempo, livro que deu início à brilhante carreira do autor irlandês. O ano é 1758 e Matthieu Zela resolve abandonar Paris e fugir de barco para a Inglaterra, depois de ter testemunhado o assassinato brutal da mãe pelo padrasto. Apenas um garoto de quinze anos na época, ele leva consigo o meio-irmão caçula, Tomas, criança que se vê impelido a proteger. Começando com uma morte e sempre em busca de redenção, a vida de Zela é marcada por uma característica incomum: antes que o século XVIII acabe, ele irá descobrir que seu corpo parou de envelhecer. Sua aparência é de um homem de cinquenta anos, mas o tempo passa e seu físico continua imutável. Ele simplesmente não morre e não faz ideia de qual seja a razão para que isso ocorra. Ao final do século XX, ele resolve olhar para o passado e rememorar sua experiência de vida, incomparável à de qualquer outro ser humano. Da Revolução Francesa à Hollywood nos anos 1920, da época das Grandes Exposições à quebra da Bolsa de Nova York, Zela transitou por inúmeros lugares, exerceu diversas profissões e conheceu pessoas notáveis, além de ter se apaixonado por muitas mulheres. Mas, mesmo séculos depois, ele continua certo de que seu verdadeiro amor foi Dominique Sauvet, uma jovem que conheceu no barco que tomou com o irmão para escapar da França. O trio se uniu para começar a nova vida na Inglaterra e Matthieu se viu totalmente encantado por Dominique.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580869200"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "858086920X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 470,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.14.13.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=9yCoBAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=9yCoBAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=9yCoBAAAQBAJ&dq=intitle:O+ladr%C3%A3o+do+tempo+inauthor:John+Boyne%3B+Henrique+B.+Szolnoky&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=9yCoBAAAQBAJ&dq=intitle:O+ladr%C3%A3o+do+tempo+inauthor:John+Boyne%3B+Henrique+B.+Szolnoky&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_ladr%C3%A3o_do_tempo.html?hl=&id=9yCoBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9yCoBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "John Boyne tornou-se um escritor célebre no mundo inteiro depois do estrondoso sucesso de seu romance O menino do pijama listrado, mas agora o leitor brasileiro tem o privilégio de conhecer O ladrão do tempo, livro que deu início à ..."
+      }
+    }
+  ]
+}

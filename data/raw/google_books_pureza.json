@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "_ClDDAAAQBAJ",
+      "etag": "m+972KP7ZZo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_ClDDAAAQBAJ",
+      "volumeInfo": {
+        "title": "Pureza",
+        "authors": [
+          "Jonathan Franzen"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2016-05-27",
+        "description": "A jovem Pip Tyler não sabe quem é. Ela sabe que seu nome verdadeiro é Purity, que está atolada em dívidas, que está dividindo um apartamento com anarquistas e que a sua relação com a mãe vai de mal a pior. Coisas que ela não sabe: quem é seu pai, por que a mãe a força a uma vida reclusa, por que tem um nome inventado e como ela vai fazer para levar uma vida normal. Um breve encontro com um ativista alemão leva Pip a América do Sul para um estágio numa organização que contrabandeia segredos do mundo inteiro — inclusive sobre sua misteriosa origem. \"Pureza\" é uma história sobre idealismo juvenil, lealdade e assassinato. O mais ousado e profundo trabalho de um dos grandes romancistas de nosso tempo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543805955"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8543805953"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 686,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.6.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=_ClDDAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=_ClDDAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=_ClDDAAAQBAJ&dq=intitle:Pureza+inauthor:Jonathan+Franzen%3B+Jorio+Dauster&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=_ClDDAAAQBAJ&dq=intitle:Pureza+inauthor:Jonathan+Franzen%3B+Jorio+Dauster&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Pureza.html?hl=&id=_ClDDAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_ClDDAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Pureza&quot; é uma história sobre idealismo juvenil, lealdade e assassinato. O mais ousado e profundo trabalho de um dos grandes romancistas de nosso tempo."
+      }
+    }
+  ]
+}

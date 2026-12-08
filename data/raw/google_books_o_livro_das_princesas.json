@@ -1,0 +1,1347 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 19,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "idgmAAAAQBAJ",
+      "etag": "IMkiOZT4EqE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/idgmAAAAQBAJ",
+      "volumeInfo": {
+        "title": "O Livro das Princesas",
+        "authors": [
+          "Meg Cabot",
+          "Lauren Kate",
+          "Paula Pimenta",
+          "Patrícia Barboza"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2013-07-23",
+        "description": "As mais populares autoras contemporâneas norte-americanas, Meg Cabot (\"Diário Da Princesa\" e \"A Mediadora\") e Lauren Kate (\"Fallen\"), se unem às brasileiras e igualmente bem-sucedidas Paula Pimenta (\"Fazendo Meu Filme\") e Patricia Barboza (\"As Mais\") em uma coletânea que reinventa contos de fadas clássicos.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501404657"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501404659"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 241,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.5.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=idgmAAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=idgmAAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=idgmAAAAQBAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=idgmAAAAQBAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_Livro_das_Princesas.html?hl=&id=idgmAAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=idgmAAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "As mais populares autoras contemporâneas norte-americanas, Meg Cabot (&quot;Diário Da Princesa&quot; e &quot;A Mediadora&quot;) e Lauren Kate (&quot;Fallen&quot;), se unem às brasileiras e igualmente bem-sucedidas Paula Pimenta (&quot;Fazendo Meu Filme&quot;) e Patricia ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-0Z0EAAAQBAJ",
+      "etag": "GxwPdSNCA1w",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-0Z0EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Box O diário da princesa",
+        "authors": [
+          "Meg Cabot"
+        ],
+        "publisher": "Galera",
+        "publishedDate": "2022-07-18",
+        "description": "A icônica heroína dos anos 2000 é reapresentada ao público nesse lançamento especial, mais delicioso e divertido do que nunca! Acompanhe as aventuras da Princesa Mia em um box inédito de O Diário da Princesa com capas e versos exclusivos de Isadora Zeferino, (@imzeferino), responsável por trabalhos super coloridos e a mente criativa por trás do sucesso do box O Castelo Animado. , O box O Diário da Princesa, de Meg Cabot, reúne os onze livros da série best-seller do New York Times em uma edição especial. São seis volumes em uma caixa rígida e estilizada, acompanhada de seis marcadores personalizados. Um verdadeiro fenômeno da cultura pop, os diários da princesa guardam as lembranças e experiências de Mia em toda a essência divertida, cômica e emocional de uma jovem em busca de si mesma, em meio às atribulações da vida e, principalmente, do próprio amadurecimento.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559811700"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6559811700"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 2123,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-0Z0EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-0Z0EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=-0Z0EAAAQBAJ&pg=RA1-PT1558&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=-0Z0EAAAQBAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Box_O_di%C3%A1rio_da_princesa.html?hl=&id=-0Z0EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Box_O_di%C3%A1rio_da_princesa-sample-epub.acsm?id=-0Z0EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Box_O_di%C3%A1rio_da_princesa-sample-pdf.acsm?id=-0Z0EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-0Z0EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eoutros\u003c/b\u003e cavalos em vez de nela. Fala sério. O que isso tem a ver comigo? Além do mais, estou tão cheia de histórias ... \u003cb\u003eprincesas\u003c/b\u003e. A esta altura, já estou bem acostumada. Mas... e se as pessoas lerem o meu \u003cb\u003elivro\u003c/b\u003e e acharem que é&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Uats02HY1goC",
+      "etag": "k34lSES6im0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Uats02HY1goC",
+      "volumeInfo": {
+        "title": "Princesa sob os refletores - O diário da princesa - vol. 2",
+        "authors": [
+          "Meg Cabot"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2011-03-15",
+        "description": "A PRINCESA SOB OS REFLETORES, de Meg Cabot, dá continuidade ao best seller O diário da princesa — um sucesso com mais de 20 mil exemplares vendidos no Brasil em apenas 6 meses — que foi adaptado para os cinemas pelos Estúdios Disney em 2001. Este novo romance conta novas aventuras da esperta e adorável Mia Thermopolis — uma típica adolescente de 15 anos que de uma hora para outra descobre ser princesa e herdeira de um trono na Europa. O novo livro de Meg Cabot conta mais treze dias de histórias do diário de Mia, depois das revelações de O diário da princesa.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501093523"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501093521"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 270,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.24.26.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Uats02HY1goC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Uats02HY1goC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Uats02HY1goC&printsec=frontcover&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Uats02HY1goC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Uats02HY1goC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Uats02HY1goC&rdid=book-Uats02HY1goC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Princesa_sob_os_refletores_O_di%C3%A1rio_da-sample-epub.acsm?id=Uats02HY1goC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Princesa_sob_os_refletores_O_di%C3%A1rio_da-sample-pdf.acsm?id=Uats02HY1goC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Uats02HY1goC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O novo livro de Meg Cabot conta mais treze dias de histórias do diário de Mia, depois das revelações de O diário da princesa."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FGvFDAAAQBAJ",
+      "etag": "V1DIwtxqT1Y",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FGvFDAAAQBAJ",
+      "volumeInfo": {
+        "title": "Bad Heir Day",
+        "authors": [
+          "Meg Cabot"
+        ],
+        "publisher": "Pan Macmillan",
+        "publishedDate": "2016-03-24",
+        "description": "Princess Mia Thermopolis has hit an all-time low. Lilly isn't speaking to her. Someone is posting horrible things about her on ihatemiathermopolis.com. Grandmere is forcing her to give a speech to two thousand of the most powerful businesswomen in America. And, oh yeah: Michael, the love of her life, has dumped her. But despite what the press seems to think, Mia has more on her mind than recruiting a new Prince Charming. Like solving a 400-year-old mystery that could mean BIG changes for little Genovia. But is Mia really ready to throw away her tiara - especially if it means destroying a dynasty? Bad Heir Day, previously published as To the Nines, is the ninth in the bestselling The Princess Diaries series by Meg Cabot.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781447287841"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1447287843"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 337,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=FGvFDAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=FGvFDAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=FGvFDAAAQBAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=FGvFDAAAQBAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Bad_Heir_Day.html?hl=&id=FGvFDAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FGvFDAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Read the series that inspired the smash-hit Disney film, starring Anne Hathaway! Princess Mia is at an all-time low. Could her luck be about to change? Bad Heir Day is the ninth entry in the Princess Diaries series by Meg Cabot."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "laZszQEACAAJ",
+      "etag": "oGp04y0tdc0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/laZszQEACAAJ",
+      "volumeInfo": {
+        "title": "Royal Crown",
+        "authors": [
+          "Meg Cabot"
+        ],
+        "publishedDate": "2019-08-06",
+        "description": "Olivia Grace Clarisse Mignonette Harrison should be having fun. Her best friend is visiting from America, her sister's royal coronation is only three days away, and she's even got a new boyfriend who is actually a very smart and charming prince! But",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1536457574"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781536457575"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 220,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=laZszQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=laZszQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=laZszQEACAAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=laZszQEACAAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Royal_Crown.html?hl=&id=laZszQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=laZszQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Olivia Grace Clarisse Mignonette Harrison should be having fun."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "mBqf29ZqCDEC",
+      "etag": "iDDyO3Spoqg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mBqf29ZqCDEC",
+      "volumeInfo": {
+        "title": "Princesa à espera - O diário da princesa - vol. 4",
+        "authors": [
+          "Meg Cabot"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2011-10-11",
+        "description": "Mia Thermopolis, a princesinha que encantou jovens de todo o mundo no romance e no filme O diário da princesa, está de volta. Neste novo e quarto volume da série, A princesa à espera, Mia, depois de finalmente ter conquistado o coração do rapaz por quem era apaixonada, Michael Moscovitz, precisa passar as férias na Genovia, a milhares de quilômetros de seu amado.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501097132"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501097136"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 265,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.18.24.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=mBqf29ZqCDEC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=mBqf29ZqCDEC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=mBqf29ZqCDEC&printsec=frontcover&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=mBqf29ZqCDEC&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Princesa_%C3%A0_espera_O_di%C3%A1rio_da_princesa.html?hl=&id=mBqf29ZqCDEC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Princesa_%C3%A0_espera_O_di%C3%A1rio_da_princesa-sample-epub.acsm?id=mBqf29ZqCDEC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Princesa_%C3%A0_espera_O_di%C3%A1rio_da_princesa-sample-pdf.acsm?id=mBqf29ZqCDEC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mBqf29ZqCDEC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Mia Thermopolis, a princesinha que encantou jovens de todo o mundo no romance e no filme O diário da princesa, está de volta."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "n7I0DwAAQBAJ",
+      "etag": "oJlrTAZAtw8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/n7I0DwAAQBAJ",
+      "volumeInfo": {
+        "title": "Desastre no casamento real - Diário de uma princesa improvável - vol. 2",
+        "authors": [
+          "Meg Cabot"
+        ],
+        "publisher": "Galera",
+        "publishedDate": "2017-09-08",
+        "description": "Meg Cabot convida os leitores a comparecerem a um casamento real genoviano. A história de Olivia Grace Clarisse Mignonette Harrison continua nessa nova aventura no segundo livro da série Diário de uma princesa improvável. Sua meia-irmã, a princesa Mia Thermopolis, anda tão ocupada governando o país que mal tem tempo para o próprio casamento. O castelo está tomado por convidados, fornecedores e membros mais distantes da família real. Para um evento tão cuidadosamente planejado, parece que muitas coisas estão dando errado. Com tudo isso acontecendo, será que a jovem princesa conseguirá impedir que o casamento real se transforme em um desastre real?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501112293"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501112291"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 301,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.26.25.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=n7I0DwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=n7I0DwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=n7I0DwAAQBAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=n7I0DwAAQBAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Desastre_no_casamento_real_Di%C3%A1rio_de_um.html?hl=&id=n7I0DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=n7I0DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Meg Cabot convida os leitores a comparecerem a um casamento real genoviano."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "raFBzQEACAAJ",
+      "etag": "z64dGXA0k6U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/raFBzQEACAAJ",
+      "volumeInfo": {
+        "title": "O diário da princesa",
+        "authors": [
+          "Meg Cabot"
+        ],
+        "publishedDate": "2008",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9722512064"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789722512060"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 284,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=raFBzQEACAAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=raFBzQEACAAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_di%C3%A1rio_da_princesa.html?hl=&id=raFBzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=raFBzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "453GswEACAAJ",
+      "etag": "UAvC32oya/k",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/453GswEACAAJ",
+      "volumeInfo": {
+        "title": "Mia Goes Fourth",
+        "authors": [
+          "Meg Cabot"
+        ],
+        "publishedDate": "2007",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:999796022"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 194,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=453GswEACAAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=453GswEACAAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Mia_Goes_Fourth.html?hl=&id=453GswEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=453GswEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "JG4DDAAAQBAJ",
+      "etag": "OHerMkI2MGQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/JG4DDAAAQBAJ",
+      "volumeInfo": {
+        "title": "Bridesmaid-In-Training",
+        "authors": [
+          "Meg Cabot"
+        ],
+        "publisher": "Pan Macmillan",
+        "publishedDate": "2016",
+        "description": "Bridesmaid in Training is the second in the Notebooks of a Middle-School Princess, a funny, heart-warming illustrated Princess Diaries series by Meg Cabot.Olivia Grace Clarisse Mignonette Harrison still finds it hard to believe that she's a princess! Not only does she get to live in an actual palace with her newly discovered family and two fabulous poodles, but she also gets her very own pony! Of course, not everything is going exactly as she imagined . . . her half-sister, Mia, is very busy learning how to run the country while trying to plan a wedding, and her father is getting remarried himself - to Mia's mother! - and spends most of his time 'renovating' the summer palace, although Grandmère says he is just hiding from the wedding madness. Olivia hardly gets to see either of them. Fortunately Grandmère has her own plans for Mia's wedding, and needs Olivia's help to pull them off. Just when Olivia starts to think that things are going to work out after all, the palace is invaded by a host of new cousins and other royals who all seem to be angry at Olivia (although Grandmère says they are just jealous). As the day of the wedding gets closer and closer, Olivia becomes more and more worried. For such a carefully planned event, it seems as if a LOT of things are going wrong . . . Can Olivia keep this royal wedding from becoming a royal disaster?Olivia chronicles her transformation from ordinary girl to princess in her notebook, with illustrations from author Meg Cabot, who studied Fine Arts as an undergraduate.PRAISE FOR THE NOTEBOOKS OF A MIDDLE-SCHOOL PRINCESS SERIES\"The nation of Genovia gains a new resident in this amusing spin-off of Cabot's Princess Diaries series: self-effacing, biracial Olivia, a 12-year-old aspiring wildlife artist who discovers that she is the half-sister of Princess Mia Thermopolis. ...Text-message exchanges and Cabot's own b&w cartoons further enliven Olivia's entertaining and candid notebook entries, which will have readers looking forward to her future escapades.\" Publisher's Weekly\"Olivia, who's biracial, is a lively, engaging character whose peppy, often-wry diary-style narrative detailsher experiences and progressive discoveries about her background, royal life, and the true meaning offamily. Interspersing Cabot's black-and-white illustrations, Olivia's texts with BFF Nishi, andcontemporary pop-culture references, this entertaining, quickly absorbing read will have readersanticipating the sequel.\" Booklist",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781447292487"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1447292480"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 289,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=JG4DDAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=JG4DDAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=JG4DDAAAQBAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=JG4DDAAAQBAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Bridesmaid_In_Training.html?hl=&id=JG4DDAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=JG4DDAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Bridesmaid in Training is the second in the Notebooks of a Middle-School Princess, a funny, heart-warming illustrated Princess Diaries series by Meg Cabot."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "d76VCwAAQBAJ",
+      "etag": "GN1QK0K7siY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/d76VCwAAQBAJ",
+      "volumeInfo": {
+        "title": "The Princess Diaries 4: Royally Obsessed",
+        "authors": [
+          "Meg Cabot"
+        ],
+        "publisher": "Pan Macmillan",
+        "publishedDate": "2015-08-27",
+        "description": "Mia and Michael are finally an item, but her totally out-of-control Grandmere seems to have other plans . . . Just before the happy couple's first hot date, an unmissable royal engagement turns up. Could it be that Michael doesn't measure up - and that (please not!) Grandmere's got someone else in mind for Princess Amelia Mignonette Grimaldi Thermopolis Renaldo? Previously published as Mia Goes Fourth, Royally Obsessed is the fourth novel in the hilarious, bestselling The Princess Diaries series by Meg Cabot - with a gorgeous cover to celebrate the series's fifteenth anniversary.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781447287742"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1447287746"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 273,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=d76VCwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=d76VCwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=d76VCwAAQBAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=d76VCwAAQBAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Princess_Diaries_4_Royally_Obsessed.html?hl=&id=d76VCwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=d76VCwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Read the series that inspired the smash-hit Disney film, starring Anne Hathaway! Mia and Michael are finally an item! Royally Obsessed is the fourth entry in the Princess Diaries series by Meg Cabot."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "nmTlAAAACAAJ",
+      "etag": "CRgSAZR/TaI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nmTlAAAACAAJ",
+      "volumeInfo": {
+        "title": "The Secret Princess Diaries",
+        "authors": [
+          "Meg Cabot"
+        ],
+        "publisher": "Macmillan Children's Books",
+        "publishedDate": "2003-02",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0330418157"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780330418157"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 64,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=nmTlAAAACAAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=nmTlAAAACAAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Secret_Princess_Diaries.html?hl=&id=nmTlAAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nmTlAAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "E9isAQAACAAJ",
+      "etag": "A3UrsjifYuc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/E9isAQAACAAJ",
+      "volumeInfo": {
+        "title": "The Princess Diaries 4",
+        "authors": [
+          "Meg Cabot"
+        ],
+        "publishedDate": "2007",
+        "description": "Fourteen-year-old Mia, has discovered that nothing is simple when you're the new Princess of Genovia. Mia's discovering that life as Princess Amelia Mignonette Grimaldi Thermopolis Renaldo can feel like a right-royal muddle.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "140508720X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781405087209"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 87,
+        "printType": "BOOK",
+        "categories": [
+          "Diaries"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=E9isAQAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=E9isAQAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=E9isAQAACAAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=E9isAQAACAAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Princess_Diaries_4.html?hl=&id=E9isAQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=E9isAQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Mia&#39;s first official visit to Genovia has been a success, and she&#39;s finally going out with Michael, the boy she loves."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "f4mWtAEACAAJ",
+      "etag": "wK3h0bpZJE8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/f4mWtAEACAAJ",
+      "volumeInfo": {
+        "title": "Royal Wedding Disaster",
+        "authors": [
+          "Meg Cabot"
+        ],
+        "description": "While helping her half-sister, the ruler of Genovia, prepare for her royal wedding, Princess Olivia finds herself facing snooty cousins, school, and princess lessons with Grandmeré.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1536417319"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781536417319"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 282,
+        "printType": "BOOK",
+        "categories": [
+          "Children's stories"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=f4mWtAEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=f4mWtAEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=f4mWtAEACAAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=f4mWtAEACAAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Royal_Wedding_Disaster.html?hl=&id=f4mWtAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=f4mWtAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "While helping her half-sister, the ruler of Genovia, prepare for her royal wedding, Princess Olivia finds herself facing snooty cousins, school, and princess lessons with Grandmere."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "gsyoPwAACAAJ",
+      "etag": "2FphwNnHolY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/gsyoPwAACAAJ",
+      "volumeInfo": {
+        "title": "The Princess Diaries",
+        "authors": [
+          "Anne Collins",
+          "Meg Cabot"
+        ],
+        "publisher": "MACMILLAN",
+        "publishedDate": "2008-05",
+        "description": "This series provides a wide variety of reading material for all learners of English. The books are retold versions of popular classics and contemporary titles as well as specially written stories.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "023003747X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780230037472"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "English language"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=gsyoPwAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=gsyoPwAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=gsyoPwAACAAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=gsyoPwAACAAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Princess_Diaries.html?hl=&id=gsyoPwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=gsyoPwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This series provides a wide variety of reading material for all learners of English. The books are retold versions of popular classics and contemporary titles as well as specially written stories."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "P3EdKgAACAAJ",
+      "etag": "oRCVRJl7iEg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/P3EdKgAACAAJ",
+      "volumeInfo": {
+        "title": "The Princess Diaries 3",
+        "authors": [
+          "Meg Cabot"
+        ],
+        "publishedDate": "2007",
+        "description": "This series provides a wide variety of reading material for all learners of English. The books are retold versions of popular classics and contemporary titles as well as specially written stories.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "140508717X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781405087179"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 87,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=P3EdKgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=P3EdKgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=P3EdKgAACAAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=P3EdKgAACAAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Princess_Diaries_3.html?hl=&id=P3EdKgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=P3EdKgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "It&#39;s nearly Christmas and Mia&#39;s life isn&#39;t getting any easier."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "nL6VCwAAQBAJ",
+      "etag": "uu07glYht0U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nL6VCwAAQBAJ",
+      "volumeInfo": {
+        "title": "Royal Rebel",
+        "authors": [
+          "Meg Cabot"
+        ],
+        "publisher": "Pan Macmillan",
+        "publishedDate": "2016-01-05",
+        "description": "The fabulous The Princess Diaries series by Meg Cabot continues with the sixth book Royal Rebel, previously published as Sixsational. How can Princess Mia Thermopolis bear it? Michael, her one true love, has gone away to college, leaving her to face a new school year totally alone (well, nearly). With a potential eco-disaster happening in Genovia, a new English teacher who doesn't understand her and a totally transformed (hot!) Boris to get used to, life for the world's most reluctant royal is looking like it can't get much worse. Until Grandmère and Lilly step in - with a plan to save Genovia and Albert Einstein High. A plan that involves Grandmère showing up at school in her fur cape and tiara!",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781447287780"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1447287789"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 337,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=nL6VCwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=nL6VCwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=nL6VCwAAQBAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=nL6VCwAAQBAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Royal_Rebel.html?hl=&id=nL6VCwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nL6VCwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Read the series that inspired the smash-hit Disney film, starring Anne Hathaway! How can she bear it? Mia&#39;s one true love has left for college! Royal Rebel is the sixth entry in the Princess Diaries series by Meg Cabot."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "dqxtPgAACAAJ",
+      "etag": "6EzwlM4J/Ok",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/dqxtPgAACAAJ",
+      "volumeInfo": {
+        "title": "The Princess Diaries",
+        "subtitle": "Mia Tells it Like it is",
+        "authors": [
+          "Meg Cabot"
+        ],
+        "publishedDate": "2004",
+        "description": "Indeholder de første to bøger i The princess diaries serien",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0330434071"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780330434072"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 447,
+        "printType": "BOOK",
+        "categories": [
+          "Diary fiction, American"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=dqxtPgAACAAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=dqxtPgAACAAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Princess_Diaries.html?hl=&id=dqxtPgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=dqxtPgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Indeholder de første to bøger i The princess diaries serien"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "wDiONwAACAAJ",
+      "etag": "xcdBN+fmxLo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wDiONwAACAAJ",
+      "volumeInfo": {
+        "title": "Princess Diaries Ser",
+        "authors": [
+          "Meg Cabot"
+        ],
+        "publishedDate": "2000",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0605212767"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780605212763"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=wDiONwAACAAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=wDiONwAACAAJ&dq=intitle:O+livro+das+princesas+inauthor:Meg+Cabot+e+Outros....&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Princess_Diaries_Ser.html?hl=&id=wDiONwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wDiONwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 4,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "L6tJDwAAQBAJ",
+      "etag": "Ohl5Shbwldo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/L6tJDwAAQBAJ",
+      "volumeInfo": {
+        "title": "A mulher entre nós",
+        "authors": [
+          "Greer Hendricks",
+          "Sarah Pekkanen"
+        ],
+        "publisher": "Editora Paralela",
+        "publishedDate": "2018-03-16",
+        "description": "Um livro de suspense que explora as complexidades do casamento e as verdades perigosas que ignoramos em nome do amor. Aos 37 anos, a recém-divorciada Vanessa está no fundo do poço. Deprimida, morando no apartamento de sua tia, ela não tem filhos, dinheiro ou amigos verdadeiros. Ao descobrir que Richard, seu rico e carismático ex-marido, está prestes a se casar de novo, algo dentro de Vanessa se quebra. A partir de agora, sua vida irá revolver em torno de uma única obsessão: impedir esse matrimônio. Custe o que custar. Na superfície, Nellie se parece com qualquer outra jovem bela e sonhadora que veio para Manhattan começar sua tão sonhada vida adulta. Mas a personalidade tranquila que ostenta é apenas uma fachada. Em sua mente, perdura um segredo que a fez fugir de sua cidade natal e que a impede de caminhar em paz quando está sozinha. Ao conhecer Richard – bem-sucedido, protetor, o homem dos sonhos – ela finalmente começa a sentir-se segura. Ele promete protegê-la de todos os males, para o resto de sua vida. Mas, de repente, ela começa a receber ligações misteriosas. Fotografias em seu quarto são movidas de lugar. O lenço que ela planejava usar em seu casamento desaparece. Alguém está perseguindo-a, alguém quer o seu mal. Mas quem? \"Se prepare, esse é um livro que você não vai conseguir parar de ler.\" — Glamour \"Surpreendente. Inesquecível. Chocante.\" — Publishers Weekly \"O melhor thriller doméstico desde Garota Exemplar.\" — In Touch Weekly",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788554510787"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "855451078X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 356,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.6.7.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=L6tJDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=L6tJDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=L6tJDwAAQBAJ&printsec=frontcover&dq=intitle:A+mulher+entre+n%C3%B3s+inauthor:Greer+Hendricks&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=L6tJDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=L6tJDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.61,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=L6tJDwAAQBAJ&rdid=book-L6tJDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4610000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_mulher_entre_n%C3%B3s-sample-epub.acsm?id=L6tJDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_mulher_entre_n%C3%B3s-sample-pdf.acsm?id=L6tJDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=L6tJDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Um livro de suspense que explora as complexidades do casamento e as verdades perigosas que ignoramos em nome do amor."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "L6tJDwAAQBAJ",
+      "etag": "45MGL+EMaqo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/L6tJDwAAQBAJ",
+      "volumeInfo": {
+        "title": "A mulher entre nós",
+        "authors": [
+          "Greer Hendricks",
+          "Sarah Pekkanen"
+        ],
+        "publisher": "Editora Paralela",
+        "publishedDate": "2018-03-16",
+        "description": "Um livro de suspense que explora as complexidades do casamento e as verdades perigosas que ignoramos em nome do amor. Aos 37 anos, a recém-divorciada Vanessa está no fundo do poço. Deprimida, morando no apartamento de sua tia, ela não tem filhos, dinheiro ou amigos verdadeiros. Ao descobrir que Richard, seu rico e carismático ex-marido, está prestes a se casar de novo, algo dentro de Vanessa se quebra. A partir de agora, sua vida irá revolver em torno de uma única obsessão: impedir esse matrimônio. Custe o que custar. Na superfície, Nellie se parece com qualquer outra jovem bela e sonhadora que veio para Manhattan começar sua tão sonhada vida adulta. Mas a personalidade tranquila que ostenta é apenas uma fachada. Em sua mente, perdura um segredo que a fez fugir de sua cidade natal e que a impede de caminhar em paz quando está sozinha. Ao conhecer Richard – bem-sucedido, protetor, o homem dos sonhos – ela finalmente começa a sentir-se segura. Ele promete protegê-la de todos os males, para o resto de sua vida. Mas, de repente, ela começa a receber ligações misteriosas. Fotografias em seu quarto são movidas de lugar. O lenço que ela planejava usar em seu casamento desaparece. Alguém está perseguindo-a, alguém quer o seu mal. Mas quem? \"Se prepare, esse é um livro que você não vai conseguir parar de ler.\" — Glamour \"Surpreendente. Inesquecível. Chocante.\" — Publishers Weekly \"O melhor thriller doméstico desde Garota Exemplar.\" — In Touch Weekly",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788554510787"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "855451078X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 356,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.6.7.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=L6tJDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=L6tJDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=L6tJDwAAQBAJ&pg=PT36&dq=intitle:A+mulher+entre+n%C3%B3s+inauthor:Greer+Hendricks&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=L6tJDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=L6tJDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.61,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=L6tJDwAAQBAJ&rdid=book-L6tJDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4610000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_mulher_entre_n%C3%B3s-sample-epub.acsm?id=L6tJDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_mulher_entre_n%C3%B3s-sample-pdf.acsm?id=L6tJDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=L6tJDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Greer \u003cb\u003eHendricks\u003c/b\u003e, Sarah Pekkanen. o que minha tia pediu. Pego uma cestinha e escolho variedades de merlot e chardonnay. Minhas mãos se fecham em torno das garrafas lisas e pesadas. Não bebo vinho desde que Richard me pôs para fora de casa&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "YppWDwAAQBAJ",
+      "etag": "rvQf3E7hWxc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/YppWDwAAQBAJ",
+      "volumeInfo": {
+        "title": "A mulher entre nós - Trecho promocional",
+        "authors": [
+          "Greer Hendricks",
+          "Sarah Pekkanen"
+        ],
+        "publisher": "Editora Paralela",
+        "publishedDate": "2018-04-20",
+        "description": "Neste trecho gratuito, exclusivo em e-book, conheça A mulher entre nós — considerado o melhor thriller doméstico desde Garota exemplar. Quando você ler este livro, vai fazer várias suposições. Vai supor que está lendo sobre uma ex-mulher ciumenta e obcecada. Vai supor que está lendo sobre uma jovem prestes a se casar com o homem que ama. Vai supor que a primeira mulher era um desastre, e que o marido fez bem de se livrar dela. Vai supor que conhece os motivos, a história e a dinâmica desses relacionamentos. Chegou a hora de parar de fazer suposições. Prepare-se para a leitura de sua vida. \"Surpreendente. Inesquecível. Chocante.\" — Publishers Weekly \"Se prepare, esse é um livro que você não vai conseguir parar de ler.\" — Glamour",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788554511609"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8554511603"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 53,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.3.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=YppWDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=YppWDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=YppWDwAAQBAJ&pg=PT14&dq=intitle:A+mulher+entre+n%C3%B3s+inauthor:Greer+Hendricks&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=YppWDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=YppWDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=YppWDwAAQBAJ&rdid=book-YppWDwAAQBAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=YppWDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Greer \u003cb\u003eHendricks\u003c/b\u003e, Sarah Pekkanen. “Tudo ótimo”, respondo, com um nó na garganta. “Mas esse não é o vestido certo para você.” Nancy parece surpresa, então percebo que fui brusca demais. “Este aqui.” Escolho um modelo mais justinho&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "YppWDwAAQBAJ",
+      "etag": "hCK9wbhMPEI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/YppWDwAAQBAJ",
+      "volumeInfo": {
+        "title": "A mulher entre nós - Trecho promocional",
+        "authors": [
+          "Greer Hendricks",
+          "Sarah Pekkanen"
+        ],
+        "publisher": "Editora Paralela",
+        "publishedDate": "2018-04-20",
+        "description": "Neste trecho gratuito, exclusivo em e-book, conheça A mulher entre nós — considerado o melhor thriller doméstico desde Garota exemplar. Quando você ler este livro, vai fazer várias suposições. Vai supor que está lendo sobre uma ex-mulher ciumenta e obcecada. Vai supor que está lendo sobre uma jovem prestes a se casar com o homem que ama. Vai supor que a primeira mulher era um desastre, e que o marido fez bem de se livrar dela. Vai supor que conhece os motivos, a história e a dinâmica desses relacionamentos. Chegou a hora de parar de fazer suposições. Prepare-se para a leitura de sua vida. \"Surpreendente. Inesquecível. Chocante.\" — Publishers Weekly \"Se prepare, esse é um livro que você não vai conseguir parar de ler.\" — Glamour",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788554511609"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8554511603"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 53,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.3.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=YppWDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=YppWDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=YppWDwAAQBAJ&printsec=frontcover&dq=intitle:A+mulher+entre+n%C3%B3s+inauthor:Greer+Hendricks&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=YppWDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=YppWDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=YppWDwAAQBAJ&rdid=book-YppWDwAAQBAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=YppWDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Neste trecho gratuito, exclusivo em e-book, conheça A mulher entre nós — considerado o melhor thriller doméstico desde Garota exemplar."
+      }
+    }
+  ]
+}

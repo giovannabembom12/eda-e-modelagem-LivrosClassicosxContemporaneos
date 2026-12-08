@@ -1,0 +1,738 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 10,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "d-ZlkmwmLQYC",
+      "etag": "82RfMaU5Nvk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/d-ZlkmwmLQYC",
+      "volumeInfo": {
+        "title": "Syngué sabour",
+        "subtitle": "Pierre de patience",
+        "authors": [
+          "Atiq Rahimi"
+        ],
+        "publisher": "POL Editeur",
+        "publishedDate": "2011-06-06",
+        "description": "syngué sabour, n.f. (du perse syngue «pierre», et sabour «patiente»). Pierre de patience. Dans la mythologie perse, il s'agit d'une pierre magique que l'on pose devant soi pour déverser sur elle ses malheurs, ses souffrances, ses douleurs, ses misères... On lui confie tout ce que l'on n'ose pas révéler aux autres... Et la pierre écoute, absorbe comme une éponge tous les mots, tous les secrets jusqu'à ce qu'un beau jour elle éclate... Et ce jour-là on est délivré.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9782846823944"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "2846823944"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 104,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.24.25.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=d-ZlkmwmLQYC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=d-ZlkmwmLQYC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=d-ZlkmwmLQYC&dq=intitle:Syngu%C3%A9+sabour+inauthor:Atiq+Rahimi&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=d-ZlkmwmLQYC&dq=intitle:Syngu%C3%A9+sabour+inauthor:Atiq+Rahimi&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Syngu%C3%A9_sabour.html?hl=&id=d-ZlkmwmLQYC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=d-ZlkmwmLQYC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "syngué sabour, n.f. (du perse syngue «pierre», et sabour «patiente»)."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "M6jfEAAAQBAJ",
+      "etag": "+4tV9XyPnJw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/M6jfEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Mehstî, chair des mots",
+        "authors": [
+          "Atiq Rahimi"
+        ],
+        "publisher": "Calmann-Lévy",
+        "publishedDate": "2023-11-02",
+        "description": "« Cela fait un an que je t’écris, que je m’écrie ton nom. Je dors avec toi, je me réveille à tes côtés, je partage avec toi mon petit déjeuner, ma salade de fruits, mon jus de grenade. Et je m’ébats avec toi. Je fantasme sur toi... C’est pourquoi je te parle, et je te tutoie, sans que tu me connaisses. » Dans cette fantaisie littéraire, Atiq Rahimi nous invite à suivre sa conversation imaginaire avec Mehstî, une des premières poétesses en persan classique. D’elle, on sait peu de chose. Certains doutent même de son existence. Restent ses vers, crus, souvent ironiques, volontiers provocateurs, que traduit Atiq Rahimi avec une jubilation communicative. Mêlant érotisme et politique, célébrant les gens ordinaires plutôt que les puissants, ils sont le reflet d’une femme audacieuse, insolente, gracieuse, qui ne se présente jamais comme un objet de désir mais bien plutôt comme le sujet de son désir. Figure féministe avant l’heure, Mehstî fascine par sa modernité et sa liberté. Avec elle, ce sont toutes les femmes qu’Atiq Rahimi convoque, d’hier et d’aujourd’hui.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9782702163764"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "2702163769"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 115,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=M6jfEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=M6jfEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=M6jfEAAAQBAJ&printsec=frontcover&dq=intitle:Syngu%C3%A9+sabour+inauthor:Atiq+Rahimi&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=M6jfEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=M6jfEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 14.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 14.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=M6jfEAAAQBAJ&rdid=book-M6jfEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 14990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 14990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Mehst%C3%AE_chair_des_mots-sample-epub.acsm?id=M6jfEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Mehst%C3%AE_chair_des_mots-sample-pdf.acsm?id=M6jfEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=M6jfEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "C’est pourquoi je te parle, et je te tutoie, sans que tu me connaisses. » Dans cette fantaisie littéraire, Atiq Rahimi nous invite à suivre sa conversation imaginaire avec Mehstî, une des premières poétesses en persan classique."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "QN5aEAAAQBAJ",
+      "etag": "XWO+Gs6TaAg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/QN5aEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Si seulement la nuit",
+        "authors": [
+          "Atiq Rahimi",
+          "Alice Rahimi"
+        ],
+        "publisher": "POL Editeur",
+        "publishedDate": "2022-02-03",
+        "description": "Confinés séparément en 2020, le père et la fille se sont écrits. Leur correspondance s’engage dans le récit d’une famille bouleversée par la politique, l’exil et l’art. @tiq Alice, Tous ces mots pour te dire – avec le dessein de justifier mes maladresses envers toi et ton frère –, que nous, tes parents, sommes venus ici en France avec les codes et les normes de notre culture d’origine ; et vous, les enfants, vous êtes nés ici, vous avez grandi ici, avec les repères d’ici. Comment nous rapprocher ? @lice Mon père, mon ami, Je porte vos angoisses et vos souffrances comme tu portes celles de tes parents. Mais serai-je capable de me débarrasser des angoisses de mes aïeux pour ne garder que les miennes ? Celles qui rempliront déjà lourdement le sac de mes enfants, les rendant bossus bien trop tôt. Parce que je ne peux pas guérir mes ancêtres, Bâba !",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9782818053850"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "2818053854"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 206,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=QN5aEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=QN5aEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=QN5aEAAAQBAJ&dq=intitle:Syngu%C3%A9+sabour+inauthor:Atiq+Rahimi&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=QN5aEAAAQBAJ&dq=intitle:Syngu%C3%A9+sabour+inauthor:Atiq+Rahimi&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Si_seulement_la_nuit.html?hl=&id=QN5aEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=QN5aEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Leur correspondance s’engage dans le récit d’une famille bouleversée par la politique, l’exil et l’art. @tiq Alice, Tous ces mots pour te dire – avec le dessein de justifier mes maladresses envers toi et ton frère –, que nous ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "zxMBEAAAQBAJ",
+      "etag": "NI0wNRJB6kE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zxMBEAAAQBAJ",
+      "volumeInfo": {
+        "title": "La Ballade du calame",
+        "authors": [
+          "Atiq Rahimi"
+        ],
+        "publisher": "Iconoclaste",
+        "publishedDate": "2015-08-21",
+        "description": "\" L'exil ne s'écrit pas. Il se vit. Alors j'ai pris le calame, ce fin roseau taillé en pointe dont je me servais enfant, et je me suis mis à tracer des lettres calligraphiées, implorant les mots de ma langue maternelle. Pour les sublimer, les vénérer. Pour qu'ils reviennent en moi. Pour qu'ils décrivent mon exil. \" Ainsi a pris forme cette ballade intime, métissage de mots, de signes, de corps. Celui qui se dit \" né en Inde, incarné en Afghanistan et réincarné en France \" invente une langue puissante, singulière et libre. Une méditation sur ce qui reste de nos vies quand on perd sa terre d'enfance.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9782913366961"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "2913366961"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 147,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=zxMBEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=zxMBEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=zxMBEAAAQBAJ&dq=intitle:Syngu%C3%A9+sabour+inauthor:Atiq+Rahimi&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=zxMBEAAAQBAJ&dq=intitle:Syngu%C3%A9+sabour+inauthor:Atiq+Rahimi&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/La_Ballade_du_calame.html?hl=&id=zxMBEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zxMBEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot; L&#39;exil ne s&#39;écrit pas."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "mEogMAEACAAJ",
+      "etag": "b4l5J3TIpGg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mEogMAEACAAJ",
+      "volumeInfo": {
+        "title": "Maudit soit Dostoïevski",
+        "authors": [
+          "Atiq Rahimi"
+        ],
+        "publishedDate": "2012",
+        "description": "\" Dostoïevski, oui, c'est lui ! Avec son Crime et châtiment, il m'a foudroyé, paralysé. Il m'a défendu de suivre le destin de son héros, Raskolnikov : tuer une deuxième femme, innocente celle-ci ; emporter l'argent et les bijoux, qui m'auraient rappelé mon crime... devenir la proie de mes remords, sombrer dans un abîme de culpabilité, finir au bagne... Et alors ? Ça serait mieux que de fuir comme tin pauvre con, un criminel idiot. Du sang sur les mains, mais rien dans les poches. Quelle absurdité ! Qu'il soit maudit, Dostoïevski ! \" Qu'est-ce qu'un crime dans un Afghanistan en guerre ? L'auteur de Syngué sabour, prix Goncourt 2008, nous offre le récit brûlant d'un meurtre et de ses conséquences.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "2070448428"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9782070448425"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 273,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=mEogMAEACAAJ&dq=intitle:Syngu%C3%A9+sabour+inauthor:Atiq+Rahimi&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=mEogMAEACAAJ&dq=intitle:Syngu%C3%A9+sabour+inauthor:Atiq+Rahimi&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Maudit_soit_Dosto%C3%AFevski.html?hl=&id=mEogMAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mEogMAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Le nouveau roman d&#39;Atiq Rahimi, prix Goncourt 2008, s&#39;inspire de Crime et châtiment, de Dostoïveski -- d&#39;où son titre."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "BKvl0QEACAAJ",
+      "etag": "PnKDopV9QxI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/BKvl0QEACAAJ",
+      "volumeInfo": {
+        "title": "Kabuliwalla, c'est moi",
+        "subtitle": "roman",
+        "authors": [
+          "Atiq Rahimi"
+        ],
+        "publishedDate": "2026",
+        "description": "\"Je ne cherche pas ailleurs. Rahmat, le kabuliwalla, c’est moi. Je ne le filme pas comme un autre, je n’écris pas pour fuir. Je raconte mon histoire à travers lui. Car ce que je poursuis, ce que je veux sauver, ce que je veux comprendre--c’est moi-même, dans ce regard d’exilé, dans ce corps en marche, dans ce silence d’avant la parole.\"--",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "2818065674"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9782818065679"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "French fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=BKvl0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=BKvl0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=BKvl0QEACAAJ&dq=intitle:Syngu%C3%A9+sabour+inauthor:Atiq+Rahimi&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=BKvl0QEACAAJ&dq=intitle:Syngu%C3%A9+sabour+inauthor:Atiq+Rahimi&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Kabuliwalla_c_est_moi.html?hl=&id=BKvl0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=BKvl0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Je ne cherche pas ailleurs. Rahmat, le kabuliwalla, c&#39;est moi. Je ne le filme pas comme un autre, je n&#39;écris pas pour fuir. Je raconte mon histoire à travers lui."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "yZmaQAAACAAJ",
+      "etag": "6HCekV+qu50",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yZmaQAAACAAJ",
+      "volumeInfo": {
+        "title": "Les mille maisons du rêve et de la terreur",
+        "subtitle": "roman",
+        "authors": [
+          "Atiq Rahimi"
+        ],
+        "publisher": "P.O.L.",
+        "publishedDate": "2002",
+        "description": "En persan \" mille maisons \" désigne le labyrinthe, cette étendue où issue et impasse se confondent ; le temps s'arrête, l'obscurité et la terreur s'installent. Et la moindre tache blanche évoque le soleil. Au temps des dictatures, Kaboul et l'Afghanistan tout entier n'étaient-ils pas cette étendue, ce labyrinthe ? Cinq personnages pris dans la nasse essaient d'échapper à la terreur par l'ivresse ou là folie, par la mort, par l'amour.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "2867448751"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9782867448751"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 201,
+        "printType": "BOOK",
+        "categories": [
+          "Afghanistan"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=yZmaQAAACAAJ&dq=intitle:Syngu%C3%A9+sabour+inauthor:Atiq+Rahimi&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=yZmaQAAACAAJ&dq=intitle:Syngu%C3%A9+sabour+inauthor:Atiq+Rahimi&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Les_mille_maisons_du_r%C3%AAve_et_de_la_terr.html?hl=&id=yZmaQAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yZmaQAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Analyse : Roman philosophique. Roman de société"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "AUelJLqIGJEC",
+      "etag": "C9HE5qvX2bw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/AUelJLqIGJEC",
+      "volumeInfo": {
+        "title": "Les mille maisons du rêve et de la terreur",
+        "authors": [
+          "Atiq Rahimi"
+        ],
+        "publisher": "POL Editeur",
+        "publishedDate": "2011-09-29",
+        "description": "En persan 'mille maisons' désigne le labyrinthe, cette étendue où issue et impasse se confondent ; le temps s'arrête, l'obscurité et la terreur s'installent. Et la moindre tache blanche évoque le soleil. Au temps des dictatures, Kaboul et l'Afghanistan tout entier n'étaient-ils pas cette étendue, ce labyrinthe? Cinq personnages pris dans la nasse essaient d'échapper à la terreur par l'ivresse ou la folie, par la mort, par l'amour.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9782818009925"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "2818009928"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 150,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.31.31.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=AUelJLqIGJEC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=AUelJLqIGJEC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=AUelJLqIGJEC&dq=intitle:Syngu%C3%A9+sabour+inauthor:Atiq+Rahimi&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=AUelJLqIGJEC&dq=intitle:Syngu%C3%A9+sabour+inauthor:Atiq+Rahimi&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Les_mille_maisons_du_r%C3%AAve_et_de_la_terr.html?hl=&id=AUelJLqIGJEC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=AUelJLqIGJEC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "En persan &#39;mille maisons&#39; désigne le labyrinthe, cette étendue où issue et impasse se confondent ; le temps s&#39;arrête, l&#39;obscurité et la terreur s&#39;installent."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "qtUGaYGTjL8C",
+      "etag": "F3Rr1PkcpTA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qtUGaYGTjL8C",
+      "volumeInfo": {
+        "title": "La pedra de paciència",
+        "subtitle": "Sangué sabur",
+        "authors": [
+          "Atiq Rahimi"
+        ],
+        "publisher": "Grupo Planeta Spain",
+        "publishedDate": "2009-04",
+        "description": "Un home jeu, moribund, al llit de casa seva. A fora, les bombes cauen pertot arreu i la guerra, esgarrifosa, es va cobrant les vides dels veïns, amics de la família i nens del barri. La seva dona el vetlla. A poc a poc, en la solitud de la vetlla, la dona li parla, i anem descobrint els horrors que bateguen rere una vida aparentment normal. Maltractada, ignorada, deixada de banda durant tots els anys de matrimoni, la dona va vomitant lentament la seva ràbia, el seu ressentiment i tots els secrets que ha mantingut callats tot aquest temps, en un apassionant crescendo literari que deixa el lector completament atrapat. Escrita amb mestria, esplèndida i commovedora, La pedra de paciència és el retrat realista, duríssim, d'una vida infeliç.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788497874236"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8497874234"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 144,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=qtUGaYGTjL8C&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=qtUGaYGTjL8C&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "ca",
+        "previewLink": "http://books.google.com/books?id=qtUGaYGTjL8C&dq=intitle:Syngu%C3%A9+sabour+inauthor:Atiq+Rahimi&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=qtUGaYGTjL8C&dq=intitle:Syngu%C3%A9+sabour+inauthor:Atiq+Rahimi&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/La_pedra_de_paci%C3%A8ncia.html?hl=&id=qtUGaYGTjL8C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qtUGaYGTjL8C&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Escrita amb mestria, esplèndida i commovedora, La pedra de paciència és el retrat realista, duríssim, d&#39;una vida infeliç."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "GXELPAAACAAJ",
+      "etag": "5QxCS3gspJY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/GXELPAAACAAJ",
+      "volumeInfo": {
+        "title": "Terre et cendres",
+        "authors": [
+          "Atiq Rahimi"
+        ],
+        "publishedDate": "2005-01-06",
+        "description": "Un pont, une rivière asséchée dans un paysage désolé, la guérite d'un gardien mal luné, une route qui se perd à l'horizon, un marchand qui pense le monde, un vieillard, un petit enfant, et puis l'attente. Rien ne bouge ou presque. Nous sommes en Afghanistan, pendant la guerre contre l'Union soviétique. Le vieil homme va annoncer à son fils qui travaille à la mine, le père du petit, qu'au village tous sont morts sous un bombardement. Il parle, il pense : enfer des souvenirs, des attentes, des remords, des conjectures, des soupçons... C'est une parole nue qui dit la souffrance, la solitude, la peur de n'être pas entendu.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "2846820457"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9782846820455"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 92,
+        "printType": "BOOK",
+        "categories": [
+          "Afghanistan"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=GXELPAAACAAJ&dq=intitle:Syngu%C3%A9+sabour+inauthor:Atiq+Rahimi&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=GXELPAAACAAJ&dq=intitle:Syngu%C3%A9+sabour+inauthor:Atiq+Rahimi&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Terre_et_cendres.html?hl=&id=GXELPAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=GXELPAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Nous sommes en Afghanistan, pendant la guerre contre l&#39;Union soviétique."
+      }
+    }
+  ]
+}

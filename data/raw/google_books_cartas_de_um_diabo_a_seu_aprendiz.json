@@ -1,0 +1,1645 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "q2EyDwAAQBAJ",
+      "etag": "v1S0DHjpX/E",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/q2EyDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Cartas de um diabo a seu aprendiz",
+        "authors": [
+          "C.S. Lewis"
+        ],
+        "publisher": "Thomas Nelson Brasil",
+        "publishedDate": "2017-11-18",
+        "description": "Irônica, astuta, irreverente. Assim pode ser descrita esta obra-prima de C.S. Lewis, dedicada a seu amigo J.R.R. Tolkien. Um clássico da literatura cristã, este retrato satírico da vida humana, feito pelo ponto de vista do diabo, tem divertido milhões de leitores desde sua primeira publicação, na década de 1940. O livro faz parte da Coleção Especial C.S. Lewis, que conta com um projeto gráfico e tradução aprimorados, além da edição em capa dura. Cartas de um diabo a seu aprendiz é a correspondência ao mesmo tempo cômica, séria e original entre um diabo e seu sobrinho aprendiz. Revelando uma personalidade mais espirituosa, Lewis apresenta nesta obra best-seller a mais envolvente narrativa já escrita sobre livre arbítrio, fraquezas humanas e tentações — e a superação delas.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788578607265"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8578607260"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 171,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.34.33.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=q2EyDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=q2EyDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=q2EyDwAAQBAJ&printsec=frontcover&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=q2EyDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=q2EyDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.15,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=q2EyDwAAQBAJ&rdid=book-q2EyDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6150000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Cartas_de_um_diabo_a_seu_aprendiz-sample-epub.acsm?id=q2EyDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Cartas_de_um_diabo_a_seu_aprendiz-sample-pdf.acsm?id=q2EyDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=q2EyDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Cartas de um diabo a seu aprendiz é a correspondência ao mesmo tempo cômica, séria e original entre um diabo e seu sobrinho aprendiz."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "kMS9EQAAQBAJ",
+      "etag": "8T96L+Om0Ts",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kMS9EQAAQBAJ",
+      "volumeInfo": {
+        "title": "Cartas de um diabo a seu aprendiz – Edição anotada",
+        "authors": [
+          "C.S. Lewis"
+        ],
+        "publisher": "Thomas Nelson Brasil",
+        "publishedDate": "2026-03-17",
+        "description": "Explore o grande clássico de C. S. Lewis nesta nova edição Desde sua publicação em 1942, Cartas de um diabo a seu aprendiz vendeu milhões de cópias em todo o mundo, tornando-se um clássico dentro e fora das igrejas. Obra-prima da sátira, o livro oferece um retrato irônico da vida e fraquezas humanas por meio das cartas escritas por Maldanado, um demônio experiente do alto escalão do Inferno, a seu sobrinho, Vermelindo, um demônio novato encarregado de garantir a condenação de um jovem comum. Nesta nova edição, o texto de Cartas de um diabo ao seu aprendiz é apresentado na íntegra, acompanhado de comentários laterais que proporcionam aos leitores uma compreensão mais profunda da obra. Esses comentários oferecem informações contextuais, elucidação de termos, significado histórico e trechos de outras obras de Lewis que explicam mais detalhadamente as ideias contidas neste volume. Tanto para fãs de Lewis quanto para novos leitores de Lewis, Cartas de um diabo a seu aprendiz – Edição anotada é um guia completo e perspicaz para um clássico amado.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786552176097"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6552176090"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 264,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=kMS9EQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=kMS9EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=kMS9EQAAQBAJ&printsec=frontcover&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=kMS9EQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=kMS9EQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 8.79,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=kMS9EQAAQBAJ&rdid=book-kMS9EQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 8790000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Cartas_de_um_diabo_a_seu_aprendiz_Edi%C3%A7-sample-epub.acsm?id=kMS9EQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kMS9EQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Tanto para fãs de Lewis quanto para novos leitores de Lewis, Cartas de um diabo a seu aprendiz – Edição anotada é um guia completo e perspicaz para um clássico amado."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "liOQDwAAQBAJ",
+      "etag": "ROTM573XVQE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/liOQDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Cartas a Malcolm",
+        "authors": [
+          "C.S. Lewis"
+        ],
+        "publisher": "Thomas Nelson",
+        "publishedDate": "2019-05-13",
+        "description": "C.S. Lewis novamente comunica sabedoria profunda, desta vez por meio de vinte e duas cartas entre correspondentes fictícios nas quais compartilha sua compreensão do papel da oração em nossa vida e as maneiras pelas quais podemos imaginar melhor nosso relacionamento com Deus. Em Cartas a Malcolm, Lewis investiga o papel da oração em comunidade e na liturgia do culto, abordando também os aspectos práticos e metafísicos da oração em particular, da oração como adoração, da oração como penitência, e discute esses e diversos outros assuntos com sua ternura característica e sagacidade. Os leitores serão desafiados a revisitar o poder da oração em todas as esferas da vida, pois \"não temos atividades não religiosas\", escreve ele, \"somente religiosas e irreligiosas\".",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788571670471"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8571670471"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 148,
+        "printType": "BOOK",
+        "categories": [
+          "Religion"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.10.11.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=liOQDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=liOQDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=liOQDwAAQBAJ&pg=PT138&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=liOQDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=liOQDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.38,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=liOQDwAAQBAJ&rdid=book-liOQDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5380000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Cartas_a_Malcolm-sample-epub.acsm?id=liOQDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=liOQDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "C.S. \u003cb\u003eLewis\u003c/b\u003e. Cartas a Malcolm Outros livros de C. S. \u003cb\u003eLewis\u003c/b\u003e pela THOMAS NELSON BRASIL A abolição do homem A última noite do mundo Cartas de um \u003cb\u003ediabo a seu aprendiz\u003c/b\u003e Cristianismo puro e simples Deus no banco dos réus Os quatro amores O peso&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "w48kmK8CrvEC",
+      "etag": "iL0ey+ND+Eo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/w48kmK8CrvEC",
+      "volumeInfo": {
+        "title": "The Screwtape Letters",
+        "authors": [
+          "C. S. Lewis"
+        ],
+        "publisher": "Zondervan",
+        "publishedDate": "2001-02-06",
+        "description": "In this humorous and perceptive exchange between two devils, C. S. Lewis delves into moral questions about good vs. evil, temptation, repentance, and grace. Through this wonderful tale, the reader emerges with a better understanding of what it means to live a faithful life.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780060652937"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0060652934"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 228,
+        "printType": "BOOK",
+        "categories": [
+          "Religion"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "3.3.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=w48kmK8CrvEC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=w48kmK8CrvEC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=w48kmK8CrvEC&printsec=frontcover&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=w48kmK8CrvEC&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Screwtape_Letters.html?hl=&id=w48kmK8CrvEC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=w48kmK8CrvEC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Through this wonderful tale, the reader emerges with a better understanding of what it means to live a faithful life."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "6xBIEAAAQBAJ",
+      "etag": "mAVtVyYLcQA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6xBIEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Clássicos Selecionados C. S. Lewis",
+        "authors": [
+          "C.S. Lewis"
+        ],
+        "publisher": "Thomas Nelson Brasil",
+        "publishedDate": "2021-11-17",
+        "description": "Alguns dos livros cristãos mais vendidos reunidos em um só lugar! Pela primeira vez em um só volume, este livro reúne as mais clássicas obras da coleção de C. S. Lewis, uma das figuras mais celebradas da literatura cristã mundial. O volume contém: - Cristianismo puro e simples: a mais amada introdução à fé cristã - Cartas de um diabo a seu aprendiz: uma obra-prima da sátira - O grande divórcio: a escolha entre o céu e o inferno - O problema da dor: por que devemos sofrer? - Milagres: milagres realmente acontecem? - A anatomia de um luto: a jornada espiritual através do luto - A abolição do homem: uma defesa dos valores universais - Os quatro amores: Afeição, Amizade, Eros, Caridade\"Ao que parece, este dom de Oxford e professor de Cambridge continuará a circular por um longo tempo; ele chama a si mesmo de dinossauro, mas consegue comunicar-se com as pessoas onde quer que estejam.\" The Washington Post \"Com um amor pela beleza, pelo maravilhoso e pela magia [...] ele nos fala com o poder e a força transformadora de um Platão, um Dante e um Bunyan.\" Christianity Today \"Se sagacidade e sabedoria, estilo e conhecimento são requisitos para passar pelos portões do Céu, Lewis se encontrará entre os anjos.\" The New Yorker \"C. S. Lewis é o argumentador ideal para persuadir os que ainda duvidam, aqueles que gostariam de ser cristãos, mas cujo intelecto continua a impedir.\" New York Times",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556894331"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556894338"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 924,
+        "printType": "BOOK",
+        "categories": [
+          "Religion"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.14.13.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=6xBIEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=6xBIEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=6xBIEAAAQBAJ&printsec=frontcover&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=6xBIEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=6xBIEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 19.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=6xBIEAAAQBAJ&rdid=book-6xBIEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 19990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Cl%C3%A1ssicos_Selecionados_C_S_Lewis-sample-epub.acsm?id=6xBIEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6xBIEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot; The New Yorker &quot;C. S. Lewis é o argumentador ideal para persuadir os que ainda duvidam, aqueles que gostariam de ser cristãos, mas cujo intelecto continua a impedir.&quot; New York Times"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "AvvvDwAAQBAJ",
+      "etag": "GhDh+zC7Si8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/AvvvDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Todo meu caminho diante de mim",
+        "authors": [
+          "C.S. Lewis"
+        ],
+        "publisher": "Thomas Nelson Brasil",
+        "publishedDate": "2020-08-14",
+        "description": "Na época que servia seu país na Primeira Guerra Mundial, C. S. Lewis fez um pacto com um soldado, amigo próximo: se um deles morresse, o sobrevivente cuidaria da família do outro — uma promessa que Lewis honrou. Desenvolvendo uma profunda amizade com a mãe de seu amigo falecido, Jane King Moore, Lewis mudou-se para a casa dela após a guerra. Voltando a Oxford, Lewis, de 23 anos, na ocasião um ateu ferrenho, lutou para se adaptar à vida na Inglaterra do pós-guerra. Ansiosa por ajudar o jovem atormentado, Jane o encorajou a manter um diário de sua vida cotidiana. E são essas reflexões que estão organizadas neste livro esclarecedor. Percorrendo cinco anos notáveis da vida de Lewis, Todo meu caminho diante de mim delineia as inspirações e o desenvolvimento intelectual e espiritual de um homem cuja teologia e escrita, incluindo Cristianismo puro e simples, Trilogia cósmica, Cartas de um diabo a seu aprendiz, As crônicas de Nárnia, dentre outros, teve imensa influência no mundo cristão.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556890258"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556890251"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 511,
+        "printType": "BOOK",
+        "categories": [
+          "Religion"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "3.13.13.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=AvvvDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=AvvvDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=AvvvDwAAQBAJ&printsec=frontcover&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=AvvvDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=AvvvDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=AvvvDwAAQBAJ&rdid=book-AvvvDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Todo_meu_caminho_diante_de_mim-sample-epub.acsm?id=AvvvDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=AvvvDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Percorrendo cinco anos notáveis da vida de Lewis, Todo meu caminho diante de mim delineia as inspirações e o desenvolvimento intelectual e espiritual de um homem cuja teologia e escrita, incluindo Cristianismo puro e simples, Trilogia ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "kJ33zwEACAAJ",
+      "etag": "QT/DHCmJEMk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kJ33zwEACAAJ",
+      "volumeInfo": {
+        "title": "Ética para viver melhor",
+        "subtitle": "Diferentes atitudes para agir corretamente",
+        "authors": [
+          "C.S. Lewis"
+        ],
+        "publishedDate": "2021-08-02",
+        "description": "Com uma abordagem original, C. S. Lewis propõe ao leitor de Ética para viver melhor reflexões sobre crenças e opiniões infundadas que para ele são a causa de grande parte dos males do século XX. Escrita entre 1940 e 1962, esta coletânea de ensaios revela, além da lógica e do brilhantismo de Lewis, toda sua sabedoria acerca de preocupações éticas, morais e religiosas sempre atuais. Com discussões que vão desde a relação entre Deus e a filosofia até questões que tratam de democracia e igualdade, os ensaios aqui reunidos possibilitarão ao leitor reflexões que somente um escritor como C. S. Lewis é capaz de proporcionar.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6555354232"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555354232"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=kJ33zwEACAAJ&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=kJ33zwEACAAJ&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/%C3%89tica_para_viver_melhor.html?hl=&id=kJ33zwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kJ33zwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Com uma abordagem original, C. S. Lewis propõe ao leitor de Ética para viver melhor reflexões sobre crenças e opiniões infundadas que para ele são a causa de grande parte dos males do século XX. Escrita entre 1940 e 1962, esta ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "kfSJzQEACAAJ",
+      "etag": "nX/oZl0XQZI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kfSJzQEACAAJ",
+      "volumeInfo": {
+        "title": "The Screwtape Letters",
+        "authors": [
+          "Lewis Cs Lewis CS (Clive Staples)"
+        ],
+        "publishedDate": "2020-03-02",
+        "description": "The Screwtape Letters is a Christian apologetic novel by C. S. Lewis. It is written in a satirical, epistolary style and while it is fictional in format, the plot and characters are used to address Christian theological issues, primarily those to do with temptation and resistance to it.First published in February 1942,[1] the story takes the form of a series of letters from a senior Demon Screwtape to his nephew Wormwood, a Junior Tempter. The uncle's mentorship pertains to the nephew's responsibility in securing the damnation of a British man known only as \"the Patient\".In The Screwtape Letters, C. S. Lewis provides a series of lessons in the importance of taking a deliberate role in Christian faith by portraying a typical human life, with all its temptations and failings, seen from devils' viewpoints. Screwtape holds an administrative post in the bureaucracy (\"Lowerarchy\") of Hell, and acts as a mentor to his nephew Wormwood, an inexperienced (and incompetent) tempter.In the thirty-one letters which constitute the book, Screwtape gives Wormwood detailed advice on various methods of undermining faith and of promoting sin in \"the Patient\", interspersed with observations on human nature and on Christian doctrine. In Screwtape's advice, selfish gain and power are seen as the only good, and neither demon can comprehend God's love for man or acknowledge human virtue.Versions of the letters were originally published weekly in the Anglican periodical The Guardian, in wartime between May and November 1941,[2][3] and the standard edition contains an introduction explaining how the author chose to write his story.Lewis wrote the sequel \"Screwtape Proposes a Toast\" in 1959 - a critique of certain trends in British public education. (Although Britain calls its major private schools \"public schools\", Lewis is referring to state schools when he criticizes \"public education\".) Omnibus editions with a new preface by Lewis were published by Bles in 1961 and by Macmillan in 1962.The Screwtape Letters became one of Lewis' most popular works, although he claimed that it was \"not fun\" to write and \"resolved never to write another 'Letter'\".[4]Both The Screwtape Letters and \"Screwtape Proposes a Toast\" have been released on both audio cassette and CD, with narrations by John Cleese, Joss Ackland and Ralph Cosham.Screwtape appears as a fictional devil in the book The Screwtape Letters (1942) and in its sequel short story Screwtape Proposes a Toast (1959), both written by the Christian author C. S. Lewis. Screwtape is also the title of the stage adaptation of the Letters by James Forsyth (originally Dear Wormwood, 1961).Screwtape holds the rank of Senior Tempter and serves as the Undersecretary of his department in what Lewis envisages as a sort of infernal Civil Service. The Screwtape Letters represent his side of the correspondence with his nephew Wormwood, as mentor to the young devil who is charged with the guidance of one man. The Toast is Screwtape's after-dinner speech at the Tempters' Training College and satirises American and British or English public education. Screwtape has a secretary called Toadpipe.Screwtape appears to understand very well the nature of human minds and human weaknesses, although nothing about human love. He also has a way with words and a fondness for sarcasm.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798619145212"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 92,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=kfSJzQEACAAJ&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=kfSJzQEACAAJ&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Screwtape_Letters.html?hl=&id=kfSJzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kfSJzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "In Screwtape&#39;s advice, selfish gain and power are seen as the only good, and neither demon can comprehend God&#39;s love for man or acknowledge human virtue.Versions of the letters were originally published weekly in the Anglican periodical The ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "srMLAAAACAAJ",
+      "etag": "Ewz7LshC0YE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/srMLAAAACAAJ",
+      "volumeInfo": {
+        "title": "C. S. Lewis Pre-Pack for CBA",
+        "authors": [
+          "C S Lewis"
+        ],
+        "publishedDate": "2001-04-01",
+        "description": "Box includes: 1 Mere Christianity Gift Edition; 4 Mere Christianity SC; 1 Mere Christianity Audio; 1 Screwtape Letters Gift Edition; 4 Screwtape Letters SC; 2 Great Divorce; 2 Miracles; 3 Grief Observed; 2 Weight of Glory; 1 Abolition of Man; 1 C. S. Lewis Signature Classics Boxed Set; 1 George MacDonald.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0310239958"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780310239956"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=srMLAAAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=srMLAAAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=srMLAAAACAAJ&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=srMLAAAACAAJ&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/C_S_Lewis_Pre_Pack_for_CBA.html?hl=&id=srMLAAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=srMLAAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Box includes: 1 Mere Christianity Gift Edition; 4 Mere Christianity SC; 1 Mere Christianity Audio; 1 Screwtape Letters Gift Edition; 4 Screwtape Letters SC; 2 Great Divorce; 2 Miracles; 3 Grief Observed; 2 Weight of Glory; 1 Abolition of ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "B4oiEAAAQBAJ",
+      "etag": "thWKw33ToIw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/B4oiEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Cartas de C.S. Lewis",
+        "authors": [
+          "C.S. Lewis"
+        ],
+        "publisher": "Thomas Nelson Brasil",
+        "publishedDate": "2021-04-15",
+        "description": "Durante décadas, a vida e a mente de C.S. Lewis têm fascinado aqueles que leem seus escritos. Prolífico escritor e pensador, sua correspondência pessoal revela muito sobre a sua vida privada, suas reflexões, amizades e sentimentos. Nesta coletânea organizada por Walter Hooper, é possível conhecer os caminhos percorridos pelo escritor através das cartas enviadas por ele para seus familiares e amigos, dentre eles, personalidades como J.R.R. Tolkien e Dorothy L. Sayers. As cartas, organizadas em ordem cronológica, tratam dos diversos interesses do escritor, passando pela teologia, crítica literária, poesia, fantasia e histórias infantis. A partir delas é possível acompanhar o amadurecimento de Lewis, desde seus anos no exército, passando pela vida acadêmica em Oxford, seus primeiros passos na fé cristã e os anos de escrita de algumas de suas maiores obras.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556891903"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556891908"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 783,
+        "printType": "BOOK",
+        "categories": [
+          "Religion"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.9.9.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=B4oiEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=B4oiEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=B4oiEAAAQBAJ&printsec=frontcover&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&cd=10&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=B4oiEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=B4oiEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=B4oiEAAAQBAJ&rdid=book-B4oiEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Cartas_de_C_S_Lewis-sample-epub.acsm?id=B4oiEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=B4oiEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Durante décadas, a vida e a mente de C.S. Lewis têm fascinado aqueles que leem seus escritos."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-ajfpjITmYMC",
+      "etag": "q2iZDL3hIzk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-ajfpjITmYMC",
+      "volumeInfo": {
+        "title": "The Complete C.S. Lewis Signature Classics",
+        "authors": [
+          "C. S. Lewis"
+        ],
+        "publisher": "Zondervan",
+        "publishedDate": "2002-10-22",
+        "description": "For the first time ever, these seven essential volumes by C. S. Lewis are available in a single edition. This remarkable book presents the classic works Mere Christianity, The Screwtape Letters, The Great Divorce, The Problem of Pain, Miracles, A Grief Observed, and Lewis's prophetic examination of universal values, The Abolition of Man. Beautiful and timeless, this is a vital collection by one of the greatest literary figures of the twentieth century. Lewis reached a vast audience during his lifetime, and books such as Mere Christianity and The Screwtape Letters continue to be regarded as among the best spiritual writing of all time. With his uncanny grasp of human nature, Lewis offers a refreshing antidote to the modern world's consumerism and moral relativism. This new edition of his most celebrated books highlights Lewis's compassion for humanity and his relevance for the twenty-first century.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780060506087"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0060506083"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 516,
+        "printType": "BOOK",
+        "categories": [
+          "Religion"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.4.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-ajfpjITmYMC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-ajfpjITmYMC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=-ajfpjITmYMC&printsec=frontcover&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=-ajfpjITmYMC&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Complete_C_S_Lewis_Signature_Classic.html?hl=&id=-ajfpjITmYMC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-ajfpjITmYMC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "For the first time ever, these seven essential volumes by C. S. Lewis are available in a single edition."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "eOxfuF6BQ0gC",
+      "etag": "q0r/SmRI468",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/eOxfuF6BQ0gC",
+      "volumeInfo": {
+        "title": "The Collected Letters of C.S. Lewis, Volume 1",
+        "subtitle": "Family Letters, 1905-1931",
+        "authors": [
+          "C. S. Lewis"
+        ],
+        "publisher": "Harper Collins",
+        "publishedDate": "2004-06-29",
+        "description": "The first of a three volume collection of the letters of C.S. Lewis, this volume contains letters from Lewis's boyhood, his army days in World War I and his early academic life at Oxford. From his declared atheism at age 16 to his budding friendship with Tolkein during his days at Oxford, these letters set the stage for the Lewis's influential life and writings.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780060727635"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0060727632"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 1086,
+        "printType": "BOOK",
+        "categories": [
+          "Biography & Autobiography"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.9.10.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=eOxfuF6BQ0gC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=eOxfuF6BQ0gC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=eOxfuF6BQ0gC&printsec=frontcover&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=eOxfuF6BQ0gC&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Collected_Letters_of_C_S_Lewis_Volum.html?hl=&id=eOxfuF6BQ0gC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/The_Collected_Letters_of_C_S_Lewis_Volum-sample-epub.acsm?id=eOxfuF6BQ0gC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=eOxfuF6BQ0gC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The first of a three volume collection of the letters of C.S. Lewis, this volume contains letters from Lewis&#39;s boyhood, his army days in World War I and his early academic life at Oxford."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "KdfOEQAAQBAJ",
+      "etag": "KX+JLw9S1ho",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/KdfOEQAAQBAJ",
+      "volumeInfo": {
+        "title": "CS Lewis (1898-1963) - ¸sìn Krist¹ni lásán, Gbégbè ní Kíkún: Láti Ìkàn Tí Ó Ní Ìf¹ sí Ìgbésí Ayé Tí Ó Yípadà",
+        "authors": [
+          "C.S LEWIS",
+          "Zacharias Godseagle"
+        ],
+        "publisher": "Midas Touch GEMS",
+        "publishedDate": "2026-03-17",
+        "description": "Kí ló máa D c¹l¹ tí ¹sìn Krist¹ni kò bá kàn j¹ ohun tí a gbàgbÍ lásán-cùgbÍn a wà láàyè? Kí ¹sìn Krist¹ni kékeré tó di Íkan lára àwÍn ìwé Krist¹ni tó ní ipa jùlÍ ní Írúndún ogún òùkÍwé r¹ j¹ ¹ni tó D yí ¹sìn padà láìf¹¹ tó ní ìpalára tó ciyèméjì tó sì tako ÌlÍrun. C. S. Lewis kò dé ìgbàgbÍ lÍnà tó rÍrùn b¹¹ ni kò gbà á p¹lú ìmÍlára. Ó jiyàn nípa ìgbàgbÍ r¹ ó tako r¹ gidigidi ó sì fi ara r¹ fún ohun tí ó pè ní \"ìyípadà tó burú jáì jùlÍ ní gbogbo England.\" Ìwé yìí b¹r¹ níb¹. Ìsìn Krist¹ni kékeré Fully Lived pe àwÍn òùkàwé sí ìrìn àjò ÍjÍ 40 tí ó mú kí àwÍn èrò Lewis di ìgbÍràn ojoojúmÍ. Láti inú ìgbésí ayé r¹ ní ìb¹r¹ ìjàkadì ÍpÍlÍ àdánù ara ¹ni àwÍn ìròyìn ìgbà ogun àti àwÍn ìwé tó wà p¹ títí ìwé ìsìn yìí kò kàn càlàyé ¹sìn Krist¹ni lásán-ó D kÍ àwÍn òùkàwé láti ce é. ÌpÍ àwÍn òùkàwé f¹ràn ¹sìn Krist¹ni kékeré síb¹ wÍn D tiraka láti lò ó. ÀwÍn kan rí i pé ó jinl¹ cùgbÍn ó j¹ ohun tí kò ceé fojú rí. ÀwÍn mìíràn yin òtítÍ r¹ nígbà tí wÍn D f¹ kí ó sÍrÍ tààrà sí àwÍn ìfúnpá ìgbésí ayé òde òní. Ìwé ìfÍkànsìn yìí dáhùn sí àwÍn ìdààmú tó ti wà fún ìgbà píp¹ nípa cíce ohun tí Lewis fúnra r¹ gbàgbÍ pé ìgbàgbÍ gbÍdÍ ce: láti ìmòye sí ìce láti ìdánilójú sí ìwà. ÌjÍ kÍÍkan D so pÍ mÍra: Àkókò ìtàn ìgbésí ayé Lewis ÌmÍ pàtàkì kan tí a fà yÍ láti inú ¹sìn Krist¹ni lásán àti àwÍn ìwé tó jÍra Ìrònú òde òní tó túmÍ èrò Lewis sí èdè ojoojúmÍ Ìgbés¹ tó wúlò tàbí ìdánrawò ¹mí tó D mú Íkàn Íkàn àti ìf¹ cic¹ Dípò kí ó fi ¹kÍ ìsìn bo òùkàwé mÍl¹ ìwé yìí D cí ìc¹dá síl¹ dí¹dí¹-tó D j¹ kí òtítÍ gbòòrò nípas¹ ìrònú ìbáwí àti ìdáhùn tó wà láàyè. ÀwÍn òùkàwé kò kàn ní kí wÍn gbà p¹lú Lewis cùgbÍn kí wÍn rìn p¹lú r¹ kí wÍn máa jà p¹lú iyèméjì ìgbéraga ìjìyà ìgbÍràn àti ayÍ. Èyí kì í ce àkópÍ ¹sìn Krist¹ni lásán. Ó j¹ ìt¹síwájú ìtÍsÍnà. Kì í ce ìtàn ìgbésí ayé nìkan. Kì í ce ìwé ìtÍrÍ àforíjì. bùgbÍn l¹tà alààyè-tí a kÍ kì í ce lórí ìwé cùgbÍn nínú ìgbésí ayé òùkàwé. Bí Augustine bá kÍ wa ní Íkàn tí kò ní ìsinmi Lewis kÍ wa ní ìf¹ tí a ti kÍ. Ìwé yìí sì D pè Í láti gbé ohun tí o gbàgbÍ-lÍjÍ kan. TA NI ÌWÉ YÌÍ J¸ FÚN Ìwé yìí wà fún àwÍn òùkàwé tí wÍn ronú jinl¹-tí wÍn sì f¹ gbé ní òtítÍ. A kÍ Í fún àwÍn tí wÍn ní ìf¹ sí ¹sìn Krist¹ni lásán cùgbÍn tí wÍn rò pé ìgbàgbÍ nìkan kò j¹ òpin ìrìn àjò náà. Fún àwÍn tí wÍn bá ronú jinl¹ nípa ìrònú C. S. Lewis síb¹ tí wÍn nímÍlára ìdààmú ojoojúmÍ láàárín ìgbàgbÍ àti ìce.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798295739675"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 166,
+        "printType": "BOOK",
+        "categories": [
+          "Religion"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=KdfOEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=KdfOEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=KdfOEQAAQBAJ&printsec=frontcover&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&cd=13&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=KdfOEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=KdfOEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=KdfOEQAAQBAJ&rdid=book-KdfOEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/CS_Lewis_1898_1963_s%C3%ACn_Krist%C2%B9ni_l%C3%A1s%C3%A1-sample-epub.acsm?id=KdfOEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/CS_Lewis_1898_1963_s%C3%ACn_Krist%C2%B9ni_l%C3%A1s%C3%A1-sample-pdf.acsm?id=KdfOEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=KdfOEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Fún àwÍn tí wÍn bá ronú jinl¹ nípa ìrònú C. S. Lewis síb¹ tí wÍn nímÍlára ìdààmú ojoojúmÍ láàárín ìgbàgbÍ àti ìce."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "P4fWEQAAQBAJ",
+      "etag": "SWfqxK9hQrA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/P4fWEQAAQBAJ",
+      "volumeInfo": {
+        "title": "C.S. Lewis (1898-1963) - Cristianismo Puro e Simples, Plenamente Vivido: De uma mente relutante a uma vida transformada",
+        "authors": [
+          "C.S. Lewis",
+          "Zacharias Godseagle",
+          "Ambassador Monday O. Ogbe"
+        ],
+        "publisher": "Midas Touch GEMS",
+        "publishedDate": "2026-01-01",
+        "description": "O que acontece quando o cristianismo não é apenas acreditado mas vivido? Antes de Cristianismo Puro e Simples se tornar um dos livros cristãos mais influentes do século XX seu autor era um convertido relutante - brilhante ferido cético e resistente a Deus. C. S. Lewis não chegou à fé facilmente nem a aceitou sentimentalmente. Ele argumentou em seu caminho rumo à crença resistiu a ela ferozmente e finalmente se rendeu ao que certa vez chamou de \"a conversão mais abatida e relutante de toda a Inglaterra\". Este livro começa aí. Cristianismo Puro e Simples Plenamente Vivido convida os leitores a uma jornada de 40 dias que traz as ideias de Lewis para a obediência diária. Baseando-se em sua infância lutas intelectuais perdas pessoais transmissões de guerra e escritos duradouros este devocional não apenas explica o cristianismo - ele treina o leitor a praticá-lo. Muitos leitores admiram Cristianismo Puro e Simples mas têm dificuldade em aplicá-lo. Alguns o consideram profundo mas abstrato. Outros elogiam sua clareza embora desejem que ele abordasse de forma mais direta as pressões da vida moderna. Este devocional responde a essas tensões antigas fazendo o que o próprio Lewis acreditava que a fé deveria fazer: passar da razão à ação da convicção ao caráter. Cada dia combina: Um momento biográfico da vida de Lewis Uma percepção central extraída de Cristianismo Puro e Simples e escritos relacionados Uma reflexão moderna que traduz o pensamento de Lewis para a linguagem cotidiana Uma ação prática ou exercício espiritual que envolve a mente o coração e a vontade Em vez de sobrecarregar o leitor com teologia este livro desenvolve a formação gradualmente permitindo que a verdade crie raízes por meio da reflexão da disciplina e da resposta vivida. Os leitores não são convidados apenas a concordar com Lewis mas a caminhar com ele lidando honestamente com a dúvida o orgulho o sofrimento a obediência e a alegria. Este não é um resumo de Cristianismo Puro e Simples. É uma imersão guiada. Não é apenas uma biografia. Não é um manual de apologética. Mas uma epístola viva - escrita não no papel mas na vida do leitor. Se Agostinho nos ensinou o coração inquieto Lewis nos ensina a vontade disciplinada. Este livro convida você a viver aquilo em que acredita - um dia de cada vez. PARA QUEM É ESTE LIVRO? Este livro é para leitores que refletem profundamente e desejam viver com fé. Ele foi escrito para aqueles que admiram o Cristianismo Puro e Simples mas sentem que a crença por si só não é o fim da jornada. Para aqueles que se identificam com a clareza de pensamento de C. S. Lewis mas sentem a tensão diária entre convicção e prática. Este livro é para: Cristãos que acreditam que a fé deve envolver tanto a mente quanto a obediência Leitores moldados pela dúvida pela razão pelo sofrimento ou pela honestidade intelectual Buscadores que querem mais do que sentimentalismo mas menos do que abstração Crentes que anseiam por formação não apenas por informação Leitores que navegam pela vida moderna e precisam que a verdade antiga seja traduzida em realidade vivida É especialmente para aqueles que já disseram: \"Eu acredito nisso - mas como eu vivo isso?\" \"Minha fé faz sentido mas minha vida ainda não acompanhou.\" \"Eu quero um cristianismo que forme caráter não apenas opinião.\"",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798295612299"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 191,
+        "printType": "BOOK",
+        "categories": [
+          "Religion"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=P4fWEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=P4fWEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=P4fWEQAAQBAJ&printsec=frontcover&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&cd=14&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=P4fWEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=P4fWEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=P4fWEQAAQBAJ&rdid=book-P4fWEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/C_S_Lewis_1898_1963_Cristianismo_Puro_e-sample-epub.acsm?id=P4fWEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/C_S_Lewis_1898_1963_Cristianismo_Puro_e-sample-pdf.acsm?id=P4fWEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=P4fWEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "C. S. Lewis não chegou à fé facilmente nem a aceitou sentimentalmente."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "9k3LAQAACAAJ",
+      "etag": "u4RjT9IWlt8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9k3LAQAACAAJ",
+      "volumeInfo": {
+        "title": "Cartas del Diablo a Su Sobrino",
+        "authors": [
+          "C. S. Lewis"
+        ],
+        "publisher": "Rayo",
+        "publishedDate": "2006-03-14",
+        "description": "El eterno clásico sobre \"las últimas novedades del Infierno y las irrebatibles respuestas del Cielo\" Esta clásica obra maestra de sátira ha entretenido e iluminado a lectores alrededor del mundo con su irónica y astuta representación de la vida y las debilidades humanas desde el punto de vista de Escrutopo, el asistente de alto rango de \"Nuestro Padre de Abajo.\" En este divertidísimo, muy serio y excepcionalmente original libro, C. S. Lewis comparte con nosotros la correspondencia entre el viejo diablo y su sobrino Orugario, un novato demonio encargado de asegurarse de la condenación de un joven hombre. Cartas del Diablo a Su Sobrino es la historia más atractiva acerca de la tentación -- y el triunfo sobre ella -- jamás escrita.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "006114004X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780061140044"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Religion"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=9k3LAQAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=9k3LAQAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=9k3LAQAACAAJ&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=9k3LAQAACAAJ&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Cartas_del_Diablo_a_Su_Sobrino.html?hl=&id=9k3LAQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9k3LAQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Cartas del Diablo a Su Sobrino es la historia más atractiva acerca de la tentación -- y el triunfo sobre ella -- jamás escrita."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-hguvgAACAAJ",
+      "etag": "3y+L0Hfyzoc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-hguvgAACAAJ",
+      "volumeInfo": {
+        "title": "Shepherd's Notes: C.S. Lewis's Mere Christianity",
+        "authors": [
+          "C. S. Lewis",
+          "Terry L. Miethe"
+        ],
+        "publisher": "Shepherd's Notes",
+        "publishedDate": "2017-09",
+        "description": "A volume comparable in style to Cliff's Notes, here highlighting the key points from C. S. Lewis's Mere Christianity.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1462749593"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781462749591"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Religion"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-hguvgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-hguvgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=-hguvgAACAAJ&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=-hguvgAACAAJ&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Shepherd_s_Notes_C_S_Lewis_s_Mere_Christ.html?hl=&id=-hguvgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-hguvgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A volume comparable in style to Cliff&#39;s Notes, here highlighting the key points from C. S. Lewis&#39;s Mere Christianity."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "NJD-DQAAQBAJ",
+      "etag": "5zZ9vGvg7tM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/NJD-DQAAQBAJ",
+      "volumeInfo": {
+        "title": "Delphi Complete Works of C. S. Lewis (Illustrated)",
+        "authors": [
+          "C. S. Lewis"
+        ],
+        "publisher": "Delphi Classics",
+        "publishedDate": "2017-01-26",
+        "description": "www.delphiclassics.com",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781786560735"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1786560739"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 4342,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.5.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=NJD-DQAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=NJD-DQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=NJD-DQAAQBAJ&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=NJD-DQAAQBAJ&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Delphi_Complete_Works_of_C_S_Lewis_Illus.html?hl=&id=NJD-DQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=NJD-DQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "www.delphiclassics.com"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "liOQDwAAQBAJ",
+      "etag": "AHitiAJKTFg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/liOQDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Cartas a Malcolm",
+        "authors": [
+          "C.S. Lewis"
+        ],
+        "publisher": "Thomas Nelson",
+        "publishedDate": "2019-05-13",
+        "description": "C.S. Lewis novamente comunica sabedoria profunda, desta vez por meio de vinte e duas cartas entre correspondentes fictícios nas quais compartilha sua compreensão do papel da oração em nossa vida e as maneiras pelas quais podemos imaginar melhor nosso relacionamento com Deus. Em Cartas a Malcolm, Lewis investiga o papel da oração em comunidade e na liturgia do culto, abordando também os aspectos práticos e metafísicos da oração em particular, da oração como adoração, da oração como penitência, e discute esses e diversos outros assuntos com sua ternura característica e sagacidade. Os leitores serão desafiados a revisitar o poder da oração em todas as esferas da vida, pois \"não temos atividades não religiosas\", escreve ele, \"somente religiosas e irreligiosas\".",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788571670471"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8571670471"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 148,
+        "printType": "BOOK",
+        "categories": [
+          "Religion"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.10.11.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=liOQDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=liOQDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=liOQDwAAQBAJ&printsec=frontcover&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&cd=18&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=liOQDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=liOQDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.38,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=liOQDwAAQBAJ&rdid=book-liOQDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5380000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Cartas_a_Malcolm-sample-epub.acsm?id=liOQDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=liOQDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em Cartas a Malcolm, Lewis investiga o papel da oração em comunidade e na liturgia do culto, abordando também os aspectos práticos e metafísicos da oração em particular, da oração como adoração, da oração como penitência, e ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "nsniEAAAQBAJ",
+      "etag": "rlJkWUoablg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nsniEAAAQBAJ",
+      "volumeInfo": {
+        "title": "THE SCREWTAPE LETTERS & SCREWTAPE PROPOSES A TOAST",
+        "subtitle": "Enriched edition.",
+        "authors": [
+          "C. S. Lewis"
+        ],
+        "publisher": "DigiCat",
+        "publishedDate": "2023-12-08",
+        "description": "In \"The Screwtape Letters\" and its companion piece \"Screwtape Proposes a Toast,\" C. S. Lewis deftly employs a satirical epistolary style to explore themes of temptation, sin, and moral philosophy. Through the correspondence of a senior demon, Screwtape, and his novice nephew, Wormwood, Lewis intricately dissects human nature and spiritual warfare. The letters reveal a profound understanding of Christian theology while maintaining an accessible tone, inviting readers to reflect on their moral choices within a modern context. The follow-up work, \"Screwtape Proposes a Toast,\" further enriches this dialogue, presenting a humorous yet critical commentary on the state of society and the moral implications of contemporary living. C. S. Lewis, an influential Christian apologist and scholar, drew upon his extensive background in literature and philosophy to craft these poignant narratives. His own journey from atheism to devout Christianity informs the biting wit and earnestness of his writing. Moreover, as a World War II-era thinker, Lewis was profoundly affected by the moral dilemmas of his time, prompting him to address the pervasive issues of iniquity and virtue in a compelling, narrative form. \"The Screwtape Letters & Screwtape Proposes a Toast\" is a must-read for those interested in the interplay of faith and reason, as well as the human experience of moral conflict. Lewis's unique ability to blend humor with profound insights makes this work both entertaining and intellectually stimulating, urging readers to reassess their own ethical landscapes. In this enriched edition, we have carefully created added value for your reading experience: - A comprehensive Introduction outlines these selected works' unifying features, themes, or stylistic evolutions. - The Author Biography highlights personal milestones and literary influences that shape the entire body of writing. - A Historical Context section situates the works in their broader era—social currents, cultural trends, and key events that underpin their creation. - A concise Synopsis (Selection) offers an accessible overview of the included texts, helping readers navigate plotlines and main ideas without revealing critical twists. - A unified Analysis examines recurring motifs and stylistic hallmarks across the collection, tying the stories together while spotlighting the different work's strengths. - Reflection questions inspire deeper contemplation of the author's overarching message, inviting readers to draw connections among different texts and relate them to modern contexts. - Lastly, our hand‐picked Memorable Quotes distill pivotal lines and turning points, serving as touchstones for the collection's central themes.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "EAN:8596547746508"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 159,
+        "printType": "BOOK",
+        "categories": [
+          "Religion"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.7.7.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=nsniEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=nsniEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=nsniEAAAQBAJ&printsec=frontcover&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=nsniEAAAQBAJ&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/THE_SCREWTAPE_LETTERS_SCREWTAPE_PROPOSES.html?hl=&id=nsniEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/THE_SCREWTAPE_LETTERS_SCREWTAPE_PROPOSES-sample-epub.acsm?id=nsniEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/THE_SCREWTAPE_LETTERS_SCREWTAPE_PROPOSES-sample-pdf.acsm?id=nsniEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nsniEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Lewis&#39;s unique ability to blend humor with profound insights makes this work both entertaining and intellectually stimulating, urging readers to reassess their own ethical landscapes."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "--fNzgEACAAJ",
+      "etag": "COZnbPRMGic",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/--fNzgEACAAJ",
+      "volumeInfo": {
+        "title": "C. S. Lewis Readings for Reflection and Meditation",
+        "authors": [
+          "C. S. Lewis"
+        ],
+        "publishedDate": "1995",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1286765933"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 138,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=--fNzgEACAAJ&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=--fNzgEACAAJ&dq=intitle:Cartas+de+um+diabo+a+seu+aprendiz+inauthor:C.+S.+Lewis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/C_S_Lewis_Readings_for_Reflection_and_Me.html?hl=&id=--fNzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=--fNzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

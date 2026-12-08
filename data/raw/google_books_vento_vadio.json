@@ -1,0 +1,167 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "xVX4zgEACAAJ",
+      "etag": "xYy42xXDzb4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xVX4zgEACAAJ",
+      "volumeInfo": {
+        "title": "Vento vadio",
+        "subtitle": "as crônicas de Antônio Maria",
+        "authors": [
+          "Antônio Maria"
+        ],
+        "publishedDate": "2021",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6556922102"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556922102"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 491,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=xVX4zgEACAAJ&dq=intitle:Vento+vadio+inauthor:Ant%C3%B4nio+Maria&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=xVX4zgEACAAJ&dq=intitle:Vento+vadio+inauthor:Ant%C3%B4nio+Maria&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Vento_vadio.html?hl=&id=xVX4zgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xVX4zgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "1KFIEAAAQBAJ",
+      "etag": "4Hu+LH5dVWg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1KFIEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Vento vadio",
+        "subtitle": "As crônicas de Antônio Maria",
+        "authors": [
+          "Antônio Maria"
+        ],
+        "publisher": "Todavia",
+        "publishedDate": "2021-11-08",
+        "description": "Um dos nossos grandes autores está de volta à praça — dessa vez em definitivo. Esta antologia, concebida e organizada pelo escritor e pesquisador Guilherme Tauil, ajuda a colocar Antônio Maria nesse panteão dos clássicos da crônica. Em 185 textos, a grande maioria inédita em livro, o leitor de hoje pode fazer uma viagem ao passado — e voltar com a certeza da atualidade de um autor que escrevia com bossa e inteligência singulares. Pois, entre crônicas sobre a noite carioca, os amigos e as agruras de amores reais e impossíveis, descortina-se um outro Maria, pouco entrevisto nas seleções produzidas depois de sua morte: sua origem numa rica família pernambucana que perdeu tudo com a falência dos engenhos e o preconceito com nordestinos na então capital política e cultural.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556922089"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556922080"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 490,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.8.7.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=1KFIEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=1KFIEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=1KFIEAAAQBAJ&pg=PT329&dq=intitle:Vento+vadio+inauthor:Ant%C3%B4nio+Maria&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=1KFIEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=1KFIEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=1KFIEAAAQBAJ&rdid=book-1KFIEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Vento_vadio-sample-epub.acsm?id=1KFIEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Vento_vadio-sample-pdf.acsm?id=1KFIEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1KFIEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "As crônicas de Antônio \u003cb\u003eMaria\u003c/b\u003e Antônio \u003cb\u003eMaria\u003c/b\u003e. Carta. à. leitora. que. precisa. de. resposta. urgente. \u003cb\u003eMaria\u003c/b\u003e: há momentos, na vida, em que a gente não consegue escrever senão coisas tristes. Eu poderia chegar ao exagero de lhe dizer que estou&nbsp;..."
+      }
+    }
+  ]
+}

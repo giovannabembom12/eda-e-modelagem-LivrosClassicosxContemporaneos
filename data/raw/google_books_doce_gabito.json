@@ -1,0 +1,176 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "0EaTtgAACAAJ",
+      "etag": "50+FPpsxcNQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0EaTtgAACAAJ",
+      "volumeInfo": {
+        "title": "Doce gabito",
+        "authors": [
+          "Francisco Azevedo"
+        ],
+        "publishedDate": "2012-01-01",
+        "description": "'Doce Gabito' conta a história de Gabriela Garcia Marques, uma menina que após a morte dos pais na guerrilha do Araguaia vai para o Rio de Janeiro morar com o avô na favela Santa Marta. Numa noite de tempestade, um simpático senhor de fartos bigodes surge em seu sonho e a convence a sair do barraco, que logo desaba tirando a vida do avô. Aparecendo sem avisar e com valiosos conselhos, o misterioso senhor bigodudo torna-se seu mentor e melhor amigo. Ao descobrir que seu nome é igual ao do consagrado Gabriel García Márquez e se deparar com uma foto do escritor - que ainda nasceu no mesmo dia que ela - Gabriela reconhece seu amigo bigodudo cujo apelido, para os íntimos, é Gabito. Sempre acompanhada por seu parceiro, Gabriela busca enfrentar com lirismo e vigor as várias reviravoltas de seu destino.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "850109644X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501096449"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 460,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=0EaTtgAACAAJ&dq=intitle:Doce+gabito+inauthor:Francisco+Azevedo&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=0EaTtgAACAAJ&dq=intitle:Doce+gabito+inauthor:Francisco+Azevedo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Doce_gabito.html?hl=&id=0EaTtgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0EaTtgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xQ4g0QEACAAJ",
+      "etag": "BadnK8qC/HQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xQ4g0QEACAAJ",
+      "volumeInfo": {
+        "title": "Jose Francisco Azevedo",
+        "subtitle": "Revelacoes (1987/9).",
+        "authors": [
+          "José Francisco Azevedo"
+        ],
+        "publishedDate": "1989",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1489786792"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=xQ4g0QEACAAJ&dq=intitle:Doce+gabito+inauthor:Francisco+Azevedo&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=xQ4g0QEACAAJ&dq=intitle:Doce+gabito+inauthor:Francisco+Azevedo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Jose_Francisco_Azevedo.html?hl=&id=xQ4g0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xQ4g0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ZJgLrgEACAAJ",
+      "etag": "j0eNeYOZUZ8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZJgLrgEACAAJ",
+      "volumeInfo": {
+        "title": "Cartas escritas a António Luiz de Azevedo",
+        "authors": [
+          "Francisco Manuel de Melo",
+          "Edgar Prestage"
+        ],
+        "publishedDate": "1911",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:902406886"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 64,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ZJgLrgEACAAJ&dq=intitle:Doce+gabito+inauthor:Francisco+Azevedo&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ZJgLrgEACAAJ&dq=intitle:Doce+gabito+inauthor:Francisco+Azevedo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Cartas_escritas_a_Ant%C3%B3nio_Luiz_de_Azeve.html?hl=&id=ZJgLrgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZJgLrgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

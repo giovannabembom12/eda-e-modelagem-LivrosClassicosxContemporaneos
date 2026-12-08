@@ -1,0 +1,352 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 4,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "X0hpEAAAQBAJ",
+      "etag": "yhIv8+o/WfE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/X0hpEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Beatriz e o poeta",
+        "authors": [
+          "Cristovão Tezza"
+        ],
+        "publisher": "Todavia",
+        "publishedDate": "2022-05-09",
+        "description": "Como sair da imobilidade da quarentena e do horror político vivido nos últimos anos? Para enfrentar a pergunta, Cristovão Tezza dá voz a dois personagens que vivem uma relação inusitada: a tradutora Beatriz, antiga personagem de seus livros, e o jovem poeta Gabriel. Inicialmente tímida, a aproximação entre ambos aos poucos embaralha certezas intelectuais, morais e afetivas — revelando um mundo que se insurge contra o \"espírito da queda\" ao nosso redor.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556922713"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556922714"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 195,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=X0hpEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=X0hpEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=X0hpEAAAQBAJ&printsec=frontcover&dq=intitle:Beatriz+inauthor:Cristov%C3%A3o+Tezza&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=X0hpEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=X0hpEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=X0hpEAAAQBAJ&rdid=book-X0hpEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Beatriz_e_o_poeta-sample-epub.acsm?id=X0hpEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Beatriz_e_o_poeta-sample-pdf.acsm?id=X0hpEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=X0hpEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Para enfrentar a pergunta, Cristovão Tezza dá voz a dois personagens que vivem uma relação inusitada: a tradutora Beatriz, antiga personagem de seus livros, e o jovem poeta Gabriel."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "fhyB7vLkG_IC",
+      "etag": "Z1FvHuhiRKU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/fhyB7vLkG_IC",
+      "volumeInfo": {
+        "title": "Beatriz",
+        "authors": [
+          "Cristovão Tezza"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2013-06-28",
+        "description": "Em seu novo livro de contos, o premiado escritor Cristovão Tezza retorna ao gênero depois de mais de 30 anos dedicados ao romance. Com sete histórias longas e um prólogo inspiradíssimo, Beatriz traz de volta a personagem apresentada ao público em Um erro emocional. Em Beatriz, mergulhamos na ficção e, paralelamente, refletimos sobre as relações entre leitor e autor, leitura e livro, o escritor e a liturgia de seu trabalho.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501404091"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501404098"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 153,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.10.11.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=fhyB7vLkG_IC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=fhyB7vLkG_IC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=fhyB7vLkG_IC&printsec=frontcover&dq=intitle:Beatriz+inauthor:Cristov%C3%A3o+Tezza&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=fhyB7vLkG_IC&dq=intitle:Beatriz+inauthor:Cristov%C3%A3o+Tezza&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Beatriz.html?hl=&id=fhyB7vLkG_IC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Beatriz-sample-epub.acsm?id=fhyB7vLkG_IC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Beatriz-sample-pdf.acsm?id=fhyB7vLkG_IC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=fhyB7vLkG_IC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em Beatriz, mergulhamos na ficção e, paralelamente, refletimos sobre as relações entre leitor e autor, leitura e livro, o escritor e a liturgia de seu trabalho."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "X0hpEAAAQBAJ",
+      "etag": "/cJKYW2LvxM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/X0hpEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Beatriz e o poeta",
+        "authors": [
+          "Cristovão Tezza"
+        ],
+        "publisher": "Todavia",
+        "publishedDate": "2022-05-09",
+        "description": "Como sair da imobilidade da quarentena e do horror político vivido nos últimos anos? Para enfrentar a pergunta, Cristovão Tezza dá voz a dois personagens que vivem uma relação inusitada: a tradutora Beatriz, antiga personagem de seus livros, e o jovem poeta Gabriel. Inicialmente tímida, a aproximação entre ambos aos poucos embaralha certezas intelectuais, morais e afetivas — revelando um mundo que se insurge contra o \"espírito da queda\" ao nosso redor.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556922713"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556922714"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 195,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=X0hpEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=X0hpEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=X0hpEAAAQBAJ&pg=PT182&dq=intitle:Beatriz+inauthor:Cristov%C3%A3o+Tezza&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=X0hpEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=X0hpEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=X0hpEAAAQBAJ&rdid=book-X0hpEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Beatriz_e_o_poeta-sample-epub.acsm?id=X0hpEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Beatriz_e_o_poeta-sample-pdf.acsm?id=X0hpEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=X0hpEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Cristovão \u003cb\u003eTezza\u003c/b\u003e. Dados Internacionais de Catalogação na Publicação ( CIP ) \u003cb\u003eTezza\u003c/b\u003e , Cristovão ( 1952- ) Beatriz e o poeta / Cristovão \u003cb\u003eTezza\u003c/b\u003e . 1. ed . São Paulo : Todavia , 2022 . ISBN 978-65-5692-271-3 1. Literatura brasileira . 2&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "fhyB7vLkG_IC",
+      "etag": "Sb5vlP8iVGM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/fhyB7vLkG_IC",
+      "volumeInfo": {
+        "title": "Beatriz",
+        "authors": [
+          "Cristovão Tezza"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2013-06-28",
+        "description": "Em seu novo livro de contos, o premiado escritor Cristovão Tezza retorna ao gênero depois de mais de 30 anos dedicados ao romance. Com sete histórias longas e um prólogo inspiradíssimo, Beatriz traz de volta a personagem apresentada ao público em Um erro emocional. Em Beatriz, mergulhamos na ficção e, paralelamente, refletimos sobre as relações entre leitor e autor, leitura e livro, o escritor e a liturgia de seu trabalho.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501404091"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501404098"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 153,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.10.11.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=fhyB7vLkG_IC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=fhyB7vLkG_IC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=fhyB7vLkG_IC&pg=PT20&dq=intitle:Beatriz+inauthor:Cristov%C3%A3o+Tezza&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=fhyB7vLkG_IC&dq=intitle:Beatriz+inauthor:Cristov%C3%A3o+Tezza&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Beatriz.html?hl=&id=fhyB7vLkG_IC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Beatriz-sample-epub.acsm?id=fhyB7vLkG_IC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Beatriz-sample-pdf.acsm?id=fhyB7vLkG_IC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=fhyB7vLkG_IC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Cristovão \u003cb\u003eTezza\u003c/b\u003e. Talvez... e seguiu-se um transtorno de gentilezas, enquanto parte da plateia saía resmungando, dez minutos para ouvir essa merda e voltar para casa (consegui ouvir), parte permanecia atônita observando aquele cochichar&nbsp;..."
+      }
+    }
+  ]
+}

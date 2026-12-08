@@ -1,0 +1,1421 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "5Bc-EAAAQBAJ",
+      "etag": "9ll03bBxBmE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5Bc-EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Os MISERÁVEIS - Victor Hugo",
+        "authors": [
+          "Victor Hugo"
+        ],
+        "publisher": "LeBooks Editora ",
+        "publishedDate": "2021-08-17",
+        "description": "Victor Hugo é uma das mais celebradas personalidades francesas. Foi pensador, crítico, poeta, dramaturgo, romancista, político e artista plástico. Autor de inúmeros poemas, romances engajados, peças de teatro, ensaios críticos sobre literatura e dramaturgia, além de escritos políticos, seu vasto legado intelectual transformou-o, ainda em vida, em um herói nacional. Expoente do romantismo francês, a obra e a vida pública de Victor Hugo foram dedicadas a temas como a desigualdade social e a luta em prol dos direitos civis. Os Miseráveis, publicado pela primeira vez em 1862, um grande compêndio ficcionalizado de denúncias contra a miséria e a desigualdade social que atingiam a França da primeira metade do século XIX. Centrado na personagem Jean Valjean, condenado a 19 anos de encarceramento por roubar um pão para alimentar sua família, Os miseráveis retrata a sociedade parisiense e de seu submundo no séc. XIX. A obra é O Clássico! Faz parte da famosa coletânea 1001 Livros para ler Antes de Morrer e sem dúvida merece!",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786558940876"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6558940876"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 2234,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.7.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=5Bc-EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=5Bc-EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=5Bc-EAAAQBAJ&printsec=frontcover&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=5Bc-EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=5Bc-EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=5Bc-EAAAQBAJ&rdid=book-5Bc-EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_MISER%C3%81VEIS_Victor_Hugo-sample-epub.acsm?id=5Bc-EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_MISER%C3%81VEIS_Victor_Hugo-sample-pdf.acsm?id=5Bc-EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5Bc-EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Victor Hugo é uma das mais celebradas personalidades francesas."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "gt5tzgEACAAJ",
+      "etag": "CIGN1BDA/Og",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/gt5tzgEACAAJ",
+      "volumeInfo": {
+        "title": "Os miseraveis",
+        "authors": [
+          "Victor Hugo"
+        ],
+        "publishedDate": "1975",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:317800836"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=gt5tzgEACAAJ&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=gt5tzgEACAAJ&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Os_miseraveis.html?hl=&id=gt5tzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=gt5tzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "9_0VEAAAQBAJ",
+      "etag": "ZFUf79pVFDw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9_0VEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Os miseráveis",
+        "authors": [
+          "Victor Hugo"
+        ],
+        "publisher": "Principis",
+        "publishedDate": "2020-01-19",
+        "description": "O romance expõe a filosofia política de Hugo, retratando a desigualdade social e a miséria decorrente, e, por outro lado, o empreendedorismo e o trabalho desempenhando uma função benéfica para o indivíduo e para a sociedade. Retrata também o conflito na relação com o Estado, seja pela ação arbitrária do policial ou pela atitude do revolucionário obcecado pela justiça.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555522839"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555522836"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 218,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Nonfiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=9_0VEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=9_0VEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=9_0VEAAAQBAJ&printsec=frontcover&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=9_0VEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=9_0VEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=9_0VEAAAQBAJ&rdid=book-9_0VEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_miser%C3%A1veis-sample-epub.acsm?id=9_0VEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_miser%C3%A1veis-sample-pdf.acsm?id=9_0VEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9_0VEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O romance expõe a filosofia política de Hugo, retratando a desigualdade social e a miséria decorrente, e, por outro lado, o empreendedorismo e o trabalho desempenhando uma função benéfica para o indivíduo e para a sociedade."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "5sb1EAAAQBAJ",
+      "etag": "7MIGCgOOep4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5sb1EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Os miseráveis",
+        "authors": [
+          "Victor Hugo",
+          "Antonio Carlos Viana"
+        ],
+        "publisher": "FTD Educação",
+        "publishedDate": "2023-08-01",
+        "description": "A saga de Jean Valjean se passa na França, no agitado início do século XIX. A política é apenas o pano de fundo para os tormentos de um homem injustiçado. Apesar das angústias e contradições, Valjean torna-se exemplo de ética e honestidade. Um romance com personagens marcantes, histórias de amor e armadilhas do destino.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788596038379"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "859603837X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 244,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=5sb1EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=5sb1EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=5sb1EAAAQBAJ&printsec=frontcover&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=5sb1EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=5sb1EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=5sb1EAAAQBAJ&rdid=book-5sb1EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_miser%C3%A1veis-sample-epub.acsm?id=5sb1EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_miser%C3%A1veis-sample-pdf.acsm?id=5sb1EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5sb1EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A saga de Jean Valjean se passa na França, no agitado início do século XIX."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "W2LaDwAAQBAJ",
+      "etag": "/mmx6zfWAL4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/W2LaDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Box - Os miseráveis",
+        "authors": [
+          "Victor Hugo"
+        ],
+        "publisher": "Nova Fronteira",
+        "publishedDate": "2020-04-01",
+        "description": "Um dos maiores clássicos da literatura mundial, Os miseráveis é considerado um manifesto contra a desigualdade e as injustiças sociais. Publicado originalmente em 1862, descreve de maneira vívida a sociedade francesa do século XIX, traçando também um panorama político da época. Com narrativa envolvente e trama complexa, a história é centrada em Jean Valjean, que, após cumprir 19 anos de prisão pelo roubo de um pão e ter sido submetido a trabalhos forçados, tem seu destino entrelaçado ao de personagens fortes e intensos, cujas vidas são um retrato da difícil realidade do país. A obra-prima de Victor Hugo atravessa os séculos com uma temática que subsiste ainda nos dias de hoje — não à toa já foi adaptada diversas vezes para o cinema e a televisão. Esta edição conta com prefácio de Carlos Heitor Cony.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788520945384"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8520945384"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 2279,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.8.8.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=W2LaDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=W2LaDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=W2LaDwAAQBAJ&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=W2LaDwAAQBAJ&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Box_Os_miser%C3%A1veis.html?hl=&id=W2LaDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=W2LaDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A obra-prima de Victor Hugo atravessa os séculos com uma temática que subsiste ainda nos dias de hoje — não à toa já foi adaptada diversas vezes para o cinema e a televisão. Esta edição conta com prefácio de Carlos Heitor Cony."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "9ilaQwAACAAJ",
+      "etag": "osFcZPbG44g",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9ilaQwAACAAJ",
+      "volumeInfo": {
+        "title": "Os Miseraveis, por Victor Hugo... [Traducção de A. R. de Souza e Silva.].",
+        "authors": [
+          "Victor Hugo"
+        ],
+        "publishedDate": "1862",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:458172788"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=9ilaQwAACAAJ&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=9ilaQwAACAAJ&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Os_Miseraveis_por_Victor_Hugo_Traduc%C3%A7%C3%A3.html?hl=&id=9ilaQwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9ilaQwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "lMODBVVNrxEC",
+      "etag": "vYJTCAnvQu0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lMODBVVNrxEC",
+      "volumeInfo": {
+        "title": "Os miseráveis",
+        "authors": [
+          "Victor Hugo"
+        ],
+        "publisher": "Editora Melhoramentos",
+        "publishedDate": "1995",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8506021847"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788506021842"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 44,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.5.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=lMODBVVNrxEC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=lMODBVVNrxEC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=lMODBVVNrxEC&pg=PA3&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=lMODBVVNrxEC&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Os_miser%C3%A1veis.html?hl=&id=lMODBVVNrxEC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_miser%C3%A1veis-sample-pdf.acsm?id=lMODBVVNrxEC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lMODBVVNrxEC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "\u003cb\u003eVictor\u003c/b\u003e Hugo. CLÁSSICOS ILUSTRADOS Vítor Hugo OS \u003cb\u003eMISERAVEIS\u003c/b\u003e Adaptação : Luiz Antonio Aguiar Ilustrações : Eduardo C. Pereira This One M MELHORAMENTOS LD8G - S18 - SNS3 C omo muitos autores de sua época , Vítor Hugo."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xvs3FOtjVYIC",
+      "etag": "m4dhUDU/Gk8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xvs3FOtjVYIC",
+      "volumeInfo": {
+        "title": "Les Miserables",
+        "authors": [
+          "Victor Hugo"
+        ],
+        "publisher": "ReadHowYouWant.com",
+        "publishedDate": "2006-11",
+        "description": "Encompassing a multitude of plots, the narrative is bounded by the character of the protagonist, Jean Valjean. Expressing the author's ideas about society, religion and politics, it is in the backdrop of Napoleonic Wars and ensuing years that the story unravels. Grace, moral philosophy, law and history of France are discussed.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781425049324"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "142504932X"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 358,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.3.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xvs3FOtjVYIC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xvs3FOtjVYIC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=xvs3FOtjVYIC&printsec=frontcover&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=xvs3FOtjVYIC&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Les_Miserables.html?hl=&id=xvs3FOtjVYIC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Les_Miserables-sample-pdf.acsm?id=xvs3FOtjVYIC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xvs3FOtjVYIC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Expressing the author&#39;s ideas about society, religion and politics, it is in the backdrop of Napoleonic Wars and ensuing years that the story unravels. Grace, moral philosophy, law and history of France are discussed."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "t0w1WujEOywC",
+      "etag": "hg/RQ5zkkh4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/t0w1WujEOywC",
+      "volumeInfo": {
+        "title": "Works of Victor Hugo: Les miserables, pt. 1-2",
+        "authors": [
+          "Victor Hugo"
+        ],
+        "publishedDate": "1887",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UIUC:30112112357188"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 448,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.4.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=t0w1WujEOywC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=t0w1WujEOywC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=t0w1WujEOywC&printsec=frontcover&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&cd=9&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=t0w1WujEOywC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=t0w1WujEOywC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=t0w1WujEOywC&rdid=book-t0w1WujEOywC&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Works_of_Victor_Hugo_Les_miserables_pt_1.epub?id=t0w1WujEOywC&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=t0w1WujEOywC&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "qZfCnkKoiAoC",
+      "etag": "2vbsmIMET3o",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qZfCnkKoiAoC",
+      "volumeInfo": {
+        "title": "The Novels of Victor Hugo ...: Les miserables",
+        "authors": [
+          "Victor Hugo"
+        ],
+        "publishedDate": "1901",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "CUB:P104232902012"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 446,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=qZfCnkKoiAoC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=qZfCnkKoiAoC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=qZfCnkKoiAoC&q=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=qZfCnkKoiAoC&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Novels_of_Victor_Hugo_Les_miserables.html?hl=&id=qZfCnkKoiAoC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qZfCnkKoiAoC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "NbQxAQAAMAAJ",
+      "etag": "ZdEwvfsdhTI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/NbQxAQAAMAAJ",
+      "volumeInfo": {
+        "title": "The Novels Complete and Unabridged of Victor Hugo: Les miserables. Fantine. Translated by W. Walton",
+        "authors": [
+          "Victor Hugo"
+        ],
+        "publishedDate": "1903",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "CORNELL:31924088397546"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 308,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.6.6.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=NbQxAQAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=NbQxAQAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=NbQxAQAAMAAJ&printsec=frontcover&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&cd=11&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=NbQxAQAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=NbQxAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=NbQxAQAAMAAJ&rdid=book-NbQxAQAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/The_Novels_Complete_and_Unabridged_of_Vi.epub?id=NbQxAQAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "downloadLink": "http://books.google.com/books/download/The_Novels_Complete_and_Unabridged_of_Vi.pdf?id=NbQxAQAAMAAJ&hl=&output=pdf&sig=ACfU3U3rDYT2sZUiXchZXejiQ7-noHOOpQ&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=NbQxAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "sufLEAAAQBAJ",
+      "etag": "i/BjcaBn2Pk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/sufLEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Os trabalhadores do mar",
+        "authors": [
+          "Hugo Victor"
+        ],
+        "publisher": "Editora Unesp",
+        "publishedDate": "2023-07-18",
+        "description": "Sozinho em um singelo barco, Gilliatt se lança ao mar, determinado a encontrar o navio naufragado (e obter a mão da donzela prometida), e sendo obrigado a se bater com toda sorte de dificuldades que o destino parece caprichosamente interpor entre ele e sua amada. Humano em uma missão com ares mitológicos, Gilliatt se inscreve entre os grandes personagens do mestre francês.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557143902"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557143905"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 465,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=sufLEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=sufLEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=sufLEAAAQBAJ&pg=PT10&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&cd=12&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=sufLEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=sufLEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=sufLEAAAQBAJ&rdid=book-sufLEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_trabalhadores_do_mar-sample-epub.acsm?id=sufLEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_trabalhadores_do_mar-sample-pdf.acsm?id=sufLEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=sufLEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eVictor\u003c/b\u003e Hugo teorizava que a religião, a sociedade e a natureza representariam as grandes lutas do homem, de forma ... \u003cb\u003emiseráveis\u003c/b\u003e; e, com a natureza, em Os trabalhadores do mar. Se em Os \u003cb\u003emiseráveis\u003c/b\u003e vemos o autor exorcizar muitas de&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "zRfJtAEACAAJ",
+      "etag": "nWoAMeVuDCg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zRfJtAEACAAJ",
+      "volumeInfo": {
+        "title": "Les Miserables;",
+        "authors": [
+          "Victor Hugo"
+        ],
+        "publisher": "Pinnacle Press",
+        "publishedDate": "2017-05-26",
+        "description": "This work has been selected by scholars as being culturally important and is part of the knowledge base of civilization as we know it. This work is in the public domain in the United States of America, and possibly other nations. Within the United States, you may freely copy and distribute this work, as no entity (individual or corporate) has a copyright on the body of the work. Scholars believe, and we concur, that this work is important enough to be preserved, reproduced, and made generally available to the public. To ensure a quality reading experience, this work has been proofread and republished using a format that seamlessly blends the original graphical elements with text in an easy-to-read typeface. We appreciate your support of the preservation process, and thank you for being an important part of keeping this knowledge alive and relevant.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1374993050"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781374993051"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 380,
+        "printType": "BOOK",
+        "categories": [
+          "Drama"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=zRfJtAEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=zRfJtAEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=zRfJtAEACAAJ&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=zRfJtAEACAAJ&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Les_Miserables.html?hl=&id=zRfJtAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zRfJtAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This work has been selected by scholars as being culturally important and is part of the knowledge base of civilization as we know it. This work is in the public domain in the United States of America, and possibly other nations."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "PPUrtQEACAAJ",
+      "etag": "w80HKxQ9uuw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/PPUrtQEACAAJ",
+      "volumeInfo": {
+        "title": "The Works of Victor Hugo: Les Miserables",
+        "authors": [
+          "Victor Hugo"
+        ],
+        "publisher": "Palala Press",
+        "publishedDate": "2018-02-22",
+        "description": "This work has been selected by scholars as being culturally important, and is part of the knowledge base of civilization as we know it. This work was reproduced from the original artifact, and remains as true to the original work as possible. Therefore, you will see the original copyright references, library stamps (as most of these works have been housed in our most important libraries around the world), and other notations in the work. This work is in the public domain in the United States of America, and possibly other nations. Within the United States, you may freely copy and distribute this work, as no entity (individual or corporate) has a copyright on the body of the work. As a reproduction of a historical artifact, this work may contain missing or blurred pages, poor pictures, errant marks, etc. Scholars believe, and we concur, that this work is important enough to be preserved, reproduced, and made generally available to the public. We appreciate your support of the preservation process, and thank you for being an important part of keeping this knowledge alive and relevant.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1378492013"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781378492017"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 728,
+        "printType": "BOOK",
+        "categories": [
+          "History"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=PPUrtQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=PPUrtQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=PPUrtQEACAAJ&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=PPUrtQEACAAJ&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Works_of_Victor_Hugo_Les_Miserables.html?hl=&id=PPUrtQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=PPUrtQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This work has been selected by scholars as being culturally important, and is part of the knowledge base of civilization as we know it."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "6iMPkgEACAAJ",
+      "etag": "aYYRa2iyWAI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6iMPkgEACAAJ",
+      "volumeInfo": {
+        "title": "Os miseraveis",
+        "subtitle": "edição ilustrada",
+        "authors": [
+          "Victor Hugo"
+        ],
+        "publishedDate": "2001",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8532248101"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788532248107"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 128,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=6iMPkgEACAAJ&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=6iMPkgEACAAJ&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Os_miseraveis.html?hl=&id=6iMPkgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6iMPkgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "0OFNPQAACAAJ",
+      "etag": "5V7HZXQH9J8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0OFNPQAACAAJ",
+      "volumeInfo": {
+        "title": "Victor Hugo's Les Miserables",
+        "authors": [
+          "Victor Hugo"
+        ],
+        "publisher": "Ballantine Books",
+        "publishedDate": "1997-09-19",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0345425022"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780345425027"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=0OFNPQAACAAJ&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=0OFNPQAACAAJ&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Victor_Hugo_s_Les_Miserables.html?hl=&id=0OFNPQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0OFNPQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "4BVqxwEACAAJ",
+      "etag": "oV0QlR0hoLM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/4BVqxwEACAAJ",
+      "volumeInfo": {
+        "title": "Les Miserables",
+        "subtitle": "Victor Hugo",
+        "authors": [
+          "Victor Hugo"
+        ],
+        "publishedDate": "1958",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:961012846"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=4BVqxwEACAAJ&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=4BVqxwEACAAJ&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Les_Miserables.html?hl=&id=4BVqxwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=4BVqxwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "9fgnoAEACAAJ",
+      "etag": "jThZOOKiiJw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9fgnoAEACAAJ",
+      "volumeInfo": {
+        "title": "Les Miserables - Cosette",
+        "subtitle": "Volume II - Cosette",
+        "authors": [
+          "Victor Hugo"
+        ],
+        "publishedDate": "2014-02-15",
+        "description": "This book is Les Miserables by Victor Hugo, translated by Isabel F. Hapgood with notes by Jim Coburn. The footnotes explain the numerous places and events that are unexplained by the author. Phonetic pronunciations are given for French names and places.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1495467554"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781495467554"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 316,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=9fgnoAEACAAJ&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=9fgnoAEACAAJ&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Les_Miserables_Cosette.html?hl=&id=9fgnoAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9fgnoAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book is Les Miserables by Victor Hugo, translated by Isabel F. Hapgood with notes by Jim Coburn."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "zvQ4RBsW-MQC",
+      "etag": "ueQYkNLgomw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zvQ4RBsW-MQC",
+      "volumeInfo": {
+        "title": "The Novels of Victor Hugo ...: Les miserables",
+        "authors": [
+          "Victor Hugo"
+        ],
+        "publishedDate": "1901",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "CUB:P104232906007"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 474,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.0.1.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=zvQ4RBsW-MQC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=zvQ4RBsW-MQC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=zvQ4RBsW-MQC&printsec=frontcover&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&cd=19&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=zvQ4RBsW-MQC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=zvQ4RBsW-MQC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=zvQ4RBsW-MQC&rdid=book-zvQ4RBsW-MQC&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/The_Novels_of_Victor_Hugo_Les_miserables.epub?id=zvQ4RBsW-MQC&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zvQ4RBsW-MQC&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "dYdIAQAAIAAJ",
+      "etag": "wasH5KR27Gk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/dYdIAQAAIAAJ",
+      "volumeInfo": {
+        "title": "The Works of Victor Hugo: Les miserables",
+        "authors": [
+          "Victor Hugo"
+        ],
+        "publishedDate": "1887",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105118986145"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 718,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.7.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=dYdIAQAAIAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=dYdIAQAAIAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=dYdIAQAAIAAJ&printsec=frontcover&dq=intitle:Os+miser%C3%A1veis+inauthor:HUGO,+VICTOR&hl=&cd=20&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=dYdIAQAAIAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=dYdIAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=dYdIAQAAIAAJ&rdid=book-dYdIAQAAIAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/The_Works_of_Victor_Hugo_Les_miserables.epub?id=dYdIAQAAIAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "downloadLink": "http://books.google.com/books/download/The_Works_of_Victor_Hugo_Les_miserables.pdf?id=dYdIAQAAIAAJ&hl=&output=pdf&sig=ACfU3U1104bH5_j5ptrJmXD7lL57gHmr5w&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=dYdIAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

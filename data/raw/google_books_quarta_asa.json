@@ -1,0 +1,179 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "c6_fEAAAQBAJ",
+      "etag": "u8Eu4eSWzTI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/c6_fEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Quarta Asa",
+        "authors": [
+          "Rebecca Yarros"
+        ],
+        "publisher": "Planeta Portugal",
+        "publishedDate": "2023-10-24",
+        "description": "Um dragão sem o seu cavaleiro é uma tragédia. Um cavaleiro sem o seu dragão é um cadáver. Entra no mundo brutal, mágico e envolvente de uma escola de elite para cavaleiros de dragões Violet Sorrengail, de vinte anos, deveria ter entrado no Quadrante dos Copistas, e viver uma vida tranquila entre livros e história. Contudo, a general comandante, que também é a sua mãe, ordenou-lhe que se juntasse às centenas de candidatos que se esforçam por se tornarem a elite de Navarre: os cavaleiros de dragões. Mas quando és mais pequena do que todos os outros e o teu copo é débil, a morte está apenas a um batimento cardíaco de distância... porque os dragões não se ligam a humanos frágeis. Eles reduzem-nos a cinzas. Num cenário com mais cadetes do que dragões, muitos matariam Violet para aumentar as suas hipóteses de sucesso. Outros matariam apenas por ela ser filha de quem é – tal como Xaden Riorson, o líder mais poderoso e implacável do Quadrante dos Cavaleiros. Para sobreviver, Violet vai precisar de usar toda a sua inteligência. No entanto, a cada dia que passa, a guerra lá fora torna-se mais mortífera, as proteções do reino estão a falhar e o número de mortos continua a aumentar. E, Violet começa a suspeitar que a liderança está a esconder um segredo terrível. Amigos, inimigos, amantes. Todos na Escola de Guerra Basgiath têm um objetivo – porque quando se entra, só há duas maneiras de sair: concluir as provas ou morrer.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789897777998"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9897777997"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 683,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.6.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=c6_fEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=c6_fEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=c6_fEAAAQBAJ&printsec=frontcover&dq=intitle:Quarta+asa+inauthor:Rebecca+Yarros&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=c6_fEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=c6_fEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 15.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 15.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=c6_fEAAAQBAJ&rdid=book-c6_fEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 15990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 15990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Quarta_Asa-sample-epub.acsm?id=c6_fEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Quarta_Asa-sample-pdf.acsm?id=c6_fEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=c6_fEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Um dragão sem o seu cavaleiro é uma tragédia."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "dSXuEAAAQBAJ",
+      "etag": "1/Ry8oVrNDc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/dSXuEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Quarta Asa",
+        "authors": [
+          "Rebecca Yarros"
+        ],
+        "publisher": "Planeta Minotauro",
+        "publishedDate": "2024-03-18",
+        "description": "Um dragão sem seu cavaleiro é uma tragédia. Um cavaleiro sem seu dragão é um homem morto. Em Quarta Asa, best-seller #1 do The New York Times, uma jovem precisa sobreviver ao treinamento em uma escola de elite para poderosos cavaleiros de dragões, onde a única regra é se formar... ou morrer tentando. Violet Sorrengail, uma jovem de vinte anos, estava destinada a entrar na Divisão dos Escribas, levando uma vida relativamente tranquila entre os livros e as aulas de História. No entanto, a general comandante das forças de Navarre – também conhecida como sua mãe –, durona como as garras de um dragão, ordena que Violet se junte às centenas de candidatos que buscam se tornar a elite de seu país: cavaleiros de dragões. O problema é que, quando você é menor que todos os demais candidatos e certamente mais frágil que eles, a morte está a apenas uma batida de coração de distância... Porque os dragões não se unem a humanos \"frágeis\". Eles os reduzem a cinzas. Todos no Instituto Militar Basgiath têm um objetivo. Com menos dragões disponíveis que cadetes, a maioria estaria disposta a matar Violet para aumentar suas próprias chances de sucesso. O restante a mataria apenas por ser filha de quem é – e um bom exemplo disso parece ser Xaden Riorson, o líder de esquadrão mais poderoso e implacável na Divisão dos Cavaleiros. Entre amigos, inimigos e amantes, Violet precisará contar com sua inteligência se quiser sobreviver. Mas as proteções do reino estão falhando e a cada dia que passa a guerra se torna mais mortal. E o pior: Violet começa a suspeitar que a liderança está escondendo um terrível segredo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788542226133"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8542226135"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 818,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=dSXuEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=dSXuEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=dSXuEAAAQBAJ&pg=PT15&dq=intitle:Quarta+asa+inauthor:Rebecca+Yarros&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=dSXuEAAAQBAJ&dq=intitle:Quarta+asa+inauthor:Rebecca+Yarros&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Quarta_Asa.html?hl=&id=dSXuEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Quarta_Asa-sample-epub.acsm?id=dSXuEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Quarta_Asa-sample-pdf.acsm?id=dSXuEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=dSXuEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Rebecca \u003cb\u003eYarros\u003c/b\u003e. Meu estômago revira . Papai não ia querer isso ! argumenta Mira , o rosto diz corando até o pescoço . Eu amava o pai de vocês , mas ele morreu mamãe , como se estivesse apresentando a previsão do Duvido que hoje em dia&nbsp;..."
+      }
+    }
+  ]
+}

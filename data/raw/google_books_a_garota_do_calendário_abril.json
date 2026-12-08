@@ -1,0 +1,156 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "VjHDDAAAQBAJ",
+      "etag": "HmvbaURUp+g",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/VjHDDAAAQBAJ",
+      "volumeInfo": {
+        "title": "A garota do calendário: Abril",
+        "authors": [
+          "Audrey Carlan"
+        ],
+        "publisher": "Verus Editora",
+        "publishedDate": "2016-07-22",
+        "description": "Fenômeno editorial nos Estados Unidos com mais de 2,5 milhões de cópias vendidas Mia Saunders precisa de dinheiro. Muito dinheiro. Ela tem um ano para pagar o agiota que está ameaçando a vida de seu pai por causa de uma dívida de jogo. Um milhão de dólares, para ser mais exato. A missão de Mia é simples: trabalhar como acompanhante de luxo na empresa de sua tia e pagar mensalmente a dívida. Um mês em uma nova cidade com um homem rico, com quem ela não precisa transar se não quiser? Dinheiro fácil. Parte do plano é manter o seu coração selado e os olhos na recompensa. Ao menos era assim que deveria ser... O cliente de abril é o astro do beisebol Mason Murphy, de Boston, que precisa de Mia a seu lado para melhorar sua imagem com os patrocinadores. Mason não está acostumado a ouvir \"não\" de mulher alguma, e Mia vai representar o desafio supremo para ele.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788576865407"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8576865408"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 179,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.22.25.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=VjHDDAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=VjHDDAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=VjHDDAAAQBAJ&pg=PT2&dq=intitle:A+garota+do+calend%C3%A1rio:+Abril+inauthor:Audrey+Carlan%3B+Andreia+Barboza&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=VjHDDAAAQBAJ&dq=intitle:A+garota+do+calend%C3%A1rio:+Abril+inauthor:Audrey+Carlan%3B+Andreia+Barboza&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_garota_do_calend%C3%A1rio_Abril.html?hl=&id=VjHDDAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_garota_do_calend%C3%A1rio_Abril-sample-epub.acsm?id=VjHDDAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_garota_do_calend%C3%A1rio_Abril-sample-pdf.acsm?id=VjHDDAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=VjHDDAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Audrey \u003cb\u003eCarlan\u003c/b\u003e. Editora Raïssa Castro Coordenadora editorial Ana Paula Gomes Copidesque Lígia Alves Revisão Maria Lúcia A. Maier Capa , projeto gráfico e diagramação da versão impressa André S. Tavares da Silva Foto da capa kiuikson&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Rg3mDAAAQBAJ",
+      "etag": "ddL03sdCU3M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Rg3mDAAAQBAJ",
+      "volumeInfo": {
+        "title": "A garota do calendário: Maio",
+        "authors": [
+          "Audrey Carlan"
+        ],
+        "publisher": "Verus Editora",
+        "publishedDate": "2016-08-19",
+        "description": "O quinto volume do fenômeno editorial contemporâneo nos Estados Unidos, com mais de 3 milhões de cópias vendidas. Em maio, dando continuidade à sua rotina de trabalho para pagar a dívida de 1 milhão de dólares de seu pai em um ano, Mia vai trabalhar como modelo no paradisíaco Havaí, onde conhecerá Tai, um dos homens mais impressionantes que ela já viu. Com essa mistura perfeita, Mia vai descobrir que o prazer não tem limites e que ela deve aproveitar absolutamente tudo o que a vida tem a oferecer – pelo menos durante esse mês.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788576865483"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8576865483"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 170,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.24.24.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Rg3mDAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Rg3mDAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Rg3mDAAAQBAJ&pg=PT2&dq=intitle:A+garota+do+calend%C3%A1rio:+Abril+inauthor:Audrey+Carlan%3B+Andreia+Barboza&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Rg3mDAAAQBAJ&dq=intitle:A+garota+do+calend%C3%A1rio:+Abril+inauthor:Audrey+Carlan%3B+Andreia+Barboza&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_garota_do_calend%C3%A1rio_Maio.html?hl=&id=Rg3mDAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_garota_do_calend%C3%A1rio_Maio-sample-epub.acsm?id=Rg3mDAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_garota_do_calend%C3%A1rio_Maio-sample-pdf.acsm?id=Rg3mDAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Rg3mDAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eBarboza\u003c/b\u003e, \u003cb\u003eAndréia\u003c/b\u003e. II. Revisão Maria Lúcia A. Maier kiuikson/Shutterstock (casal) Título original Calendar Girl: May ISBN: 978-85-7686-548-3 Copyright © Audrey \u003cb\u003eCarlan\u003c/b\u003e ... \u003cb\u003eabril\u003c/b\u003e Formato: epub Requisitos do sistema: Adobe Digital Editions&nbsp;..."
+      }
+    }
+  ]
+}

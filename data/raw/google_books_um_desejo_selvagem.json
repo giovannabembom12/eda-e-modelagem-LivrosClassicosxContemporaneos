@@ -1,0 +1,314 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 4,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "icqnBAAAQBAJ",
+      "etag": "G+6sH+ncBmo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/icqnBAAAQBAJ",
+      "volumeInfo": {
+        "title": "Um desejo selvagem",
+        "authors": [
+          "Sylvia Day"
+        ],
+        "publisher": "Editora Paralela",
+        "publishedDate": "2014-02-06",
+        "description": "Neste segundo livro da série, Vash, a segunda vampira mais importante do mundo, e Elijah, líder dos licanos, assumem o papel central. Além de serem representantes de duas espécies que sempre se perseguiram, Elijah e Vash se odeiam, mas são obrigados a se aproximar em busca de parceria numa guerra contra os anjos. O único problema é que o ódio entre eles vai se transformando em uma paixão incontrolável. Vash, uma mulher dura e determinada, perde a concentração nas lutas, passa a ter ciúmes e a não controlar mais seus sentimentos, enquanto Elijah parece decidido a conquistá-la, usando os mais tentadores artifícios.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580869330"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580869331"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 298,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.13.12.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=icqnBAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=icqnBAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=icqnBAAAQBAJ&printsec=frontcover&dq=intitle:Um+desejo+selvagem+inauthor:Sylvia+Day&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=icqnBAAAQBAJ&dq=intitle:Um+desejo+selvagem+inauthor:Sylvia+Day&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Um_desejo_selvagem.html?hl=&id=icqnBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_desejo_selvagem-sample-epub.acsm?id=icqnBAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_desejo_selvagem-sample-pdf.acsm?id=icqnBAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=icqnBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Neste segundo livro da série, Vash, a segunda vampira mais importante do mundo, e Elijah, líder dos licanos, assumem o papel central."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "icqnBAAAQBAJ",
+      "etag": "XQWIY1jam6Y",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/icqnBAAAQBAJ",
+      "volumeInfo": {
+        "title": "Um desejo selvagem",
+        "authors": [
+          "Sylvia Day"
+        ],
+        "publisher": "Editora Paralela",
+        "publishedDate": "2014-02-06",
+        "description": "Neste segundo livro da série, Vash, a segunda vampira mais importante do mundo, e Elijah, líder dos licanos, assumem o papel central. Além de serem representantes de duas espécies que sempre se perseguiram, Elijah e Vash se odeiam, mas são obrigados a se aproximar em busca de parceria numa guerra contra os anjos. O único problema é que o ódio entre eles vai se transformando em uma paixão incontrolável. Vash, uma mulher dura e determinada, perde a concentração nas lutas, passa a ter ciúmes e a não controlar mais seus sentimentos, enquanto Elijah parece decidido a conquistá-la, usando os mais tentadores artifícios.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580869330"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580869331"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 298,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.13.12.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=icqnBAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=icqnBAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=icqnBAAAQBAJ&pg=PT1&dq=intitle:Um+desejo+selvagem+inauthor:Sylvia+Day&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=icqnBAAAQBAJ&dq=intitle:Um+desejo+selvagem+inauthor:Sylvia+Day&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Um_desejo_selvagem.html?hl=&id=icqnBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_desejo_selvagem-sample-epub.acsm?id=icqnBAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_desejo_selvagem-sample-pdf.acsm?id=icqnBAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=icqnBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Sylvia \u003cb\u003eDay\u003c/b\u003e. Sumário. Capa Rosto Créditos dedicatória Glossário Epigrafe Prólogo 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 Agradecimentos Sobre a autora DA SÉRIE RENEGADE ANGELS SYLVIA \u003cb\u003eDAY\u003c/b\u003e Um \u003cb\u003edesejo selvagem\u003c/b\u003e ed."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "XyuoBAAAQBAJ",
+      "etag": "7IpdSuJDK1E",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/XyuoBAAAQBAJ",
+      "volumeInfo": {
+        "title": "Um beijo selvagem",
+        "subtitle": "Série Renegade Angels",
+        "authors": [
+          "Sylvia Day"
+        ],
+        "publisher": "Editora Paralela",
+        "publishedDate": "2014-03-12",
+        "description": "Novela gratuita da série Renegade Angels, de Sylvia Day, autora best-seller do New York Times e da Veja e que já vendeu mais de 12 milhões de exemplares. O vampiro Raze perdeu suas asas por ser um grande sedutor. E é o único dos Caídos que nunca encontrou uma parceira. Mas ter conhecido Kimberly McAdams parece ter mexido com ele. Ela é inteligente, linda, rica e, por algum motivo inexplicável, se interessa por Raze. Depois de passarem uma noite inesquecível juntos, ele percebe que encontrou em Kim algo de especial. Será que este amor será maior do que as diferenças que existem entre eles?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580869774"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580869773"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 78,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.14.15.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=XyuoBAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=XyuoBAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=XyuoBAAAQBAJ&pg=PT68&dq=intitle:Um+desejo+selvagem+inauthor:Sylvia+Day&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=XyuoBAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=XyuoBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=XyuoBAAAQBAJ&rdid=book-XyuoBAAAQBAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=XyuoBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Série Renegade Angels Sylvia \u003cb\u003eDay\u003c/b\u003e. Autora do best - seller TODA SUA SYLVIA \u003cb\u003eDAY\u003c/b\u003e Um \u003cb\u003edesejo selvagem\u003c/b\u003e Um \u003cb\u003edesejo selvagem Day\u003c/b\u003e , Sylvia 9788580869330 264 p ginas Compre agora e leia Neste segundo livro da série, Vash, a segunda vampira mais."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ysenBAAAQBAJ",
+      "etag": "QfErBBQV2jc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ysenBAAAQBAJ",
+      "volumeInfo": {
+        "title": "Um toque de vermelho",
+        "authors": [
+          "Sylvia Day"
+        ],
+        "publisher": "Editora Paralela",
+        "publishedDate": "2013-08-14",
+        "description": "Da mesma autora de Toda sua, Profundamente sua e Para sempre sua, que já venderam mais de 12 milhões de exemplares e conquistaram todas as listas de mais vendidos, Um toque de vermelho é o primeiro livro da sexy série Renegade angels. Se você se apaixonou por Gideon Cross, vai amar este lançamento. Adrian Mitchell não é um homem qualquer. Além de ser o mais sensual, elegante e charmoso dos seres, ele é também o grande líder de uma unidade de elite de Operações Especiais dos Serafins. Sua missão: controlar vampiros e licanos e manter todo o universo em ordem. No entanto, o seu encontro, depois de quase duzentos anos, com a alma da mulher que ama, no corpo da bela Lindsay, os leva a uma proibida - mas incontrolável - paixão que poderá colocar tudo a perder.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580867688"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580867681"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 319,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.13.12.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ysenBAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ysenBAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ysenBAAAQBAJ&pg=PT309&dq=intitle:Um+desejo+selvagem+inauthor:Sylvia+Day&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ysenBAAAQBAJ&dq=intitle:Um+desejo+selvagem+inauthor:Sylvia+Day&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Um_toque_de_vermelho.html?hl=&id=ysenBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_toque_de_vermelho-sample-epub.acsm?id=ysenBAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_toque_de_vermelho-sample-pdf.acsm?id=ysenBAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ysenBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Sylvia \u003cb\u003eDay\u003c/b\u003e. Autora do best - seller TODA SUA SYLVIA \u003cb\u003eDAY\u003c/b\u003e Um \u003cb\u003edesejo selvagem\u003c/b\u003e Um \u003cb\u003edesejo selvagem Day\u003c/b\u003e , Sylvia 9788580869330 264 p ginas Compre agora e leia Neste segundo livro da série, Vash, a segunda vampira mais."
+      }
+    }
+  ]
+}

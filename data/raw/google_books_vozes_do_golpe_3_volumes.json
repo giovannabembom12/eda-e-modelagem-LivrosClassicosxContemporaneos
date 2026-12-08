@@ -1,0 +1,151 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "WnkvAQAAIAAJ",
+      "etag": "yU+UlQPQowI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WnkvAQAAIAAJ",
+      "volumeInfo": {
+        "title": "Mãe judia, 1964",
+        "authors": [
+          "Moacyr Scliar",
+          "Zuenir Ventura"
+        ],
+        "publisher": "Companhia Das Letras",
+        "publishedDate": "2004",
+        "description": "\"Vozes do golpe\" brings together four accounts - three fictional and one documentary - about experiences linked to the military coup of March 31, 1964 (or April 1). The texts recall the events that overthrew President João Goulart and established the authoritarian regime that lasted for more than twenty years (1964-1985), whose reflexes are still present in the lives of Brazilians. In \"Mãe Judia , 1964\" Moacyr Scliar creates a fictional narrative about the intricate psychiatric case in which a newly graduated doctor becomes aware of the monologue of a patient in the hospital where he works. This is a Jewish lady who went crazy after the disappearance of her son, involved with guerrilla groups in Porto Alegre in 1964.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105113985639"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 76,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.6.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=WnkvAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=WnkvAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=WnkvAQAAIAAJ&q=intitle:Vozes+do+golpe+(3+volumes)+inauthor:Carlos+Heitor+Cony&dq=intitle:Vozes+do+golpe+(3+volumes)+inauthor:Carlos+Heitor+Cony&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=WnkvAQAAIAAJ&dq=intitle:Vozes+do+golpe+(3+volumes)+inauthor:Carlos+Heitor+Cony&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/M%C3%A3e_judia_1964.html?hl=&id=WnkvAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WnkvAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This is a Jewish lady who went crazy after the disappearance of her son, involved with guerrilla groups in Porto Alegre in 1964."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "v8XsEAAAQBAJ",
+      "etag": "k7sheHuZ+6Y",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/v8XsEAAAQBAJ",
+      "volumeInfo": {
+        "title": "JK e a ditadura",
+        "authors": [
+          "Carlos Heitor Cony"
+        ],
+        "publisher": "Objetiva",
+        "publishedDate": "2012-09-01",
+        "description": "Longe do poder, Juscelino Kubitschek suportou as infâmias lançadas por seu sucessor, Jânio Quadros, e logo depois, a perseguição promovida pelos militares que deram o golpe de 1o de abril de 1964. Mineiro de Diamantina e avesso a radicalismos, JK criara, na década de 1950, uma era de prosperidade e euforia que marcaria a história contemporânea do Brasil. Conforme o regime se fechava, eliminando os espaços de diálogo com a sociedade civil e inaugurando \"os anos de chumbo\" que marcaram a história do Brasil, JK tornou-se uma das maiores vítimas da repressão. O presidente considerado o mais querido do país no século XX lutou pelo restabelecimento da democracia, mesmo depois de ter os direitos políticos cassados, sofrendo exílios e sendo preso por ocasião do AI-5. Colaborador de Juscelino na redação de suas memórias, interrompidas pela morte, e apoiando-se em documentos e depoimentos que recebera pessoalmente do ex-presidente, Carlos Heitor Cony continuou o relato da vida do fundador de Brasília. Neste livro, o autor mostra como JK, além de ter sido uma figura de poder admirada por todo um país, agonizou e se recusou a desistir de lutar contra os contratempos do período negro da ditadura militar.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788539004003"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8539004003"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 307,
+        "printType": "BOOK",
+        "categories": [
+          "History"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=v8XsEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=v8XsEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=v8XsEAAAQBAJ&printsec=frontcover&dq=intitle:Vozes+do+golpe+(3+volumes)+inauthor:Carlos+Heitor+Cony&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=v8XsEAAAQBAJ&dq=intitle:Vozes+do+golpe+(3+volumes)+inauthor:Carlos+Heitor+Cony&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/JK_e_a_ditadura.html?hl=&id=v8XsEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/JK_e_a_ditadura-sample-epub.acsm?id=v8XsEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/JK_e_a_ditadura-sample-pdf.acsm?id=v8XsEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=v8XsEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Colaborador de Juscelino na redação de suas memórias, interrompidas pela morte, e apoiando-se em documentos e depoimentos que recebera pessoalmente do ex-presidente, Carlos Heitor Cony continuou o relato da vida do fundador de Brasília."
+      }
+    }
+  ]
+}

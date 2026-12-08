@@ -1,0 +1,1389 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "aC-Q0AEACAAJ",
+      "etag": "zs6RLGqqA78",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/aC-Q0AEACAAJ",
+      "volumeInfo": {
+        "title": "Razão e sensibilidade",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "2024-03-20",
+        "description": "QUANTO MAIS CONHEÇO O MUNDO, MAIS ME CONVENÇO DE QUE JAMAIS ENCONTRAREI UM HOMEM QUE EU POSSA REALMENTE AMAR. Em mais um romance de época, já adaptado para o cinema, Jane Austen aborda a dualidade de sentimentos e de comportamentos em Razão e Sensibilidade. As irmãs Elinor e Marianne levarão o leitor a questionar seu julgamento até a conclusão dessa jornada – ou escalada – na sociedade inglesa do século XIX.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6555792426"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555792423"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=aC-Q0AEACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=aC-Q0AEACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Raz%C3%A3o_e_sensibilidade.html?hl=&id=aC-Q0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=aC-Q0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em mais um romance de época, já adaptado para o cinema, Jane Austen aborda a dualidade de sentimentos e de comportamentos em Razão e Sensibilidade."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "awEiEAAAQBAJ",
+      "etag": "+H8m7EWbalQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/awEiEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Razão e sensibilidade",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publisher": "Principis",
+        "publishedDate": "2021-03-05",
+        "description": "Elinor e Marianne são irmãs de personalidades bem diferentes: uma é racional e a outra é emotiva uma é prudente e a outra romântica. Após a morte do pai, as duas precisam viver em uma sociedade cheia de convenções, regras e injustiças, enquanto sonham com o verdadeiro amor. Duas irmãs, dois olhares para o mesmo mundo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555523942"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555523948"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 334,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=awEiEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=awEiEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=awEiEAAAQBAJ&printsec=frontcover&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=awEiEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=awEiEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=awEiEAAAQBAJ&rdid=book-awEiEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Raz%C3%A3o_e_sensibilidade-sample-epub.acsm?id=awEiEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Raz%C3%A3o_e_sensibilidade-sample-pdf.acsm?id=awEiEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=awEiEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Elinor e Marianne são irmãs de personalidades bem diferentes: uma é racional e a outra é emotiva uma é prudente e a outra romântica."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8YQBCwAAQBAJ",
+      "etag": "PNCLovtWiZ0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8YQBCwAAQBAJ",
+      "volumeInfo": {
+        "title": "Razão e sensibilidade: Sense and sensibility",
+        "subtitle": "Edição bilíngue português - inglês",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publisher": "Editora Landmark LTDA",
+        "publishedDate": "2015-01-19",
+        "description": "Razão e Sensibilidade' conta a história das irmãs Dashwood, Elinor e Marianne, que, na Inglaterra dos últimos anos do século XVIII, ficam desamparadas com a morte do pai, cujas propriedades são deixadas como herança para um filho do primeiro casamento, obedecendo-se às leis inglesas. Bonitas, inteligentes e sensíveis, as irmãs Elinor e Marianne, sua mãe e sua irmã menor, Margareth, mudam-se para um chalé oferecido por um parente distante. Sem dotes a serem oferecidos para seus casamentos, Elinor, o arquétipo austeano da razão, e Marianne, o da sensibilidade, têm pouca oportunidades de conseguir um bom casamento, mas a grandeza de seus sentimentos - a sinceridade e a fidelidade do coração de ambas - se revela importante contra a hipocrisia de uma sociedade preocupada apenas com os bens materiais.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580700497"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580700493"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 810,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.6.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=8YQBCwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=8YQBCwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=8YQBCwAAQBAJ&printsec=frontcover&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=8YQBCwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=8YQBCwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=8YQBCwAAQBAJ&rdid=book-8YQBCwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Raz%C3%A3o_e_sensibilidade_Sense_and_sensibi-sample-epub.acsm?id=8YQBCwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Raz%C3%A3o_e_sensibilidade_Sense_and_sensibi-sample-pdf.acsm?id=8YQBCwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8YQBCwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Razão e Sensibilidade&#39; conta a história das irmãs Dashwood, Elinor e Marianne, que, na Inglaterra dos últimos anos do século XVIII, ficam desamparadas com a morte do pai, cujas propriedades são deixadas como herança para um filho do ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "s50wEQAAQBAJ",
+      "etag": "wi6mpBHH8Vw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/s50wEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Razão e Sensibilidade - Texto Integral Tadução de Júlia Rajão",
+        "subtitle": "Edição Especial de 214 Anos",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publisher": "Editora Garnier",
+        "publishedDate": "2024-11-12",
+        "description": "\"Razão e Sensibilidade,\" de Jane Austen, conta a história das irmãs Elinor e Marianne Dashwood, que enfrentam as adversidades da vida após a morte de seu pai e a perda de sua herança. Elinor, a irmã mais velha, representa a razão e o autocontrole, enquanto Marianne personifica a sensibilidade e a paixão. Através de suas experiências amorosas e sociais, Austen explora os contrastes entre a racionalidade e a emoção, bem como as limitações impostas às mulheres na sociedade inglesa do século XIX.",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 226,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=s50wEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=s50wEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=s50wEQAAQBAJ&printsec=frontcover&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=s50wEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=s50wEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.49,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.49,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=s50wEQAAQBAJ&rdid=book-s50wEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1490000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1490000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Raz%C3%A3o_e_Sensibilidade_Texto_Integral_Ta-sample-epub.acsm?id=s50wEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Raz%C3%A3o_e_Sensibilidade_Texto_Integral_Ta-sample-pdf.acsm?id=s50wEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=s50wEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Razão e Sensibilidade,&quot; de Jane Austen, conta a história das irmãs Elinor e Marianne Dashwood, que enfrentam as adversidades da vida após a morte de seu pai e a perda de sua herança."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "SEP0zwEACAAJ",
+      "etag": "sDH0AlCjmbw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/SEP0zwEACAAJ",
+      "volumeInfo": {
+        "title": "Razão e Sensibilidade / Orgulho e Preconceito / Persuasão",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "2016-05-23",
+        "description": "O fascínio que os escritos de Jane Austen exercem, mais do que se manter, torna-se maior no curso do tempo. A obra desta aclamada escritora tem sido constantemente adaptada para o teatro, cinema e televisão; nos meios acadêmicos, tem gerado abundantes e fecundos estudos de sua dimensão estética, sociológica e histórica; em vários países, inclusive o Brasil, são-lhe dedicados ativos e entusiasmados fã-clubes; e, na web, há um número assombroso de páginas que remetem a Jane Austen. Esta edição especial reúne Razão e Sensibilidade, Orgulho e Preconceito e Persuasão — três dos mais lidos romances desta que é uma das mais lidas e amadas autoras inglesas em todo o mundo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "857232805X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788572328050"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=SEP0zwEACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=SEP0zwEACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Raz%C3%A3o_e_Sensibilidade_Orgulho_e_Preconc.html?hl=&id=SEP0zwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=SEP0zwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O fascínio que os escritos de Jane Austen exercem, mais do que se manter, torna-se maior no curso do tempo."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "2gzFzgEACAAJ",
+      "etag": "Fv+If7IA95g",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2gzFzgEACAAJ",
+      "volumeInfo": {
+        "title": "Sentido y Sensibilidade",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "2021-11-16",
+        "description": "Sense and Sensibility foi o primeiro romance a ser publicado dos sete que devemos a Jane Austen. Seus protagonistas são as jovens irmãs Dashwood que, de personagens opostos, compartilham o mesmo desejo pela busca da felicidade. Elinor, calma e paciente, espera superar discretamente os obstáculos que impedem seu relacionamento com Edward Ferrars. Pelo contrário, Marianne, impetuosa e extrovertida, não hesita em se deixar conquistar pelo sedutor Willoughby. Ambos descobrirão que o significado deve ser misturado com a sensibilidade quando o status e a riqueza regem as regras do amor.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798768654078"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 353,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=2gzFzgEACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=2gzFzgEACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sentido_y_Sensibilidade.html?hl=&id=2gzFzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2gzFzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Sense and Sensibility foi o primeiro romance a ser publicado dos sete que devemos a Jane Austen."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "4_oTMQAACAAJ",
+      "etag": "rdJx2Ive4Hk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/4_oTMQAACAAJ",
+      "volumeInfo": {
+        "title": "Razo E Sensibilidadee",
+        "subtitle": "Razo E Sensibilidade (Traduo Portugus Do Brasil)",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publisher": "Createspace Independent Publishing Platform",
+        "publishedDate": "2016-11-20",
+        "description": "Raz�o e Sensibilidade - Ap�s a morte de Henry Dashwood, sua esposa e filhas - a sensata Elinor, a rom�ntica Marianne e a jovem Margaret - veem-se subitamente empobrecidas e obrigadas a trocar sua confort�vel mans�o por um pequeno chal� em Barton Park. Enquanto Elinor � controlada e cautelosa, Marianne demonstra abertamente seus sentimentos, recusando-se a adotar a conduta hip�crita que � esperada dela. Apesar de sua prud�ncia, Elinor torna-se cada vez mais apegada a um homem inacess�vel. Marianne, por sua vez, descobre que seu temperamento afetuoso n�o � suficiente para garantir sua felicidade.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1540501671"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781540501677"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 442,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=4_oTMQAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=4_oTMQAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=4_oTMQAACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=4_oTMQAACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Razo_E_Sensibilidadee.html?hl=&id=4_oTMQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=4_oTMQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Razão e Sensibilidade - Após a morte de Henry Dashwood, sua esposa e filhas - a sensata Elinor, a romântica Marianne e a jovem Margaret - veem-se subitamente empobrecidas e obrigadas a trocar sua confortável mansão por um pequeno ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "O3S9EAAAQBAJ",
+      "etag": "ZwPXrAJgmko",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/O3S9EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Razão e Sentimento",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publisher": "Nova Fronteira",
+        "publishedDate": "2023-05-05",
+        "description": "Publicado originalmente em 1811, Razão e sentimento é considerado o primeiro grande romance inglês do século XIX e uma das principais obras de Jane Austen. O livro narra a história das irmãs Dashwood, que, após a morte do pai, precisam deixar o conforto da mansão onde moram para viver em um chalé em Barton Park. Nesta nova fase da vida, terão que lidar com as convenções de uma sociedade extremamente rígida, na qual sofrerão as desilusões e os desafios da busca pelo amor. Este clássico da literatura mundial conta com a renomada tradução do poeta e escritor Ivo Barroso.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556407487"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556407488"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 426,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=O3S9EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=O3S9EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=O3S9EAAAQBAJ&pg=PT410&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=O3S9EAAAQBAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Raz%C3%A3o_e_Sentimento.html?hl=&id=O3S9EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Raz%C3%A3o_e_Sentimento-sample-epub.acsm?id=O3S9EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Raz%C3%A3o_e_Sentimento-sample-pdf.acsm?id=O3S9EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=O3S9EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Jane \u003cb\u003eAusten\u003c/b\u003e. livro —, escrito por Nick Dear e que contou com as ótimas atuações de Ciaran Hinds como Capitão Wentworth e Amanda Root como Anne Elliot. Para completar o ano de 1995, temos o sucesso de Razão e \u003cb\u003esensibilidade\u003c/b\u003e, com roteiro&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "O3S9EAAAQBAJ",
+      "etag": "ouUMEwcM3zc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/O3S9EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Razão e Sentimento",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publisher": "Nova Fronteira",
+        "publishedDate": "2023-05-05",
+        "description": "Publicado originalmente em 1811, Razão e sentimento é considerado o primeiro grande romance inglês do século XIX e uma das principais obras de Jane Austen. O livro narra a história das irmãs Dashwood, que, após a morte do pai, precisam deixar o conforto da mansão onde moram para viver em um chalé em Barton Park. Nesta nova fase da vida, terão que lidar com as convenções de uma sociedade extremamente rígida, na qual sofrerão as desilusões e os desafios da busca pelo amor. Este clássico da literatura mundial conta com a renomada tradução do poeta e escritor Ivo Barroso.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556407487"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556407488"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 426,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=O3S9EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=O3S9EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=O3S9EAAAQBAJ&printsec=frontcover&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=O3S9EAAAQBAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Raz%C3%A3o_e_Sentimento.html?hl=&id=O3S9EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Raz%C3%A3o_e_Sentimento-sample-epub.acsm?id=O3S9EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Raz%C3%A3o_e_Sentimento-sample-pdf.acsm?id=O3S9EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=O3S9EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Publicado originalmente em 1811, Razão e sentimento é considerado o primeiro grande romance inglês do século XIX e uma das principais obras de Jane Austen."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vwR9zQEACAAJ",
+      "etag": "hjJzPrwdiH4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vwR9zQEACAAJ",
+      "volumeInfo": {
+        "title": "Sense and Sensibility By Jane The New Annotated Edition",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "2020-04-13",
+        "description": "Sense and Sensibility is a novel by Jane Austen, published in 1811. It tells the story of the Dashwood sisters, Elinor (age 19) and Marianne (age 16 1/2) as they come of age. They have an older half-brother, John, and a younger sister, Margaret.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798636778240"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 408,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=vwR9zQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=vwR9zQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=vwR9zQEACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=vwR9zQEACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sense_and_Sensibility_By_Jane_The_New_An.html?hl=&id=vwR9zQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vwR9zQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Sense and Sensibility is a novel by Jane Austen, published in 1811. It tells the story of the Dashwood sisters, Elinor (age 19) and Marianne (age 16 1/2) as they come of age."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "JLAk0gEACAAJ",
+      "etag": "YK79c7XKy/k",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/JLAk0gEACAAJ",
+      "volumeInfo": {
+        "title": "Sense and Sensibility",
+        "subtitle": "The novels of Jane Austen",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "1994",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:312160469"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=JLAk0gEACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=JLAk0gEACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sense_and_Sensibility.html?hl=&id=JLAk0gEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=JLAk0gEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "GS1aAAAAMAAJ",
+      "etag": "rxC9FAgarBw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/GS1aAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Sense and Sensibility",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "1922",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015066076012"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 372,
+        "printType": "BOOK",
+        "averageRating": 4,
+        "ratingsCount": 13,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.11.14.0.full.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=GS1aAAAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=GS1aAAAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=GS1aAAAAMAAJ&printsec=frontcover&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&cd=12&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=GS1aAAAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=GS1aAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=GS1aAAAAMAAJ&rdid=book-GS1aAAAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "downloadLink": "http://books.google.com/books/download/Sense_and_Sensibility.epub?id=GS1aAAAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "downloadLink": "http://books.google.com/books/download/Sense_and_Sensibility.pdf?id=GS1aAAAAMAAJ&hl=&output=pdf&sig=ACfU3U0OVNCInbtS81kpJfrQf2vMF0xY9Q&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=GS1aAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "bcUNAAAAQAAJ",
+      "etag": "shy8zzb6QBs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/bcUNAAAAQAAJ",
+      "volumeInfo": {
+        "title": "Sense and Sensibility",
+        "subtitle": "a Novel",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publisher": "Richard Bentley",
+        "publishedDate": "1833",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OXFORD:590040791"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 372,
+        "printType": "BOOK",
+        "averageRating": 5,
+        "ratingsCount": 4,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "4.7.12.0.full.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=bcUNAAAAQAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=bcUNAAAAQAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=bcUNAAAAQAAJ&printsec=frontcover&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&cd=13&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=bcUNAAAAQAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=bcUNAAAAQAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=bcUNAAAAQAAJ&rdid=book-bcUNAAAAQAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "downloadLink": "http://books.google.com/books/download/Sense_and_Sensibility.epub?id=bcUNAAAAQAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "downloadLink": "http://books.google.com/books/download/Sense_and_Sensibility.pdf?id=bcUNAAAAQAAJ&hl=&output=pdf&sig=ACfU3U2lWC1UBC2wFz44o0UWJY8GIyujTA&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=bcUNAAAAQAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_qGPzgEACAAJ",
+      "etag": "93VkYAGoTUw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_qGPzgEACAAJ",
+      "volumeInfo": {
+        "title": "The Annotated Sense and Sensibility",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "2021-04-15",
+        "description": "Published in October 1811, Sense and Sensibility was the first of Austen's novels to be presented for public consumption. As it turned out, readers loved it, and the novel sold out its first edition of 750 copies (which was a lot back then) by 1813. However, Austen herself didn't become an overnight sensation; rather, throughout her brief lifetime, she published under the pseudonym, \"A Lady,\" and never attained much personal fame. Her books, on the other hand, were quite successful; she followed up Sense and Sensibility with Pride and Prejudice, Mansfield Park, and Emma, as well as two posthumously published novels, Northanger Abbey and Persuasion.Though Sense and Sensibility is Austen's first full-length novel, it possesses a lot of the traits that we see in some of her later, somewhat more widely read, works - her books grant us an intimate glance into the everyday lives of women in early nineteenth century England. We learn about their trials and tribulations (mostly having to do with romantic relationships - looks like not much has changed there over all these years), as well as about the importance of family life.On that note, it's thought that Sense and Sensibility was largely inspired by Austen's own relationship with her much-beloved sister, Cassandra; in the novel, we can see Cassandra in the older, wiser Elinor, while Jane is more like the impulsive, emotional Marianne. This personal connection makes Sense and Sensibility particularly dear to the hearts of many Janeites (Austen's devoted fans, who are legion in number). In the wake of their father's death, the Dashwood sisters, Elinor, Marianne, and Margaret, are left at the financial mercy of John, half-brother, and his greedy wife. Though their father asked John to take care of the girls and their distraught mother, the women end up getting seriously shafted - they're turned out of their family home, and basically left with a barely-respectable income to live on. Left to their own devices, the ladies decide to move away to a cottage owned by a distant cousin in Barton Park, Devonshire. Before they move house, though, Elinor (the more practical sister) tentatively allows herself to fall in love with Edward Ferrars, the gentle brother of the girls' obnoxious sister-in-law. However, both of these young people are on the, shall we say, cautious side of the emotional spectrum, and the romance doesn't go anywhere. The Dashwood girls move away to their new home, leaving Edward behind.In Devonshire, they find themselves in the company of the aforementioned cousin, Sir John Middleton, and his rather oddball family, comprised of a dully proper wife and a hilariously raucous mother-in-law, Mrs. Jennings. Also present is Sir John's good friend, Colonel Brandon, a thirty-something, somewhat stodgy, but good-hearted bachelor, who falls for young Marianne's girlish charms. The Dashwoods try make themselves at home in the cottage, but can't help but miss their childhood home. Marianne (the less-than-practical sister) is particularly blue - that is, until she develops a love interest of her own, a dashing young man named Willoughby. Everyone gets along with the new guy just swimmingly, and the whole family expects that Marianne and Willoughby will announce their engagement any day. Marianne is sure that she's found her soul mate.Things start to go wrong fairly soon, though. Willoughby leaves rather suddenly for London, for reasons we're not entirely certain of, and doesn't give any indication of when he'll be back. Marianne takes this very hard, as she does everything. The plot continues to thicken with the arrival of an unexpected visitor - Edward Ferrars. He stays with his friends for a week, and all the while, everyone has a great time, even morose Marianne. However, Edward's departure heralds the arrival of another set of visitors, Mrs. Palmer, Lady Middleton's hyperactive sister, and her dour husband, Mr. Palmer. The Palmers just happen...",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798738398858"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 405,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=_qGPzgEACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=_qGPzgEACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Annotated_Sense_and_Sensibility.html?hl=&id=_qGPzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_qGPzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "We learn about their trials and tribulations (mostly having to do with romantic relationships - looks like not much has changed there over all these years), as well as about the importance of family life.On that note, it&#39;s thought that ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "yJWhzgEACAAJ",
+      "etag": "BpymE7EFg1U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yJWhzgEACAAJ",
+      "volumeInfo": {
+        "title": "Sense and Sensibility Annotated",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "2021-04-28",
+        "description": "Elinor and Marianne are two daughters of Mr. Dashwood by his second wife. They have a younger sister, Margaret, and an older half-brother named John. When their father dies, the family estate passes to John and the Dashwood women are left in reduced circumstances. Fortunately, a distant relative offers to rent the women a cottage on his property.The novel follows the Dashwood sisters to their new home, where they experience both romance and heartbreak.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798745826825"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 424,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=yJWhzgEACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=yJWhzgEACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sense_and_Sensibility_Annotated.html?hl=&id=yJWhzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yJWhzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Fortunately, a distant relative offers to rent the women a cottage on his property.The novel follows the Dashwood sisters to their new home, where they experience both romance and heartbreak."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "EF-VzQEACAAJ",
+      "etag": "3m3pa+0KYrs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/EF-VzQEACAAJ",
+      "volumeInfo": {
+        "title": "Sense and Sensibility by Jane Austen the New Fully Annotated Version",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "2020-05-06",
+        "description": "The novel follows the three Dashwood sisters as they must move with their widowed mother from the estate on which they grew up, Norland Park. Because Norland is passed down to John, the product of Mr. Dashwood's first marriage, and his young son, the four Dashwood women need to look for a new home. They have the opportunity to rent a modest home, Barton Cottage, on the property of a distant relative, Sir John Middleton. There they experience love, romance, and heartbreak.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798643832201"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 406,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=EF-VzQEACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=EF-VzQEACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sense_and_Sensibility_by_Jane_Austen_the.html?hl=&id=EF-VzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=EF-VzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The novel follows the three Dashwood sisters as they must move with their widowed mother from the estate on which they grew up, Norland Park."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-gtUnwEACAAJ",
+      "etag": "VkAY87NqHcw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-gtUnwEACAAJ",
+      "volumeInfo": {
+        "title": "Sense and Sensibility, by Jane Austen",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "1905",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:458554211"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 264,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=-gtUnwEACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=-gtUnwEACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sense_and_Sensibility_by_Jane_Austen.html?hl=&id=-gtUnwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-gtUnwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "6NSyjwEACAAJ",
+      "etag": "KMK8duNVTgw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6NSyjwEACAAJ",
+      "volumeInfo": {
+        "title": "Sense and Sensibility",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "2016-02-28",
+        "description": "Jane Austen was an English novelist whose works of romantic fiction, set among the landed gentry, earned her a place as one of the most widely read writers in English literature. Her realism, biting irony and social commentary as well as her acclaimed plots have gained her historical importance among scholars and critics.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1519188293"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781519188298"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 354,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=6NSyjwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=6NSyjwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=6NSyjwEACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=6NSyjwEACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sense_and_Sensibility.html?hl=&id=6NSyjwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6NSyjwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Jane Austen was an English novelist whose works of romantic fiction, set among the landed gentry, earned her a place as one of the most widely read writers in English literature."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ZFZSQwAACAAJ",
+      "etag": "ipOAzAzkgxM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZFZSQwAACAAJ",
+      "volumeInfo": {
+        "title": "Sense and Sensibility, a Novel, by Jane Austen",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "1833",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:456840864"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=ZFZSQwAACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ZFZSQwAACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sense_and_Sensibility_a_Novel_by_Jane_Au.html?hl=&id=ZFZSQwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZFZSQwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "KLSDzQEACAAJ",
+      "etag": "ZkkAgdc8w2c",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/KLSDzQEACAAJ",
+      "volumeInfo": {
+        "title": "Sense and Sensibility By Jane Austen The New Annotated Version",
+        "authors": [
+          "Jane Austen"
+        ],
+        "publishedDate": "2020-04-13",
+        "description": "Sense and Sensibility is a novel by Jane Austen, published in 1811. It tells the story of the Dashwood sisters, Elinor (age 19) and Marianne (age 16 1/2) as they come of age. They have an older half-brother, John, and a younger sister, Margaret.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798636778073"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 408,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=KLSDzQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=KLSDzQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=KLSDzQEACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=KLSDzQEACAAJ&dq=intitle:Raz%C3%A3o+e+sensibilidade+inauthor:Jane+Austen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sense_and_Sensibility_By_Jane_Austen_The.html?hl=&id=KLSDzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=KLSDzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Sense and Sensibility is a novel by Jane Austen, published in 1811. It tells the story of the Dashwood sisters, Elinor (age 19) and Marianne (age 16 1/2) as they come of age."
+      }
+    }
+  ]
+}

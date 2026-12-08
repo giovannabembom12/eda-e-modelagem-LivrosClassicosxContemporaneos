@@ -1,0 +1,202 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "Y8QADAAAQBAJ",
+      "etag": "OICxyO0WkZQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Y8QADAAAQBAJ",
+      "volumeInfo": {
+        "title": "Agora é que são elas",
+        "authors": [
+          "Paulo Leminski"
+        ],
+        "publisher": "Editora Iluminuras Ltda",
+        "publishedDate": "2014-01-08",
+        "description": "Leminski no círculo dos escritores mais inventivos se ombreia em talento com Joyce, Rosa ou Carroll no fabuloso Catatau, seu aclamado primeiro livro, e a um Italo Calvino ou Cortazar neste Agora é que são elas. Sempre genial no que fazia, Leminski saiu-se com esta: \"O romance não é mais possível. Agora é que são elas é um romance sobre a minha impossibilidade de fazer um romance\". E lançou então esta narrativa, em lúdico e atrevido exercício, misturando todo seu repertório e talento como poeta, tradutor, ensaísta, publicitário, músico e transgressor inventivo de diversas normas. Com grande habilidade e competência neste \"suprarromance\" misturando paródias, ironias, citações várias, inversões de perspectivas, norma culta ou linguajar desbocado, Leminski vai tecendo tramas: personagem sem nome, narrador-malandro que queria ser médico, mas virou astrônomo, tem um caso com Norma, filha de seu analista Vladimir Propp, escritor russo, autor da Morfologia do conto maravilhoso... As normas propostas por Propp nesse livro norteiam ou confundem a vida e ações das personagens enquanto rola uma agitada festa que estranhamente não comemora nada, divagações e questionamentos sobre os lances de uma guerra em algum lugar no cosmos, idas e vindas no tempo e no espaço, na história: tudo parece muito ao acaso, despretensiosamente ou não, para reviravoltas do pensamento culto, da filosofia à psicanálise, com uma linguagem simples, leve e solta, ligeira e musical, embaralhando e desmascarando as articulações da lógica e as regras dos esquemas prontos. \"Além das aparências, este definitivamente não é um romance fácil ou superficial. E a crítica vem se desdobrando em análises para lhe renovar elogios. A vida como um carnaval passando pelo labirinto, dentro ou avessa a certas normas. Ficção e realidade, indagações sobre a existência. \"Ao delito de deixar o dito pelo não dito\" é o pensamento vivo de Leminski que conspira por aqui. Mas será que é mesmo assim?\" - Elson Fróes",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788573214260"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8573214260"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 176,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Y8QADAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Y8QADAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Y8QADAAAQBAJ&printsec=frontcover&dq=intitle:Agora+%C3%A9+que+s%C3%A3o+elas+inauthor:Paulo+Leminski&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Y8QADAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Y8QADAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Y8QADAAAQBAJ&rdid=book-Y8QADAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Agora_%C3%A9_que_s%C3%A3o_elas-sample-epub.acsm?id=Y8QADAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Agora_%C3%A9_que_s%C3%A3o_elas-sample-pdf.acsm?id=Y8QADAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Y8QADAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Sempre genial no que fazia, Leminski saiu-se com esta: &quot;O romance não é mais possível. Agora é que são elas é um romance sobre a minha impossibilidade de fazer um romance&quot;."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Y8QADAAAQBAJ",
+      "etag": "ef9RYTmGIk8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Y8QADAAAQBAJ",
+      "volumeInfo": {
+        "title": "Agora é que são elas",
+        "authors": [
+          "Paulo Leminski"
+        ],
+        "publisher": "Editora Iluminuras Ltda",
+        "publishedDate": "2014-01-08",
+        "description": "Leminski no círculo dos escritores mais inventivos se ombreia em talento com Joyce, Rosa ou Carroll no fabuloso Catatau, seu aclamado primeiro livro, e a um Italo Calvino ou Cortazar neste Agora é que são elas. Sempre genial no que fazia, Leminski saiu-se com esta: \"O romance não é mais possível. Agora é que são elas é um romance sobre a minha impossibilidade de fazer um romance\". E lançou então esta narrativa, em lúdico e atrevido exercício, misturando todo seu repertório e talento como poeta, tradutor, ensaísta, publicitário, músico e transgressor inventivo de diversas normas. Com grande habilidade e competência neste \"suprarromance\" misturando paródias, ironias, citações várias, inversões de perspectivas, norma culta ou linguajar desbocado, Leminski vai tecendo tramas: personagem sem nome, narrador-malandro que queria ser médico, mas virou astrônomo, tem um caso com Norma, filha de seu analista Vladimir Propp, escritor russo, autor da Morfologia do conto maravilhoso... As normas propostas por Propp nesse livro norteiam ou confundem a vida e ações das personagens enquanto rola uma agitada festa que estranhamente não comemora nada, divagações e questionamentos sobre os lances de uma guerra em algum lugar no cosmos, idas e vindas no tempo e no espaço, na história: tudo parece muito ao acaso, despretensiosamente ou não, para reviravoltas do pensamento culto, da filosofia à psicanálise, com uma linguagem simples, leve e solta, ligeira e musical, embaralhando e desmascarando as articulações da lógica e as regras dos esquemas prontos. \"Além das aparências, este definitivamente não é um romance fácil ou superficial. E a crítica vem se desdobrando em análises para lhe renovar elogios. A vida como um carnaval passando pelo labirinto, dentro ou avessa a certas normas. Ficção e realidade, indagações sobre a existência. \"Ao delito de deixar o dito pelo não dito\" é o pensamento vivo de Leminski que conspira por aqui. Mas será que é mesmo assim?\" - Elson Fróes",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788573214260"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8573214260"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 176,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Y8QADAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Y8QADAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Y8QADAAAQBAJ&pg=PT3&dq=intitle:Agora+%C3%A9+que+s%C3%A3o+elas+inauthor:Paulo+Leminski&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Y8QADAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Y8QADAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Y8QADAAAQBAJ&rdid=book-Y8QADAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Agora_%C3%A9_que_s%C3%A3o_elas-sample-epub.acsm?id=Y8QADAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Agora_%C3%A9_que_s%C3%A3o_elas-sample-pdf.acsm?id=Y8QADAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Y8QADAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eLeminski\u003c/b\u003e , Paulo , 1944-1989 Agora é que \u003cb\u003esão elas\u003c/b\u003e / Paulo \u003cb\u003eLeminski\u003c/b\u003e ; posfácio Boris Schnaiderman . - \u003cb\u003eSão\u003c/b\u003e Paulo : 1. Reimpressão – Iluminuras , 2012 . 224p . : 23 cm ISBN 978-85-7321-426-0 1. Romance brasileiro . I. Título . 11-6910&nbsp;..."
+      }
+    }
+  ]
+}

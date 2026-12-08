@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "koArDwAAQBAJ",
+      "etag": "zYnRnk+mgVU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/koArDwAAQBAJ",
+      "volumeInfo": {
+        "title": "O ódio que você semeia",
+        "authors": [
+          "Angie Thomas"
+        ],
+        "publisher": "Galera",
+        "publishedDate": "2017-07-06",
+        "description": "Uma história juvenil repleta de choques de realidade. Um livro necessário em tempos tão cruéis e extremos. Starr aprendeu com os pais, ainda muito nova, como uma pessoa negra deve se comportar na frente de um policial. Quando ela e seu amigo, Khalil, são parados por uma viatura, tudo o que Starr espera é que Khalil também conheça essas regras. Um movimento errado, uma suposição, e os tiros disparam. De repente, o amigo de infância dela está no chão, coberto de sangue. Morto. Em luto, indignada com a injustiça tão explícita que presenciou e vivendo em duas realidades tão distintas, estudando em uma escola de brancos de classe alta e, depois, voltando para a periferia de maioria negra, Starr precisa descobrir a sua voz. Angie Thomas, em uma narrativa muito dinâmica, divertida, mas ainda assim, direta e firme, fala de racismo de uma forma nova para jovens leitores. Este é um livro que não se pode ignorar.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501111715"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501111716"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 440,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.25.23.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=koArDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=koArDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=koArDwAAQBAJ&dq=intitle:O+%C3%B3dio+que+voc%C3%AA+semeia+inauthor:Angie+Thomas&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=koArDwAAQBAJ&dq=intitle:O+%C3%B3dio+que+voc%C3%AA+semeia+inauthor:Angie+Thomas&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_%C3%B3dio_que_voc%C3%AA_semeia.html?hl=&id=koArDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=koArDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Angie Thomas, em uma narrativa muito dinâmica, divertida, mas ainda assim, direta e firme, fala de racismo de uma forma nova para jovens leitores. Este é um livro que não se pode ignorar."
+      }
+    }
+  ]
+}

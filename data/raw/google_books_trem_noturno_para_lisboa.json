@@ -1,0 +1,297 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 4,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "5l-bAwAAQBAJ",
+      "etag": "hPfRkw8Iv6Q",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5l-bAwAAQBAJ",
+      "volumeInfo": {
+        "title": "Trem noturno para Lisboa",
+        "authors": [
+          "Pascal Mercier"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2014-05-20",
+        "description": "Trem noturno para Lisboa se tornou fenômeno editorial na Europa, vendeu dois milhões e meio de exemplares desde que foi publicado em 2004. Raimund Gregorius, professor de línguas clássicas em Berna, se levanta no meio da aula, abandona a sala e toma um trem para Lisboa. Em sua bagagem está um exemplar de reflexões filosóficas escrito pelo médico português: Amadeu de Prado. Fascinado pelo livro, Gregorius decide investigar o autor. Em sua viagem encontra pessoas que ficaram marcadas por seu relacionamento com esse homem excepcional, que o conheceram como médico, poeta ou combatente da ditadura.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501100603"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501100609"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 474,
+        "printType": "BOOK",
+        "categories": [
+          "Drama"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.30.31.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=5l-bAwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=5l-bAwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=5l-bAwAAQBAJ&printsec=frontcover&dq=intitle:Trem+noturno+para+Lisboa+inauthor:Pascal+Mercier&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=5l-bAwAAQBAJ&dq=intitle:Trem+noturno+para+Lisboa+inauthor:Pascal+Mercier&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Trem_noturno_para_Lisboa.html?hl=&id=5l-bAwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Trem_noturno_para_Lisboa-sample-epub.acsm?id=5l-bAwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Trem_noturno_para_Lisboa-sample-pdf.acsm?id=5l-bAwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5l-bAwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Trem noturno para Lisboa se tornou fenômeno editorial na Europa, vendeu dois milhões e meio de exemplares desde que foi publicado em 2004."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "1FCcDAEACAAJ",
+      "etag": "1C7aPnfm/KM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1FCcDAEACAAJ",
+      "volumeInfo": {
+        "title": "Night Train to Lisbon",
+        "authors": [
+          "Pascal Mercier"
+        ],
+        "publisher": "Atlantic",
+        "publishedDate": "2013",
+        "description": "Film tie-in edition of Pascal Mercier's haunting novel of the paths not taken, the choices not made, the lives not lived.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1782390901"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781782390909"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 448,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=1FCcDAEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=1FCcDAEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=1FCcDAEACAAJ&dq=intitle:Trem+noturno+para+Lisboa+inauthor:Pascal+Mercier&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=1FCcDAEACAAJ&dq=intitle:Trem+noturno+para+Lisboa+inauthor:Pascal+Mercier&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Night_Train_to_Lisbon.html?hl=&id=1FCcDAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1FCcDAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Film tie-in edition of Pascal Mercier&#39;s haunting novel of the paths not taken, the choices not made, the lives not lived."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "5l-bAwAAQBAJ",
+      "etag": "yNjaKDqDb+w",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5l-bAwAAQBAJ",
+      "volumeInfo": {
+        "title": "Trem noturno para Lisboa",
+        "authors": [
+          "Pascal Mercier"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2014-05-20",
+        "description": "Trem noturno para Lisboa se tornou fenômeno editorial na Europa, vendeu dois milhões e meio de exemplares desde que foi publicado em 2004. Raimund Gregorius, professor de línguas clássicas em Berna, se levanta no meio da aula, abandona a sala e toma um trem para Lisboa. Em sua bagagem está um exemplar de reflexões filosóficas escrito pelo médico português: Amadeu de Prado. Fascinado pelo livro, Gregorius decide investigar o autor. Em sua viagem encontra pessoas que ficaram marcadas por seu relacionamento com esse homem excepcional, que o conheceram como médico, poeta ou combatente da ditadura.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501100603"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501100609"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 474,
+        "printType": "BOOK",
+        "categories": [
+          "Drama"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.30.31.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=5l-bAwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=5l-bAwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=5l-bAwAAQBAJ&pg=PT2&dq=intitle:Trem+noturno+para+Lisboa+inauthor:Pascal+Mercier&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=5l-bAwAAQBAJ&dq=intitle:Trem+noturno+para+Lisboa+inauthor:Pascal+Mercier&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Trem_noturno_para_Lisboa.html?hl=&id=5l-bAwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Trem_noturno_para_Lisboa-sample-epub.acsm?id=5l-bAwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Trem_noturno_para_Lisboa-sample-pdf.acsm?id=5l-bAwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5l-bAwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Pascal \u003cb\u003eMercier\u003c/b\u003e. M527t CIP-BRASIL. CATALOGAÇÃO NA PUBLICAÇÃO SINDICATO NACIONAL DOS EDITORES DE LIVROS, RJ \u003cb\u003eMercier\u003c/b\u003e, Pascal, 1944- Trem \u003cb\u003enoturno para Lisboa\u003c/b\u003e [recurso eletrônico] / Pascal \u003cb\u003eMercier\u003c/b\u003e ; tradução Kristina Michahelles. - 1. ed&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "cIwhAQAAIAAJ",
+      "etag": "5tqUfNqiKtY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/cIwhAQAAIAAJ",
+      "volumeInfo": {
+        "title": "Train de nuit pour Lisbonne",
+        "authors": [
+          "Pascal Mercier"
+        ],
+        "publisher": "Maren Sell Editeurs",
+        "publishedDate": "2006",
+        "description": "Le livre Une femme penchée sur le parapet d’un pont, un matin à Berne, sous une pluie battante. Le livre, découvert par hasard, d’un poète portugais, Amadeu de Prado. Ces deux rencontres bouleversent la vie du sage et très érudit professeur Raimond Gregorius. Au milieu d’un cours de latin, soudain il se lève et s’en va. Il prend le premier train de nuit pour Lisbonne, tournant le dos à son existence anti-poétique et sans savoir ce que vont lui révéler la beauté étrangère de Lisbonne et le livre d’Amadeu. Fasciné par les profondeurs que ce texte lui ouvre sur l’amour, l’amitié, le courage et la mort, il veut savoir qui était Amadeu de Prado : un médecin de génie, poète, militant engagé dans la Résistance contre la dictature de Salazar – un orfèvre des mots, un maître à penser, un explorateur de la vie à la manière des anciens navigateurs portugais. L’enquête menée par Gregorius l’entraîne dans une ronde de personnages fortement dessinés qui ont connu Amadeu. Leurs témoignages convergent vers cet homme et cernent en même temps la personnalité de Gregorius : « coupable » d’avoir trop peu osé. L'auteur Peter Bieri est né en 1944 à Berne et vit aujourd’hui à Berlin où il est professeur de philosophie. Il est l’auteur, sous le pseudonyme de Pascal Mercier, de plusieurs romans et essais. Train de nuit pour Lisbonne (2007), L’Accordeur de pianos (2008) et Léa (2010) sont parus chez Libella - Maren Sell Éditions.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105123871522"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 500,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=cIwhAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=cIwhAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=cIwhAQAAIAAJ&q=intitle:Trem+noturno+para+Lisboa+inauthor:Pascal+Mercier&dq=intitle:Trem+noturno+para+Lisboa+inauthor:Pascal+Mercier&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=cIwhAQAAIAAJ&dq=intitle:Trem+noturno+para+Lisboa+inauthor:Pascal+Mercier&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Train_de_nuit_pour_Lisbonne.html?hl=&id=cIwhAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=cIwhAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Il est l’auteur, sous le pseudonyme de Pascal Mercier, de plusieurs romans et essais. Train de nuit pour Lisbonne (2007), L’Accordeur de pianos (2008) et Léa (2010) sont parus chez Libella - Maren Sell Éditions."
+      }
+    }
+  ]
+}

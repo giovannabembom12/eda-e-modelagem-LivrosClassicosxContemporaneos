@@ -1,0 +1,543 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 8,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "81-IDwAAQBAJ",
+      "etag": "BHbm2kVYFy8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/81-IDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Verifique se o mesmo",
+        "authors": [
+          "Nuno Ramos"
+        ],
+        "publisher": "Editora Todavia S.A",
+        "publishedDate": "2019-03-07",
+        "description": "Ensaios que trazem uma visão original e poderosa sobre a cultura brasileira. Literatura, artes plásticas, cinema, futebol, canção popular. São muitos os temas de interesse de Nuno Ramos, mas uma obsessão é comum a todos os textos: O Brasil. Por trás de ensaios sobre tunga, Caetano Veloso e Glauber Rocha, há uma interpretação complexa e vertiginosa do país. Capaz de condensar reflexões de alto grau de abstração, referências diversas da cultura popular e voz autoral numa prosa cristalina e jamais previsível, Nuno deixa claro neste livro que além de grande artista e ficcionista de mão cheia, é também um dos maiores ensaístas atuais.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788588808751"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8588808757"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 328,
+        "printType": "BOOK",
+        "categories": [
+          "Art"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=81-IDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=81-IDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=81-IDwAAQBAJ&printsec=frontcover&dq=intitle:Verifique+se+o+mesmo+inauthor:Nuno+Ramos&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=81-IDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=81-IDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 15.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 15.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=81-IDwAAQBAJ&rdid=book-81-IDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 15990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 15990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Verifique_se_o_mesmo-sample-epub.acsm?id=81-IDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Verifique_se_o_mesmo-sample-pdf.acsm?id=81-IDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=81-IDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Literatura, artes plásticas, cinema, futebol, canção popular. São muitos os temas de interesse de Nuno Ramos, mas uma obsessão é comum a todos os textos: O Brasil."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "81-IDwAAQBAJ",
+      "etag": "BgndAIBMAg8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/81-IDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Verifique se o mesmo",
+        "authors": [
+          "Nuno Ramos"
+        ],
+        "publisher": "Editora Todavia S.A",
+        "publishedDate": "2019-03-07",
+        "description": "Ensaios que trazem uma visão original e poderosa sobre a cultura brasileira. Literatura, artes plásticas, cinema, futebol, canção popular. São muitos os temas de interesse de Nuno Ramos, mas uma obsessão é comum a todos os textos: O Brasil. Por trás de ensaios sobre tunga, Caetano Veloso e Glauber Rocha, há uma interpretação complexa e vertiginosa do país. Capaz de condensar reflexões de alto grau de abstração, referências diversas da cultura popular e voz autoral numa prosa cristalina e jamais previsível, Nuno deixa claro neste livro que além de grande artista e ficcionista de mão cheia, é também um dos maiores ensaístas atuais.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788588808751"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8588808757"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 328,
+        "printType": "BOOK",
+        "categories": [
+          "Art"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=81-IDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=81-IDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=81-IDwAAQBAJ&pg=PT13&dq=intitle:Verifique+se+o+mesmo+inauthor:Nuno+Ramos&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=81-IDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=81-IDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 15.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 15.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=81-IDwAAQBAJ&rdid=book-81-IDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 15990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 15990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Verifique_se_o_mesmo-sample-epub.acsm?id=81-IDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Verifique_se_o_mesmo-sample-pdf.acsm?id=81-IDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=81-IDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Nuno \u003cb\u003eRamos\u003c/b\u003e. e variados, numa resposta algo narcísica à sua ineficácia e isolamento sociais — em suma, ainda uma ideia fora do lugar (já que a cultura, em seus propósitos mais explícitos progressistas, não consegue articular nem&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "9a0_yQEACAAJ",
+      "etag": "TetXEmC/Izs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9a0_yQEACAAJ",
+      "volumeInfo": {
+        "title": "Nuno Ramos",
+        "authors": [
+          "Nuno Ramos"
+        ],
+        "publishedDate": "2006",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1113092899"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 95,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=9a0_yQEACAAJ&dq=intitle:Verifique+se+o+mesmo+inauthor:Nuno+Ramos&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=9a0_yQEACAAJ&dq=intitle:Verifique+se+o+mesmo+inauthor:Nuno+Ramos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Nuno_Ramos.html?hl=&id=9a0_yQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9a0_yQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "mQIPjwEACAAJ",
+      "etag": "nY+e/LtPDSI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mQIPjwEACAAJ",
+      "volumeInfo": {
+        "title": "para Goeldi",
+        "subtitle": "Nuno Ramos",
+        "publishedDate": "1996",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:921290235"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 31,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=mQIPjwEACAAJ&dq=intitle:Verifique+se+o+mesmo+inauthor:Nuno+Ramos&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=mQIPjwEACAAJ&dq=intitle:Verifique+se+o+mesmo+inauthor:Nuno+Ramos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/para_Goeldi.html?hl=&id=mQIPjwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mQIPjwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "a08h0QEACAAJ",
+      "etag": "SXRrHWn8PLY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/a08h0QEACAAJ",
+      "volumeInfo": {
+        "title": "Nuno Ramos",
+        "subtitle": "Fodasefoice",
+        "authors": [
+          "Nuno Ramos"
+        ],
+        "publishedDate": "2010",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1501930612"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=a08h0QEACAAJ&dq=intitle:Verifique+se+o+mesmo+inauthor:Nuno+Ramos&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=a08h0QEACAAJ&dq=intitle:Verifique+se+o+mesmo+inauthor:Nuno+Ramos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Nuno_Ramos.html?hl=&id=a08h0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=a08h0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "HwLUZwEACAAJ",
+      "etag": "Ytoh3MLny4E",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/HwLUZwEACAAJ",
+      "volumeInfo": {
+        "title": "Fruto estranho",
+        "subtitle": "Nuno Ramos",
+        "authors": [
+          "Nuno Ramos",
+          "Vanda Mangia Klabin",
+          "Arnaldo Jabor"
+        ],
+        "publishedDate": "2010",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:720416166"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 128,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=HwLUZwEACAAJ&dq=intitle:Verifique+se+o+mesmo+inauthor:Nuno+Ramos&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=HwLUZwEACAAJ&dq=intitle:Verifique+se+o+mesmo+inauthor:Nuno+Ramos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fruto_estranho.html?hl=&id=HwLUZwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=HwLUZwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ZjMSSQAACAAJ",
+      "etag": "S+AMA+sPvP4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZjMSSQAACAAJ",
+      "volumeInfo": {
+        "title": "Nuno Ramos",
+        "subtitle": "fevereiro-abril 2006",
+        "authors": [
+          "Nuno Ramos",
+          "Instituto Tomie Ohtake"
+        ],
+        "publishedDate": "2006",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:501405705"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 95,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ZjMSSQAACAAJ&dq=intitle:Verifique+se+o+mesmo+inauthor:Nuno+Ramos&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ZjMSSQAACAAJ&dq=intitle:Verifique+se+o+mesmo+inauthor:Nuno+Ramos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Nuno_Ramos.html?hl=&id=ZjMSSQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZjMSSQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "VLk0AQAAIAAJ",
+      "etag": "GVOu9h2dRLA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/VLk0AQAAIAAJ",
+      "volumeInfo": {
+        "title": "Nuno Ramos",
+        "authors": [
+          "Nuno Ramos",
+          "Alberto Tassinari",
+          "Lorenzo Mammì",
+          "Rodrigo Naves"
+        ],
+        "publishedDate": "1997",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UCSD:31822036217271"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 250,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.8.4.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=VLk0AQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=VLk0AQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=VLk0AQAAIAAJ&q=intitle:Verifique+se+o+mesmo+inauthor:Nuno+Ramos&dq=intitle:Verifique+se+o+mesmo+inauthor:Nuno+Ramos&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=VLk0AQAAIAAJ&dq=intitle:Verifique+se+o+mesmo+inauthor:Nuno+Ramos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Nuno_Ramos.html?hl=&id=VLk0AQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=VLk0AQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

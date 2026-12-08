@@ -1,0 +1,1312 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "biK_Ju8tteQC",
+      "etag": "TlPqaJTDGMU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/biK_Ju8tteQC",
+      "volumeInfo": {
+        "title": "O presidente negro",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publisher": "Globo Livros",
+        "publishedDate": "2013-10-03",
+        "description": "A história de O Presidente Negro, único romance adulto de Monteiro Lobato, passa-se nos Estados Unidos e aborda temas como a segregação racial, aculturação, feminismo e ainda profetiza o surgimento de uma rede pela qual as pessoas se comunicariam e trabalhariam à distância, semelhante à internet. Através das lentes do “porviroscópio”, aparelho capaz de prever o futuro, Lobato leva os leitores para 2228, ano em que o personagem norte-americano Jim Roy, um negro, concorre à presidência.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525049964"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525049964"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 135,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.1.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=biK_Ju8tteQC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=biK_Ju8tteQC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=biK_Ju8tteQC&printsec=frontcover&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=biK_Ju8tteQC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=biK_Ju8tteQC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=biK_Ju8tteQC&rdid=book-biK_Ju8tteQC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_presidente_negro-sample-epub.acsm?id=biK_Ju8tteQC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_presidente_negro-sample-pdf.acsm?id=biK_Ju8tteQC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=biK_Ju8tteQC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A história de O Presidente Negro, único romance adulto de Monteiro Lobato, passa-se nos Estados Unidos e aborda temas como a segregação racial, aculturação, feminismo e ainda profetiza o surgimento de uma rede pela qual as pessoas se ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "XJIqRAAACAAJ",
+      "etag": "fog93/QZMak",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/XJIqRAAACAAJ",
+      "volumeInfo": {
+        "title": "O presidente negro",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publisher": "Globo Livros",
+        "publishedDate": "2008",
+        "description": "A história de O Presidente Negro, único romance adulto de Monteiro Lobato, passa-se nos Estados Unidos e aborda temas como a segregação racial, aculturação, feminismo e ainda profetiza o surgimento de uma rede pela qual as pessoas se comunicariam e trabalhariam à distância, semelhante à internet. Através das lentes do \"porviroscópio\", aparelho capaz de prever o futuro, Lobato leva os leitores para 2228, ano em que o personagem norte-americano Jim Roy, um negro, concorre à presidência.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8525046906"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525046901"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 202,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=XJIqRAAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=XJIqRAAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=XJIqRAAACAAJ&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=XJIqRAAACAAJ&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_presidente_negro.html?hl=&id=XJIqRAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=XJIqRAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A história de O Presidente Negro, único romance adulto de Monteiro Lobato, passa-se nos Estados Unidos e aborda temas como a segregação racial, aculturação, feminismo e ainda profetiza o surgimento de uma rede pela qual as pessoas se ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "YdwemwEACAAJ",
+      "etag": "K2cfZlKLino",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/YdwemwEACAAJ",
+      "volumeInfo": {
+        "title": "Aonda verde. O presidente negro",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publishedDate": "1957",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:836894084"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=YdwemwEACAAJ&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=YdwemwEACAAJ&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Aonda_verde_O_presidente_negro.html?hl=&id=YdwemwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=YdwemwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "0ghUAAAAYAAJ",
+      "etag": "uDzRIoUk1sc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0ghUAAAAYAAJ",
+      "volumeInfo": {
+        "title": "A onda verde",
+        "subtitle": "O presidente negro",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1964",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UVA:X001233334"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 360,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.4.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=0ghUAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=0ghUAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=0ghUAAAAYAAJ&q=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=0ghUAAAAYAAJ&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_onda_verde.html?hl=&id=0ghUAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0ghUAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "KqjWQgAACAAJ",
+      "etag": "Cu5BfspiNeE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/KqjWQgAACAAJ",
+      "volumeInfo": {
+        "title": "Obras completas de Monteiro Lobato",
+        "subtitle": "Literatura geral. O onda verde. O presidente negro",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1969",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:311837909"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=KqjWQgAACAAJ&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=KqjWQgAACAAJ&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_completas_de_Monteiro_Lobato.html?hl=&id=KqjWQgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=KqjWQgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "IfL8zwEACAAJ",
+      "etag": "FiRT8G4RHJE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/IfL8zwEACAAJ",
+      "volumeInfo": {
+        "title": "O presidente negro",
+        "subtitle": "O choque das raças",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publishedDate": "2021-04",
+        "description": "Após sofrer um acidente de carro, Ayrton é resgatado por um cientista e sua filha que lhe dão guarida e lhe confidenciam uma invenção, até então, guardada a sete chaves. Tratava-se de uma máquina capaz de captar acontecimentos futuros e disponibilizá-los para exibicão em uma espécie de bola de cristal. Ayrton fica, então, ciente de que, no ano de 2228 d.C., apesar dos grandes avanços tecnológicos alcançados, os conflitos sociais e raciais nos Estados Unidos continuavam na ordem do dia e que, para surpresa da maioria branca, o primeiro presidente negro seria eleito, fazendo com que a elite governamental tirasse da manga uma solução definitiva para o problema",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6587995055"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786587995052"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=IfL8zwEACAAJ&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=IfL8zwEACAAJ&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_presidente_negro.html?hl=&id=IfL8zwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=IfL8zwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Se a terra dos meus canteiros mentais não for propícia a essas sementinhas, então é que não estou destinado a ser o H. G. Wells de Taubaté, e paciência.” 21 anos depois, no Natal de 1926, nasceria O Presidente Negro, um livro de ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ygzBHAAACAAJ",
+      "etag": "BFgMhafg5zo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ygzBHAAACAAJ",
+      "volumeInfo": {
+        "title": "Obras completas",
+        "subtitle": "v.5 - A onda verde e O presidente negro",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publishedDate": "1946",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:46753789"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ygzBHAAACAAJ&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ygzBHAAACAAJ&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_completas.html?hl=&id=ygzBHAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ygzBHAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FQRGvgEACAAJ",
+      "etag": "FjSW0W5v3TE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FQRGvgEACAAJ",
+      "volumeInfo": {
+        "title": "A Onda verde e O Presidente negro",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1946",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:249225909"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 330,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=FQRGvgEACAAJ&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=FQRGvgEACAAJ&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_Onda_verde_e_O_Presidente_negro.html?hl=&id=FQRGvgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FQRGvgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "biK_Ju8tteQC",
+      "etag": "wabtJcc2aM0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/biK_Ju8tteQC",
+      "volumeInfo": {
+        "title": "O presidente negro",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publisher": "Globo Livros",
+        "publishedDate": "2013-10-03",
+        "description": "A história de O Presidente Negro, único romance adulto de Monteiro Lobato, passa-se nos Estados Unidos e aborda temas como a segregação racial, aculturação, feminismo e ainda profetiza o surgimento de uma rede pela qual as pessoas se comunicariam e trabalhariam à distância, semelhante à internet. Através das lentes do “porviroscópio”, aparelho capaz de prever o futuro, Lobato leva os leitores para 2228, ano em que o personagem norte-americano Jim Roy, um negro, concorre à presidência.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525049964"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525049964"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 135,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.1.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=biK_Ju8tteQC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=biK_Ju8tteQC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=biK_Ju8tteQC&pg=PT66&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&cd=9&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=biK_Ju8tteQC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=biK_Ju8tteQC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=biK_Ju8tteQC&rdid=book-biK_Ju8tteQC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_presidente_negro-sample-epub.acsm?id=biK_Ju8tteQC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_presidente_negro-sample-pdf.acsm?id=biK_Ju8tteQC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=biK_Ju8tteQC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Monteiro \u003cb\u003eLobato\u003c/b\u003e. faz a sua tristeza vem da ilusão territorial. Mas reflita que a muita terra não é que grandeza de um povo e sim a qualidade dos seus habitantes. O Brasil temperado, além disso, continuou a ser um dos grandes países do&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "hZpRMkLoTasC",
+      "etag": "XRnGkJpgKxo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hZpRMkLoTasC",
+      "volumeInfo": {
+        "title": "O presidente negro",
+        "subtitle": "ou, O choque das raças : Romance americano do ano 2228",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publisher": "Allan Alvaro Jr Santos",
+        "publishedDate": "1945",
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 198,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=hZpRMkLoTasC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=hZpRMkLoTasC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=hZpRMkLoTasC&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=hZpRMkLoTasC&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_presidente_negro.html?hl=&id=hZpRMkLoTasC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hZpRMkLoTasC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "gyZOswEACAAJ",
+      "etag": "lVSClbbhTVk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/gyZOswEACAAJ",
+      "volumeInfo": {
+        "title": "A onda verde e O presidente negro",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1948",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:56075441"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 330,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=gyZOswEACAAJ&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=gyZOswEACAAJ&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_onda_verde_e_O_presidente_negro.html?hl=&id=gyZOswEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=gyZOswEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "9lMTAQAAMAAJ",
+      "etag": "MbgcskvhfCw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9lMTAQAAMAAJ",
+      "volumeInfo": {
+        "title": "A Onde verde",
+        "subtitle": "O presidente negro",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1964",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "WISC:89090391483"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 354,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.6.4.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=9lMTAQAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=9lMTAQAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=9lMTAQAAMAAJ&printsec=frontcover&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&cd=12&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=9lMTAQAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=9lMTAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=9lMTAQAAMAAJ&rdid=book-9lMTAQAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/A_Onde_verde.epub?id=9lMTAQAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9lMTAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "OVATAQAAMAAJ",
+      "etag": "LsE426duFz0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/OVATAQAAMAAJ",
+      "volumeInfo": {
+        "title": "A onda verde. O Presidente Negro",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1961",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "WISC:89051198158"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 352,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.4.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=OVATAQAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=OVATAQAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=OVATAQAAMAAJ&q=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=OVATAQAAMAAJ&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_onda_verde_O_Presidente_Negro.html?hl=&id=OVATAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=OVATAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "José Bento Monteiro \u003cb\u003eLobato\u003c/b\u003e. em A ideia do expatriamento para o vale do Amazonas tinha um ponto fraco : só podia ser voluntaria e o \u003cb\u003enegro\u003c/b\u003e não se mostrava inclinado a trocar a cidadania ameri- cana por outra qualquer . O processo&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "zFoTAQAAMAAJ",
+      "etag": "a1tFQrcQuHk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zFoTAQAAMAAJ",
+      "volumeInfo": {
+        "title": "Obras completas de Monteiro Lobato: O Minotauro",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1968",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "WISC:89105757223"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 276,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.4.3.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=zFoTAQAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=zFoTAQAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=zFoTAQAAMAAJ&pg=PP4&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&cd=14&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=zFoTAQAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=zFoTAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=zFoTAQAAMAAJ&rdid=book-zFoTAQAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Obras_completas_de_Monteiro_Lobato_O_Min.epub?id=zFoTAQAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zFoTAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "José Bento Monteiro \u003cb\u003eLobato\u003c/b\u003e. DE ΜΟΝΤΕIRO LOВАТО EM 44 VOLUMES * 1.a Série - LITERATURA GERAL 2.a Série ( 18 volumes ) 1 - Urupês 1 2 2 Cidades Mortas 3 3 ... \u003cb\u003ePresidente Negro\u003c/b\u003e mento de tia Nastácia . Para que é que éles. OBRAS COMPLETAS."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "A9oPAQAAIAAJ",
+      "etag": "qmoL412zggE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/A9oPAQAAIAAJ",
+      "volumeInfo": {
+        "title": "O presidente negro",
+        "subtitle": "ou, O choque das raças : Romance americano do ano 2228",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1945",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UCAL:B2856949"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 258,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.10.7.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=A9oPAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=A9oPAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=A9oPAQAAIAAJ&q=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=A9oPAQAAIAAJ&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_presidente_negro.html?hl=&id=A9oPAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=A9oPAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eLobato\u003c/b\u003e. : E enquanto a passeata de miss Elvin barulhenta- mente prosseguia no seu percurso , voltaram os minis- tros á conferencia , retomando - lhe o fio no ponto em que a arenga da sabina os interrompera . - &quot; Dentro de 48 horas tudo&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "OloTAQAAMAAJ",
+      "etag": "6GehFBZi4nk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/OloTAQAAMAAJ",
+      "volumeInfo": {
+        "title": "Obras completas de Monteiro Lobato: O Poço do Visconde",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1968",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "WISC:89105757322"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 264,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.4.6.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=OloTAQAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=OloTAQAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=OloTAQAAMAAJ&pg=PP4&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&cd=16&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=OloTAQAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=OloTAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=OloTAQAAMAAJ&rdid=book-OloTAQAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Obras_completas_de_Monteiro_Lobato_O_Po.epub?id=OloTAQAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=OloTAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "José Bento Monteiro \u003cb\u003eLobato\u003c/b\u003e. DE ΜΟΝΤΕIRO LOВАТО EM 44 VOLUMES * 2 3 4 5 6 7 8 1.a Série - 1 Urupês LITERATURA GERAL ( 18 volumes ) Cidades Mortas Negrinha Idéias de Jeca Tatu A Onda Verde e o \u003cb\u003ePresidente Negro\u003c/b\u003e Na Antevéspera O Escândalo do&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "T5ItAAAAYAAJ",
+      "etag": "vXegDRuJX9g",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/T5ItAAAAYAAJ",
+      "volumeInfo": {
+        "title": "O choque das raças",
+        "subtitle": "ou, O presidente negro; romance americano do anno de 2228",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1926",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173027898186"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 296,
+        "printType": "BOOK",
+        "categories": [
+          "Black people"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.9.9.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=T5ItAAAAYAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=T5ItAAAAYAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=T5ItAAAAYAAJ&printsec=frontcover&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&cd=17&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=T5ItAAAAYAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=T5ItAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=T5ItAAAAYAAJ&rdid=book-T5ItAAAAYAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/O_choque_das_ra%C3%A7as.epub?id=T5ItAAAAYAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=T5ItAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "P1i0nQAACAAJ",
+      "etag": "YNc7xYKzcSE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/P1i0nQAACAAJ",
+      "volumeInfo": {
+        "title": "A onda verde e O presidente negro",
+        "authors": [
+          "Jose Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1957",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:912562332"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 330,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=P1i0nQAACAAJ&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=P1i0nQAACAAJ&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_onda_verde_e_O_presidente_negro.html?hl=&id=P1i0nQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=P1i0nQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "wVETAQAAMAAJ",
+      "etag": "CGTKV1ifn4A",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wVETAQAAMAAJ",
+      "volumeInfo": {
+        "title": "O escândalo do petróleo e Ferro",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1961",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "WISC:89099213241"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 344,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.4.3.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=wVETAQAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=wVETAQAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=wVETAQAAMAAJ&pg=PT5&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&cd=19&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=wVETAQAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=wVETAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=wVETAQAAMAAJ&rdid=book-wVETAQAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/O_esc%C3%A2ndalo_do_petr%C3%B3leo_e_Ferro.epub?id=wVETAQAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wVETAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "José Bento Monteiro \u003cb\u003eLobato\u003c/b\u003e. A BARCA DE GLE MISCEINIA SLANGE O BRASI PRO ES O POÇO DO VISCOME OF NARIZINHO LANEA O PICAPAU AMARELO HANS STADEN MINDO DA LUA A REFORMA DI NATUREZA UNDO DA LUX A TADEN AM E O BRASIL O MINOTAURO O \u003cb\u003ePRESIDENTE\u003c/b\u003e&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "wHVVAAAAMAAJ",
+      "etag": "bChc5i6J9fs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wHVVAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Urupês. v. 2. Cidades mortas. v. 3. Negrinha. v. 4. Idéas de Jéca Tatú. v. 5. A onda verde. O presidente negro. v. 6. Na antevespera. v. 7. O escandalo do petroleo. Ferro. v. 8. Mr. Slang e o Brasil. Problema vital. v. 9. America. v. 10. Mundo da lua. Miscelanea. v. 11-12. A barca de Gleyre; quarenta anos de correspondencia literaria entre Monteiro Lobato e Godofredo Rangel. v. 13. Prefacios e entrevistas",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1946",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173023936443"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 330,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.8.5.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=wHVVAAAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=wHVVAAAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=wHVVAAAAMAAJ&pg=PA36&dq=intitle:O+Presidente+Negro+inauthor:Monteiro+Lobato&hl=&cd=20&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=wHVVAAAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=wHVVAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=wHVVAAAAMAAJ&rdid=book-wHVVAAAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Urup%C3%AAs_v_2_Cidades_mortas_v_3_Negrinha.epub?id=wHVVAAAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wHVVAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003epresidente negro\u003c/b\u003e . Mas por fim vence a inteligência dos brancos : conseguem êstes , por meio dos raios N , inventados pelo Professor Brown , esterilizar os negros , sem que êstes dêem pela coisa . Não chega a ser um grande romance . \u003cb\u003eLobato\u003c/b\u003e&nbsp;..."
+      }
+    }
+  ]
+}

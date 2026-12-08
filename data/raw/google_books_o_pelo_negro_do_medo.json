@@ -1,0 +1,404 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 5,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "Gw32DwAAQBAJ",
+      "etag": "wqXZo+zXyWc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Gw32DwAAQBAJ",
+      "volumeInfo": {
+        "title": "O pelo negro do medo",
+        "authors": [
+          "Sérgio Abranches"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2020-08-07",
+        "description": "O livro se passa num fim de semana na Paraty dos anos 80 em que um casal – ele escritor, ela compositora – vive seus medos e paixões. Mas o tempo breve do fim de semana se alonga, enquanto os dois são dominados pelas memórias de histórias, contadas e vividas que tecem a trajetória de décadas do Brasil: de país rural a urbano; das esperanças dos anos 1950 à repressão da ditadura; das mulheres que sublimam o amor às que aprendem a vivê-lo livremente.Na esquina, no entanto, há sempre o medo à espreita.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555871005"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555871008"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 170,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.5.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Gw32DwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Gw32DwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Gw32DwAAQBAJ&dq=intitle:O+pelo+negro+do+medo+inauthor:S%C3%A9rgio+Abranches&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Gw32DwAAQBAJ&dq=intitle:O+pelo+negro+do+medo+inauthor:S%C3%A9rgio+Abranches&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_pelo_negro_do_medo.html?hl=&id=Gw32DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Gw32DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O livro se passa num fim de semana na Paraty dos anos 80 em que um casal – ele escritor, ela compositora – vive seus medos e paixões."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Pyb3DwAAQBAJ",
+      "etag": "T8te/Iw5woE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Pyb3DwAAQBAJ",
+      "volumeInfo": {
+        "title": "O tempo dos governantes incidentais",
+        "authors": [
+          "Sérgio Abranches"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2020-08-21",
+        "description": "Referência obrigatória nos estudos sobre o presidencialismo pós-1988 no país, Sérgio Abranches desvela as debilidades da ordem liberal-democrática e aponta possíveis soluções para sua superação. Na última década, a democracia liberal e as liberdades cidadãs sofreram numerosos retrocessos. Da eleição de Donald Trump à ascensão do bolsonarismo, da vitória do Brexit ao colapso dos partidos social-democratas, uma sucessão veloz de mudanças inesperadas alimentou a onda populista que varreu o planeta, potencializada por crises econômicas, ódios políticos e tensões raciais. A polarização ideológica, a insegurança e o medo, agravados pelas incertezas do presente e pela desesperança no futuro, se propagaram com a rapidez vertiginosa do crescimento da ciberesfera. O estado de direito se converteu no alvo preferencial de líderes oportunistas que souberam aproveitar a conjuntura de frustrações generalizadas e desigualdades agudas. Em O tempo dos governantes incidentais, Sérgio Abranches reflete sobre a saúde precária da soberania popular no Brasil e no mundo. O autor do célebre conceito de presidencialismo de coalizão propõe alternativas para a sobrevivência das instituições democráticas, únicos remédios eficazes contra tiranias e ditaduras.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788554518011"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8554518012"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 312,
+        "printType": "BOOK",
+        "categories": [
+          "Political Science"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Pyb3DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Pyb3DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Pyb3DwAAQBAJ&pg=PT299&dq=intitle:O+pelo+negro+do+medo+inauthor:S%C3%A9rgio+Abranches&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Pyb3DwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Pyb3DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Pyb3DwAAQBAJ&rdid=book-Pyb3DwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_tempo_dos_governantes_incidentais-sample-epub.acsm?id=Pyb3DwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Pyb3DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Sérgio \u003cb\u003eAbranches\u003c/b\u003e. CHICO CERCHIARO SÉRGIO \u003cb\u003eABRANCHES\u003c/b\u003e nasceu em Curvelo ( MG ) , em 1949. É sociólogo , cientista político e escritor . Publicou , entre outros , O \u003cb\u003epelo negro do medo\u003c/b\u003e ( Record , 2012 ) , Que mistério tem Clarice&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "x2RtEAAAQBAJ",
+      "etag": "doLMRioQ+s8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/x2RtEAAAQBAJ",
+      "volumeInfo": {
+        "title": "O intérprete de borboletas",
+        "authors": [
+          "Sérgio Abranches"
+        ],
+        "publisher": "Record",
+        "publishedDate": "2022-05-23",
+        "description": "Em um tempo de emoções e afetos politizados, o romance de Sérgio Abranches fala de radicalismos, intolerância e da aparente impossibilidade de conciliar opiniões. O intérprete de borboletas trata de personagens que vivem o dia a dia das grandes cidades brasileiras, com histórias, anseios e questões que nos levam a enxergar nossa própria vida com outros olhos. Quem não possui um tio, um primo, irmãos, pais ou amigos com posições políticas e valores radicalmente diferentes? No livro, como no cotidiano brasileiro, este desacordo intensifica também a desigualdade social, fazendo com que os mais vulneráveis sejam oprimidos pela dinâmica perversa que a todo momento os exclui e nega-lhes condições básicas de vida. Sérgio Abranches estrutura este romance a partir de dois núcleos familiares. Um deles formado por uma menina entrando na adolescência e tentando se encontrar; a mãe, recém-convertida à religião, que não entende a filha e tenta moldá-la a seus novos padrões de comportamento; e o pai, mais compreensivo, que busca ajudar a filha e impedir rupturas definitivas na relação entre elas. O outro é composto de dois irmãos que passaram a se odiar por divergências políticas. Entre um núcleo e outro, vários personagens têm a vida transformada por algo em comum: a polarização e a violência que tomaram conta do país. Sobre essas turbulências, em que pessoas com ideias contrárias não conseguem mais dialogar, paira o Velho. Sua vivência da política começou nas ruas de Paris, em 1968, quando os protestos dos estudantes tiveram seu ápice. Ao voltar ao Brasil, aderiu à indignação geral contra a ditadura militar. Foi preso, torturado e mantido em uma solitária por sete anos. Agora, quase como um guru, ele vive recolhido e isolado em um sítio, rodeado de árvores e borboletas. Seu discurso carregado de experiência procura abrir um caminho pacífico entre os radicalismos e resgatar a capacidade de se conviver com as diferenças. Extremamente atual, com referências de Racionais MCs e poesia slam às manifestações políticas do século XX e dos dias atuais, O intérprete de borboletas tece uma história sobre rupturas e divergências que modificam de forma definitiva as relações. \"Solitárias, as pessoas se reúnem em grupos fechados, em casulos de intolerância, e os rumos do afeto se perdem na aridez e na desconfiança do outro. Os sentimentos ficam intoxicados, as mágoas se multiplicam, o afeto se desfaz no descaimento das memórias, no esquecimento das alegrias, no entorpecimento da estima, no fim da empatia, no incêndio voluntário e repetido das pontes, em portas batidas e trancadas. O outro é inimigo, e se o outro é meu extremo, eu sou o extremo do outro. Um define o outro pela negação. Tudo impede o retorno. O recomeço. Tudo parece fim.\"",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555875324"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555875321"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 176,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=x2RtEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=x2RtEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=x2RtEAAAQBAJ&dq=intitle:O+pelo+negro+do+medo+inauthor:S%C3%A9rgio+Abranches&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=x2RtEAAAQBAJ&dq=intitle:O+pelo+negro+do+medo+inauthor:S%C3%A9rgio+Abranches&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_int%C3%A9rprete_de_borboletas.html?hl=&id=x2RtEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=x2RtEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O intérprete de borboletas trata de personagens que vivem o dia a dia das grandes cidades brasileiras, com histórias, anseios e questões que nos levam a enxergar nossa própria vida com outros olhos."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "4W-5NAEACAAJ",
+      "etag": "NQChQpYcaIM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/4W-5NAEACAAJ",
+      "volumeInfo": {
+        "title": "O pelo negro do medo",
+        "authors": [
+          "Sérgio Henrique Abranches"
+        ],
+        "publishedDate": "2012",
+        "description": "O livro se passa num fim de semana na Paraty dos anos 80 em que um casal - ele escritor, ela compositora - vive seus medos e paixões. Mas o tempo breve do fim de semana se alonga, enquanto os dois são dominados pelas memórias de histórias, contadas e vividas que tecem a trajetória de décadas do Brasil; de país rural a urbano; das esperanças dos anos 1950 à repressão da ditadura; das mulheres que sublimam o amor às que aprendem a vivê-lo livremente. Na esquina, no entanto, há sempre o medo à espreita.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "850109918X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501099181"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 206,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=4W-5NAEACAAJ&dq=intitle:O+pelo+negro+do+medo+inauthor:S%C3%A9rgio+Abranches&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=4W-5NAEACAAJ&dq=intitle:O+pelo+negro+do+medo+inauthor:S%C3%A9rgio+Abranches&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_pelo_negro_do_medo.html?hl=&id=4W-5NAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=4W-5NAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Pyb3DwAAQBAJ",
+      "etag": "l214nNvAs34",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Pyb3DwAAQBAJ",
+      "volumeInfo": {
+        "title": "O tempo dos governantes incidentais",
+        "authors": [
+          "Sérgio Abranches"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2020-08-21",
+        "description": "Referência obrigatória nos estudos sobre o presidencialismo pós-1988 no país, Sérgio Abranches desvela as debilidades da ordem liberal-democrática e aponta possíveis soluções para sua superação. Na última década, a democracia liberal e as liberdades cidadãs sofreram numerosos retrocessos. Da eleição de Donald Trump à ascensão do bolsonarismo, da vitória do Brexit ao colapso dos partidos social-democratas, uma sucessão veloz de mudanças inesperadas alimentou a onda populista que varreu o planeta, potencializada por crises econômicas, ódios políticos e tensões raciais. A polarização ideológica, a insegurança e o medo, agravados pelas incertezas do presente e pela desesperança no futuro, se propagaram com a rapidez vertiginosa do crescimento da ciberesfera. O estado de direito se converteu no alvo preferencial de líderes oportunistas que souberam aproveitar a conjuntura de frustrações generalizadas e desigualdades agudas. Em O tempo dos governantes incidentais, Sérgio Abranches reflete sobre a saúde precária da soberania popular no Brasil e no mundo. O autor do célebre conceito de presidencialismo de coalizão propõe alternativas para a sobrevivência das instituições democráticas, únicos remédios eficazes contra tiranias e ditaduras.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788554518011"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8554518012"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 312,
+        "printType": "BOOK",
+        "categories": [
+          "Political Science"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Pyb3DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Pyb3DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Pyb3DwAAQBAJ&printsec=frontcover&dq=intitle:O+pelo+negro+do+medo+inauthor:S%C3%A9rgio+Abranches&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Pyb3DwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Pyb3DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Pyb3DwAAQBAJ&rdid=book-Pyb3DwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_tempo_dos_governantes_incidentais-sample-epub.acsm?id=Pyb3DwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Pyb3DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em O tempo dos governantes incidentais, Sérgio Abranches reflete sobre a saúde precária da soberania popular no Brasil e no mundo."
+      }
+    }
+  ]
+}

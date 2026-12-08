@@ -1,0 +1,200 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "ET6-EAAAQBAJ",
+      "etag": "XBUA5UyyjU4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ET6-EAAAQBAJ",
+      "volumeInfo": {
+        "title": "O presidente pornô",
+        "authors": [
+          "Bruna Kalil Othero"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2023-07-14",
+        "description": "Um romance hilário, ousado e diferente de tudo o que já se viu. Parece invenção, mas é (quase) tudo nossa história. Numa pátria chamada Plazil, Bráulio Garrazazuis Bestianelli elegeu-se presidente. Neste misto de ficção histórica e pornochanchada política, acompanhamos desde a infância do protagonista até a instauração de uma ditadura autoproclamada, em episódios que certamente soarão familiar ao leitor. Isso porque, para construir Bráulio, Bruna Kalil Othero mergulhou em nossa história republicana e pinçou características de todos os homens que ocuparam o mais alto cargo de poder. Já o que acontece entre quatro paredes fica por conta da autora. Com muito bom humor e inventividade, Bruna nos convida a olhar para nosso passado para ver o que constitui o Brasil — e nós mesmos. Repleto de referências que vão de Machado de Assis, Hilda Hilst e Nelson Rodrigues a memes da internet, O presidente pornô é o romance de estreia de uma das vozes mais instigantes da literatura contemporânea brasileira. \"Com um humor inteligente, ágil e corrosivo, Bruna Kalil Othero faz uma brilhante alegoria da política brasileira. O presidente pornô é uma arqueologia sombria e sarcástica de como chegamos ao fundo do poço.\" — Jeferson Tenório \"Nesse país, desgovernado por um sujeito pornográfico, misógino, racista, o que mete medo é o carnaval. Haja Plazil! Um retrato sem retoques de um país em que a República, desavisada, perdeu a calcinha. E, sim, Gregório de Matos estaria orgulhoso!\" — Micheliny Verunschk",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535935264"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8535935266"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 239,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ET6-EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ET6-EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ET6-EAAAQBAJ&printsec=frontcover&dq=intitle:O+presidente+porn%C3%B4+inauthor:Bruna+Kalil+Othero&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=ET6-EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ET6-EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 3.03,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=ET6-EAAAQBAJ&rdid=book-ET6-EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 3030000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_presidente_porn%C3%B4-sample-epub.acsm?id=ET6-EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ET6-EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O presidente pornô é uma arqueologia sombria e sarcástica de como chegamos ao fundo do poço.&quot; — Jeferson Tenório &quot;Nesse país, desgovernado por um sujeito pornográfico, misógino, racista, o que mete medo é o carnaval. Haja Plazil!"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ET6-EAAAQBAJ",
+      "etag": "2ueZGC7KVq8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ET6-EAAAQBAJ",
+      "volumeInfo": {
+        "title": "O presidente pornô",
+        "authors": [
+          "Bruna Kalil Othero"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2023-07-14",
+        "description": "Um romance hilário, ousado e diferente de tudo o que já se viu. Parece invenção, mas é (quase) tudo nossa história. Numa pátria chamada Plazil, Bráulio Garrazazuis Bestianelli elegeu-se presidente. Neste misto de ficção histórica e pornochanchada política, acompanhamos desde a infância do protagonista até a instauração de uma ditadura autoproclamada, em episódios que certamente soarão familiar ao leitor. Isso porque, para construir Bráulio, Bruna Kalil Othero mergulhou em nossa história republicana e pinçou características de todos os homens que ocuparam o mais alto cargo de poder. Já o que acontece entre quatro paredes fica por conta da autora. Com muito bom humor e inventividade, Bruna nos convida a olhar para nosso passado para ver o que constitui o Brasil — e nós mesmos. Repleto de referências que vão de Machado de Assis, Hilda Hilst e Nelson Rodrigues a memes da internet, O presidente pornô é o romance de estreia de uma das vozes mais instigantes da literatura contemporânea brasileira. \"Com um humor inteligente, ágil e corrosivo, Bruna Kalil Othero faz uma brilhante alegoria da política brasileira. O presidente pornô é uma arqueologia sombria e sarcástica de como chegamos ao fundo do poço.\" — Jeferson Tenório \"Nesse país, desgovernado por um sujeito pornográfico, misógino, racista, o que mete medo é o carnaval. Haja Plazil! Um retrato sem retoques de um país em que a República, desavisada, perdeu a calcinha. E, sim, Gregório de Matos estaria orgulhoso!\" — Micheliny Verunschk",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535935264"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8535935266"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 239,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ET6-EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ET6-EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ET6-EAAAQBAJ&pg=PP1&dq=intitle:O+presidente+porn%C3%B4+inauthor:Bruna+Kalil+Othero&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=ET6-EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ET6-EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 3.03,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=ET6-EAAAQBAJ&rdid=book-ET6-EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 3030000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_presidente_porn%C3%B4-sample-epub.acsm?id=ET6-EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ET6-EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Bruna \u003cb\u003eKalil Othero\u003c/b\u003e. Bruna \u003cb\u003eKalil Othero\u003c/b\u003e O \u003cb\u003epresidente\u003c/b\u003e porno COMPANHIA DAS LETRAS BRUNA \u003cb\u003eKALIL OTHERO\u003c/b\u003e O \u003cb\u003epresidente pornô\u003c/b\u003e COMPANHIA DAS LETRAS. Front Cover."
+      }
+    }
+  ]
+}

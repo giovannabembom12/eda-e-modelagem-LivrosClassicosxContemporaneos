@@ -1,0 +1,1473 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "3MYdAQAAIAAJ",
+      "etag": "bwcFxQgKEd4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3MYdAQAAIAAJ",
+      "volumeInfo": {
+        "title": "50 contos",
+        "authors": [
+          "Machado de Assis"
+        ],
+        "publishedDate": "2007",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105132110391"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 506,
+        "printType": "BOOK",
+        "categories": [
+          "Brazilian literature"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=3MYdAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=3MYdAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=3MYdAQAAIAAJ&q=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=3MYdAQAAIAAJ&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/50_contos.html?hl=&id=3MYdAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3MYdAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_YeQEAAAQBAJ",
+      "etag": "0oCXmS1jl54",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_YeQEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Machado de Assis",
+        "subtitle": "26 Stories",
+        "authors": [
+          "Joaquim Maria Machado De Assis"
+        ],
+        "publisher": "National Geographic Books",
+        "publishedDate": "2019-05-14",
+        "description": "This “watershed collection” (Wall Street Journal) now appears in an essential selected paperback edition, with twenty-six of Machado’s finest stories. Widely acclaimed as “the greatest writer ever produced in Latin America” (Susan Sontag), as well as “another Kafka” (Allen Ginsberg), Machado de Assis (1839–1908) was famous in his time for his psychologically probing tales of fin-de-siecle Rio de Janeiro—a world populated with dissolute plutocrats, grasping parvenus, and struggling spinsters. In this original paperback, Margaret Jull Costa and Robin Patterson, “the accomplished duo” (Wall Street Journal) behind the “landmark . . . heroically translated” volume (The New Yorker) of the Collected Stories of Machado de Assis, include twenty-six chronologically ordered stories from the seven story collections published during Machado’s life—featuring all-time favorites such as the celebrated novella “The Alienist”; the tragicomic “parable of bureaucracy, madness, and power” (Los Angeles Review of Books), “Midnight Mass”; “The Cane”; and “Father Against Mother.” Ultimately, Machado de Assis: 26 Stories affirms Machado’s status as a literary giant who must finally be fully integrated into the world literary canon.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781631495984"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1631495984"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=_YeQEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=_YeQEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=_YeQEAAAQBAJ&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=_YeQEAAAQBAJ&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Machado_de_Assis.html?hl=&id=_YeQEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_YeQEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "In this original paperback, Margaret Jull Costa and Robin Patterson, “the accomplished duo” (Wall Street Journal) behind the “landmark . . . heroically translated” volume (The New Yorker) of the Collected Stories of Machado de Assis ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "3MYdAQAAIAAJ",
+      "etag": "XQrUX/ba5zo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3MYdAQAAIAAJ",
+      "volumeInfo": {
+        "title": "50 contos",
+        "authors": [
+          "Machado de Assis"
+        ],
+        "publishedDate": "2007",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105132110391"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 506,
+        "printType": "BOOK",
+        "categories": [
+          "Brazilian literature"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=3MYdAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=3MYdAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=3MYdAQAAIAAJ&q=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=3MYdAQAAIAAJ&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/50_contos.html?hl=&id=3MYdAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3MYdAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "\u003cb\u003eMachado de Assis\u003c/b\u003e John Gledson. 11. &quot; O espelho &quot; ; Gazeta \u003cb\u003ede\u003c/b\u003e Notícias , 8 \u003cb\u003ede\u003c/b\u003e setembro \u003cb\u003ede\u003c/b\u003e 1882 ; \u003cb\u003eMachado de Assis\u003c/b\u003e ; Papéis avulsos ( 1882 ) . 12. &quot; Verba testamentária &quot; ; Gazeta \u003cb\u003ede\u003c/b\u003e Notícias , 8 \u003cb\u003ede\u003c/b\u003e outubro \u003cb\u003ede\u003c/b\u003e 1882 ; \u003cb\u003eMachado de Assis\u003c/b\u003e&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "M1RVDwAAQBAJ",
+      "etag": "3ovzehavnrg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/M1RVDwAAQBAJ",
+      "volumeInfo": {
+        "title": "MACHADO DE ASSIS: Os melhores contos",
+        "authors": [
+          "Machado de Assis"
+        ],
+        "publisher": "LeBooks Editora ",
+        "publishedDate": "2018-04-11",
+        "description": "Machado de Assis (1839-1908) é considerado um dos maiores, senão o maior escritor brasileiro de todos os tempos. Autor de \"Dom Casmurro\", \"Memórias Póstumas de Braz Cubas\", \"Quincas Borba\" e dezenas de outros títulos inesquecíveis, Machado foi um autor completo, tendo escrito romances, contos, poesias, peças de teatro, críticas, crônicas e correspondências. No gênero conto Machado publicou mais de duzentas histórias, sempre com o enorme talento que lhe é peculiar, o que torna qualquer seleção de seus melhores contos uma difícil tarefa; mas que foi realizada!. Os Melhores Contos de Machado de Assis traz ao leitor uma primorosa seleção de seus melhores contos, reconhecendo em cada um deles o talento inigualável deste genial escritor brasileiro.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788583862116"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8583862117"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 333,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.12.15.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=M1RVDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=M1RVDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=M1RVDwAAQBAJ&printsec=frontcover&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=M1RVDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=M1RVDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=M1RVDwAAQBAJ&rdid=book-M1RVDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/MACHADO_DE_ASSIS_Os_melhores_contos-sample-epub.acsm?id=M1RVDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/MACHADO_DE_ASSIS_Os_melhores_contos-sample-pdf.acsm?id=M1RVDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=M1RVDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Os Melhores Contos de Machado de Assis traz ao leitor uma primorosa seleção de seus melhores contos, reconhecendo em cada um deles o talento inigualável deste genial escritor brasileiro."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "e7ZcBAAAQBAJ",
+      "etag": "ElhqMqCHmxo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/e7ZcBAAAQBAJ",
+      "volumeInfo": {
+        "title": "Melhores contos Machado de Assis",
+        "authors": [
+          "Machado de Assis"
+        ],
+        "publisher": "Global Editora e Distribuidora Ltda",
+        "publishedDate": "2015-09-04",
+        "description": "Uma seleção dos melhores contos de Machado de Assis corresponde ao que de melhor se escreveu no gênero, em língua portuguesa. Maior escritor brasileiro, romancista cheio de artes e artimanhas, mestre da dubiedade, dando a entender, muitas vezes, o contrário do que quis dizer, conhecedor profundo da alma humana, o bruxo do Cosme Velho encontrou no conto um esplêndido terreno para as suas bruxarias. Em quase meio século de atividade no gênero, Machado deixou 205 contos, entre os quais dezenas de obras-primas, das melhores escritas em qualquer época e país, que o colocam como uma espécie de pico solitário da literatura universal, ao lado de outros mestres do gênero, um Tchekwov, um Maupassant, uma Katherine Mansfield, um Jens Peter Jacobsen. No início de sua carreira, o escritor não deu muita importância ao gênero. O primeiro conto, publicado aos 19 anos, chamava-se \"Três Tesouros Perdidos\", e o segundo, \"O País das Quimeras\", só saiu três anos depois (em 1862). O exercício constante e persistente do gênero só se realiza após 1864. Convidado a colaborar no Jornal das Famílias, as suas histórias agradam tanto as leitoras que cada número publica dois ou três trabalhos seus, obrigando-o a utilizar diversos pseudônimos. O pleno domínio do gênero coincide com a grande crise de sua vida, no final da década de 1870, levando-o à descrença, ao pessimismo e ao temor da loucura. É a época das Memórias Póstumas de Brás Cubas e dos contos de Papéis Avulsos (1882), marcados pela inquietação diante da condição humana, amargos, irônicos, sarcásticos, críticos impiedosos do bicho-homem, cheios de situações ambíguas, quando nada acontece, mas palpita uma riquíssima carga de humanidade. Obras-primas do quilate de Missa do Galo, Uns Braços, Dona Benedita, e outros, onde a dificuldade é escolher o melhor do que, por sua condição, já figura entre o melhor dos melhores.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788526017863"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8526017861"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 326,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "3.420.334.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=e7ZcBAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=e7ZcBAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=e7ZcBAAAQBAJ&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=e7ZcBAAAQBAJ&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Melhores_contos_Machado_de_Assis.html?hl=&id=e7ZcBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=e7ZcBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Uma seleção dos melhores contos de Machado de Assis corresponde ao que de melhor se escreveu no gênero, em língua portuguesa."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "J2sPkAEACAAJ",
+      "etag": "lAbETgj0siA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/J2sPkAEACAAJ",
+      "volumeInfo": {
+        "title": "Miss Dollar",
+        "subtitle": "stories by Machado de Assis",
+        "authors": [
+          "Machado de Assis"
+        ],
+        "publishedDate": "2016",
+        "description": "Ten of stories by the Brazilian master, Machado de Assis. most from his early, formative period. In Portuguese and English side by side.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0996674748"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780996674744"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 527,
+        "printType": "BOOK",
+        "categories": [
+          "Brazilian fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=J2sPkAEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=J2sPkAEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=J2sPkAEACAAJ&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=J2sPkAEACAAJ&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Miss_Dollar.html?hl=&id=J2sPkAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=J2sPkAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Ten of stories by the Brazilian master, Machado de Assis. most from his early, formative period. In Portuguese and English side by side."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "X9s2x-priVIC",
+      "etag": "+xfsV1aDkfg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/X9s2x-priVIC",
+      "volumeInfo": {
+        "title": "Epitaph of a Small Winner",
+        "authors": [
+          "Machado de Assis"
+        ],
+        "publishedDate": "1952",
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 222,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.11.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=X9s2x-priVIC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=X9s2x-priVIC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=X9s2x-priVIC&q=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=X9s2x-priVIC&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Epitaph_of_a_Small_Winner.html?hl=&id=X9s2x-priVIC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=X9s2x-priVIC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "qaOIjwEACAAJ",
+      "etag": "RoLHBCES8Gw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qaOIjwEACAAJ",
+      "volumeInfo": {
+        "title": "Machado de Assis",
+        "subtitle": "contos",
+        "authors": [
+          "Eugênio Gomes"
+        ],
+        "publishedDate": "1967",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:901188184"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 121,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=qaOIjwEACAAJ&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=qaOIjwEACAAJ&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Machado_de_Assis.html?hl=&id=qaOIjwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qaOIjwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "X4OFPwAACAAJ",
+      "etag": "BNrJS/Sa0R0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/X4OFPwAACAAJ",
+      "volumeInfo": {
+        "title": "Contos de Machado de Assis",
+        "authors": [
+          "Machado de Assis"
+        ],
+        "publisher": "Editora DCL",
+        "publishedDate": "2003",
+        "description": "A leitura dos contos de Machado de Assis é uma viagem surpreendente para um mundo de sentimentos contraditórios, narrados com talento, ironia e sutileza incomparáveis. Nesta coletânea estão 'Um apólogo', 'Conto de Escola', 'Umas férias', 'Uns braços' 'Cantiga de Esponsais', 'O relógio de ouro', entre outros.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8573387793"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788573387797"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 80,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=X4OFPwAACAAJ&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=X4OFPwAACAAJ&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Contos_de_Machado_de_Assis.html?hl=&id=X4OFPwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=X4OFPwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "5b86DwAAQBAJ",
+      "etag": "pnLs6uQ5+Nc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5b86DwAAQBAJ",
+      "volumeInfo": {
+        "title": "The Collected Stories of Machado de Assis",
+        "authors": [
+          "Joaquim Maria Machado de Assis"
+        ],
+        "publisher": "Liveright Publishing",
+        "publishedDate": "2018-06-12",
+        "description": "New York Times Critics’ Best of the Year A landmark event, the complete stories of Machado de Assis finally appear in English for the first time in this extraordinary new translation. Widely acclaimed as the progenitor of twentieth-century Latin American fiction, Machado de Assis (1839–1908)—the son of a mulatto father and a washerwoman, and the grandson of freed slaves—was hailed in his lifetime as Brazil’s greatest writer. His prodigious output of novels, plays, and stories rivaled contemporaries like Chekhov, Flaubert, and Maupassant, but, shockingly, he was barely translated into English until 1963 and still lacks proper recognition today. Drawn to the master’s psychologically probing tales of fin-de-siècle Rio de Janeiro, a world populated with dissolute plutocrats, grasping parvenus, and struggling spinsters, acclaimed translators Margaret Jull Costa and Robin Patterson have now combined Machado’s seven short-story collections into one volume, featuring seventy-six stories, a dozen appearing in English for the first time. Born in the outskirts of Rio, Machado displayed a precocious interest in books and languages and, despite his impoverished background, miraculously became a well-known intellectual figure in Brazil’s capital by his early twenties. His daring narrative techniques and coolly ironic voice resemble those of Thomas Hardy and Henry James, but more than either of these writers, Machado engages in an open playfulness with his reader—as when his narrator toys with readers’ expectations of what makes a female heroine in “Miss Dollar,” or questions the sincerity of a slave’s concern for his dying master in “The Tale of the Cabriolet.” Predominantly set in the late nineteenth-century aspiring world of Rio de Janeiro—a city in the midst of an intense transformation from colonial backwater to imperial metropolis—the postcolonial realism of Machado’s stories anticipates a dominant theme of twentieth-century literature. Readers witness the bourgeoisie of Rio both at play, and, occasionally, attempting to be serious, as depicted by the chief character of “The Alienist,” who makes naively grandiose claims for his Brazilian hometown at the expense of the cultural capitals of Europe. Signifiers of new wealth and social status abound through the landmarks that populate Machado’s stories, enlivening a world in the throes of transformation: from the elegant gardens of Passeio Público and the vibrant Rua do Ouvidor—the long, narrow street of fashionable shops, theaters and cafés, “the Via Dolorosa of long-suffering husbands”—to the port areas of Saúde and Gamboa, and the former Valongo slave market. One of the greatest masters of the twentieth century, Machado reveals himself to be an obsessive collector of other people’s lives, who writes: “There are no mysteries for an author who can scrutinize every nook and cranny of the human heart.” Now, The Collected Stories of Machado de Assis brings together, for the first time in English, all of the stories contained in the seven collections published in his lifetime, from 1870 to 1906. A landmark literary event, this majestic translation reintroduces a literary giant who must finally be integrated into the world literary canon.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780871404978"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0871404974"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 780,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=5b86DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=5b86DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=5b86DwAAQBAJ&printsec=frontcover&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&cd=10&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=5b86DwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=5b86DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 33.25,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 17.96,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=5b86DwAAQBAJ&rdid=book-5b86DwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 33250000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 17960000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/The_Collected_Stories_of_Machado_de_Assi-sample-epub.acsm?id=5b86DwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/The_Collected_Stories_of_Machado_de_Assi-sample-pdf.acsm?id=5b86DwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5b86DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "One of the greatest masters of the twentieth century, Machado reveals himself to be an obsessive collector of other people’s lives, who writes: “There are no mysteries for an author who can scrutinize every nook and cranny of the human ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "LRIFEAAAQBAJ",
+      "etag": "wCH5gcDdrUM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/LRIFEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Crônicas e Contos de Machado de Assis.",
+        "authors": [
+          "Machado de Assis"
+        ],
+        "publisher": "Editora Fross",
+        "publishedDate": "2018-12-31",
+        "description": "Machado de Assis é o grande escritor de todos os tempos no Brasil e sua leitura é um clássico da literatura brasileira. Contos, crônicas e histórias de época do Rio de Janeiro fazem parte do repertório para quem quer ler livro de Machado de Assis. O autor é parte importante na história da literatura brasileira.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781795532495"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1795532491"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 21,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=LRIFEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=LRIFEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=LRIFEAAAQBAJ&printsec=frontcover&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=LRIFEAAAQBAJ&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Cr%C3%B4nicas_e_Contos_de_Machado_de_Assis.html?hl=&id=LRIFEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Cr%C3%B4nicas_e_Contos_de_Machado_de_Assis-sample-pdf.acsm?id=LRIFEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=LRIFEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Machado de Assis é o grande escritor de todos os tempos no Brasil e sua leitura é um clássico da literatura brasileira."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "CVdfAAAAMAAJ",
+      "etag": "xtKkqjqZo00",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/CVdfAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Onze contos de Machado de Assis",
+        "subtitle": "textos integrais",
+        "authors": [
+          "Machado de Assis"
+        ],
+        "publishedDate": "1992",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015028479684"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 116,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=CVdfAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=CVdfAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=CVdfAAAAMAAJ&q=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=CVdfAAAAMAAJ&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Onze_contos_de_Machado_de_Assis.html?hl=&id=CVdfAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=CVdfAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "U4jxEAAAQBAJ",
+      "etag": "Z35irNOoZCU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/U4jxEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Miss Dollar",
+        "authors": [
+          "Machado de Assis"
+        ],
+        "publisher": "SAMPI Books",
+        "publishedDate": "2024-01-30",
+        "description": "\"Miss Dollar\", um conto de Machado de Assis, narra a história de um cachorro perdido e os eventos que se desenrolam ao seu redor. A trama se desenrola em torno da busca pelo cão, revelando as complexidades das relações humanas e a ironia das circunstâncias. O conto destaca temas de amor, perda e acaso, tecendo uma crítica sutil às convenções sociais da época.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786585934183"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6585934180"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 42,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.2.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=U4jxEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=U4jxEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=U4jxEAAAQBAJ&printsec=frontcover&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&cd=13&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=U4jxEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=U4jxEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0.79,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0.79,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=U4jxEAAAQBAJ&rdid=book-U4jxEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 790000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 790000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Miss_Dollar-sample-epub.acsm?id=U4jxEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Miss_Dollar-sample-pdf.acsm?id=U4jxEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=U4jxEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Miss Dollar&quot;, um conto de Machado de Assis, narra a história de um cachorro perdido e os eventos que se desenrolam ao seu redor."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "maGptgEACAAJ",
+      "etag": "eyuGzDy2tjQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/maGptgEACAAJ",
+      "volumeInfo": {
+        "title": "Trio in A-Minor",
+        "subtitle": "Five Stories by Machado de Assis",
+        "authors": [
+          "Machado de Assis"
+        ],
+        "publishedDate": "2018-05-21",
+        "description": "Two stories from Machado's formative period, never before translated, and three from his more literary period.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1947074199"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781947074194"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 234,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=maGptgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=maGptgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=maGptgEACAAJ&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=maGptgEACAAJ&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Trio_in_A_Minor.html?hl=&id=maGptgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=maGptgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Two stories from Machado&#39;s formative period, never before translated, and three from his more literary period."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "osIFCAAAQBAJ",
+      "etag": "4EvHnRvtz7g",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/osIFCAAAQBAJ",
+      "volumeInfo": {
+        "title": "Contos de Machado de Assis - Obras Completas [Ilustrado, Notas, Biografia com Análises e Críticas] - Vol. II",
+        "subtitle": "Conto",
+        "authors": [
+          "Machado de Assis"
+        ],
+        "publisher": "LL Library",
+        "publishedDate": "2015-09-09",
+        "description": "Perfeita e bonita formatação, navegação funcional (índice ativo) entre as partes da obra, ilustrado. Formato Epub3. *** Lançamento da . Edição Setembro/2015 - Texto revisado e conforme novo acordo ortográfico de 2009. - Inclui biografia ilustrada do autor, Esta é a coletânea definitiva de contos de Machado de Assis, além de trazer suas conhecidas coletâneas, traz ainda a coletânea exclusiva da LL Library \"Contos Avulsos\" que reúne todos os contos de Machado que foram publicados em jornais e periódicos diversos nunca antes reunidos em um único volume. Segue abaixo conteúdo: CONTOS FLUMINENSES (1870) * MISS DOLLAR * LUÍS SOARES * A MULHER DE PRETO * O SEGREDO DE AUGUSTA * CONFISSÕES DE UMA VIÚVA MOÇA * LINHA RETA E LINHA CURVA * FREI SIMÃO HISTÓRIAS DA MEIA-NOITE (1873) * A PARASITA AZUL * AS BODAS DE LUÍS DUARTE * ERNESTO DE TAL * AURORA SEM DIA * O RELÓGIO DE OURO * PONTO DE VISTA PAPÉIS AVULSOS (1882) * O ALIENISTA * TEORIA DO MEDALHÃO - DIÁLOGO * A CHINELA TURCA * NA ARCA - TRÊS CAPÍTULOS INÉDITOS DO GÊNESIS * D. BENEDITA - UM RETRATO * O SEGREDO DO BONZO - CAPÍTULO INÉDITO DE FERNÃO MENDES PINTO * O ANEL DE POLÍCRATES * O EMPRÉSTIMO * A SERENÍSSIMA REPÚBLICA - (CONFERÊNCIA DO CÔNEGO VARGAS) * O ESPELHO - ESBOÇO DE UMA NOVA TEORIA DA ALMA HUMANA * UMA VISITA DE ALCIBÍADES - CARTA DO DESEMBARGADOR X... AO CHEFE DE POLÍCIA DA CORTE * VERBA TESTAMENTÁRIA HISTÓRIAS SEM DATA (1870) * A IGREJA DO DIABO * O LAPSO * ÚLTIMO CAPÍTULO * CANTIGA DE ESPONSAIS * SINGULAR OCORRÊNCIA * GALERIA PÓSTUMA * CAPÍTULO DOS CHAPÉUS * CONTO ALEXANDRINO * PRIMAS DE SAPUCAIA! * UMA SENHORA * ANEDOTA PECUNIÁRIA * FULANO * A SEGUNDA VIDA * NOITE DE ALMIRANTE * MANUSCRITO DE UM SACRISTÃO * EX CATHEDRA * A SENHORA DO GALVÃO * AS ACADEMIAS DE SIÃO VÁRIAS HISTÓRIAS (1896) * A CARTOMANTE * ENTRE SANTOS * UM HOMEM CÉLEBRE * A DESEJADA DAS GENTES * A CAUSA SECRETA * TRIO EM LÁ MENOR * ADÃO E EVA * O ENFERMEIRO * O DIPLOMÁTICO * MARIANA * CONTO DE ESCOLA * UM APÓLOGO * D. PAULA * VIVER! * O CÔNEGO OU METAFÍSICA DO ESTILO PÁGINAS RECOLHIDAS (1899) * O CASO DA VARA * O DICIONÁRIO * UM ERRADIO * ETERNO! * MISSA DO GALO * IDEIAS DO CANÁRIO * LÁGRIMAS DE XERXES * PAPÉIS VELHOS RELÍQUIAS DE CASA VELHA (1906) * A CAROLINA * PAI CONTRA MÃE * MARIA CORA * MARCHA FÚNEBRE * UM CAPITÃO DE VOLUNTÁRIOS * SUJE-SE GORDO! * UMAS FÉRIAS * EVOLUÇÃO * PÍLADES E ORESTES * ANEDOTA DO CABRIOLET CONTOS AVULSOS (1858-1906) + 129 contos NOTA: A LL Library tem o forte compromisso de manter suas publicações na melhor qualidade. Em caso problemas de qualquer natureza, especialmente na qualidade/formatação dos textos, favor informar-nos em editores@lllibrary.com, que procederemos com a imediata correção. *** Conheça a Série \"Obras Completas de Machado de Assis\": * Romances de Machado de Assis - Obras Completas [Ilustrado, Notas, Biografia com Análises e Críticas, Resumos e Estudos de Cada Obra] - Dom Casmurro, Brás Cubas, Quincas Borba e outros - Vol. I * Contos de Machado de Assis - Obras Completas [Ilustrado, Notas, Biografia com Análises e Críticas] - Vol. II * Poesias de Machado de Assis - Obras Completas [Ilustrado, Notas, Biografia com Análises e Críticas] - Vol. III * Crônicas de Machado de Assis - Obras Completas [Ilustrado, Notas, Biografia com Análises e Críticas] - Vol. IV * Teatro de Machado de Assis - Obras Completas [Ilustrado, Notas, Biografia com Análises e Críticas] - Vol. V * Críticas de Machado de Assis - Obras Completas [Ilustrado, Notas, Biografia com Análises e Críticas] - Vol. VI * Textos Dispersos de Machado de Assis - Obras Completas [Ilustrado, Notas, Biografia com Análises e Críticas] - Vol. VII",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 4158,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=osIFCAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=osIFCAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=osIFCAAAQBAJ&printsec=frontcover&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&cd=15&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=osIFCAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=osIFCAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=osIFCAAAQBAJ&rdid=book-osIFCAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Contos_de_Machado_de_Assis_Obras_Complet-sample-epub.acsm?id=osIFCAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Contos_de_Machado_de_Assis_Obras_Complet-sample-pdf.acsm?id=osIFCAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=osIFCAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "I * Contos de Machado de Assis - Obras Completas [Ilustrado, Notas, Biografia com Análises e Críticas] - Vol. II * Poesias de Machado de Assis - Obras Completas [Ilustrado, Notas, Biografia com Análises e Críticas] - Vol."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "jfxdvgAACAAJ",
+      "etag": "WDPtWFZjyH4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/jfxdvgAACAAJ",
+      "volumeInfo": {
+        "title": "Ex Cathedra",
+        "subtitle": "Stories by Machado de Assis",
+        "authors": [
+          "Glenn Alan Cheney",
+          "Rachel Kopit",
+          "Luciana Tanure"
+        ],
+        "publishedDate": "2016-10-16",
+        "description": "Twenty-one short stories by Machado de Assis translated by various scholars and presented in English and Portuguese.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0998273015"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780998273013"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=jfxdvgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=jfxdvgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=jfxdvgAACAAJ&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=jfxdvgAACAAJ&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ex_Cathedra.html?hl=&id=jfxdvgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=jfxdvgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Twenty-one stories by the Brazilian master Machado de Assis. Translated by various scholars and presented in English and Portuguese side by side."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "bwGMswEACAAJ",
+      "etag": "PlWlDeCBXI0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/bwGMswEACAAJ",
+      "volumeInfo": {
+        "title": "Os melhores contos [de] Machado de Assis",
+        "authors": [
+          "Joaquim M. Machado de Assis"
+        ],
+        "publishedDate": "1985",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:255628016"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=bwGMswEACAAJ&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=bwGMswEACAAJ&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Os_melhores_contos_de_Machado_de_Assis.html?hl=&id=bwGMswEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=bwGMswEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "i2y1zgEACAAJ",
+      "etag": "aHH1czGrkVc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/i2y1zgEACAAJ",
+      "volumeInfo": {
+        "title": "7 melhores contos de Machado de Assis",
+        "authors": [
+          "Machado De Assis"
+        ],
+        "publisher": "Buobooks",
+        "publishedDate": "2021-09-23",
+        "description": "Machado de Assis foi um escritor brasileiro, considerado por muitos críticos, estudiosos, escritores e leitores um dos maiores senão o maior nome da literatura do Brasil. Escreveu em praticamente todos os gêneros literários, sendo poeta, romancista, cronista, dramaturgo, contista, folhetinista, jornalista e crítico literário.O crítico literário August Nemo selecionou os seguintes contos para este livro: - Adão e Eva;- Missa do Galo;- O Espelho;- A Igreja do Diabo;- A Cartomante;- Teoria do Medalhão;- A Carteira.Conto bônus: - O Alienista.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6599154905"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786599154904"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 150,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=i2y1zgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=i2y1zgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=i2y1zgEACAAJ&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=i2y1zgEACAAJ&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/7_melhores_contos_de_Machado_de_Assis.html?hl=&id=i2y1zgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=i2y1zgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Machado de Assis foi um escritor brasileiro, considerado por muitos críticos, estudiosos, escritores e leitores um dos maiores senão o maior nome da literatura do Brasil."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "B373EAAAQBAJ",
+      "etag": "RmqnN6Cu2ko",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/B373EAAAQBAJ",
+      "volumeInfo": {
+        "title": "MACHADO DE ASSIS: Greatest Short Stories",
+        "authors": [
+          "Machado de Assis"
+        ],
+        "publisher": "Lebooks Editora",
+        "publishedDate": "2024-02-26",
+        "description": "Machado de Assis (1839-1908) is considered one of the greatest, if not the greatest, Brazilian writers of all time. Author of \"Dom Casmurro,\" \"Memórias Póstumas de Braz Cubas,\" \"Quincas Borba,\" and dozens of other unforgettable titles, Machado was a complete author, having written novels, short stories, poems, plays, critiques, chronicles, and correspondence. In the genre of short stories, Machado published over two hundred stories, always with the enormous talent that is peculiar to him, which makes any selection of his best short stories a challenging task; but it has been done! \" Machado de Assis Best Short Stories\" brings the reader an exquisite selection of his best stories, recognizing in each of them the unparalleled talent of this brilliant Brazilian writer.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786558943518"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6558943514"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 153,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=B373EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=B373EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=B373EAAAQBAJ&printsec=frontcover&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&cd=19&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=B373EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=B373EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.9,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.9,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=B373EAAAQBAJ&rdid=book-B373EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1900000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1900000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/MACHADO_DE_ASSIS_Greatest_Short_Stories-sample-epub.acsm?id=B373EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/MACHADO_DE_ASSIS_Greatest_Short_Stories-sample-pdf.acsm?id=B373EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=B373EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Machado de Assis (1839-1908) is considered one of the greatest, if not the greatest, Brazilian writers of all time."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "yLq4zwEACAAJ",
+      "etag": "1uHWiZr/CHo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yLq4zwEACAAJ",
+      "volumeInfo": {
+        "title": "Contos de Machado de Assis",
+        "authors": [
+          "Machado de Assis"
+        ],
+        "publishedDate": "2008",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "850108381X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501083814"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=yLq4zwEACAAJ&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=yLq4zwEACAAJ&dq=intitle:50+contos+de+Machado+de+Assis+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Contos_de_Machado_de_Assis.html?hl=&id=yLq4zwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yLq4zwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

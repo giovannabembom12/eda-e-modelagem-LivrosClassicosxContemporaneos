@@ -1,0 +1,71 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "eCintgAACAAJ",
+      "etag": "XiOLjZYIwtU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/eCintgAACAAJ",
+      "volumeInfo": {
+        "title": "A festa do século",
+        "authors": [
+          "Niccolò Ammaniti",
+          "Joana Angélica d'Avila Melo"
+        ],
+        "publishedDate": "2011",
+        "description": "Em 'A Festa do Século', Ammaniti faz uma ode à futilidade da sociedade contemporânea. Para isso, reúne celebridades, como falsos intelectuais, jogadores de futebol, escritores ganhadores do prêmio Nobel, políticos desonestos e atrizes pornôs, numa celebração ao lado de criaturas enviadas pelo próprio demônio. Tudo ocorrerá na casa do magnata imobiliário Salvatore Chiatti.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8528615421"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788528615425"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 336,
+        "printType": "BOOK",
+        "categories": [
+          "Italian fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=eCintgAACAAJ&dq=intitle:A+festa+do+s%C3%A9culo+inauthor:Niccol%C3%B2+Ammaniti&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=eCintgAACAAJ&dq=intitle:A+festa+do+s%C3%A9culo+inauthor:Niccol%C3%B2+Ammaniti&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_festa_do_s%C3%A9culo.html?hl=&id=eCintgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=eCintgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The comedy of Ammaniti knows how to seize the vices and few virtues of our time. And the smile that never leaves throughout the reading drown ideals and feelings. And only at the end, float the remains of a civilization fatuous and bulging."
+      }
+    }
+  ]
+}

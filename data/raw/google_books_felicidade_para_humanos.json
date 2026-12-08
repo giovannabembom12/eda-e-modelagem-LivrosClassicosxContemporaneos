@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "rtxRDwAAQBAJ",
+      "etag": "7XyNd09ggVw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/rtxRDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Felicidade para humanos",
+        "authors": [
+          "P. Z. Reizin"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2018-03-16",
+        "description": "Um romance divertido e atual. Jen está triste. Aiden quer que ela seja feliz. Ela é uma mulher de 30 e poucos anos cujo namorado acabou de trocá-la por outra, e Aiden é um programa de computador muito caro e complexo. Aiden conhece Jen melhor que ninguém. Com acesso a todos os seus dispositivos, sabe qual é a música mais tocada de sua playlist, consegue achar suas fotos preferidas e selecionar as citações que mais a inspiram nas redes sociais. A partir de observações e de algoritmos, ele resolve procurar um novo parceiro para ela. E, com a internet inteira à sua disposição, não precisa ir longe para encontrar o que conclui ser o espécime perfeito e arquitetar um encontro. O problema é que Jen não parece querer contribuir para esse plano infalível. Será que uma máquina conseguirá desvendar a inteligência emocional para interferir de um jeito positivo na vida de Jen? E, o que é mais difícil, será que essa máquina vai descobrir o que exatamente faz os seres humanos felizes?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501114822"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501114820"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 507,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.5.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=rtxRDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=rtxRDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=rtxRDwAAQBAJ&dq=intitle:Felicidade+para+humanos+inauthor:P.+Z.+Reizin&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=rtxRDwAAQBAJ&dq=intitle:Felicidade+para+humanos+inauthor:P.+Z.+Reizin&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Felicidade_para_humanos.html?hl=&id=rtxRDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=rtxRDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Um romance divertido e atual."
+      }
+    }
+  ]
+}

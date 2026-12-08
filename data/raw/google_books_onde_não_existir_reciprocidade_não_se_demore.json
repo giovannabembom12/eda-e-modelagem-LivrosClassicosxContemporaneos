@@ -1,0 +1,81 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "X3f8EQAAQBAJ",
+      "etag": "Nxa9j0K1OU0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/X3f8EQAAQBAJ",
+      "volumeInfo": {
+        "title": "Também somos o amor que vai chegar na vida de alguém",
+        "authors": [
+          "Iandê Albuquerque"
+        ],
+        "publisher": "Planeta",
+        "publishedDate": "2026-08-24",
+        "description": "Novo livro de Iandê Albuquerque, autor que conquistou os corações de mais de 500 mil leitores às vezes a gente tem tanto medo de seguir em frente, de ir sozinho, de buscar o nosso melhor. depois a gente percebe que ter seguido em frente foi a nossa melhor escolha. a gente sente medo, sim. medo de ir, medo de ficar, medo de seguir em frente sem saber se está fazendo a escolha certa. e às vezes a gente paralisa nesse medo, como se ele fosse maior do que a nossa vontade de ser feliz. o medo tenta fazer a gente esquecer do próprio valor. tenta convencer a gente de que é melhor ficar onde já não cabe, aceitar o que não faz bem porque um dia vai fazer, acreditar numa falsa esperança de que a mudança vai chegar quando na verdade a vida requer o nosso movimento. mas depois do medo vem o mundo. e o mundo pertence a quem tem coragem de se escolher. então, que a gente tenha coragem pra escolher. mesmo tremendo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788542243680"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8542243684"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 131,
+        "printType": "BOOK",
+        "categories": [
+          "Reference"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=X3f8EQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=X3f8EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=X3f8EQAAQBAJ&printsec=frontcover&dq=intitle:Onde+n%C3%A3o+existir+reciprocidade,+n%C3%A3o+se+demore+inauthor:Iand%C3%AA+Albuquerque&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=X3f8EQAAQBAJ&dq=intitle:Onde+n%C3%A3o+existir+reciprocidade,+n%C3%A3o+se+demore+inauthor:Iand%C3%AA+Albuquerque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Tamb%C3%A9m_somos_o_amor_que_vai_chegar_na_v.html?hl=&id=X3f8EQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Tamb%C3%A9m_somos_o_amor_que_vai_chegar_na_v-sample-epub.acsm?id=X3f8EQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Tamb%C3%A9m_somos_o_amor_que_vai_chegar_na_v-sample-pdf.acsm?id=X3f8EQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=X3f8EQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Novo livro de Iandê Albuquerque, autor que conquistou os corações de mais de 500 mil leitores às vezes a gente tem tanto medo de seguir em frente, de ir sozinho, de buscar o nosso melhor. depois a gente percebe que ter seguido em frente ..."
+      }
+    }
+  ]
+}

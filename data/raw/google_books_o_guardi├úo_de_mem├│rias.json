@@ -1,0 +1,138 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "v62rtAEACAAJ",
+      "etag": "0VOOyqpUtW4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/v62rtAEACAAJ",
+      "volumeInfo": {
+        "title": "O guardião de memórias",
+        "authors": [
+          "Kim Edwards"
+        ],
+        "publishedDate": "2007",
+        "description": "'O guardião de memórias' é uma história sobre vidas paralelas, famílias separadas pelo destino, segredos do passado e o infinito poder do amor verdadeiro. Inverno de 1964. Uma violenta tempestade de neve obriga o Dr. David Henry a fazer o parto de seus filhos gêmeos. O menino, primeiro a nascer, é perfeitamente saudável, mas o médico logo reconhece na menina sinais da síndrome de Down. Guiado por um impulso irrefreável e por dolorosas lembranças do passado, Dr. Henry toma uma decisão que mudará para sempre a vida de todos e o assombrará até a morte - ele pede que sua enfermeira, Caroline, entregue a criança para adoção e diz à esposa que a menina não sobreviveu. Tocada pela fragilidade do bebê, Caroline decide sair da cidade e criar Phoebe como sua própria filha. E Norah, a mãe, jamais consegue se recuperar do imenso vazio causado pela ausência da menina. A partir daí, uma intrincada trama de segredos, mentiras e traições se desenrola, abrindo feridas que nem o tempo será capaz de curar.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8599296140"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788599296141"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 361,
+        "printType": "BOOK",
+        "categories": [
+          "Portuguese language materials"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=v62rtAEACAAJ&dq=intitle:O+guardi%C3%A3o+de+mem%C3%B3rias+inauthor:Kim+Edwards&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=v62rtAEACAAJ&dq=intitle:O+guardi%C3%A3o+de+mem%C3%B3rias+inauthor:Kim+Edwards&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_guardi%C3%A3o_de_mem%C3%B3rias.html?hl=&id=v62rtAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=v62rtAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Kim Edwards, uma romancista estreante, escreveu um livro de cortar o coração, alternadamente luminoso e sombrio, literário e cheio de suspense.&quot; — Library Journal &quot;Absolutamente fascinante.&quot; — Sue Monk Kidd, autora de A vida secreta ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "x4MauAEACAAJ",
+      "etag": "uj8CiooQUV0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/x4MauAEACAAJ",
+      "volumeInfo": {
+        "title": "The Memory Keepers Daughter (Thorndike Paperback Bestsellers).",
+        "authors": [
+          "Kim Edwards"
+        ],
+        "publishedDate": "2007",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "159413197X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781594131974"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 711,
+        "printType": "BOOK",
+        "categories": [
+          "Large type books"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=x4MauAEACAAJ&dq=intitle:O+guardi%C3%A3o+de+mem%C3%B3rias+inauthor:Kim+Edwards&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=x4MauAEACAAJ&dq=intitle:O+guardi%C3%A3o+de+mem%C3%B3rias+inauthor:Kim+Edwards&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Memory_Keepers_Daughter_Thorndike_Pa.html?hl=&id=x4MauAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=x4MauAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

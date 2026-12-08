@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "zcVcBAAAQBAJ",
+      "etag": "Firr+9xbfa0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zcVcBAAAQBAJ",
+      "volumeInfo": {
+        "title": "Hora de alimentar serpentes",
+        "authors": [
+          "Marina Colasanti"
+        ],
+        "publisher": "Global Editora e Distribuidora Ltda",
+        "publishedDate": "2015-09-04",
+        "description": "Nesta obra, Marina Colasanti nos tira a todo instante de nossa zona de conforto e nos lança em zonas de confronto, por meio de narrativas breves, alternadas com textos mais longos. Tendo publicado anteriormente vários livros de minicontos, a autora volta ao gênero com este livro que reúne 206 contos. Embora pertencendo à literatura fantástica, os relatos ignoram fronteiras e se lançam com a mesma intimidade dentro e fora da realidade guiados pelo olhar irreverente e crítico da autora. Ironia e doçura constroem personagens que, por mais imprevisíveis ou erráticos, nos soam admiravelmente familiares. Nesta obra o leitor encontrará formas diversas - o roteiro, a história em quadrinhos - usadas não só para dar suporte ao olhar diversificado da autora, mas para remeter à multiplicidade do nosso tempo. Contos na medida certa para ler, sentir e despertar para o encantamento provocado por suas palavras. Marina Colasanti é a ganhadora do 13o Prêmio Iberoamericano SM de Literatura Infantil e Juvenil, a ser concedido na Feira Internacional do Livro (FIL) de Guadalajara em 2017. Também concorre ao Hans Christian Andersen, a ser revelado na Feira do Livro de Bolonha de 2018.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788526019850"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8526019856"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 245,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "3.410.342.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=zcVcBAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=zcVcBAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=zcVcBAAAQBAJ&dq=intitle:Hora+de+Alimentar+Serpentes+inauthor:Marina+Colasanti&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=zcVcBAAAQBAJ&dq=intitle:Hora+de+Alimentar+Serpentes+inauthor:Marina+Colasanti&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Hora_de_alimentar_serpentes.html?hl=&id=zcVcBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zcVcBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Nesta obra, Marina Colasanti nos tira a todo instante de nossa zona de conforto e nos lança em zonas de confronto, por meio de narrativas breves, alternadas com textos mais longos."
+      }
+    }
+  ]
+}

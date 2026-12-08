@@ -1,0 +1,818 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 11,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "64-JEAAAQBAJ",
+      "etag": "L7TjFG6psXc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/64-JEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Lições",
+        "authors": [
+          "Ian McEwan"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2022-10-14",
+        "description": "Da Guerra de Suez à Crise dos Mísseis de Cuba, da queda do Muro de Berlim à pandemia da covid-19, usando sua já conhecida e brilhante prosa, Ian McEwan constrói um romance inesquecível sobre o cotidiano de um homem à primeira vista banal, mas que centraliza as principais questões do último século. Enquanto o mundo ainda tenta lidar com as feridas da recém-terminada Segunda Guerra Mundial e a Cortina de Ferro se fecha cada vez mais, a vida de Roland Baines, um menino de onze anos, vira de cabeça para baixo. Em um internato a milhares de quilômetros de sua família, a vulnerabilidade infantil do garoto atrai a professora de piano, Miriam Cornell, deixando marcas profundas e memórias que nunca serão esquecidas. Contudo, já adulto, sua esposa desaparece, deixando-o sozinho com o filho ainda bebê. À medida que o medo da radiação de Tchernóbil se espalha pela Europa, Roland parte em uma busca por respostas que o fará se embrenhar cada vez mais profundamente em seus próprios traumas. Ao mesmo tempo épica história de um homem comum e retrato da Europa dos séculos XX e XXI, Lições é um debate sincero sobre família, Estado e, claro, amor.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557826836"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557826832"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 569,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=64-JEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=64-JEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=64-JEAAAQBAJ&printsec=frontcover&dq=intitle:Li%C3%A7%C3%B5es+inauthor:mcewan,+ian&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=64-JEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=64-JEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=64-JEAAAQBAJ&rdid=book-64-JEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Li%C3%A7%C3%B5es-sample-epub.acsm?id=64-JEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=64-JEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Ao mesmo tempo épica história de um homem comum e retrato da Europa dos séculos XX e XXI, Lições é um debate sincero sobre família, Estado e, claro, amor."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "64-JEAAAQBAJ",
+      "etag": "587fGOYONuE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/64-JEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Lições",
+        "authors": [
+          "Ian McEwan"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2022-10-14",
+        "description": "Da Guerra de Suez à Crise dos Mísseis de Cuba, da queda do Muro de Berlim à pandemia da covid-19, usando sua já conhecida e brilhante prosa, Ian McEwan constrói um romance inesquecível sobre o cotidiano de um homem à primeira vista banal, mas que centraliza as principais questões do último século. Enquanto o mundo ainda tenta lidar com as feridas da recém-terminada Segunda Guerra Mundial e a Cortina de Ferro se fecha cada vez mais, a vida de Roland Baines, um menino de onze anos, vira de cabeça para baixo. Em um internato a milhares de quilômetros de sua família, a vulnerabilidade infantil do garoto atrai a professora de piano, Miriam Cornell, deixando marcas profundas e memórias que nunca serão esquecidas. Contudo, já adulto, sua esposa desaparece, deixando-o sozinho com o filho ainda bebê. À medida que o medo da radiação de Tchernóbil se espalha pela Europa, Roland parte em uma busca por respostas que o fará se embrenhar cada vez mais profundamente em seus próprios traumas. Ao mesmo tempo épica história de um homem comum e retrato da Europa dos séculos XX e XXI, Lições é um debate sincero sobre família, Estado e, claro, amor.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557826836"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557826832"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 569,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=64-JEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=64-JEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=64-JEAAAQBAJ&pg=PT256&dq=intitle:Li%C3%A7%C3%B5es+inauthor:mcewan,+ian&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=64-JEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=64-JEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=64-JEAAAQBAJ&rdid=book-64-JEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Li%C3%A7%C3%B5es-sample-epub.acsm?id=64-JEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=64-JEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "\u003cb\u003eIan\u003c/b\u003e McEwan. mulher poderosa à frente de alguma empresa importante, de um país importante. Ela disse: “Ich habe nicht die geringste Ahnung”. Simplesmente não faço ideia. Ao andar de um lado para o outro no saguão VIP , ele estava pensando&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "cBrlSgAACAAJ",
+      "etag": "1OWPIEZahbg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/cBrlSgAACAAJ",
+      "volumeInfo": {
+        "title": "Jardín de cemento",
+        "authors": [
+          "Ian McEwan",
+          "Antonio-Prometeo Moya"
+        ],
+        "publisher": "Tusquets Editores, S.A.",
+        "publishedDate": "1982",
+        "description": "Esta es una novela que nos hará reflexionar sobre cómo hoy en día las relaciones familiares se ven afectadas producto de una sociedad compleja y difícil de asimilar. Es una historia narrada por un adolescente de 16 años de edad, ambientada en una población marginal de Londres donde una familia común sufrirá inesperadamente la muerte del dueño de casa. Con la ausencia paterna y la falta de autoridad la organización familiar se distorsionará, convirtiendo a los hijos en seres extraños responsables de su propio destino. Entonces, ellos empezarán actuar de forma inusual en una escalada de insólitos hechos hasta el punto más extremo. Es una novela que removerá nuestras conciencias y nos estremecerá en lo más profundo de nuestro ser.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8472232042"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788472232044"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 188,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=cBrlSgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=cBrlSgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=cBrlSgAACAAJ&dq=intitle:Li%C3%A7%C3%B5es+inauthor:mcewan,+ian&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=cBrlSgAACAAJ&dq=intitle:Li%C3%A7%C3%B5es+inauthor:mcewan,+ian&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Jard%C3%ADn_de_cemento.html?hl=&id=cBrlSgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=cBrlSgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "En una casa de los suburbios de Londres, vive un familia como cualquiera otra, hasta el día en que fallece el padre y en que los hijos deben asumir la gestión de la casa y de sus propias vidas, ya que la madre padece una grave enfermedad ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "aAD-zgEACAAJ",
+      "etag": "vYOed0u+p3I",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/aAD-zgEACAAJ",
+      "volumeInfo": {
+        "title": "Entre os Lençóis",
+        "authors": [
+          "Ian McEwan"
+        ],
+        "publishedDate": "2005",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1303898178"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 147,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=aAD-zgEACAAJ&dq=intitle:Li%C3%A7%C3%B5es+inauthor:mcewan,+ian&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=aAD-zgEACAAJ&dq=intitle:Li%C3%A7%C3%B5es+inauthor:mcewan,+ian&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Entre_os_Len%C3%A7%C3%B3is.html?hl=&id=aAD-zgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=aAD-zgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "C62CzgEACAAJ",
+      "etag": "Io5UZOedNhU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/C62CzgEACAAJ",
+      "volumeInfo": {
+        "title": "A criança no tempo",
+        "authors": [
+          "Ian McEwan"
+        ],
+        "publishedDate": "1989",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1257789715"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 229,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=C62CzgEACAAJ&dq=intitle:Li%C3%A7%C3%B5es+inauthor:mcewan,+ian&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=C62CzgEACAAJ&dq=intitle:Li%C3%A7%C3%B5es+inauthor:mcewan,+ian&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_crian%C3%A7a_no_tempo.html?hl=&id=C62CzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=C62CzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ByTfDQAAQBAJ",
+      "etag": "JOTUFnn97mk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ByTfDQAAQBAJ",
+      "volumeInfo": {
+        "title": "En las nubes",
+        "authors": [
+          "Ian McEwan"
+        ],
+        "publisher": "Anagrama",
+        "publishedDate": "2017-01-25",
+        "description": "En estos siete episodios exquisitos, Peter Fortune, un hombre adulto, nos revela el secreto de las metamorfosis y las aventuras de su infancia: Ian McEwan nos brinda una encantadora obra de ficción que se dirige por igual a niños, jóvenes y adultos. Peter es un niño de diez años a quien los adultos consideran problemático sólo porque vive inmerso en sus fantasías. Entre la ficción y la realidad, Peter experimenta fantásticas transformaciones y nos traslada a fascinantes universos: intercambia el cuerpo del gato de la familia por el de un niño malhumorado, lucha contra una muñeca diabólica que busca venganza y descubre en un cajón una especie de crema facial que hace desaparecer a la gente. Y en la última historia se despierta como un niño encerrado en el cuerpo de un adulto, y se embarca en la aventura de enamorarse. Conmovedora, irreal y extraordinaria, esta novela es una celebración de la imaginación y la fantasía.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788433937643"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8433937642"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 74,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ByTfDQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ByTfDQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=ByTfDQAAQBAJ&printsec=frontcover&dq=intitle:Li%C3%A7%C3%B5es+inauthor:mcewan,+ian&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=ByTfDQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ByTfDQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=ByTfDQAAQBAJ&rdid=book-ByTfDQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/En_las_nubes-sample-epub.acsm?id=ByTfDQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/En_las_nubes-sample-pdf.acsm?id=ByTfDQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ByTfDQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "En estos siete episodios exquisitos, Peter Fortune, un hombre adulto, nos revela el secreto de las metamorfosis y las aventuras de su infancia: Ian McEwan nos brinda una encantadora obra de ficción que se dirige por igual a niños, ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "wFn-zgEACAAJ",
+      "etag": "iRtfm4Zu7Nw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wFn-zgEACAAJ",
+      "volumeInfo": {
+        "title": "Meu livro violeta",
+        "authors": [
+          "Ian McEwan"
+        ],
+        "publishedDate": "2016",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1303905734"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 127,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=wFn-zgEACAAJ&dq=intitle:Li%C3%A7%C3%B5es+inauthor:mcewan,+ian&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=wFn-zgEACAAJ&dq=intitle:Li%C3%A7%C3%B5es+inauthor:mcewan,+ian&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Meu_livro_violeta.html?hl=&id=wFn-zgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wFn-zgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "9ZZ0BQAAQBAJ",
+      "etag": "gh4ZV8hLmbA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9ZZ0BQAAQBAJ",
+      "volumeInfo": {
+        "title": "A balada de Adam Henry",
+        "authors": [
+          "Ian McEwan"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2014-11-17",
+        "description": "Neste romance sombrio e poderoso, uma juíza em meio a uma crise familiar se deixa envolver por um garoto culto e sedutor. Poucos autores de língua inglesa são mais importantes na atualidade do que Ian McEwan. Em quarenta anos de carreira, ele compôs marcos da literatura contemporânea, como Amor sem fim (1997), Amsterdam (1998) e Reparação (2001). Seus livros são conhecidos pela precisão da prosa, pela atmosfera de suspense e estranhamento e também pelas viradas surpreendentes da trama, que puxam o tapete do leitor ao final do livro. Nos últimos anos, o traço decisivo de sua literatura tem sido a defesa da racionalidade científica contra os fundamentalismos religiosos. É esse o embate que está no cerne de A balada de Adam Henry. A personagem central é Fiona Maye, uma juíza do Tribunal Superior especialista em Direito da Família. Ela é conhecida pela \"imparcialidade divina e inteligência diabólica\", na definição de um colega de magistratura. Mas seu sucesso profissional esconde fracassos na vida privada. Prestes a completar sessenta anos, ela ainda se arrepende de não ter tido filhos e vê seu casamento desmoronar. Assim que seu marido faz as malas e sai de casa, Fiona tem de lidar com o caso de um garoto de dezessete anos chamado Adam Henry. Ele sofre de leucemia e depende de uma transfusão de sangue para sobreviver. Seus familiares, contudo, são Testemunhas de Jeová e resistem ao procedimento. O dilema não se resume à decisão judicial. Como nos demais casos que julga, Fiona argumenta com brilho em favor do racionalismo e repele os arroubos do fervor religioso. Mas Adam se insinua de modo inesperado na vida da juíza. Revela-se um garoto culto e sensível e lhe dedica um poema incisivo: \"A balada de Adam Henry\". Os sentimentos despertados pelo garoto a surpreendem e incomodam.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543802121"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8543802121"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 171,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.13.14.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=9ZZ0BQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=9ZZ0BQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=9ZZ0BQAAQBAJ&printsec=frontcover&dq=intitle:Li%C3%A7%C3%B5es+inauthor:mcewan,+ian&hl=&cd=8&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=9ZZ0BQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=9ZZ0BQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.38,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=9ZZ0BQAAQBAJ&rdid=book-9ZZ0BQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5380000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_balada_de_Adam_Henry-sample-epub.acsm?id=9ZZ0BQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_balada_de_Adam_Henry-sample-pdf.acsm?id=9ZZ0BQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9ZZ0BQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Nos últimos anos, o traço decisivo de sua literatura tem sido a defesa da racionalidade científica contra os fundamentalismos religiosos. É esse o embate que está no cerne de A balada de Adam Henry."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "mfDaygAACAAJ",
+      "etag": "nFsbEh21Qe0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mfDaygAACAAJ",
+      "volumeInfo": {
+        "title": "REPARAÇAO (EDIÇAO ECONOMICA)",
+        "authors": [
+          "IAN MCEWAN",
+          "PAULO HENRIQUES BRITTO"
+        ],
+        "description": "No dia mais quente do verão de 1935, numa casa de campo da Inglaterra, Briony vê pela janela uma cena incompreensível - sua irmã mais velha, sob o olhar de um amigo de infância, filho da arrumadeira da família, despe a saia e a blusa para mergulhar, de calcinha e sutiã, na fonte do quintal. A partir desse episódio e de uma sucessão de equívocos, a aprendiz de romancista, movida por uma imaginação fértil, comete um crime que marcará o futuro de toda a família - e Briony passará o resto da vida tentando desfazer o mal que causou. O romance tem como pano de fundo a Segunda Guerra Mundial e as tensões de classe da sociedade britânica.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "853591997X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535919974"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 272,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=mfDaygAACAAJ&dq=intitle:Li%C3%A7%C3%B5es+inauthor:mcewan,+ian&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=mfDaygAACAAJ&dq=intitle:Li%C3%A7%C3%B5es+inauthor:mcewan,+ian&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/REPARA%C3%87AO_EDI%C3%87AO_ECONOMICA.html?hl=&id=mfDaygAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mfDaygAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "LKH6zgEACAAJ",
+      "etag": "gsaqa+VfrLE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/LKH6zgEACAAJ",
+      "volumeInfo": {
+        "title": "Enclausurado",
+        "authors": [
+          "Ian McEwan"
+        ],
+        "publishedDate": "2016",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8535928014"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535928013"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 199,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=LKH6zgEACAAJ&dq=intitle:Li%C3%A7%C3%B5es+inauthor:mcewan,+ian&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=LKH6zgEACAAJ&dq=intitle:Li%C3%A7%C3%B5es+inauthor:mcewan,+ian&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Enclausurado.html?hl=&id=LKH6zgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=LKH6zgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "MQGJMQAACAAJ",
+      "etag": "k78XNVjItF0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/MQGJMQAACAAJ",
+      "volumeInfo": {
+        "title": "Na praia",
+        "authors": [
+          "Ian McEwan",
+          "BERNARDO CARVALHO"
+        ],
+        "publishedDate": "2007",
+        "description": "Na Inglaterra e em 1962, Edward Mayhew e Florence Ponting, ambos virgens, se instalam num hotel na praia de Chesil, perto do Canal da Mancha, para celebrar sua noite de núpcias. Ele é um rapaz recém-formado em história, de origem provinciana, sua mãe tem problemas mentais e o pai é professor secundário. A noiva é uma violinista promissora, líder de seu próprio quarteto de cordas, filha de um industrial e de uma professora universitária de Oxford. O desajeitado encontro íntimo desses dois jovens ainda marcados pelos resquícios da repressiva moral vitoriana pretende configurar uma tragicomédia de erros.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8535910425"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535910421"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 128,
+        "printType": "BOOK",
+        "categories": [
+          "Dorset (England)"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=MQGJMQAACAAJ&dq=intitle:Li%C3%A7%C3%B5es+inauthor:mcewan,+ian&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=MQGJMQAACAAJ&dq=intitle:Li%C3%A7%C3%B5es+inauthor:mcewan,+ian&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Na_praia.html?hl=&id=MQGJMQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=MQGJMQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

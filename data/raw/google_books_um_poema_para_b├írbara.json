@@ -1,0 +1,262 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "FMlBCwAAQBAJ",
+      "etag": "+PnlubV8s2s",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FMlBCwAAQBAJ",
+      "volumeInfo": {
+        "title": "Um poema para Bárbara",
+        "subtitle": "A história de amor que ajudou a escrever a História do Brasil",
+        "authors": [
+          "Mônica Sifuentes"
+        ],
+        "publisher": "Gutemberg",
+        "publishedDate": "2015-04-01",
+        "description": "São João Del Rei, Minas Gerais, 1776. A cidade recebe o novo ouvidor da comarca, vindo de Portugal: o jovem intelectual e bon-vivant José Inácio de Alvarenga Peixoto. Pronto para assumir sua responsabilidade na próspera Colônia da Coroa, o caminho do magistrado se cruza com o de Bárbara Eliodora, moça de gosto apurado e ideias à frente de seu tempo, que encontra expressão na poesia, assim como Inácio. Do encontro dos dois nasce uma paixão repleta de sonhos de liberdade e revolução, e de um país livre dos grilhões da realeza. Retratando a jornada que culmina na turbulenta Inconfidência Mineira, Um poema para Bárbara é uma história de amor e coragem que jamais será apagada pelo tempo. Um legado de sangue e lutas, de ideais e heroísmo, que marca até hoje a História do Brasil.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788582353363"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8582353367"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 495,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.9.9.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=FMlBCwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=FMlBCwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=FMlBCwAAQBAJ&printsec=frontcover&dq=intitle:Um+poema+para+B%C3%A1rbara+inauthor:M%C3%B4nica+Sifuentes&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=FMlBCwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=FMlBCwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=FMlBCwAAQBAJ&rdid=book-FMlBCwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_poema_para_B%C3%A1rbara-sample-epub.acsm?id=FMlBCwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_poema_para_B%C3%A1rbara-sample-pdf.acsm?id=FMlBCwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FMlBCwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Retratando a jornada que culmina na turbulenta Inconfidência Mineira, Um poema para Bárbara é uma história de amor e coragem que jamais será apagada pelo tempo."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FMlBCwAAQBAJ",
+      "etag": "eCnlLdHLbLs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FMlBCwAAQBAJ",
+      "volumeInfo": {
+        "title": "Um poema para Bárbara",
+        "subtitle": "A história de amor que ajudou a escrever a História do Brasil",
+        "authors": [
+          "Mônica Sifuentes"
+        ],
+        "publisher": "Gutemberg",
+        "publishedDate": "2015-04-01",
+        "description": "São João Del Rei, Minas Gerais, 1776. A cidade recebe o novo ouvidor da comarca, vindo de Portugal: o jovem intelectual e bon-vivant José Inácio de Alvarenga Peixoto. Pronto para assumir sua responsabilidade na próspera Colônia da Coroa, o caminho do magistrado se cruza com o de Bárbara Eliodora, moça de gosto apurado e ideias à frente de seu tempo, que encontra expressão na poesia, assim como Inácio. Do encontro dos dois nasce uma paixão repleta de sonhos de liberdade e revolução, e de um país livre dos grilhões da realeza. Retratando a jornada que culmina na turbulenta Inconfidência Mineira, Um poema para Bárbara é uma história de amor e coragem que jamais será apagada pelo tempo. Um legado de sangue e lutas, de ideais e heroísmo, que marca até hoje a História do Brasil.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788582353363"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8582353367"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 495,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.9.9.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=FMlBCwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=FMlBCwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=FMlBCwAAQBAJ&pg=PT468&dq=intitle:Um+poema+para+B%C3%A1rbara+inauthor:M%C3%B4nica+Sifuentes&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=FMlBCwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=FMlBCwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=FMlBCwAAQBAJ&rdid=book-FMlBCwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_poema_para_B%C3%A1rbara-sample-epub.acsm?id=FMlBCwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_poema_para_B%C3%A1rbara-sample-pdf.acsm?id=FMlBCwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FMlBCwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A história de amor que ajudou a escrever a História do Brasil Mônica \u003cb\u003eSifuentes\u003c/b\u003e. SILVA, P. E. Poesia do ouro: os mais belos versos da Escola Mineira. São Paulo: Melhoramentos, 1964. SOUZA, L. de M. e. O diabo e a terra de Santa Cruz&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Qk_XsgEACAAJ",
+      "etag": "FiOsfzjorko",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Qk_XsgEACAAJ",
+      "volumeInfo": {
+        "title": "Um poema para Bárbara",
+        "subtitle": "a história de amor que ajudou a escrever a história do Brasil",
+        "publishedDate": "2015",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8582352379"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788582352373"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 432,
+        "printType": "BOOK",
+        "categories": [
+          "Minas Gerais (Brazil)"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Qk_XsgEACAAJ&dq=intitle:Um+poema+para+B%C3%A1rbara+inauthor:M%C3%B4nica+Sifuentes&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Qk_XsgEACAAJ&dq=intitle:Um+poema+para+B%C3%A1rbara+inauthor:M%C3%B4nica+Sifuentes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Um_poema_para_B%C3%A1rbara.html?hl=&id=Qk_XsgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Qk_XsgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

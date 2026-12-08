@@ -1,0 +1,1394 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "tr7JzgEACAAJ",
+      "etag": "UMbV8tJs9lA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/tr7JzgEACAAJ",
+      "volumeInfo": {
+        "title": "Harry Potter e a pedra filosofal",
+        "authors": [
+          "J. K. Rowling"
+        ],
+        "publishedDate": "2020",
+        "description": "Rescued from the outrageous neglect of his aunt and uncle, a young boy with a great destiny proves his worth while attending Hogwarts School for Wizards and Witches.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8532531768"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788532531766"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 255,
+        "printType": "BOOK",
+        "categories": [
+          "England"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=tr7JzgEACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=tr7JzgEACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harry_Potter_e_a_pedra_filosofal.html?hl=&id=tr7JzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=tr7JzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Rescued from the outrageous neglect of his aunt and uncle, a young boy with a great destiny proves his worth while attending Hogwarts School for Wizards and Witches."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "NqiQEAAAQBAJ",
+      "etag": "vJseEDI8Dtk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/NqiQEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Harry Potter y la piedra filosofal / Harry Potter and the Sorcerer's Stone",
+        "authors": [
+          "J.K. Rowling"
+        ],
+        "publisher": "National Geographic Books",
+        "publishedDate": "2020-06-23",
+        "description": "Harry Potter y la piedra filosofal es el primer volumen de la ya clásica serie de novelas fantásticas de la autora británica J.K. Rowling. «Con las manos temblorosas, Harry le dio la vuelta al sobre y vio un sello de lacre púrpura con un escudo de armas: un león, un águila, un tejón y una serpiente, que rodeaban una gran letra H.» Harry Potter nunca ha oído hablar de Hogwarts hasta que empiezan a caer cartas en el felpudo del número 4 de Privet Drive. Llevan la dirección escrita con tinta verde en un sobre de pergamino amarillento con un sello de lacre púrpura, y sus horripilantes tíos se apresuran a confiscarlas. Más tarde, el día que Harry cumple once años, Rubeus Hagrid, un hombre gigantesco cuyos ojos brillan como escarabajos negros, irrumpe con una noticia extraordinaria: Harry Potter es un mago, y le han concedido una plaza en el Colegio Hogwarts de Magia y Hechicería. ¡Está a punto de comenzar una aventura increíble! ENGLISH DESCRIPTION Harry Potter and the Sorcerer's Stone is the first volume of British author J.K. Rowling’s now classic series of fantasy novels. \"With trembling hands, Harry turned over the envelope and saw a purple wax seal with a coat of arms: a lion, an eagle, a badger, and a snake, all surrounding a large letter H.\" Harry Potter has never heard of Hogwarts before, until letters start falling at the doorstep of 4 Privet Drive. The address is written in green ink on a yellowed parchment envelope with a purple wax seal stamped on it, and his repugnant aunt and uncle rush to remove and hide them. Later, on Harry's eleventh birthday, Rubeus Hagrid, a gigantic man whose eyes sparkle like black beetles, shows up with extraordinary news: Harry Potter is a wizard, and he has been awarded a place at Hogwarts School of Witchcraft and Wizardry. An incredible adventure is about to begin!",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781644732076"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1644732076"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=NqiQEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=NqiQEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=NqiQEAAAQBAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=NqiQEAAAQBAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harry_Potter_y_la_piedra_filosofal_Harry.html?hl=&id=NqiQEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=NqiQEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "ENGLISH DESCRIPTION Harry Potter and the Sorcerer&#39;s Stone is the first volume of British author J.K. Rowling’s now classic series of fantasy novels."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "0Yo7PgAACAAJ",
+      "etag": "g5/XrqO1ZoI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0Yo7PgAACAAJ",
+      "volumeInfo": {
+        "title": "Harry Potter and the Philosopher's Stone",
+        "authors": [
+          "J. K. Rowling"
+        ],
+        "publisher": "Bloomsbury Publishing",
+        "publishedDate": "2004",
+        "description": "When a letter arrives for unhappy but ordinary Harry Potter, a decade-old secret is revealed to him that apparently he's the last to know. His parents were wizards, killed by a Dark Lord's curse when Harry was just a baby, and which he somehow survived. Escaping his hideous Muggle guardians for Hogwarts, a wizarding school brimming with ghosts and enchantments, Harry stumbles upon a sinister adventure when he finds a three-headed dog guarding a room on the third floor. Then he hears of a missing stone with astonishing powers which could be valuable, dangerous, or both.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0747574472"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780747574477"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 332,
+        "printType": "BOOK",
+        "categories": [
+          "Children's stories"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 10,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=0Yo7PgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=0Yo7PgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=0Yo7PgAACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=0Yo7PgAACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harry_Potter_and_the_Philosopher_s_Stone.html?hl=&id=0Yo7PgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0Yo7PgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The one that started the biggest publishing phenomenon of our time"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FMkKogEACAAJ",
+      "etag": "LOIPyPJ2DrY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FMkKogEACAAJ",
+      "volumeInfo": {
+        "title": "Harry Potter and the Philosopher's Stone (Irish)",
+        "authors": [
+          "J.K. Rowling"
+        ],
+        "publisher": "Bloomsbury Children's Books",
+        "publishedDate": "2015-01-29",
+        "description": "Bhí cónaí ar mhuintir Dursley in uimhir a ceathair Privet Drive ...' The first words of J.K. Rowling's timeless classic are familiar to readers the world over as 'Mr and Mrs Dursley, of number four, Privet Drive ...' Learners and lovers of the Irish language will delight in Máire Nic Mhaoláin's sparkling Irish language translation of Harry Potter and the Philosopher's Stone, which perfectly captures the wit and invention of the original, now reissued with stunning new cover art from Jonny Duddle.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1408866196"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781408866191"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 6,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=FMkKogEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=FMkKogEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=FMkKogEACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=FMkKogEACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harry_Potter_and_the_Philosopher_s_Stone.html?hl=&id=FMkKogEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FMkKogEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Bhí cónaí ar mhuintir Dursley in uimhir a ceathair Privet Drive ...&#39; The first words of J.K. Rowling&#39;s timeless classic are familiar to readers the world over as &#39;Mr and Mrs Dursley, of number four, Privet Drive ."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "sLqauAAACAAJ",
+      "etag": "BXPYzRNYWI4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/sLqauAAACAAJ",
+      "volumeInfo": {
+        "title": "Harry Potter and the Sorcerer's Stone",
+        "authors": [
+          "J. K. Rowling"
+        ],
+        "publisher": "Everbind",
+        "publishedDate": "2009-07-01",
+        "description": "Trade Sized Edition; Great elementary grades reading.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0784813574"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780784813577"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=sLqauAAACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=sLqauAAACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harry_Potter_and_the_Sorcerer_s_Stone.html?hl=&id=sLqauAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=sLqauAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "uaxPJwAACAAJ",
+      "etag": "KFKMYT0xhbk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/uaxPJwAACAAJ",
+      "volumeInfo": {
+        "title": "Harry Potter and the Deathly Hallows",
+        "authors": [
+          "J. K. Rowling"
+        ],
+        "publisher": "Bloomsbury Pub Limited",
+        "publishedDate": "2008",
+        "description": "Harry Potter is preparing to leave the Dursleys and Privet Drive for the last time. But the future that awaits him is full of danger, not only for him, but for anyone close to him - and Harry has already lost so much. Only by destroying Voldemort's remaining Horcruxes can Harry free himself and overcome the Dark Lord's forces of evil. In this dramatic conclusion to the Harry Potter series, Harry must leave his most loyal friends behind, and in a final perilous journey find the strength and the will to face his terrifying destiny: a deadly confrontation that is his alone to fight. In this thrilling climax to the phenomenally bestselling series, J.K. Rowling reveals all to her eagerly waiting readers.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0747595836"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780747595830"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 607,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "averageRating": 4.5,
+        "ratingsCount": 34,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=uaxPJwAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=uaxPJwAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=uaxPJwAACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=uaxPJwAACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harry_Potter_and_the_Deathly_Hallows.html?hl=&id=uaxPJwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=uaxPJwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": ". . In this final, seventh instalment of the Harry Potter series, J.K. Rowling unveils in spectacular fashion the answers to the many questions that have been so eagerly awaited."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Jrg5vgAACAAJ",
+      "etag": "wXUXV6Jd1nM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Jrg5vgAACAAJ",
+      "volumeInfo": {
+        "title": "Harry Potter and the Philosopher's Stone - Slytherin Edition",
+        "authors": [
+          "J. K. Rowling"
+        ],
+        "publisher": "Bloomsbury Children's Books",
+        "publishedDate": "2017-06",
+        "description": "Gryffindor, Slytherin, Hufflepuff, Ravenclaw ... Twenty years ago these magical words and many more flowed from a young writer's pen, an orphan called Harry Potter was freed from the cupboard under the stairs - and a global phenomenon started.Harry Potter and the Philosopher's Stonehasbeen read and loved by every new generation since. To mark the 20th anniversary of first publication, Bloomsbury has published four House Editions of J.K. Rowling's modern classic. These stunning editions each feature the individual house crest on the jacket and line illustrations exclusive to that house, by Kate Greenaway Medal winner Levi Pinfold. Exciting new extra content includes fact files and profiles of favourite characters, and each book has sprayed edges in the house colours. Available for a limited period only, these highly collectable editions are a must-have for all Harry Potter fans.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1408883767"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781408883761"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Children's stories"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Jrg5vgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Jrg5vgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=Jrg5vgAACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Jrg5vgAACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harry_Potter_and_the_Philosopher_s_Stone.html?hl=&id=Jrg5vgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Jrg5vgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "These stunning editions each feature the individual house crest on the jacket and line illustrations exclusive to that house, by Kate Greenaway Medal winner Levi Pinfold."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "LSGPEAAAQBAJ",
+      "etag": "FkNACkK1ax4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/LSGPEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Harry Potter and the Prisoner of Azkaban",
+        "authors": [
+          "J. K. Rowling"
+        ],
+        "publisher": "National Geographic Books",
+        "publishedDate": "2000-02",
+        "description": "During his third year at Hogwarts School for Witchcraft and Wizardry, Harry Potter must confront the devious and dangerous wizard responsible for his parents' deaths.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780807282328"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0807282324"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=LSGPEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=LSGPEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=LSGPEAAAQBAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=LSGPEAAAQBAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harry_Potter_and_the_Prisoner_of_Azkaban.html?hl=&id=LSGPEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=LSGPEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Book Three of the Harry Potter Series."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Jy4pzQEACAAJ",
+      "etag": "m7cpHpT7Zeg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Jy4pzQEACAAJ",
+      "volumeInfo": {
+        "title": "Harry Potter",
+        "authors": [
+          "J. K. Rowling"
+        ],
+        "publisher": "Bloomsbury Publishing",
+        "publishedDate": "1999-01-21",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0747544387"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780747544388"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=Jy4pzQEACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Jy4pzQEACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harry_Potter.html?hl=&id=Jy4pzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Jy4pzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "MmjaGwAACAAJ",
+      "etag": "H31ByiplfMI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/MmjaGwAACAAJ",
+      "volumeInfo": {
+        "title": "Harry Potter and the Order of the Phoenix",
+        "authors": [
+          "J. K. Rowling"
+        ],
+        "publisher": "Bloomsbury Publishing",
+        "publishedDate": "2003",
+        "description": "Harry Potter is due to start his fifth year at Hogwarts School of Witchcraft and Wizardry. He is desperate to get back to school and find out why his friends Ron and Hermione have been so secretive all summer. However, what Harry is about to discover in his new year at Hogwarts will turn his world upside down ...Harry Potter and the Order of the Phoenix continues the riveting tale of a 15-year-old wizard and his extraordinary powers. This gripping and electrifying new novel is full of suspense, secrets, and--of course--magic, from the incomparable J. K. Rowling. \"A richly imagined world to which young readers will surrender themselves, and one of the most attractive heroes to come around in a long time.\"-Globe and Mail",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0747569606"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780747569602"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 1520,
+        "printType": "BOOK",
+        "categories": [
+          "Children's stories"
+        ],
+        "averageRating": 4.5,
+        "ratingsCount": 5,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=MmjaGwAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=MmjaGwAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=MmjaGwAACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=MmjaGwAACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harry_Potter_and_the_Order_of_the_Phoeni.html?hl=&id=MmjaGwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=MmjaGwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Harry Potter is not enjoying his summer holidays, and they come to an unexpectedly dramatic end. Harry begins his fifth year at Hogwarts School of Witchcraft and Wizardry and discovers something that will turn his whole world upside down."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "S7V6RAAACAAJ",
+      "etag": "yiF4SdJ8n4s",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/S7V6RAAACAAJ",
+      "volumeInfo": {
+        "title": "Harry Potter Box Set 4 Hardbacks.",
+        "subtitle": "4 Bände Im Schuber: Philosopher's Stone, Chamber of Secrets, Prisoner of Azkaban, Goblet of Fire",
+        "authors": [
+          "Joanne K. Rowling"
+        ],
+        "publishedDate": "2001-02",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0747553629"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780747553625"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=S7V6RAAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=S7V6RAAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=S7V6RAAACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=S7V6RAAACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harry_Potter_Box_Set_4_Hardbacks.html?hl=&id=S7V6RAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=S7V6RAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This boxed set includes hardcover editions of the published titles Harry Potter and the Philosopher&#39;s Stone, Harry Potter and the Chamber of Secrets, Harry Potter and the Prisoner of Azkaban and Harry Potter and the Goblet of Fire."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ZiJMzwEACAAJ",
+      "etag": "syEBXrP0714",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZiJMzwEACAAJ",
+      "volumeInfo": {
+        "title": "Harry Potter and the Sorcerer's Stone (Harry Potter, Book 1)",
+        "authors": [
+          "J. K. Rowling"
+        ],
+        "publisher": "Scholastic Incorporated",
+        "publishedDate": "2023-05-02",
+        "description": "Harry Potter has never been the star of a Quidditch team, scoring points while riding a broom far above the ground. He knows no spells, has never helped to hatch a dragon, and has never worn a cloak of invisibility. All he knows is a miserable life with the Dursleys, his horrible aunt and uncle, and their abominable son, Dudley - a great big swollen spoiled bully. Harry's room is a tiny closet at the foot of the stairs, and he hasn't had a birthday party in eleven years. But all that is about to change when a mysterious letter arrives by owl messenger: a letter with an invitation to an incredible place that Harry - and anyone who reads about him - will find unforgettable.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1338878921"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781338878929"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ZiJMzwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ZiJMzwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=ZiJMzwEACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ZiJMzwEACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harry_Potter_and_the_Sorcerer_s_Stone_Ha.html?hl=&id=ZiJMzwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZiJMzwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Rescued from the outrageous neglect of his aunt and uncle, a young boy with a great destiny proves his worth while attending Hogwarts School for Witchcraft and Wizardry."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "NjlQjgEACAAJ",
+      "etag": "2zWeR0k8YaU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/NjlQjgEACAAJ",
+      "volumeInfo": {
+        "title": "Harry Potter i la pedra filosofal",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8416367124"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788416367122"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 256,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Criticism"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "ca",
+        "previewLink": "http://books.google.com/books?id=NjlQjgEACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=NjlQjgEACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harry_Potter_i_la_pedra_filosofal.html?hl=&id=NjlQjgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=NjlQjgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "1kYxPQAACAAJ",
+      "etag": "h4+50b++jCg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1kYxPQAACAAJ",
+      "volumeInfo": {
+        "title": "Harry Potter and the Sorcerer's Stone by J.K. Rowling",
+        "authors": [
+          "Linda Ward Beech"
+        ],
+        "publisher": "Scholastic Teaching Resources",
+        "publishedDate": "2000",
+        "description": "A beautifully bound edition of the first book in the best-selling Harry Potter series -- As a fixture on the New York Times Bestseller List. Happy Potter and The Sorcerer's Stone has quickly become a modern-day classic. -- With its embossed leather cover, and gold foil stamping, this classic, timeless edition will appeal to Harry Potter fans and adult collectors. -- Features an original, never-before-seen sketch of Harry by J. K. Rowling",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0439211166"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780439211161"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 16,
+        "printType": "BOOK",
+        "categories": [
+          "Education"
+        ],
+        "averageRating": 3,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=1kYxPQAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=1kYxPQAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=1kYxPQAACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=1kYxPQAACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harry_Potter_and_the_Sorcerer_s_Stone_by.html?hl=&id=1kYxPQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1kYxPQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "For use in schools and libraries only. Rescued from the outrageous neglect of his aunt and uncle, a young boy with a great destiny proves his worth while attending Hogwarts School of Witchcraft and Wizardry."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "5qRhQgAACAAJ",
+      "etag": "NaIwzWILA60",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5qRhQgAACAAJ",
+      "volumeInfo": {
+        "title": "Harrius Potter et philosophi lapis",
+        "authors": [
+          "J. K. Rowling",
+          "Peter Needham"
+        ],
+        "publisher": "Bloomsbury UK",
+        "publishedDate": "2003-01-01",
+        "description": "In the tradition of the great classic children's series, including Winnie the Pooh and Paddington Bear, the first Harry Potter book is now available in Latin. Translated with wit, sensitivity and panache, the translation is both accurate and fluent. Of huge interest to all those who are studying Latin, whether at school or at a higher level, this is the perfect gift for the Harry fan who has everything.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0747561966"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780747561965"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 249,
+        "printType": "BOOK",
+        "categories": [
+          "Children's stories"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=5qRhQgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=5qRhQgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "la",
+        "previewLink": "http://books.google.com/books?id=5qRhQgAACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=5qRhQgAACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harrius_Potter_et_philosophi_lapis.html?hl=&id=5qRhQgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5qRhQgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "When a letter arrives for unhappy but ordinary Harry Potter, a decade-old secret is revealed to him that apparently he&#39;s the last to know."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "1uBGjwEACAAJ",
+      "etag": "pykTO6WJt9M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1uBGjwEACAAJ",
+      "volumeInfo": {
+        "title": "Harry Potter",
+        "subtitle": "The Prisoner of Azkaban",
+        "authors": [
+          "Rowling Joanne K"
+        ],
+        "publishedDate": "2016-01-18",
+        "description": "Harry Potter and the Prisoner of Azkaban is the third novel in the Harry Potter series, written by J. K. Rowling. The book follows Harry Potter, a young wizard, in his third year at Hogwarts School of Witchcraft and Wizardry. Along with friends Ron Weasley and Hermione Granger, Harry investigates Sirius Black, an escaped prisoner from Azkaban whom they believe is one of Lord Voldemort's old allies. The book was published in the United Kingdom on 8 July 1999 by Bloomsbury and in the United States on 8 September 1999 by Scholastic Inc.[2][3][4][5] Rowling found the book easy to write, finishing it just a year after she had begun writing it. The book sold 68,000 copies in just three days after its release in the United Kingdom, and since has sold over three million in the country.[6] The book won the 1999 Whitbread Children's Book Award, the Bram Stoker Award, the 2000 Locus Award for Best Fantasy Novel, and was short-listed for other awards, including the Hugo. The film adaptation of the novel was released in 2004, grossing more than $796 million and earned notable critical acclaim. Video games loosely based on Harry Potter and the Prisoner of Azkaban were also released for several platforms, and most obtained favourable reviews.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1523480661"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781523480661"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 148,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=1uBGjwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=1uBGjwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=1uBGjwEACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=1uBGjwEACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harry_Potter.html?hl=&id=1uBGjwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1uBGjwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Harry Potter and the Prisoner of Azkaban is the third novel in the Harry Potter series, written by J. K. Rowling. The book follows Harry Potter, a young wizard, in his third year at Hogwarts School of Witchcraft and Wizardry."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "BvsEQgAACAAJ",
+      "etag": "4nfoNiDoejY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/BvsEQgAACAAJ",
+      "volumeInfo": {
+        "title": "Harry Potter and the Half-blood Prince",
+        "authors": [
+          "J. K. Rowling"
+        ],
+        "publisher": "Bloomsbury Publishing",
+        "publishedDate": "2006",
+        "description": "'In a brief statement on Friday night, Minister for Magic Cornelius Fudge confirmed that He Who Must Not Be Named has returned to this country and is once more active. \"It is with great regret that I must confirm that the wizard styling himself Lord - well, you know who I mean - is alive and among us again,\" said Fudge.' These dramatic words appeared in the final pages of Harry Potter and the Order of the Phoenix. In the midst of this battle of good and evil, Harry Potter and the Half-Blood Prince takes up the story of Harry Potter's sixth year at Hogwarts School of Witchcraft and Wizardry, with Voldemort's power and followers increasing day by day . . .",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0747584672"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780747584674"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 768,
+        "printType": "BOOK",
+        "categories": [
+          "England"
+        ],
+        "averageRating": 4.5,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=BvsEQgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=BvsEQgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=BvsEQgAACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=BvsEQgAACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harry_Potter_and_the_Half_blood_Prince.html?hl=&id=BvsEQgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=BvsEQgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;In the 6th book of the series, Harry searches for the full and complex story of the boy who became Lord Voldemort, and thereby finds what may be his only vulnerability.&quot;--Publisher&#39;s description."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ZUAvvgAACAAJ",
+      "etag": "26fQUg/g0vE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZUAvvgAACAAJ",
+      "volumeInfo": {
+        "title": "Harry Potter and the Philosopher's Stone - Ravenclaw Edition",
+        "authors": [
+          "J. K. Rowling"
+        ],
+        "publisher": "Bloomsbury Children's Books",
+        "publishedDate": "2017-06",
+        "description": "Gryffindor, Slytherin, Hufflepuff, Ravenclaw ... Twenty years ago these magical words and many more flowed from a young writer's pen, an orphan called Harry Potter was freed from the cupboard under the stairs - and a global phenomenon started. Harry Potter and the Philosopher's Stone has been read and loved by every new generation since. To mark the 20th anniversary of first publication, Bloomsbury has published four House Editions of J.K. Rowling's modern classic. These stunning editions each feature the individual house crest on the jacket and line illustrations exclusive to that house, by Kate Greenaway Medal winner Levi Pinfold. Exciting new extra content includes fact files and profiles of favourite characters, and each book has sprayed edges in the house colours. Available for a limited period only, these highly collectable editions are a must-have for all Harry Potter fans.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1408883783"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781408883785"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 368,
+        "printType": "BOOK",
+        "categories": [
+          "Children's stories"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ZUAvvgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ZUAvvgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=ZUAvvgAACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ZUAvvgAACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harry_Potter_and_the_Philosopher_s_Stone.html?hl=&id=ZUAvvgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZUAvvgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "These stunning editions each feature the individual house crest on the jacket and line illustrations exclusive to that house, by Kate Greenaway Medal winner Levi Pinfold."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "yxDm0AEACAAJ",
+      "etag": "9nZqzfRDdGU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yxDm0AEACAAJ",
+      "volumeInfo": {
+        "title": "Harry Potter and the Chamber of Secrets",
+        "authors": [
+          "J. K. Rowling"
+        ],
+        "publisher": "Arthur A. Levine Books",
+        "publishedDate": "1999-07",
+        "description": "Young wizard Harry Potter finds himself back at the miserable Hogwarts School of Witchcraft and Wizardry. He doesn't realize the difficulty of the task that awaits him. Harry must pull out all the stops in order to find his missing friend. No Canadian Rights for the Harry Potter Series HARRY POTTER and all related characters and elements are trademarks of and (c) Warner Bros. Entertainment Inc. Harry Potter publishing rights (c) J. K. Rowling. (s05)",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0439107342"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780439107341"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=yxDm0AEACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=yxDm0AEACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harry_Potter_and_the_Chamber_of_Secrets.html?hl=&id=yxDm0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yxDm0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "No Canadian Rights for the Harry Potter Series HARRY POTTER and all related characters and elements are trademarks of and (c) Warner Bros. Entertainment Inc. Harry Potter publishing rights (c) J. K. Rowling. (s05)"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "nYKYzgEACAAJ",
+      "etag": "nc7GaDBrqqI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nYKYzgEACAAJ",
+      "volumeInfo": {
+        "title": "Harry Potter and the Philosopher's Stone - 25th Anniversary Edition",
+        "authors": [
+          "J. K. Rowling"
+        ],
+        "publisher": "Bloomsbury Children's Books",
+        "publishedDate": "2022-06-09",
+        "description": "Galloping gargoyles ... 2022 is the silver anniversary of J.K. Rowling's magical classic Harry Potter and the Philosopher's Stone! In celebration of 25 years of Harry Potter magic, Bloomsbury is proud to be releasing a special commemorative edition featuring the much loved original cover design, with artwork by Thomas Taylor. After its first publication in 1997, the illustration of Harry Potter with his lightning bolt scar, standing next to the Hogwarts Express on Platform Nine and Three-Quarters, would go on to become one of the most iconic book covers of the twentieth century, offering a tantalising first glimpse of J.K. Rowling's endlessly spellbinding wizarding world. Since then, Harry Potter and his epic adventures have become a cultural phenomenon, bewitching millions of readers all across the globe. This irresistible anniversary edition - available for one year only - will bring back treasured memories for the fans who remember the excitement when Harry's journey first began, as well as introduce a new generation to the unforgettable story of the Boy Who Lived. In addition to a bright dust jacket emblazoned with a removable silver sticker, readers will discover a wealth of celebratory bonus content inside. Decorated with the original hand-drawn Hogwarts crest, the inside pages also feature the fully updated and redesigned story text to provide the perfect reading experience. The ultimate Harry Potter gift and a must for any bookshelf, this once-in-a-generation collector's edition of Harry Potter and the Philosopher's Stone will take you on the magical journey of a lifetime ...",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "152664665X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781526646651"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Boarding school students"
+        ],
+        "averageRating": 1,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=nYKYzgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=nYKYzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=nYKYzgEACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=nYKYzgEACAAJ&dq=intitle:Harry+Potter+e+a+Pedra+Filosofal+inauthor:rowling,+j.k.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harry_Potter_and_the_Philosopher_s_Stone.html?hl=&id=nYKYzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nYKYzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This irresistible anniversary edition - available for one year only - will bring back treasured memories for the fans who remember the excitement when Harry&#39;s journey first began, as well as introduce a new generation to the unforgettable ..."
+      }
+    }
+  ]
+}

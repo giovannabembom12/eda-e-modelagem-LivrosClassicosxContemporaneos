@@ -1,0 +1,164 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "2RaoBAAAQBAJ",
+      "etag": "qwjcg2ObyLo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2RaoBAAAQBAJ",
+      "volumeInfo": {
+        "title": "A filha das flores",
+        "authors": [
+          "Vanessa da Mata"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2013-10-18",
+        "description": "Giza cresceu à beira de uma estrada que liga o norte e o sul do país. Sua geografia familiar, no entanto, pouco ultrapassa os limites da casa de infância, onde foi criada em meio às plantações de flores, ao pé do jardim. Os buquês e arranjos que lá eram preparados abasteciam toda a região, aproximando Giza de um universo de gente que ama, é rejeitada e morre, cada circunstância pedindo a sua própria flor. Assim, a menina, vivendo à sombra das tias, duas garotas que já encantavam os homens do vilarejo, encontrava seu jeito de vencer as cercas de casa. Mas, se das flores ela colecionava as histórias, das tias ela ganhava um vislumbre da vida adulta, que Margarida e Florinda, a despeito de serem pouco mais velhas, pareciam abraçar com naturalidade. Quase como uma estrangeira na casa, Giza passa a infância navegando pelos códigos e subentendidos da família, à beira de algo que ela parece prestes a compreender. Dona de uma imaginação prodigiosa, ela preenche esses espaços com doçura, humor e leveza, que a autora soube captar num estilo vivo e vibrante. Mas a menina cresce. E começa a saber de seu corpo, de suas vontades e de seus arredores. Viajando no carro que usa para entregar flores, ela ultrapassa os limites impostos pela família e chega a uma vila, lugar sobre o qual pairam histórias tenebrosas, e que ela passará a frequentar em busca de uma vida mais terrena. A filha das flores, primeiro romance da cantora e compositora Vanessa da Mata, capta, num registro ao mesmo tempo delicado e áspero, essa transição. Equilibrada entre os mistérios da infância e as possibilidades da juventude, a protagonista irá conduzir o leitor àquele momento da vida que se fixa no espaço e se projeta para todas as direções.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580868258"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580868254"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 243,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.13.13.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=2RaoBAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=2RaoBAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=2RaoBAAAQBAJ&pg=PT89&dq=intitle:A+filha+das+flores+inauthor:Vanessa+da+Mata&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=2RaoBAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=2RaoBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.38,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=2RaoBAAAQBAJ&rdid=book-2RaoBAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5380000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_filha_das_flores-sample-epub.acsm?id=2RaoBAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_filha_das_flores-sample-pdf.acsm?id=2RaoBAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2RaoBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Vanessa da \u003cb\u003eMata\u003c/b\u003e. mais ignorantes . Saberá coordenar melhor , conhece as rosas trazidas de fora , as bromélias variadas , as vicunhas e outras \u003cb\u003eflores\u003c/b\u003e do cerrado que alguns não fazem ideia e podem carpir achando ser mato ou erva daninha&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "56fjoAEACAAJ",
+      "etag": "Tysk7Ba4sTM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/56fjoAEACAAJ",
+      "volumeInfo": {
+        "title": "A filha das flores",
+        "authors": [
+          "Vanessa da Mata"
+        ],
+        "publishedDate": "2013",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "853592342X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535923421"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 279,
+        "printType": "BOOK",
+        "categories": [
+          "Girls"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=56fjoAEACAAJ&dq=intitle:A+filha+das+flores+inauthor:Vanessa+da+Mata&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=56fjoAEACAAJ&dq=intitle:A+filha+das+flores+inauthor:Vanessa+da+Mata&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_filha_das_flores.html?hl=&id=56fjoAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=56fjoAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

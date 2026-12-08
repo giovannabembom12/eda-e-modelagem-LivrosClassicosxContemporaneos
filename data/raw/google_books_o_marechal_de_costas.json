@@ -1,0 +1,139 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "SD0qDwAAQBAJ",
+      "etag": "Cx9OUimz1PY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/SD0qDwAAQBAJ",
+      "volumeInfo": {
+        "title": "O marechal de costas",
+        "authors": [
+          "José Luiz Passos"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2016-10-20",
+        "description": "Operando no limite entre fato e ficção, O marechal de costas traça um retrato sem paralelos da história do país. Por trás de um olhar imóvel e de um silêncio desconcertante, o marechal Floriano definiu o período mais turbulento da nossa República. Mas o marechal de ferro oculta o sonhador casado com a própria irmã e obcecado por Napoleão Bonaparte. Nascido em Alagoas, Floriano é a figura de maior importância política nos primeiros anos da República. Nas páginas deste romance, passado e presente se intercalam de forma espantosa. Acompanhamos não só um Floriano Peixoto humano e o nascimento da República, como os acontecimentos turbulentos do presente, por meio de uma antiga cozinheira que segue, de perto, as manifestações de 2013 e seus desdobramentos políticos. Um livro poderoso sobre a construção de nossa nação.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543807461"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8543807468"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 147,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.2.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=SD0qDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=SD0qDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=SD0qDwAAQBAJ&dq=intitle:O+marechal+de+costas+inauthor:Jos%C3%A9+Luiz+Passos&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=SD0qDwAAQBAJ&dq=intitle:O+marechal+de+costas+inauthor:Jos%C3%A9+Luiz+Passos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_marechal_de_costas.html?hl=&id=SD0qDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=SD0qDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Operando no limite entre fato e ficção, O marechal de costas traça um retrato sem paralelos da história do país."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8q4JugEACAAJ",
+      "etag": "oPMcCed3Huw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8q4JugEACAAJ",
+      "volumeInfo": {
+        "title": "Marinheiro so",
+        "authors": [
+          "José Luiz Passos"
+        ],
+        "publishedDate": "2016",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1043834233"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 36,
+        "printType": "BOOK",
+        "categories": [
+          "Brazil"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=8q4JugEACAAJ&dq=intitle:O+marechal+de+costas+inauthor:Jos%C3%A9+Luiz+Passos&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=8q4JugEACAAJ&dq=intitle:O+marechal+de+costas+inauthor:Jos%C3%A9+Luiz+Passos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Marinheiro_so.html?hl=&id=8q4JugEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8q4JugEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

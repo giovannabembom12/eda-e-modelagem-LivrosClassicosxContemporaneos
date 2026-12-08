@@ -1,0 +1,141 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "10_YQgAACAAJ",
+      "etag": "0DoJqzxdSh4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/10_YQgAACAAJ",
+      "volumeInfo": {
+        "title": "Caso oblíquo",
+        "authors": [
+          "Beatriz de Almeida Magalhães"
+        ],
+        "publishedDate": "2009",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8575264427"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788575264423"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 230,
+        "printType": "BOOK",
+        "categories": [
+          "Belo Horizonte (Brazil)"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=10_YQgAACAAJ&dq=intitle:Caso+obl%C3%ADquo+inauthor:Beatriz+de+Almeida+Magalh%C3%A3es&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=10_YQgAACAAJ&dq=intitle:Caso+obl%C3%ADquo+inauthor:Beatriz+de+Almeida+Magalh%C3%A3es&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Caso_obl%C3%ADquo.html?hl=&id=10_YQgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=10_YQgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "x2YfEQAAQBAJ",
+      "etag": "EdY8qZTQefo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/x2YfEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Caso oblíquo",
+        "authors": [
+          "Beatriz de Almeida Magalhães"
+        ],
+        "publisher": "Autêntica Editora",
+        "publishedDate": "2024-09-10",
+        "description": "Dezenove anos! O dia e o lugar de meu nascimento estão mais e mais longe. Após cinco meses, eu consigo recordar só a Bruges dos bilhetes postais de saudações, enquadrada, em partes, mas esmaecida, gris sob a neblina da realidade e a névoa da memória, reflexos trêmulos nos canais apenas: empenas serrilhadas, telhados pontiagudos, agulhas de igrejas, cisnes retraídos, os bicos sob as penas. Pelas pontes, trotes de caleches, as capotas levantadas. Chuva lá. Chuva cá. O véu fino que me regou a infância e a adolescência tornou-se grossa rede ao se lançar sobre minha juventude tropical. Chove cordas no verão aquoso do Brasil. Nada é sólido. Nada acontece. O jorro contínuo da água. Pancadas secas no relógio da Matriz. Badaladas graves nos sinos de seu par de torres. Repiques argentinos na Capela do Rosário. Surdas explosões de dinamite nas pedreiras ao longe. Belo Horizonte não existe: nem belo nem horizonte!",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788582176436"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8582176430"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 210,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=x2YfEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=x2YfEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=x2YfEQAAQBAJ&pg=PT3&dq=intitle:Caso+obl%C3%ADquo+inauthor:Beatriz+de+Almeida+Magalh%C3%A3es&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=x2YfEQAAQBAJ&dq=intitle:Caso+obl%C3%ADquo+inauthor:Beatriz+de+Almeida+Magalh%C3%A3es&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Caso_obl%C3%ADquo.html?hl=&id=x2YfEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Caso_obl%C3%ADquo-sample-epub.acsm?id=x2YfEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Caso_obl%C3%ADquo-sample-pdf.acsm?id=x2YfEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=x2YfEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Beatriz de \u003cb\u003eAlmeida Magalhães\u003c/b\u003e. Copyright © 2009 Beatriz de \u003cb\u003eAlmeida Magalhães\u003c/b\u003e Todos os direitos reservados pela Autêntica Editora. Nenhuma parte desta publicação poderá ser reproduzida, seja por meios mecânicos, eletrônicos, seja via cópia&nbsp;..."
+      }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "1sH6zwEACAAJ",
+      "etag": "eYRUTEykGk8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1sH6zwEACAAJ",
+      "volumeInfo": {
+        "title": "Luzes do Norte",
+        "authors": [
+          "Giulianna Domingues"
+        ],
+        "publishedDate": "2022-04-18",
+        "description": "\" Luzes do Norte é o livro de estreia de Giulianna Domingues, uma aventura intensa e cheia de reviravoltas, com uma protagonista que se recusa a jogar pelas regras dos outros. Entre ursos assustadores, florestas nevadas, mistérios e intrigas, Dimitria tem uma única missão: proteger Aurora van Vintermer. Custe o que custar. Dimitria Coromandel é uma caçadora excepcional, a melhor da região, e, após a morte dos seus pais, se tornou a base para o sustento de sua pequena família. Para ela, o peso da responsabilidade e a necessidade de conseguir dinheiro são os impulsos de sua movimentada rotina, e, no inclemente inverno de Nurensalem, ela precisa caçar durante o dia se quiser trazer comida para a casa à noite. No entanto, quando fisga a atenção de Bóris van Vintermer, patriarca da família mais rica do local, sua realidade começa aos poucos a se transformar. Requisitada para desempenhar funções de chefe da guarda de Aurora, primogênita da abastada família Van Vintermer, Dimitria tem seu dia a dia significativamente alterado: agora, ela precisa acompanhar Aurora em suas obrigações e, acima de tudo, protegê-la de todo e qualquer contratempo. Seria perfeito: atribuições simples em troca de um farto pagamento. A novidade cai como uma luva também para Gui, seu irmão e apaixonado em segredo por Aurora desde a mais tenra infância. Para ele, o estreito contato entre elas pode representar uma chance de ser notado pela herdeira e, talvez, uma oportunidade de conquistar seu coração. Mas à medida que o tempo passa, a proximidade entre Dimitria e Aurora dá origem a algo maior, mais profundo... e arrebatador. Dividida entre preservar seu novo e bem-remunerado emprego, permitir que uma possível e arriscada relação se desenvolva, agir como cupido para o irmão e ir em busca de um monstro assassino de crianças à espreita nas redondezas sombrias de Nurensalem, Dimitria precisará fazer uma escolha. Ainda que, para isso, coloque em risco a vida de quem ela mais ama. \"",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6559810836"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559810833"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=1sH6zwEACAAJ&dq=intitle:Luzes+do+Norte+inauthor:Giulianna+Domingues&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=1sH6zwEACAAJ&dq=intitle:Luzes+do+Norte+inauthor:Giulianna+Domingues&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Luzes_do_Norte.html?hl=&id=1sH6zwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1sH6zwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

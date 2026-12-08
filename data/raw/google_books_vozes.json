@@ -1,0 +1,197 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "O-r9jwEACAAJ",
+      "etag": "t5Jo6yyEpoc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/O-r9jwEACAAJ",
+      "volumeInfo": {
+        "title": "Invierno ártico",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8490567387"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788490567388"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 352,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Nonfiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=O-r9jwEACAAJ&dq=intitle:Vozes+inauthor:ARNALDUR+INDRIDASON&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=O-r9jwEACAAJ&dq=intitle:Vozes+inauthor:ARNALDUR+INDRIDASON&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Invierno_%C3%A1rtico.html?hl=&id=O-r9jwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=O-r9jwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "5QNPMQAACAAJ",
+      "etag": "nnvcjsncHeE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5QNPMQAACAAJ",
+      "volumeInfo": {
+        "title": "Bettý",
+        "authors": [
+          "Arnaldur Indriðason",
+          "Arnaldur"
+        ],
+        "publisher": "Lectorum Publications Incorporated",
+        "publishedDate": "2017-10-10",
+        "description": "EL ARTE DE LA MANIPULACIÓN LLEGA A SU CIMA. Desde mi celda pienso en ella, en Bettý, tan bella, tan libre... Se me acercó en aquel congreso para decirme cuánto le había gustado mi conferencia. ¿Quién se habría resistido? ¿Y luego? ¿Qué pasó? No quería ese trabajo ni esa relación. Debería haber detectado las señales de peligro. Debería haber entendido mucho antes lo que pasaba. Debería, debería, debería... Recuerdo toda nuestra historia desde la primera mirada y descubro lentamente cómo mi culpabilidad parece indiscutible, pero sé que no soy culpable.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8490567727"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788490567722"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=5QNPMQAACAAJ&dq=intitle:Vozes+inauthor:ARNALDUR+INDRIDASON&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=5QNPMQAACAAJ&dq=intitle:Vozes+inauthor:ARNALDUR+INDRIDASON&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Bett%C3%BD.html?hl=&id=5QNPMQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5QNPMQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "EL ARTE DE LA MANIPULACIÓN LLEGA A SU CIMA. Desde mi celda pienso en ella, en Bettý, tan bella, tan libre."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "YBs30QEACAAJ",
+      "etag": "zIiOf0l3qBg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/YBs30QEACAAJ",
+      "volumeInfo": {
+        "title": "El rey y el relojero",
+        "authors": [
+          "Arnaldur Indriðason"
+        ],
+        "publishedDate": "2025",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8411325423"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788411325424"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=YBs30QEACAAJ&dq=intitle:Vozes+inauthor:ARNALDUR+INDRIDASON&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=YBs30QEACAAJ&dq=intitle:Vozes+inauthor:ARNALDUR+INDRIDASON&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/El_rey_y_el_relojero.html?hl=&id=YBs30QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=YBs30QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

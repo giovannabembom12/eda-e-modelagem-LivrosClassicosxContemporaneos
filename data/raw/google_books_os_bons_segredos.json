@@ -1,0 +1,202 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "voloCgAAQBAJ",
+      "etag": "k5OCLlHuzZ0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/voloCgAAQBAJ",
+      "volumeInfo": {
+        "title": "Os bons segredos",
+        "authors": [
+          "Sarah Dessen"
+        ],
+        "publisher": "Editora Seguinte",
+        "publishedDate": "2015-08-21",
+        "description": "Sydney sempre se sentiu invisível, já que Peyton, seu irmão mais velho, era o foco da atenção da família. Até que ele causa um acidente por dirigir bêbado, deixando um garoto paralítico, e vai para a prisão. Sydney parece ser a única a responsabilizá-lo, ao contrário de seus pais, que enxergam o filho como vítima. Para fugir do clima insuportável em casa, certa tarde Sydney entra numa pizzaria ao acaso. Lá conhece Layla, filha do dono do restaurante, e a amizade entre as duas é instantânea. Logo Sydney se vê contando à garota segredos que ninguém mais sabe, e encontra entre a família dela um espaço onde todos a enxergam e a aceitam como é. Os bons segredos é o romance mais profundo de Sarah Dessen, uma das maiores referências do gênero jovem adulto nos Estados Unidos. Com uma série de personagens inesquecíveis e descrições gastronômicas de dar água na boca, ela conta a história de uma jovem que tenta encontrar seu lugar no mundo e acaba descobrindo a amizade, o amor e uma nova família no caminho.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543803968"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8543803969"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 392,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.12.12.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=voloCgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=voloCgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=voloCgAAQBAJ&printsec=frontcover&dq=intitle:Os+bons+segredos+inauthor:Sarah+Dessen&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=voloCgAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=voloCgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.61,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=voloCgAAQBAJ&rdid=book-voloCgAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4610000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_bons_segredos-sample-epub.acsm?id=voloCgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_bons_segredos-sample-pdf.acsm?id=voloCgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=voloCgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Os bons segredos é o romance mais profundo de Sarah Dessen, uma das maiores referências do gênero jovem adulto nos Estados Unidos."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "voloCgAAQBAJ",
+      "etag": "Pn86NClW4q4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/voloCgAAQBAJ",
+      "volumeInfo": {
+        "title": "Os bons segredos",
+        "authors": [
+          "Sarah Dessen"
+        ],
+        "publisher": "Editora Seguinte",
+        "publishedDate": "2015-08-21",
+        "description": "Sydney sempre se sentiu invisível, já que Peyton, seu irmão mais velho, era o foco da atenção da família. Até que ele causa um acidente por dirigir bêbado, deixando um garoto paralítico, e vai para a prisão. Sydney parece ser a única a responsabilizá-lo, ao contrário de seus pais, que enxergam o filho como vítima. Para fugir do clima insuportável em casa, certa tarde Sydney entra numa pizzaria ao acaso. Lá conhece Layla, filha do dono do restaurante, e a amizade entre as duas é instantânea. Logo Sydney se vê contando à garota segredos que ninguém mais sabe, e encontra entre a família dela um espaço onde todos a enxergam e a aceitam como é. Os bons segredos é o romance mais profundo de Sarah Dessen, uma das maiores referências do gênero jovem adulto nos Estados Unidos. Com uma série de personagens inesquecíveis e descrições gastronômicas de dar água na boca, ela conta a história de uma jovem que tenta encontrar seu lugar no mundo e acaba descobrindo a amizade, o amor e uma nova família no caminho.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543803968"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8543803969"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 392,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.12.12.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=voloCgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=voloCgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=voloCgAAQBAJ&pg=PT1&dq=intitle:Os+bons+segredos+inauthor:Sarah+Dessen&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=voloCgAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=voloCgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.61,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=voloCgAAQBAJ&rdid=book-voloCgAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4610000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_bons_segredos-sample-epub.acsm?id=voloCgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_bons_segredos-sample-pdf.acsm?id=voloCgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=voloCgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Sarah \u003cb\u003eDessen\u003c/b\u003e. Capa Rosto 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21. Sumário. 2223242526SobreaautoraCréditos SARAH \u003cb\u003eDESSEN\u003c/b\u003e Os \u003cb\u003ebons segredos\u003c/b\u003e Tradução CRISTIAN CLEMENTE SEGUINTE."
+      }
+    }
+  ]
+}

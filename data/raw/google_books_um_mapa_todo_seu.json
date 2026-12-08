@@ -1,0 +1,137 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "yj0qDwAAQBAJ",
+      "etag": "7GnitHzo1XU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yj0qDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Um mapa todo seu",
+        "authors": [
+          "Ana Maria Machado"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2015-10-02",
+        "description": "Uma história de amores e incertezas que é também um relato da luta pela abolição da escravatura no Brasil e das dificuldades políticas de um país em formação. \"Um mapa todo seu\" reconta a história de amor de Eufrásia Teixeira Leite, uma mulher à frente de seu tempo e uma das primeiras grandes investidoras e empresárias do país; e o jornalista, político e diplomata Joaquim Nabuco, figura essencial no processo de abolição da escravatura no Brasil. Eufrásia e Nabuco não estão retratados apenas por meio de documentos históricos, mas aparecem em suas vidas íntimas, recriadas com vivacidade e precisão. São pessoas que aos poucos constroem suas jornadas de amores e frustrações. Ao mesclar ficção com fatos reais, a narrativa se desloca por territórios como a liberdade dos escravos e a autonomia feminina, e se torna o panorama de um momento crucial da história do país.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788579624322"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8579624320"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 185,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=yj0qDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=yj0qDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=yj0qDwAAQBAJ&dq=intitle:Um+mapa+todo+seu+inauthor:Ana+Maria+Machado&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=yj0qDwAAQBAJ&dq=intitle:Um+mapa+todo+seu+inauthor:Ana+Maria+Machado&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Um_mapa_todo_seu.html?hl=&id=yj0qDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yj0qDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Um mapa todo seu&quot; reconta a história de amor de Eufrásia Teixeira Leite, uma mulher à frente de seu tempo e uma das primeiras grandes investidoras e empresárias do país; e o jornalista, político e diplomata Joaquim Nabuco, figura ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "9PRxAQAACAAJ",
+      "etag": "rmkdUKWsVOA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9PRxAQAACAAJ",
+      "volumeInfo": {
+        "title": "Ana Maria",
+        "subtitle": "um espaço de sentido ou um convidado no espaço",
+        "authors": [
+          "Ana Maria"
+        ],
+        "publishedDate": "1998",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:959175397"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 51,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=9PRxAQAACAAJ&dq=intitle:Um+mapa+todo+seu+inauthor:Ana+Maria+Machado&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=9PRxAQAACAAJ&dq=intitle:Um+mapa+todo+seu+inauthor:Ana+Maria+Machado&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ana_Maria.html?hl=&id=9PRxAQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9PRxAQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

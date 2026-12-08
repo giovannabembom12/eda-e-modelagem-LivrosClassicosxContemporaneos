@@ -1,0 +1,202 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "xf4VEAAAQBAJ",
+      "etag": "E5nSPAXb0o0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xf4VEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Apague a luz se for chorar",
+        "authors": [
+          "Fabiane Guimarães"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2021-02-12",
+        "description": "Em Apague a luz se for chorar, duas narrativas se entrelaçam para compor um retrato do interior do Brasil e pensar até onde é possível esconder um segredo de família. Cecília não sabe muito bem o que fazer com a própria vida. Depois de mudar de Brasília para o Rio de Janeiro, a jovem ainda não conseguiu encontrar um emprego nem organizar seu futuro. João, pai solteiro de uma criança com paralisia cerebral, tenta levar a vida em Brasília como pode. Trabalha como veterinário na capital federal durante o dia e procura formas de ganhar mais dinheiro à noite — o objetivo é juntar quantia suficiente para bancar um tratamento experimental para o filho. Quando os pais de Cecília morrem, ela é forçada a voltar para a pequena cidade de sua infância, onde eles ainda moravam. Mas uma dúvida começa a atormentá-la: a possibilidade de que eles foram assassinados. E João, desesperado por mais recursos, começa a se aventurar por trabalhos pouco recomendáveis. Ao cruzar suas histórias, Fabiane Guimarães cria um suspense impactante sobre o que significa ser parte de uma família, e os limites que estamos dispostos a ultrapassar para mantê-la.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557821329"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557821326"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 143,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xf4VEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xf4VEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=xf4VEAAAQBAJ&printsec=frontcover&dq=intitle:Apague+a+luz+se+for+chorar+inauthor:Fabiane+Guimar%C3%A3es&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=xf4VEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=xf4VEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.38,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=xf4VEAAAQBAJ&rdid=book-xf4VEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5380000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Apague_a_luz_se_for_chorar-sample-epub.acsm?id=xf4VEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Apague_a_luz_se_for_chorar-sample-pdf.acsm?id=xf4VEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xf4VEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em Apague a luz se for chorar, duas narrativas se entrelaçam para compor um retrato do interior do Brasil e pensar até onde é possível esconder um segredo de família."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xf4VEAAAQBAJ",
+      "etag": "p4SRy9MQDeg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xf4VEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Apague a luz se for chorar",
+        "authors": [
+          "Fabiane Guimarães"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2021-02-12",
+        "description": "Em Apague a luz se for chorar, duas narrativas se entrelaçam para compor um retrato do interior do Brasil e pensar até onde é possível esconder um segredo de família. Cecília não sabe muito bem o que fazer com a própria vida. Depois de mudar de Brasília para o Rio de Janeiro, a jovem ainda não conseguiu encontrar um emprego nem organizar seu futuro. João, pai solteiro de uma criança com paralisia cerebral, tenta levar a vida em Brasília como pode. Trabalha como veterinário na capital federal durante o dia e procura formas de ganhar mais dinheiro à noite — o objetivo é juntar quantia suficiente para bancar um tratamento experimental para o filho. Quando os pais de Cecília morrem, ela é forçada a voltar para a pequena cidade de sua infância, onde eles ainda moravam. Mas uma dúvida começa a atormentá-la: a possibilidade de que eles foram assassinados. E João, desesperado por mais recursos, começa a se aventurar por trabalhos pouco recomendáveis. Ao cruzar suas histórias, Fabiane Guimarães cria um suspense impactante sobre o que significa ser parte de uma família, e os limites que estamos dispostos a ultrapassar para mantê-la.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557821329"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557821326"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 143,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xf4VEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xf4VEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=xf4VEAAAQBAJ&pg=PT10&dq=intitle:Apague+a+luz+se+for+chorar+inauthor:Fabiane+Guimar%C3%A3es&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=xf4VEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=xf4VEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.38,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=xf4VEAAAQBAJ&rdid=book-xf4VEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5380000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Apague_a_luz_se_for_chorar-sample-epub.acsm?id=xf4VEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Apague_a_luz_se_for_chorar-sample-pdf.acsm?id=xf4VEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xf4VEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Fabiane \u003cb\u003eGuimarães\u003c/b\u003e. contorcido , uma sunga com estampa de desenho animado . A academia não ficava exatamente perto de onde moravam , mas o pai \u003cb\u003ese\u003c/b\u003e esforçava nas tentativas de socializá - lo , já eram conhecidos dos outros colegas velhinhos&nbsp;..."
+      }
+    }
+  ]
+}

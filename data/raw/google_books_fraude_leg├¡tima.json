@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "qQExDwAAQBAJ",
+      "etag": "EYgxcX8s6VY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qQExDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Fraude legítima",
+        "authors": [
+          "E. Lockhart"
+        ],
+        "publisher": "Editora Seguinte",
+        "publishedDate": "2017-09-29",
+        "description": "Neste novo suspense da mesma autora de Mentirosos, você deverá decidir se uma pessoa é tão ruim quanto suas piores ações. Jule West Williams é uma garota capaz de se adaptar a qualquer lugar ou situação. Imogen Sokoloff é uma herdeira milionária fugindo de suas responsabilidades. Além do fato de serem órfãs, as duas garotas têm pouco em comum, mas isso não as impede de desenvolver uma amizade intensa quando se reencontram anos depois de terem se conhecido no colégio. Elas passam os dias em meio a luxo e privilégios, até que uma série de eventos estranhos começa a tomar curso, culminando no trágico suicídio de Imogen e forçando Jule a descobrir como viver sem sua melhor amiga. Mas, talvez, as histórias das duas garotas tenham se unido de maneira inexorável — e seja tarde demais para voltar atrás.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543810966"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8543810965"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 254,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=qQExDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=qQExDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=qQExDwAAQBAJ&dq=intitle:Fraude+leg%C3%ADtima+inauthor:E.+Lockhart%3B+Flavia+Souto+Maior&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=qQExDwAAQBAJ&dq=intitle:Fraude+leg%C3%ADtima+inauthor:E.+Lockhart%3B+Flavia+Souto+Maior&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fraude_leg%C3%ADtima.html?hl=&id=qQExDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qQExDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Neste novo suspense da mesma autora de Mentirosos, você deverá decidir se uma pessoa é tão ruim quanto suas piores ações."
+      }
+    }
+  ]
+}

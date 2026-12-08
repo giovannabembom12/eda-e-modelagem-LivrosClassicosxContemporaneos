@@ -1,0 +1,201 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "SvodAQAAIAAJ",
+      "etag": "FjrOc3nEMQI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/SvodAQAAIAAJ",
+      "volumeInfo": {
+        "title": "Era no tempo do rei",
+        "subtitle": "um romance da chegada da corte",
+        "authors": [
+          "Ruy Castro"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2007",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105133421045"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 260,
+        "printType": "BOOK",
+        "categories": [
+          "Brazil"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=SvodAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=SvodAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=SvodAQAAIAAJ&q=intitle:Era+no+tempo+do+rei+inauthor:Ruy+Castro&dq=intitle:Era+no+tempo+do+rei+inauthor:Ruy+Castro&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=SvodAQAAIAAJ&dq=intitle:Era+no+tempo+do+rei+inauthor:Ruy+Castro&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Era_no_tempo_do_rei.html?hl=&id=SvodAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=SvodAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "tGzIwAEACAAJ",
+      "etag": "M6SID91Kayk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/tGzIwAEACAAJ",
+      "volumeInfo": {
+        "title": "Era no tempo do rei",
+        "subtitle": "um romance da chegada da corte",
+        "authors": [
+          "Ruy Castro"
+        ],
+        "publisher": "Leya",
+        "publishedDate": "2008",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9892302109"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789892302102"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 192,
+        "printType": "BOOK",
+        "categories": [
+          "Brazil"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=tGzIwAEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=tGzIwAEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=tGzIwAEACAAJ&dq=intitle:Era+no+tempo+do+rei+inauthor:Ruy+Castro&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=tGzIwAEACAAJ&dq=intitle:Era+no+tempo+do+rei+inauthor:Ruy+Castro&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Era_no_tempo_do_rei.html?hl=&id=tGzIwAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=tGzIwAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "CfSHswEACAAJ",
+      "etag": "6M7Z59LHAzY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/CfSHswEACAAJ",
+      "volumeInfo": {
+        "title": "Coleção das obras de Nelson Rodrigues: O remador de Ben-Hur: confissões cutlurais",
+        "authors": [
+          "Nelson Rodrigues"
+        ],
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8571645973"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788571645974"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=CfSHswEACAAJ&dq=intitle:Era+no+tempo+do+rei+inauthor:Ruy+Castro&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=CfSHswEACAAJ&dq=intitle:Era+no+tempo+do+rei+inauthor:Ruy+Castro&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Cole%C3%A7%C3%A3o_das_obras_de_Nelson_Rodrigues.html?hl=&id=CfSHswEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=CfSHswEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

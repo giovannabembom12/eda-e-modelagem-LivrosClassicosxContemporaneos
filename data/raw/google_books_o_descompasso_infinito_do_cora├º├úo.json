@@ -1,0 +1,65 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "uOg_jwEACAAJ",
+      "etag": "i7O7BHrFzAo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/uOg_jwEACAAJ",
+      "volumeInfo": {
+        "title": "As batidas perdidas do coração",
+        "publishedDate": "2014",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8576863227"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788576863229"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 402,
+        "printType": "BOOK",
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=uOg_jwEACAAJ&dq=intitle:O+descompasso+infinito+do+cora%C3%A7%C3%A3o+inauthor:Bianca+Briones&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=uOg_jwEACAAJ&dq=intitle:O+descompasso+infinito+do+cora%C3%A7%C3%A3o+inauthor:Bianca+Briones&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/As_batidas_perdidas_do_cora%C3%A7%C3%A3o.html?hl=&id=uOg_jwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=uOg_jwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Viviane just lost her father."
+      }
+    }
+  ]
+}

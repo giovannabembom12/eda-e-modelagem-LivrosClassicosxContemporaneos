@@ -1,0 +1,156 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "HtjgDAAAQBAJ",
+      "etag": "KjxP/pnV/q0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/HtjgDAAAQBAJ",
+      "volumeInfo": {
+        "title": "Amor plus size",
+        "authors": [
+          "Larissa Siriani"
+        ],
+        "publisher": "Verus Editora",
+        "publishedDate": "2016-08-19",
+        "description": "Uma jovem construindo uma jornada incrível de autoconhecimento, aceitação e empoderamento, enquanto descobre seu lugar no mundo. Maitê Passos é uma garota linda de 17 anos e mais de cem quilos. Ela passou a infância e a adolescência sendo rotulada pelo peso. Mas e quando é justamente esse o fator que pode mudar completamente a sua vida? Em meio ao turbilhão do ensino médio, com uma mãe obcecada por dietas, um crush antigo por Alexandre, o cara mais gato da escola, e uma amizade deliciosa com Isaac, fotógrafo amador, Maitê vai descobrir que não precisa ser igual a todas as outras meninas para ser feliz.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788576865476"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8576865475"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 434,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.24.23.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=HtjgDAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=HtjgDAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=HtjgDAAAQBAJ&pg=PT1&dq=intitle:Amor+plus+size+inauthor:Larissa+Siriani&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=HtjgDAAAQBAJ&dq=intitle:Amor+plus+size+inauthor:Larissa+Siriani&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Amor_plus_size.html?hl=&id=HtjgDAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Amor_plus_size-sample-epub.acsm?id=HtjgDAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Amor_plus_size-sample-pdf.acsm?id=HtjgDAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=HtjgDAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Larissa \u003cb\u003eSiriani\u003c/b\u003e. LARISSA \u003cb\u003eSIRIANI\u003c/b\u003e AMOR \u003cb\u003ePLUS Size\u003c/b\u003e VERUS EDITORA Editora Raïssa Castro Coordenadora editorial Ana Paula Gomes Copidesque Anna."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "HtjgDAAAQBAJ",
+      "etag": "JqMbMAEKCng",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/HtjgDAAAQBAJ",
+      "volumeInfo": {
+        "title": "Amor plus size",
+        "authors": [
+          "Larissa Siriani"
+        ],
+        "publisher": "Verus Editora",
+        "publishedDate": "2016-08-19",
+        "description": "Uma jovem construindo uma jornada incrível de autoconhecimento, aceitação e empoderamento, enquanto descobre seu lugar no mundo. Maitê Passos é uma garota linda de 17 anos e mais de cem quilos. Ela passou a infância e a adolescência sendo rotulada pelo peso. Mas e quando é justamente esse o fator que pode mudar completamente a sua vida? Em meio ao turbilhão do ensino médio, com uma mãe obcecada por dietas, um crush antigo por Alexandre, o cara mais gato da escola, e uma amizade deliciosa com Isaac, fotógrafo amador, Maitê vai descobrir que não precisa ser igual a todas as outras meninas para ser feliz.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788576865476"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8576865475"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 434,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.24.23.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=HtjgDAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=HtjgDAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=HtjgDAAAQBAJ&printsec=frontcover&dq=intitle:Amor+plus+size+inauthor:Larissa+Siriani&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=HtjgDAAAQBAJ&dq=intitle:Amor+plus+size+inauthor:Larissa+Siriani&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Amor_plus_size.html?hl=&id=HtjgDAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Amor_plus_size-sample-epub.acsm?id=HtjgDAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Amor_plus_size-sample-pdf.acsm?id=HtjgDAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=HtjgDAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Uma jovem construindo uma jornada incrível de autoconhecimento, aceitação e empoderamento, enquanto descobre seu lugar no mundo."
+      }
+    }
+  ]
+}

@@ -1,0 +1,764 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 8,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "rFi8DgAAQBAJ",
+      "etag": "xk5Es+MtliQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/rFi8DgAAQBAJ",
+      "volumeInfo": {
+        "title": "Agora e para sempre, Lara Jean",
+        "authors": [
+          "Jenny Han"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2017-05-12",
+        "description": "Na aguardada conclusão da série Para todos os garotos que já amei, Lara Jean vai ter que tomar as decisões mais difíceis de sua vida. Em Para todos os garotos que já amei, as cartas mais secretas de Lara Jean — aquelas em que se declara às suas paixonites platônicas para conseguir superá-las — foram enviadas aos destinatários sem explicação, e em P.S.: Ainda amo você Lara Jean descobriu os altos e baixos de estar em um relacionamento que não é de faz de conta. Na surpreendente e emocionante conclusão da série, o último ano de Lara Jean no colégio não podia estar melhor: ela está apaixonadíssima pelo namorado, Peter; seu pai vai se casar em breve com a vizinha, a sra. Rothschild; e sua irmã mais velha, Margot, vai passar o verão em casa. Mas, por mais que esteja se divertindo muito — organizando o casamento do pai e fazendo planos para os passeios de turma e para o baile de formatura —, Lara Jean não pode ignorar as grandes decisões que precisa tomar, e a principal delas envolve a universidade na qual vai estudar. A menina viu Margot passar pelos mesmos questionamentos, e agora é ela quem precisa decidir se vai deixar sua família — e, quem sabe, o amor de sua vida — para trás. Quando o coração e a razão apontam para direções diferentes, qual deles se deve ouvir? “Doce, delicado e muito, muito divertido. No fim, você vai desejar poder ficar mais um pouquinho com Lara Jean.” John Green, autor de A culpa é das estrelas e de Cidades de papel",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551001998"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "855100199X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 291,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 4,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.17.18.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=rFi8DgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=rFi8DgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=rFi8DgAAQBAJ&printsec=frontcover&dq=intitle:Agora+e+para+sempre,+Lara+Jean+inauthor:Jenny+Han&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=rFi8DgAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=rFi8DgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=rFi8DgAAQBAJ&rdid=book-rFi8DgAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Agora_e_para_sempre_Lara_Jean-sample-epub.acsm?id=rFi8DgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Agora_e_para_sempre_Lara_Jean-sample-pdf.acsm?id=rFi8DgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=rFi8DgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Na aguardada conclusão da série Para todos os garotos que já amei, Lara Jean vai ter que tomar as decisões mais difíceis de sua vida."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "rFi8DgAAQBAJ",
+      "etag": "T8nnsdTx97Q",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/rFi8DgAAQBAJ",
+      "volumeInfo": {
+        "title": "Agora e para sempre, Lara Jean",
+        "authors": [
+          "Jenny Han"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2017-05-12",
+        "description": "Na aguardada conclusão da série Para todos os garotos que já amei, Lara Jean vai ter que tomar as decisões mais difíceis de sua vida. Em Para todos os garotos que já amei, as cartas mais secretas de Lara Jean — aquelas em que se declara às suas paixonites platônicas para conseguir superá-las — foram enviadas aos destinatários sem explicação, e em P.S.: Ainda amo você Lara Jean descobriu os altos e baixos de estar em um relacionamento que não é de faz de conta. Na surpreendente e emocionante conclusão da série, o último ano de Lara Jean no colégio não podia estar melhor: ela está apaixonadíssima pelo namorado, Peter; seu pai vai se casar em breve com a vizinha, a sra. Rothschild; e sua irmã mais velha, Margot, vai passar o verão em casa. Mas, por mais que esteja se divertindo muito — organizando o casamento do pai e fazendo planos para os passeios de turma e para o baile de formatura —, Lara Jean não pode ignorar as grandes decisões que precisa tomar, e a principal delas envolve a universidade na qual vai estudar. A menina viu Margot passar pelos mesmos questionamentos, e agora é ela quem precisa decidir se vai deixar sua família — e, quem sabe, o amor de sua vida — para trás. Quando o coração e a razão apontam para direções diferentes, qual deles se deve ouvir? “Doce, delicado e muito, muito divertido. No fim, você vai desejar poder ficar mais um pouquinho com Lara Jean.” John Green, autor de A culpa é das estrelas e de Cidades de papel",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551001998"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "855100199X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 291,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 4,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.17.18.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=rFi8DgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=rFi8DgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=rFi8DgAAQBAJ&pg=PT216&dq=intitle:Agora+e+para+sempre,+Lara+Jean+inauthor:Jenny+Han&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=rFi8DgAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=rFi8DgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=rFi8DgAAQBAJ&rdid=book-rFi8DgAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Agora_e_para_sempre_Lara_Jean-sample-epub.acsm?id=rFi8DgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Agora_e_para_sempre_Lara_Jean-sample-pdf.acsm?id=rFi8DgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=rFi8DgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Jenny \u003cb\u003eHan\u003c/b\u003e. Por que não ? - Quando Margot bota na cabeça que vai fazer uma coisa , ela faz na mesma hora . Ela tira tudo do armário de sapatos \u003cb\u003ee\u003c/b\u003e se senta no chão de pernas cruzadas , olhando cada pilha , decidindo o que vai guardar e o&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "yLB7EAAAQBAJ",
+      "etag": "eBQ91PNeIQo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yLB7EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Agora e para Sempre",
+        "authors": [
+          "Jenny Han"
+        ],
+        "publisher": "TOPSELLER #BLISS",
+        "publishedDate": "2022-07-12",
+        "description": "Apesar de tanta coisa estar a acontecer ao mesmo tempo, chegou o momento de escolher uma universidade... e Lara só pensa em frequentar a melhor! TOP MUNDIAL DE VENDAS UM FENÓMENO NETFLIX Finalista do Goodreads Choice Awards Melhor Romance Young Adult Lara Jean atravessa um dos momentos mais emocionantes da sua vida. O namoro com Peter está cada vez mais intenso, o baile de finalistas está à porta, o pai vai voltar a casar e a sua irmã mais velha, Margot, vem passar o verão a casa. Ainda assim, apesar de tanta coisa estar a acontecer ao mesmo tempo, chegou o momento de escolher uma universidade? e Lara só pensa em frequentar a melhor! Só que entre organizar o casamento do pai e os preparativos para o baile de finalistas, o tempo escasseia e Lara sente-se algo perdida. Deverá deixar a família e o seu grande amor para trás ou apostar tudo no seu futuro? Quando o coração e a razão nos indicam direções diferentes, qual dos dois devemos seguir? O final emocionante da trilogia A Todos os Rapazes que Amei «Uma história doce e muito divertida.» Entertainment Weekly «Um final imperdível para os fãs de Lara Jean.» Booklist",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789895645695"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9895645694"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 352,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=yLB7EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=yLB7EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=yLB7EAAAQBAJ&pg=PT342&dq=intitle:Agora+e+para+sempre,+Lara+Jean+inauthor:Jenny+Han&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=yLB7EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=yLB7EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 14.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 14.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=yLB7EAAAQBAJ&rdid=book-yLB7EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 14990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 14990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Agora_e_para_Sempre-sample-epub.acsm?id=yLB7EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Agora_e_para_Sempre-sample-pdf.acsm?id=yLB7EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yLB7EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Jenny \u003cb\u003eHan\u003c/b\u003e. Agradecimentos. Nunca pensei escrever outro livro sobre a \u003cb\u003eLara Jean\u003c/b\u003e, por isso, sinto-me afortunada por ter uma última oportunidade \u003cb\u003epara\u003c/b\u003e agradecer a todos os que me apoiaram ao longo deste caminho. Do fundo do coração, gostaria&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "yLB7EAAAQBAJ",
+      "etag": "2lUmwcZIklU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yLB7EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Agora e para Sempre",
+        "authors": [
+          "Jenny Han"
+        ],
+        "publisher": "TOPSELLER #BLISS",
+        "publishedDate": "2022-07-12",
+        "description": "Apesar de tanta coisa estar a acontecer ao mesmo tempo, chegou o momento de escolher uma universidade... e Lara só pensa em frequentar a melhor! TOP MUNDIAL DE VENDAS UM FENÓMENO NETFLIX Finalista do Goodreads Choice Awards Melhor Romance Young Adult Lara Jean atravessa um dos momentos mais emocionantes da sua vida. O namoro com Peter está cada vez mais intenso, o baile de finalistas está à porta, o pai vai voltar a casar e a sua irmã mais velha, Margot, vem passar o verão a casa. Ainda assim, apesar de tanta coisa estar a acontecer ao mesmo tempo, chegou o momento de escolher uma universidade? e Lara só pensa em frequentar a melhor! Só que entre organizar o casamento do pai e os preparativos para o baile de finalistas, o tempo escasseia e Lara sente-se algo perdida. Deverá deixar a família e o seu grande amor para trás ou apostar tudo no seu futuro? Quando o coração e a razão nos indicam direções diferentes, qual dos dois devemos seguir? O final emocionante da trilogia A Todos os Rapazes que Amei «Uma história doce e muito divertida.» Entertainment Weekly «Um final imperdível para os fãs de Lara Jean.» Booklist",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789895645695"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9895645694"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 352,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=yLB7EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=yLB7EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=yLB7EAAAQBAJ&printsec=frontcover&dq=intitle:Agora+e+para+sempre,+Lara+Jean+inauthor:Jenny+Han&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=yLB7EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=yLB7EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 14.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 14.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=yLB7EAAAQBAJ&rdid=book-yLB7EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 14990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 14990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Agora_e_para_Sempre-sample-epub.acsm?id=yLB7EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Agora_e_para_Sempre-sample-pdf.acsm?id=yLB7EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yLB7EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Apesar de tanta coisa estar a acontecer ao mesmo tempo, chegou o momento de escolher uma universidade... e Lara só pensa em frequentar a melhor!"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "K88wCwAAQBAJ",
+      "etag": "AhIX1xqhasE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/K88wCwAAQBAJ",
+      "volumeInfo": {
+        "title": "P.S.: Ainda amo você",
+        "authors": [
+          "Jenny Han"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2016-01-11",
+        "description": "Lara Jean sempre teve uma vida amorosa muito movimentada, pelo menos na cabeça dela. Para cada garoto por quem se apaixonou e desapaixonou platonicamente, ela escreveu uma bela carta de despedida. Cartas muito dela, muito pessoais, que de repente e sem explicação foram parar nas mãos dos destinatários. Em Para todos os garotos que já amei, Lara Jean não fazia ideia de como sair dessa enrascada, muito menos sabia que o namoro de mentirinha com Peter Kavinsky, inventado apenas para fugir do total constrangimento, se transformaria em algo mais. Agora, em P.S.: Ainda amo você, Lara Jean tem que aprender como é estar em um relacionamento que, pela primeira vez, não é de faz de conta. E quando ela parece estar conseguindo, um garoto do passado cai de paraquedas bem no meio de tudo, e os sentimentos de Lara por ele também retornam. Uma história delicada e comovente que vai mostrar que se apaixonar é a parte fácil: emocionante mesmo é o que vem depois. “Lara Jean, com seu humor e inocência, confere uma individualidade singular a esta bela história de amor.” Publishers Weekly “Uma sequência charmosa e tocante... Os fãs do primeiro livro vão adorar.” Booklist",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580578706"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580578701"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 303,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.21.20.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=K88wCwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=K88wCwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=K88wCwAAQBAJ&printsec=frontcover&dq=intitle:Agora+e+para+sempre,+Lara+Jean+inauthor:Jenny+Han&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=K88wCwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=K88wCwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=K88wCwAAQBAJ&rdid=book-K88wCwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/P_S_Ainda_amo_voc%C3%AA-sample-epub.acsm?id=K88wCwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/P_S_Ainda_amo_voc%C3%AA-sample-pdf.acsm?id=K88wCwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=K88wCwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Agora, em P.S.: Ainda amo você, Lara Jean tem que aprender como é estar em um relacionamento que, pela primeira vez, não é de faz de conta."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "kLDutAEACAAJ",
+      "etag": "uhyNLexQyfI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kLDutAEACAAJ",
+      "volumeInfo": {
+        "title": "Always and forever, Lara Jean",
+        "authors": [
+          "Jenny Han"
+        ],
+        "publishedDate": "2018-03-12",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "3446258655"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9783446258655"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 324,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "de",
+        "previewLink": "http://books.google.com/books?id=kLDutAEACAAJ&dq=intitle:Agora+e+para+sempre,+Lara+Jean+inauthor:Jenny+Han&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=kLDutAEACAAJ&dq=intitle:Agora+e+para+sempre,+Lara+Jean+inauthor:Jenny+Han&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Always_and_forever_Lara_Jean.html?hl=&id=kLDutAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kLDutAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Lara Jeans letztes Highschool-Jahr könnte nicht besser verlauen: Sie ist bis über beide Ohren in ihren Freund Peter verliebt, ihr Vater heiratet endlich die Nachbarin Ms. Rothschild und Lara Jeans Schwester Margot wird den Sommer über ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "bTl7EAAAQBAJ",
+      "etag": "PbFcJ54fJJc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/bTl7EAAAQBAJ",
+      "volumeInfo": {
+        "title": "P.S. Ainda Te Amo",
+        "authors": [
+          "Jenny Han"
+        ],
+        "publisher": "TOPSELLER #BLISS",
+        "publishedDate": "2022-07-12",
+        "description": "Uma história delicada e encantadora, que nos mostra que o amor não é fácil, mas que é por isso mesmo que é tão fascinante apaixonarmo-nos. TOP MUNDIAL DE VENDAS UM FENÓMENO NETFLIX Uma história delicada e encantadora, que nos mostra que o amor não é fácil, mas que é por isso mesmo que é tão fascinante apaixonarmo-nos. Lara Jean sempre teve uma vida amorosa muito atribulada, pelo menos na sua imaginação. Ela jamais imaginou que as cartas que escreveu a despedir-se dos rapazes por quem se apaixonou, mas a quem nunca teve coragem de confessar o seu amor, chegassem às mãos dos seus destinatários. E por causa disso meteu-se numa grande confusão. Para escapar à vergonha, começou um namoro a fingir com o Peter Kavinsky. Lara nunca esperou apaixonar-se a sério pelo Peter. E por isso está mais confusa do que nunca. Agora, ela terá de aprender a estar num relacionamento que, pela primeira vez, não é a fingir. Porém, quando um outro rapaz do seu passado reaparece na sua vida, Lara percebe que também nutre por ele sentimentos mais profundos. Será possível uma rapariga estar apaixonada por dois rapazes ao mesmo tempo? P. S. Ainda Te Amo foi adaptado a filme pela Netflix, transformando-se num fenómeno mundial. «Uma história envolvente sobre amadurecimento e o primeiro amor.» Kirkus Reviews",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789895645701"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9895645708"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 348,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.7.7.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=bTl7EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=bTl7EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=bTl7EAAAQBAJ&printsec=frontcover&dq=intitle:Agora+e+para+sempre,+Lara+Jean+inauthor:Jenny+Han&hl=&cd=7&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=bTl7EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=bTl7EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 14.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 14.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=bTl7EAAAQBAJ&rdid=book-bTl7EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 14990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 14990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/P_S_Ainda_Te_Amo-sample-epub.acsm?id=bTl7EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/P_S_Ainda_Te_Amo-sample-pdf.acsm?id=bTl7EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=bTl7EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "P. S. Ainda Te Amo foi adaptado a filme pela Netflix, transformando-se num fenómeno mundial. «Uma história envolvente sobre amadurecimento e o primeiro amor.» Kirkus Reviews"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "YNbxCAAAQBAJ",
+      "etag": "6NiAUJHG8us",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/YNbxCAAAQBAJ",
+      "volumeInfo": {
+        "title": "Para todos os garotos que já amei",
+        "authors": [
+          "Jenny Han"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2015-05-18",
+        "description": "Lara Jean guarda suas cartas de amor em uma caixa azul-petróleo que ganhou da mãe. Não são cartas que ela recebeu de alguém, mas que ela mesma escreveu. Uma para cada garoto que amou — cinco ao todo. São cartas sinceras, sem joguinhos nem fingimentos, repletas de coisas que Lara Jean não diria a ninguém, confissões de seus sentimentos mais profundos. Até que um dia essas cartas secretas são misteriosamente enviadas aos destinatários, e de uma hora para outra a vida amorosa de Lara Jean sai do papel e se transforma em algo que ela não pode mais controlar. “Lara Jean, com seu humor e inocência, confere uma individualidade singular a esta charmosa história de amor.” Publishers Weekly “Os leitores vão se lembrar das irmãs Song e dos garotos de suas vidas mesmo depois de virar a última página deste belo romance.” School Library Journal",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580577273"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580577276"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 335,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "averageRating": 3.5,
+        "ratingsCount": 10,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "3.18.17.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=YNbxCAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=YNbxCAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=YNbxCAAAQBAJ&printsec=frontcover&dq=intitle:Agora+e+para+sempre,+Lara+Jean+inauthor:Jenny+Han&hl=&cd=8&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=YNbxCAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=YNbxCAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=YNbxCAAAQBAJ&rdid=book-YNbxCAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Para_todos_os_garotos_que_j%C3%A1_amei-sample-epub.acsm?id=YNbxCAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Para_todos_os_garotos_que_j%C3%A1_amei-sample-pdf.acsm?id=YNbxCAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=YNbxCAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Lara Jean guarda suas cartas de amor em uma caixa azul-petróleo que ganhou da mãe."
+      }
+    }
+  ]
+}

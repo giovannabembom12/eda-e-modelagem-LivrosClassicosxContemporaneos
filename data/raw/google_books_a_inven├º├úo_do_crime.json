@@ -1,0 +1,67 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "uVz-RAAACAAJ",
+      "etag": "bjfJ3/wQKs8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/uVz-RAAACAAJ",
+      "volumeInfo": {
+        "title": "A invenção do crime",
+        "authors": [
+          "Leida Reis"
+        ],
+        "publishedDate": "2010",
+        "description": "Este romance é composto de vários fragmentos que, no final, se encaixam como um quebra-cabeça. Cada fragmento enfoca um personagem em determinado lugar do mundo, que, de forma inusitada, tem sua identidade 'apagada' do próprio universo em que vive.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8501088137"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501088130"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 159,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=uVz-RAAACAAJ&dq=intitle:A+inven%C3%A7%C3%A3o+do+crime+inauthor:Leida+Reis&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=uVz-RAAACAAJ&dq=intitle:A+inven%C3%A7%C3%A3o+do+crime+inauthor:Leida+Reis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_inven%C3%A7%C3%A3o_do_crime.html?hl=&id=uVz-RAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=uVz-RAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A novel."
+      }
+    }
+  ]
+}

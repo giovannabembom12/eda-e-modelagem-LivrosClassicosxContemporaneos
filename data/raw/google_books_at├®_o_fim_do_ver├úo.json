@@ -1,0 +1,784 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 8,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "LHtzEQAAQBAJ",
+      "etag": "vMR8sacYOYg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/LHtzEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Até ao Fim do Verão",
+        "authors": [
+          "Abby Jimenez"
+        ],
+        "publisher": "Infinito Particular",
+        "publishedDate": "2025-06-12",
+        "description": "Justin está amaldiçoado e, graças a uma thread no Reddit, agora a Internet inteira sabe-o. a maldição? Todas as mulheres com quem namora encontram a sua alma gémea imediatamente após terminarem com ele. Coincidência? Ele acha que não. Quando uma desconhecida lhe envia uma mensagem a partilhar o mesmo problema, eles elaboram um plano: namorar um com o outro e depois terminar. Assim, as suas maldições irão anular-se mutuamente e ambos encontrarão o amor das suas vidas. É uma ideia maluca, mas talvez possa funcionar. Emma não tinha planeado que a sua próxima paragem enquanto enfermeira itinerante fosse no Minnesota, mas tanto ela como a sua melhor amiga concordam que namorar com Justin é uma oportunidade demasiado boa para deixar passar, especialmente quando podem arrendar uma adorável casa de campo numa ilha privada no Lago Minnetonka. Era para ser um namoro rápido, apenas até o verão terminar. Mas quando a mãe tóxica de Emma aparece e Justin tem de assumir a tutela dos três irmãos mais novos, eles encontram um no outro um porto seguro para lidar com as surpresas da vida.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789895774241"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9895774249"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 293,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=LHtzEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=LHtzEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=LHtzEQAAQBAJ&printsec=frontcover&dq=intitle:At%C3%A9+o+fim+do+ver%C3%A3o+inauthor:Abby+Jimenez&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=LHtzEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=LHtzEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=LHtzEQAAQBAJ&rdid=book-LHtzEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/At%C3%A9_ao_Fim_do_Ver%C3%A3o-sample-epub.acsm?id=LHtzEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/At%C3%A9_ao_Fim_do_Ver%C3%A3o-sample-pdf.acsm?id=LHtzEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=LHtzEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Justin está amaldiçoado e, graças a uma thread no Reddit, agora a Internet inteira sabe-o. a maldição?"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "LHtzEQAAQBAJ",
+      "etag": "vLNAyvEe6WM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/LHtzEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Até ao Fim do Verão",
+        "authors": [
+          "Abby Jimenez"
+        ],
+        "publisher": "Infinito Particular",
+        "publishedDate": "2025-06-12",
+        "description": "Justin está amaldiçoado e, graças a uma thread no Reddit, agora a Internet inteira sabe-o. a maldição? Todas as mulheres com quem namora encontram a sua alma gémea imediatamente após terminarem com ele. Coincidência? Ele acha que não. Quando uma desconhecida lhe envia uma mensagem a partilhar o mesmo problema, eles elaboram um plano: namorar um com o outro e depois terminar. Assim, as suas maldições irão anular-se mutuamente e ambos encontrarão o amor das suas vidas. É uma ideia maluca, mas talvez possa funcionar. Emma não tinha planeado que a sua próxima paragem enquanto enfermeira itinerante fosse no Minnesota, mas tanto ela como a sua melhor amiga concordam que namorar com Justin é uma oportunidade demasiado boa para deixar passar, especialmente quando podem arrendar uma adorável casa de campo numa ilha privada no Lago Minnetonka. Era para ser um namoro rápido, apenas até o verão terminar. Mas quando a mãe tóxica de Emma aparece e Justin tem de assumir a tutela dos três irmãos mais novos, eles encontram um no outro um porto seguro para lidar com as surpresas da vida.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789895774241"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9895774249"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 293,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=LHtzEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=LHtzEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=LHtzEQAAQBAJ&pg=PT77&dq=intitle:At%C3%A9+o+fim+do+ver%C3%A3o+inauthor:Abby+Jimenez&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=LHtzEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=LHtzEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=LHtzEQAAQBAJ&rdid=book-LHtzEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/At%C3%A9_ao_Fim_do_Ver%C3%A3o-sample-epub.acsm?id=LHtzEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/At%C3%A9_ao_Fim_do_Ver%C3%A3o-sample-pdf.acsm?id=LHtzEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=LHtzEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Abby \u003cb\u003eJimenez\u003c/b\u003e. CAPÍTULO 13 EMMA Juro por Deus que me cheira a ferrugem sussurrou a Maddy , cheirando o seu braço . Eu cheiro a ferrugem ? A água da casa é tão nojenta . Estávamos a percorrer os corredores do piso cirúrgico do Royaume&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "mxahEQAAQBAJ",
+      "etag": "qYVLma4b+Mk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mxahEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Prometa que vai se lembrar de mim",
+        "authors": [
+          "Abby Jimenez"
+        ],
+        "publisher": "Arqueiro",
+        "publishedDate": "2026-02-03",
+        "description": "“Ninguém escreve histórias de amor divertidas e emocionantes como Abby Jimenez. Ela continua se superando, celebrando a vida.” – Emily Henry, autora de Loucos por livros “O melhor livro de Abby Jimenez. Uma história leve, comovente e inspiradora.” – Christina Lauren, autora de Imperfeitos O homem perfeito não existe, mas Xavier chega bem perto: um veterinário alto e lindo com uma gatinha fofa no colo. Mas então ele faz um comentário que deixa Samantha furiosa e se torna apenas mais um homem babaca entre tantos. Se tem uma coisa que ela ama é humilhar caras assim. A menos, é claro, que ele admita que errou... e que se revele muito interessante. Depois de um encontro maravilhoso envolvendo cachorrinhos, roupas encharcadas e minigolfe, a realidade se faz presente: para cuidar de sua mãe doente, Samantha vai precisar morar do outro lado do país. Embora os dois sejam perfeitos um para o outro, Samantha não consegue ver futuro no relacionamento com Xavier. Ela implora para ele esquecê-la. Para se lembrar da noite como um momento perfeito, mas que deve ficar no passado. Só que nem a distância será suficiente para apagar a conexão intensa e inesperada dos dois. E a única coisa melhor do que uma lembrança perfeita é construir uma vida e um amor que valham a pena ser lembrados.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555659474"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555659475"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 367,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=mxahEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=mxahEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=mxahEQAAQBAJ&printsec=frontcover&dq=intitle:At%C3%A9+o+fim+do+ver%C3%A3o+inauthor:Abby+Jimenez&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=mxahEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=mxahEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=mxahEQAAQBAJ&rdid=book-mxahEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Prometa_que_vai_se_lembrar_de_mim-sample-epub.acsm?id=mxahEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mxahEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "“Ninguém escreve histórias de amor divertidas e emocionantes como Abby Jimenez. Ela continua se superando, celebrando a vida.” – Emily Henry, autora de Loucos por livros “O melhor livro de Abby Jimenez."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "eRu2EAAAQBAJ",
+      "etag": "Q+2Et26Ints",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/eRu2EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Parte do seu mundo",
+        "authors": [
+          "Abby Jimenez"
+        ],
+        "publisher": "Arqueiro",
+        "publishedDate": "2023-05-03",
+        "description": "“As palavras de Abby são como mágica: elas espalham humor e ternura por toda a minha vida.” – Ali Hazelwood, autora de A hipótese do amor “Um livro doce e ardentemente romântico. Uma história de amor maravilhosa.” – Beth O'Leary, autora de Teto para dois Parte do seu mundo foi finalista do Goodreads Choice Awards e eleito o Melhor Romance de 2022 pela Amazon, Bookpage e Booklist. Depois de fazer uma aposta e conhecer uma cabrita de pijama, o mundo aparentemente perfeito de Alexis Montgomery virou de cabeça para baixo. A causa: Daniel Grant, um carpinteiro sexy dez anos mais jovem que ela – o completo oposto da sofisticada mulher da cidade grande. Ainda assim, a química entre eles é inegável. Parte de uma família rica de renomados cirurgiões, Alexis não está interessada em glória e fama. Ela está feliz com sua profissão de médica socorrista e não deseja perpetuar o legado dos pais. E, a cada minuto que passa com Daniel em sua cidadezinha, ela descobre o que realmente importa. Porém, deixar que o relacionamento deles se torne algo mais do que apenas uma aventura significaria dar as costas para sua família e abandonar a oportunidade de ajudar milhares de pessoas. Permitir que Daniel faça parte de seu mundo é impossível, mas ela também não quer desistir da felicidade que encontrou nos braços dele. Com tantas diferenças entre eles, como Alexis pode escolher entre seus dois universos?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555654899"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555654899"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 386,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.21.17.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=eRu2EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=eRu2EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=eRu2EAAAQBAJ&printsec=frontcover&dq=intitle:At%C3%A9+o+fim+do+ver%C3%A3o+inauthor:Abby+Jimenez&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=eRu2EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=eRu2EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=eRu2EAAAQBAJ&rdid=book-eRu2EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Parte_do_seu_mundo-sample-epub.acsm?id=eRu2EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=eRu2EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Uma história de amor maravilhosa.” – Beth O&#39;Leary, autora de Teto para dois Parte do seu mundo foi finalista do Goodreads Choice Awards e eleito o Melhor Romance de 2022 pela Amazon, Bookpage e Booklist."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "lVLXEAAAQBAJ",
+      "etag": "YfiWHq9iuvk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lVLXEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Para sempre seu",
+        "authors": [
+          "Abby Jimenez"
+        ],
+        "publisher": "Arqueiro",
+        "publishedDate": "2023-10-10",
+        "description": "Um romance sobre primeiras impressões desastrosas, segundas chances hilárias e a alegria de encontrar alguém que tem tudo a ver com você. “Abby é uma escritora muito talentosa.” – Emily Henry, autora de Loucos por livros A Dra. Briana Ortiz é uma mulher forte, mas está muito cansada. Ela acabou de se divorciar, seu irmão precisa de um transplante de rim... e sabe a promoção no trabalho que ela estava esperando? Pelo jeito, é o novato intrometido quem vai conseguir o cargo. Jacob Maddox sabe que já ganhou a antipatia de Briana. Por isso, decide se explicar de forma incomum: numa carta escrita com caneta-tinteiro e papel especial. Bem, parece que, no fim das contas, ele não é tão ruim assim. Briana começa a trocar cartas com Jacob e passa a conhecer melhor o médico caladão que prefere uma vida sossegada a grandes eventos sociais. De repente, eles estão almoçando juntos e debatendo as vantagens de se ganhar um pônei e percebem que têm muito em comum, desde o encanto pela natureza até o gosto por histórias bizarras de hospital. Quando Jacob decide dar a Briana o melhor presente imaginável, ela se pergunta como poderá resistir a esse simpático médico... especialmente quando ele pede um favor que ela não pode recusar.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555655575"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555655577"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 422,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.16.14.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=lVLXEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=lVLXEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=lVLXEAAAQBAJ&printsec=frontcover&dq=intitle:At%C3%A9+o+fim+do+ver%C3%A3o+inauthor:Abby+Jimenez&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=lVLXEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=lVLXEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=lVLXEAAAQBAJ&rdid=book-lVLXEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Para_sempre_seu-sample-epub.acsm?id=lVLXEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lVLXEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Um romance sobre primeiras impressões desastrosas, segundas chances hilárias e a alegria de encontrar alguém que tem tudo a ver com você. “Abby é uma escritora muito talentosa.” – Emily Henry, autora de Loucos por livros A Dra."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "yIKNEQAAQBAJ",
+      "etag": "kj5BJuThMzQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yIKNEQAAQBAJ",
+      "volumeInfo": {
+        "title": "A vida é muito curta",
+        "authors": [
+          "Abby Jimenez"
+        ],
+        "publisher": "Arqueiro",
+        "publishedDate": "2025-11-04",
+        "description": "Dois opostos que se atraem. Um cachorrinho e uma bebê adoráveis. E o compromisso de viver cada dia como se fosse o último. “Este é um livro precioso: engraçado, romântico e otimista.” – Emily Henry, autora de Leitura de verão Quando Vanessa Price largou o emprego e decidiu viajar pelo mundo, não esperava ganhar milhões de seguidores no YouTube, ávidos por compartilhar sua alegria de aproveitar cada momento. Para ela, viver todos os dias ao máximo não é só um lema: por conta de uma doença genética, a mãe e a irmã nunca chegaram aos 30 anos, e Vanessa quer valorizar tudo o que puder. A situação muda quando sua meia-irmã de repente deixa a filhinha aos seus cuidados. As aventuras diárias passam a ser tarefas maternas (com o bônus de vômito de bebê no cabelo). A última pessoa de quem Vanessa espera receber ajuda é do advogado sexy que mora ao lado, Adrian Copeland. Afinal, ela mal o conhece. Ninguém lhe avisou que ele é um encantador de bebês. Ou que ela passaria bastante tempo na companhia dele e de um chihuahua idoso, apesar de ambos terem personalidades tão diferentes. Agora, sentimentos que Vanessa jurou nunca sentir despertaram dentro dela. E a única coisa pior do que se apaixonar por Adrian é ter uma esperança ínfima de um futuro que talvez não viva. Mas será que não vale a pena correr esse risco?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555658866"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "655565886X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 341,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=yIKNEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=yIKNEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=yIKNEQAAQBAJ&printsec=frontcover&dq=intitle:At%C3%A9+o+fim+do+ver%C3%A3o+inauthor:Abby+Jimenez&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=yIKNEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=yIKNEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=yIKNEQAAQBAJ&rdid=book-yIKNEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_vida_%C3%A9_muito_curta-sample-epub.acsm?id=yIKNEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yIKNEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Dois opostos que se atraem."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_oj8EAAAQBAJ",
+      "etag": "Mxx23quZDGU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_oj8EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Apenas amigos?",
+        "authors": [
+          "Abby Jimenez"
+        ],
+        "publisher": "Arqueiro",
+        "publishedDate": "2024-05-07",
+        "description": "Status do relacionamento: complicado. Ele quer uma família grande. Ela quer retirar o útero para não sofrer mais. E ambos querem um ao outro. “Este livro me arrancou gargalhadas, me tirou do eixo e me fez acreditar ainda mais no amor.” – Tessa Bailey, autora de Aconteceu naquele verão Kristen é uma mulher prática. Não faz drama nem joguinhos e não tem paciência para caras que não entendem seu humor afiado. É muito sincera, mas guarda um grande segredo: aos 24 anos, terá que passar por um procedimento médico que a impedirá de engravidar para sempre. Por isso, planejar o casamento da melhor amiga é uma experiência agridoce – especialmente quando ela conhece o padrinho, Josh, um bombeiro sexy do tipo que estamparia calendários. Josh é fofo, engraçado, não se ofende com o sarcasmo dela... e ainda tem malditas covinhas. Até Dublê Mike, o cachorrinho invocado de Kristen, o adora. O único problema é que Josh cresceu numa família enorme, com seis irmãs, e também quer ter muitos filhos um dia. Kristen sabe que Josh estaria melhor com outra pessoa. Ela não quer se envolver romanticamente, então propõe uma amizade colorida. Mas até quando seu coração manterá esse acordo? Livro de estreia de Abby Jimenez, Apenas amigos? nos faz rir e chorar enquanto retrata a infertilidade e a perda de um jeito irreverente, sensível e apaixonante.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555656268"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555656263"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 357,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.3.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=_oj8EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=_oj8EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=_oj8EAAAQBAJ&printsec=frontcover&dq=intitle:At%C3%A9+o+fim+do+ver%C3%A3o+inauthor:Abby+Jimenez&hl=&cd=7&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=_oj8EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=_oj8EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=_oj8EAAAQBAJ&rdid=book-_oj8EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Apenas_amigos-sample-epub.acsm?id=_oj8EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_oj8EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Mas até quando seu coração manterá esse acordo? Livro de estreia de Abby Jimenez, Apenas amigos? nos faz rir e chorar enquanto retrata a infertilidade e a perda de um jeito irreverente, sensível e apaixonante."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "34_-EQAAQBAJ",
+      "etag": "hlWJk8RidMY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/34_-EQAAQBAJ",
+      "volumeInfo": {
+        "title": "Coleção Parte do seu mundo",
+        "authors": [
+          "Abby Jimenez"
+        ],
+        "publisher": "Arqueiro",
+        "publishedDate": "2026-09-08",
+        "description": "“As palavras de Abby são como mágica: elas espalham humor e ternura por toda a minha vida.” – Ali Hazelwood Conheça o universo de Parte do seu mundo: três histórias sensíveis e divertidas de Abby Jimenez. Com o dom de unir romance e drama na medida certa, ela já vendeu mais de 1 milhão de livros no mundo. Parte do seu mundo Alexis Montgomery é uma médica brilhante que sempre viveu sob o peso das expectativas de uma tradicional família de cirurgiões. Tudo muda quando conhece Daniel Grant, um carpinteiro gentil e carismático de uma cidadezinha, dez anos mais jovem que ela. Entre diferenças de origem, estilo de vida e planos para o futuro, Alexis precisa decidir se continuará seguindo o caminho traçado por sua família ou se terá coragem de escolher a felicidade ao lado de quem a faz enxergar o que realmente importa. Para sempre seu Após um divórcio difícil e enfrentando problemas familiares, a Dra. Briana Ortiz acredita que Jacob Maddox, o novo médico do hospital, será apenas mais um obstáculo em seu caminho. No entanto, uma troca inesperada de cartas revela um homem sensível, inteligente e extremamente generoso. À medida que a amizade evolui para algo mais profundo, os dois descobrem que o amor pode surgir das formas mais improváveis e que, às vezes, a segunda impressão vale muito mais do que a primeira. Até o fim do verão Justin e Emma acreditam compartilhar uma curiosa \"maldição\": sempre que terminam um relacionamento, seus ex-parceiros encontram o amor da vida logo em seguida. Para quebrar esse ciclo, eles decidem viver um romance com data marcada para acabar. Mas o que começa como um acordo divertido se transforma em algo muito maior. Enquanto enfrentam desafios familiares inesperados, eles encontram um no outro apoio, acolhimento e esperança – e descobrem que alguns dos melhores planos são aqueles que saem do roteiro.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788530602901"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8530602900"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 1269,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=34_-EQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=34_-EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=34_-EQAAQBAJ&printsec=frontcover&dq=intitle:At%C3%A9+o+fim+do+ver%C3%A3o+inauthor:Abby+Jimenez&hl=&cd=8&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=34_-EQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=34_-EQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 23.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 14.39,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=34_-EQAAQBAJ&rdid=book-34_-EQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 23990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 14390000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Cole%C3%A7%C3%A3o_Parte_do_seu_mundo-sample-epub.acsm?id=34_-EQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=34_-EQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "“As palavras de Abby são como mágica: elas espalham humor e ternura por toda a minha vida.” – Ali Hazelwood Conheça o universo de Parte do seu mundo: três histórias sensíveis e divertidas de Abby Jimenez."
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "h4pq0QEACAAJ",
+      "etag": "PCO5cYQFkNM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/h4pq0QEACAAJ",
+      "volumeInfo": {
+        "title": "Um mal-estar fundamental",
+        "authors": [
+          "Álamo Enfant"
+        ],
+        "publishedDate": "2023",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6553612129"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786553612129"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=h4pq0QEACAAJ&dq=intitle:Um+mal-estar+fundamental+inauthor:%C3%81lamo+Enfant&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=h4pq0QEACAAJ&dq=intitle:Um+mal-estar+fundamental+inauthor:%C3%81lamo+Enfant&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Um_mal_estar_fundamental.html?hl=&id=h4pq0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=h4pq0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

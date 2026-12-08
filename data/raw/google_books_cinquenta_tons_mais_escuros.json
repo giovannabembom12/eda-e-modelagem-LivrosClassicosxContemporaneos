@@ -1,0 +1,174 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "fTX4zwEACAAJ",
+      "etag": "Cbb6Ck6CGUU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/fTX4zwEACAAJ",
+      "volumeInfo": {
+        "title": "Cinquenta Tons Mais Escuros - Capa Filme (Com Conteúdo Extra)",
+        "subtitle": "(Série Cinquenta Tons de Cinza Vol. 2)",
+        "authors": [
+          "E.L James"
+        ],
+        "publishedDate": "2016-12-21",
+        "description": "Edição especial com fotos e comentários de E L James sobre os bastidores da aguardada sequência cinematográfica de Cinquenta Tons de Cinza e um trecho antecipado de Cinquenta tons mais escuros pelos olhos de Christian, próximo romance da autora. Assustada com o lado obscuro do belo e atormentado Christian Grey, Anastasia Steele põe um ponto final em seu relacionamento com o jovem empresário e decide se concentrar em sua carreira: ela acaba de conseguir um emprego em uma editora de livros de Seattle. Mas o desejo que sente por Christian ainda domina seus pensamentos e, quando ele propõe reatarem o namoro, ela não consegue resistir. Por amor a Ana, Christian está disposto a enfrentar seus demônios interiores. Em pouco tempo, porém, ela descobre segredos do passado de seu amargurado e dominador parceiro que jamais imaginou serem possíveis, e se vê obrigada a tomar uma importante decisão.“O sucesso de Cinquenta tons de cinza está longe de acabar.”O Globo",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8551001086"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551001080"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=fTX4zwEACAAJ&dq=intitle:Cinquenta+tons+mais+escuros+inauthor:E+L+James%3B+Juliana+Romeiro&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=fTX4zwEACAAJ&dq=intitle:Cinquenta+tons+mais+escuros+inauthor:E+L+James%3B+Juliana+Romeiro&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Cinquenta_Tons_Mais_Escuros_Capa_Filme_C.html?hl=&id=fTX4zwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=fTX4zwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Edição especial com fotos e comentários de E L James sobre os bastidores da aguardada sequência cinematográfica de Cinquenta Tons de Cinza e um trecho antecipado de Cinquenta tons mais escuros pelos olhos de Christian, próximo romance ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "pPO0DQAAQBAJ",
+      "etag": "vlJeZMC5TMk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/pPO0DQAAQBAJ",
+      "volumeInfo": {
+        "title": "Cinquenta tons mais escuros",
+        "subtitle": "Capa filme com extras",
+        "authors": [
+          "E L James"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2017-01-03",
+        "description": "Assustada com os segredos obscuros do belo e atormentado Christian Grey, Ana Steele põe um ponto final em seu relacionamento com o jovem empresário e concentra-se em sua nova carreira, numa editora de livros. Mas o desejo por Grey domina cada pensamento de Ana e, quando ele propõe um novo acordo, ela não consegue resistir. Em pouco tempo, Ana descobre mais sobre o angustiante passado de seu amargurado e dominador parceiro do que jamais imaginou ser possível. Enquanto Christian tenta se livrar de seus demônios interiores, Ana se vê diante da decisão mais importante da sua vida. Best-seller da Veja",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551001318"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8551001310"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 667,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 1,
+        "maturityRating": "MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.20.21.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=pPO0DQAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=pPO0DQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=pPO0DQAAQBAJ&dq=intitle:Cinquenta+tons+mais+escuros+inauthor:E+L+James%3B+Juliana+Romeiro&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=pPO0DQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=pPO0DQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.49,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.77,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=pPO0DQAAQBAJ&rdid=book-pPO0DQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7490000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5770000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=pPO0DQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Assustada com os segredos obscuros do belo e atormentado Christian Grey, Ana Steele põe um ponto final em seu relacionamento com o jovem empresário e concentra-se em sua nova carreira, numa editora de livros."
+      }
+    }
+  ]
+}

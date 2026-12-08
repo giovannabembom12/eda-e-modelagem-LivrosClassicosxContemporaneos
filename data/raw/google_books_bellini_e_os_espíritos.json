@@ -1,0 +1,317 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 5,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "OK38rQEACAAJ",
+      "etag": "962E98ICPL0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/OK38rQEACAAJ",
+      "volumeInfo": {
+        "title": "Bellini e o labirinto",
+        "authors": [
+          "Tony Bellotto"
+        ],
+        "publishedDate": "2014",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8535924779"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535924770"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 274,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=OK38rQEACAAJ&dq=intitle:Bellini+e+os+esp%C3%ADritos+inauthor:Tony+Bellotto&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=OK38rQEACAAJ&dq=intitle:Bellini+e+os+esp%C3%ADritos+inauthor:Tony+Bellotto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Bellini_e_o_labirinto.html?hl=&id=OK38rQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=OK38rQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Com uma trama que prenderá o leitor até seu explosivo final, Bellini e o labirinto é a volta em grande estilo de um dos mais icônicos personagens da literatura policial brasileira.&quot; -- goodreads.com"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "lW4tAAAAYAAJ",
+      "etag": "HraP+TjvTqc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lW4tAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Bellini e os espíritos",
+        "authors": [
+          "Tony Bellotto"
+        ],
+        "publishedDate": "2005",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173019630745"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 276,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=lW4tAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=lW4tAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=lW4tAAAAYAAJ&q=intitle:Bellini+e+os+esp%C3%ADritos+inauthor:Tony+Bellotto&dq=intitle:Bellini+e+os+esp%C3%ADritos+inauthor:Tony+Bellotto&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=lW4tAAAAYAAJ&dq=intitle:Bellini+e+os+esp%C3%ADritos+inauthor:Tony+Bellotto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Bellini_e_os_esp%C3%ADritos.html?hl=&id=lW4tAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lW4tAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Tony \u003cb\u003eBellotto\u003c/b\u003e. &quot; Aquele era o doutor Arlindo ? &quot; , perguntei . &quot; Quem ? &quot; &quot; O sujeito que falou com a gente . &quot; &quot; Aquele era eu , respondeu Rubens , e deu uma gargalha- da . Ele estava dirigindo seu Ômega pela marginal Tietê . Caía uma&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "lW4tAAAAYAAJ",
+      "etag": "NJBFqYKsnVY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lW4tAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Bellini e os espíritos",
+        "authors": [
+          "Tony Bellotto"
+        ],
+        "publishedDate": "2005",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173019630745"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 276,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=lW4tAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=lW4tAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=lW4tAAAAYAAJ&q=intitle:Bellini+e+os+esp%C3%ADritos+inauthor:Tony+Bellotto&dq=intitle:Bellini+e+os+esp%C3%ADritos+inauthor:Tony+Bellotto&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=lW4tAAAAYAAJ&dq=intitle:Bellini+e+os+esp%C3%ADritos+inauthor:Tony+Bellotto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Bellini_e_os_esp%C3%ADritos.html?hl=&id=lW4tAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lW4tAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "cW4tAAAAYAAJ",
+      "etag": "SnG49r0T0Ao",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/cW4tAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Bellini e o demônio",
+        "authors": [
+          "Tony Bellotto"
+        ],
+        "publishedDate": "1997",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173006681685"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 268,
+        "printType": "BOOK",
+        "categories": [
+          "Detective and mystery stories, Brazilian"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.4.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=cW4tAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=cW4tAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=cW4tAAAAYAAJ&q=intitle:Bellini+e+os+esp%C3%ADritos+inauthor:Tony+Bellotto&dq=intitle:Bellini+e+os+esp%C3%ADritos+inauthor:Tony+Bellotto&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=cW4tAAAAYAAJ&dq=intitle:Bellini+e+os+esp%C3%ADritos+inauthor:Tony+Bellotto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Bellini_e_o_dem%C3%B4nio.html?hl=&id=cW4tAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=cW4tAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Tony \u003cb\u003eBellotto\u003c/b\u003e. Narrei o resultado de minhas investigações e ele se esbal- dou : &quot; Esse Ervilha está louco . City loft ... \u003cb\u003eespírito\u003c/b\u003e nebuloso em que me encontrava : &quot; Posso pegar uma cerveja ? &quot; &quot; Claro . &quot; Ajoelhei - me ao lado do&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "W35C0AEACAAJ",
+      "etag": "HfTolNZtIB8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/W35C0AEACAAJ",
+      "volumeInfo": {
+        "title": "Bellini e a esfinge",
+        "authors": [
+          "Tony Bellotto"
+        ],
+        "publishedDate": "1998",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1405070643"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=W35C0AEACAAJ&dq=intitle:Bellini+e+os+esp%C3%ADritos+inauthor:Tony+Bellotto&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=W35C0AEACAAJ&dq=intitle:Bellini+e+os+esp%C3%ADritos+inauthor:Tony+Bellotto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Bellini_e_a_esfinge.html?hl=&id=W35C0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=W35C0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

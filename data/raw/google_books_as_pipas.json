@@ -1,0 +1,202 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "8qYjEAAAQBAJ",
+      "etag": "MI7xNXBMCjQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8qYjEAAAQBAJ",
+      "volumeInfo": {
+        "title": "As pipas",
+        "authors": [
+          "Romain Gary"
+        ],
+        "publisher": "Todavia",
+        "publishedDate": "2021-04-06",
+        "description": "O último romance publicado em vida por um dos mais importantes escritores da França. Ludo é um menino que cresce em uma pequena fazenda na Normandia sob os cuidados de seu tio, um excêntrico fabricante de pipas. Numa propriedade opulenta e aristocrática perto dali, passava os verões a jovem polonesa Lila, por quem Ludo se apaixona à primeira vista. O livro acompanha a trajetória dessa dupla improvável — um camponês sensível e uma aristocrata vaidosa — em meio à eclosão da Segunda Guerra. Com personagens que apostam tudo na luta para manter vivas as esperanças, AS PIPAS é o apelo poético de Romain Gary a toda forma de resistência.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556921211"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556921211"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 334,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=8qYjEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=8qYjEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=8qYjEAAAQBAJ&printsec=frontcover&dq=intitle:As+pipas+inauthor:Romain+Gary&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=8qYjEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=8qYjEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=8qYjEAAAQBAJ&rdid=book-8qYjEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/As_pipas-sample-epub.acsm?id=8qYjEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/As_pipas-sample-pdf.acsm?id=8qYjEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8qYjEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Com personagens que apostam tudo na luta para manter vivas as esperanças, AS PIPAS é o apelo poético de Romain Gary a toda forma de resistência."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8qYjEAAAQBAJ",
+      "etag": "0ymsVLf/d4A",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8qYjEAAAQBAJ",
+      "volumeInfo": {
+        "title": "As pipas",
+        "authors": [
+          "Romain Gary"
+        ],
+        "publisher": "Todavia",
+        "publishedDate": "2021-04-06",
+        "description": "O último romance publicado em vida por um dos mais importantes escritores da França. Ludo é um menino que cresce em uma pequena fazenda na Normandia sob os cuidados de seu tio, um excêntrico fabricante de pipas. Numa propriedade opulenta e aristocrática perto dali, passava os verões a jovem polonesa Lila, por quem Ludo se apaixona à primeira vista. O livro acompanha a trajetória dessa dupla improvável — um camponês sensível e uma aristocrata vaidosa — em meio à eclosão da Segunda Guerra. Com personagens que apostam tudo na luta para manter vivas as esperanças, AS PIPAS é o apelo poético de Romain Gary a toda forma de resistência.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556921211"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556921211"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 334,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=8qYjEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=8qYjEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=8qYjEAAAQBAJ&pg=PT300&dq=intitle:As+pipas+inauthor:Romain+Gary&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=8qYjEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=8qYjEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=8qYjEAAAQBAJ&rdid=book-8qYjEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/As_pipas-sample-epub.acsm?id=8qYjEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/As_pipas-sample-pdf.acsm?id=8qYjEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8qYjEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Romain \u003cb\u003eGary\u003c/b\u003e. comidos pelas traças , cobertos de manchas , em mau estado , corroídos pelas intempéries . Bom , arrumaremos tudo e pronto ... Ele pensou por um momento . Mas me pergunto se vale a pena refazer o passado . Enfim , sim , é&nbsp;..."
+      }
+    }
+  ]
+}

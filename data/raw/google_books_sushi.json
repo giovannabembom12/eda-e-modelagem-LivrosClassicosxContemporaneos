@@ -1,0 +1,137 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "kI08CwAAQBAJ",
+      "etag": "tGJC3Rgdu7Y",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kI08CwAAQBAJ",
+      "volumeInfo": {
+        "title": "Sushi",
+        "authors": [
+          "Marian Keyes"
+        ],
+        "publisher": "Editora Bertrand Brasil",
+        "publishedDate": "2015-12-17",
+        "description": "Perspicaz, engraçado e humano, este romance de Marian Keyes consolida sua posição como a mais popular jovem autora da Grã-Bretanha. A editora de revistas Lisa Edwards acha que sua vida acabou quando descobre que terá que se mudar para a Irlanda, com a missão de lançar a revista Garota. Ashling Kennedy, a editora assistente da Garota, é a \"Rainha da Ansiedade\", sempre achou que falta algo mais em sua vida e morre de inveja de sua amiga, Clodagh. Conhecida como \"Princesa\", Clodagh sempre teve a vida dos sonhos, e hoje vive seu conto de fadas ao lado do marido e dos filhos. Mas então, por que será anda sentindo vontade de beijar um sapo? Sushi é um livro sobre a busca da felicidade. E ensina que, quando você deixa as coisas ferverem sob a superfície por tempo demais, elas acabam transbordando.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788528616255"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8528616258"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 814,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.16.13.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=kI08CwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=kI08CwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=kI08CwAAQBAJ&pg=PT3&dq=intitle:Sushi+inauthor:Marian+Keyes%3B+Heloisa+Maria+Leal&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=kI08CwAAQBAJ&dq=intitle:Sushi+inauthor:Marian+Keyes%3B+Heloisa+Maria+Leal&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sushi.html?hl=&id=kI08CwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Sushi-sample-epub.acsm?id=kI08CwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Sushi-sample-pdf.acsm?id=kI08CwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kI08CwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eKeyes\u003c/b\u003e, Marian, 1963- Sushi [recurso eletrônico] / Marian \u003cb\u003eKeyes\u003c/b\u003e; tradução \u003cb\u003eHeloisa Maria Leal\u003c/b\u003e. - 14. ed. - Rio de Janeiro: Bertrand Brasil, 2015. recurso digital Tradução de: Sushi for beginners Formato: ePub Requisitos do sistema: Adobe&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-BNpAAAACAAJ",
+      "etag": "dkrMScORs/w",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-BNpAAAACAAJ",
+      "volumeInfo": {
+        "title": "Sushi for Beginners Showcard",
+        "authors": [
+          "Marian Keyes"
+        ],
+        "publishedDate": "2001-06-01",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0149034474"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780149034470"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=-BNpAAAACAAJ&dq=intitle:Sushi+inauthor:Marian+Keyes%3B+Heloisa+Maria+Leal&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=-BNpAAAACAAJ&dq=intitle:Sushi+inauthor:Marian+Keyes%3B+Heloisa+Maria+Leal&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sushi_for_Beginners_Showcard.html?hl=&id=-BNpAAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-BNpAAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

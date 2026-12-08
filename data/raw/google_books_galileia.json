@@ -1,0 +1,139 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "2kOaDwAAQBAJ",
+      "etag": "9K7Y2Kb2AG8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2kOaDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Galileia",
+        "authors": [
+          "Ronaldo Correia de Brito"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2019-05-28",
+        "description": "Três primos atravessam o sertão cearense para visitar o avô Raimundo Caetano, patriarca de uma família numerosa e decadente que definha na sede da fazenda Galileia. Vencedor do Prêmio São Paulo de Literatura. Ismael, Davi e Adonias passaram parte da infância ali, mas fizeram o possível para cortar seus laços com a terra de origem. Fazem parte de uma geração que largou o campo para nunca mais voltar. Foram viver no exterior, procuraram reconstruir a vida em Recife, em São Paulo e na Noruega. O que espera os três primos ao final da viagem é uma volta radical a esta origem, a esta fazenda que um dia foi próspera, que oculta segredos e traições e \"onde as pessoas se movem como nas tragédias\". Por mais que os protagonistas tenham se distanciado da violência que ronda a família, voltarão a senti-la de perto, descobrindo que nunca escaparam - ou escaparão - ao destino que os cerca. Terão de se reencontrar com a família e seus fantasmas, e reviver histórias de adultério, vingança e morte. Nascido no mesmo sertão do Ceará onde está fincada a fazenda Galiléia, o contista, dramaturgo e roteirista Ronaldo Correia de Brito conhece profundamente o cenário escolhido para ambientar seu primeiro romance.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788554514532"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "855451453X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 192,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=2kOaDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=2kOaDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=2kOaDwAAQBAJ&dq=intitle:Galileia+inauthor:Ronaldo+Correia+de+Brito&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=2kOaDwAAQBAJ&dq=intitle:Galileia+inauthor:Ronaldo+Correia+de+Brito&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Galileia.html?hl=&id=2kOaDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2kOaDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Três primos atravessam o sertão cearense para visitar o avô Raimundo Caetano, patriarca de uma família numerosa e decadente que definha na sede da fazenda Galileia. Vencedor do Prêmio São Paulo de Literatura."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "APEcYAAACAAJ",
+      "etag": "sMU942nGfTo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/APEcYAAACAAJ",
+      "volumeInfo": {
+        "title": "Galilea",
+        "authors": [
+          "Ronaldo Correia de Brito"
+        ],
+        "publishedDate": "2011-06-30",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9871556454"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789871556458"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 306,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=APEcYAAACAAJ&dq=intitle:Galileia+inauthor:Ronaldo+Correia+de+Brito&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=APEcYAAACAAJ&dq=intitle:Galileia+inauthor:Ronaldo+Correia+de+Brito&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Galilea.html?hl=&id=APEcYAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=APEcYAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

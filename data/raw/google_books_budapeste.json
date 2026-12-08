@@ -1,0 +1,445 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 6,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "gzHWygAACAAJ",
+      "etag": "v0VQDznzd/Q",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/gzHWygAACAAJ",
+      "volumeInfo": {
+        "title": "Budapeste",
+        "subtitle": "romance",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publishedDate": "2013",
+        "description": "Este livro conta a história de um homem exaurido por seu próprio talento, que se vê emparedado entre duas cidades, duas mulheres, dois livros, duas línguas e uma série de outros pares simétricos que conferem ao texto o caráter de espelhamento que permeia todo o romance.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8535919767"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535919769"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 113,
+        "printType": "BOOK",
+        "categories": [
+          "Brazilians"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=gzHWygAACAAJ&dq=intitle:Budapeste+inauthor:Chico+Boarque&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=gzHWygAACAAJ&dq=intitle:Budapeste+inauthor:Chico+Boarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Budapeste.html?hl=&id=gzHWygAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=gzHWygAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "In Budapest, Buarque introduces the story of a ghostwriter who immerses himself in the Hungarian language. José Costa lives in Río de Janeiro."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "TSGyDwAAQBAJ",
+      "etag": "FYEhzPOOtWc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/TSGyDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Budapeste",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publisher": "COMPANHIA DAS LETRAS",
+        "publishedDate": "2019-09-27",
+        "description": "CHICO BUARQUE - PRÉMIO CAMÕES 2019 O terceiro romance de Chico Buarque recebeu o Prémio Jabuti de Melhor Romance e foi adaptado ao cinema. Plano Nacional de Leitura Literatura - 15-18 anos - maiores de 18 anos José Costa é um ghost-writer de talento fora do comum. Ao serviço da Agência Cultural Cunha & Costa, escreve a pedido e sempre anónimo: cartas, artigos, discursos ou livros para terceiros. Ao terminar uma biografia romanceada encomendada por um bizarro executivo alemão, vê-se perante um dilema criativo, seduzido pelo desafio de escrever por fim \"alta literatura\". No regresso de um congresso de escritores anónimos, Costa vê-se obrigado a fazer escala em Budapeste, cidade que imagina cinzenta e encontra amarela, e que o enfeitiça com o seu idioma. Essa paragem imprevista vai colocá-lo num impasse existencial, emparedado entre duas vidas, pidido entre duas cidades, duas línguas, dois livros, duas mulheres. Combinando profundidade e sentido de humor, o terceiro romance de Chico Buarque ganhou o Prémio Jabuti em 2003 e o IV Prémio Passo Fundo Zaffari e Bourbon de Literatura, em 2005. Os elogios da crítica: «Talvez o mais belo dos três livros da maturidade de Chico, Budapeste é um labirinto de espelhos que afinal se resolve, não na trama, mas nas palavras, como os poemas.» — Caetano Veloso, O Globo «Chico Buarque ousou muito, escreveu cruzando um abismo sobre um arame e chegou ao outro lado. Ao lado onde se encontram os trabalhos executados com mestria, a da linguagem, a da construção narrativa, a do simples fazer. Não creio enganar-me dizendo que algo novo aconteceu no Brasil com este livro.» — José Saramago, Folha de S.Paulo «O livro de Chico é uma vertigem. Você é sugado pela primeira linha e levado ao estilo falso-leve, a prosa depurada e a construção engenhosa até sair no fim lamentando que não haja mais, assombrado pelo sortilégio deste mestre de juntar palavras. Literalmente assombrado.» — Luis Fernando Verísssimo, O Globo «Tecnicamente, Budapeste é um romance do duplo, tema clássico na literatura ocidental desde que a identidade do sujeito tornou-se problema e enigma. A questão desfila nas narrativas do século XIX, através dos motivos da sombra, do sósia, da máscara, do espelho, e evolui para a indagação dessa esfinge impenetrável e desencantada que é a própria pessoa como persona e ninguém.» — José Miguel Wisnik",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789896658977"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9896658978"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 144,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=TSGyDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=TSGyDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=TSGyDwAAQBAJ&printsec=frontcover&dq=intitle:Budapeste+inauthor:Chico+Boarque&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=TSGyDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=TSGyDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=TSGyDwAAQBAJ&rdid=book-TSGyDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Budapeste-sample-epub.acsm?id=TSGyDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Budapeste-sample-pdf.acsm?id=TSGyDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=TSGyDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "CHICO BUARQUE - PRÉMIO CAMÕES 2019 O terceiro romance de Chico Buarque recebeu o Prémio Jabuti de Melhor Romance e foi adaptado ao cinema."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "TSGyDwAAQBAJ",
+      "etag": "TrSuC3iDsJg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/TSGyDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Budapeste",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publisher": "COMPANHIA DAS LETRAS",
+        "publishedDate": "2019-09-27",
+        "description": "CHICO BUARQUE - PRÉMIO CAMÕES 2019 O terceiro romance de Chico Buarque recebeu o Prémio Jabuti de Melhor Romance e foi adaptado ao cinema. Plano Nacional de Leitura Literatura - 15-18 anos - maiores de 18 anos José Costa é um ghost-writer de talento fora do comum. Ao serviço da Agência Cultural Cunha & Costa, escreve a pedido e sempre anónimo: cartas, artigos, discursos ou livros para terceiros. Ao terminar uma biografia romanceada encomendada por um bizarro executivo alemão, vê-se perante um dilema criativo, seduzido pelo desafio de escrever por fim \"alta literatura\". No regresso de um congresso de escritores anónimos, Costa vê-se obrigado a fazer escala em Budapeste, cidade que imagina cinzenta e encontra amarela, e que o enfeitiça com o seu idioma. Essa paragem imprevista vai colocá-lo num impasse existencial, emparedado entre duas vidas, pidido entre duas cidades, duas línguas, dois livros, duas mulheres. Combinando profundidade e sentido de humor, o terceiro romance de Chico Buarque ganhou o Prémio Jabuti em 2003 e o IV Prémio Passo Fundo Zaffari e Bourbon de Literatura, em 2005. Os elogios da crítica: «Talvez o mais belo dos três livros da maturidade de Chico, Budapeste é um labirinto de espelhos que afinal se resolve, não na trama, mas nas palavras, como os poemas.» — Caetano Veloso, O Globo «Chico Buarque ousou muito, escreveu cruzando um abismo sobre um arame e chegou ao outro lado. Ao lado onde se encontram os trabalhos executados com mestria, a da linguagem, a da construção narrativa, a do simples fazer. Não creio enganar-me dizendo que algo novo aconteceu no Brasil com este livro.» — José Saramago, Folha de S.Paulo «O livro de Chico é uma vertigem. Você é sugado pela primeira linha e levado ao estilo falso-leve, a prosa depurada e a construção engenhosa até sair no fim lamentando que não haja mais, assombrado pelo sortilégio deste mestre de juntar palavras. Literalmente assombrado.» — Luis Fernando Verísssimo, O Globo «Tecnicamente, Budapeste é um romance do duplo, tema clássico na literatura ocidental desde que a identidade do sujeito tornou-se problema e enigma. A questão desfila nas narrativas do século XIX, através dos motivos da sombra, do sósia, da máscara, do espelho, e evolui para a indagação dessa esfinge impenetrável e desencantada que é a própria pessoa como persona e ninguém.» — José Miguel Wisnik",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789896658977"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9896658978"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 144,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=TSGyDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=TSGyDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=TSGyDwAAQBAJ&pg=PT139&dq=intitle:Budapeste+inauthor:Chico+Boarque&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=TSGyDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=TSGyDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=TSGyDwAAQBAJ&rdid=book-TSGyDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Budapeste-sample-epub.acsm?id=TSGyDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Budapeste-sample-pdf.acsm?id=TSGyDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=TSGyDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Chico \u003cb\u003eBuarque\u003c/b\u003e. « O Danúbio , pensei , era o Danúbio mas não era azul , era amarelo , a cidade toda era amarela , os telhados , o asfalto , os parques , engraçado isso , uma cidade amarela , eu pensava que Budapeste fosse cinzenta , mas&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "EuYBrgEACAAJ",
+      "etag": "y9yOYbMuLy0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/EuYBrgEACAAJ",
+      "volumeInfo": {
+        "title": "Court-circuit",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publishedDate": "2015-03-05",
+        "description": "Un homme sur le retour, pris dans les labyrinthes de sa mémoire. Dans des passions passées qui se confondent avec un présent fait de mensonges et de trompe-l'oeil. C'est Benjamin Zambraia. Collé le dos au mur. Douze balles dans la peau. Pourquoi ? Comment ? Dans quelle galère s'est embarqué cet ex-mannequin ? Pourquoi au-delà de l'apparence, de l'existence lisse, la violence est-elle toujours là, dans les méandres de la vie et de la ville ? Les pouvoirs de l'ombre, maffieux ou militaires, sont aussi dangereux que les jeux de l'imaginaire. Benjamin en fait l'expérience. Chico Buarque poursuit son chemin dans un monde où le désir de fuir et d'échapper au réel se heurte constamment au quotidien.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "2070462900"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9782070462902"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 190,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=EuYBrgEACAAJ&dq=intitle:Budapeste+inauthor:Chico+Boarque&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=EuYBrgEACAAJ&dq=intitle:Budapeste+inauthor:Chico+Boarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Court_circuit.html?hl=&id=EuYBrgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=EuYBrgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "0Zk6HAAACAAJ",
+      "etag": "sL5AdpgT8KQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0Zk6HAAACAAJ",
+      "volumeInfo": {
+        "title": "It's Not Fair",
+        "authors": [
+          "Chico Buarque",
+          "Elizabeth Dale"
+        ],
+        "publisher": "Bloomsbury Publishing",
+        "publishedDate": "1997-03-01",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0747530521"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780747530527"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 28,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=0Zk6HAAACAAJ&dq=intitle:Budapeste+inauthor:Chico+Boarque&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=0Zk6HAAACAAJ&dq=intitle:Budapeste+inauthor:Chico+Boarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/It_s_Not_Fair.html?hl=&id=0Zk6HAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0Zk6HAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xKACPwAACAAJ",
+      "etag": "GQTPcvacGl4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xKACPwAACAAJ",
+      "volumeInfo": {
+        "title": "Budapest",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publishedDate": "2007",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9185133310"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789185133314"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 120,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xKACPwAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xKACPwAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=xKACPwAACAAJ&dq=intitle:Budapeste+inauthor:Chico+Boarque&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=xKACPwAACAAJ&dq=intitle:Budapeste+inauthor:Chico+Boarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Budapest.html?hl=&id=xKACPwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xKACPwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

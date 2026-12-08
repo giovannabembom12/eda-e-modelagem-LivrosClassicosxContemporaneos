@@ -1,0 +1,82 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "x-KqNtek2McC",
+      "etag": "urxUAcJJPvg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/x-KqNtek2McC",
+      "volumeInfo": {
+        "title": "Banquete com os deuses",
+        "subtitle": "Cinema, literatura, música e outras artes",
+        "authors": [
+          "Luis Fernando Verissimo"
+        ],
+        "publisher": "Objetiva",
+        "publishedDate": "2003-05-08",
+        "description": "O prazer e a influência do cinema, da música e da literatura na vida do escritor Luis Fernando Verissimo Sente-se numa poltrona confortável e partilhe do olhar arguto de um espectador muito especial: Luis Fernando Verissimo. Em \"Banquete com os deuses\", o escritor gaúcho divide com o leitor 73 crônicas divertidas, ternas e peculiares sobre sua relação com a arte e a cultura. Em suas aventuras literárias, o autor cria em No céu uma hilária e inusitada conversa entre o descrente Italo Calvino, Jorge Luis Borges e Nabokov enquanto bebem um chá - \"a única bebida para passar a eternidade, segundo Borges, embora Calvino argumente que algo mais forte faria a eternidade passar mais depressa\". \"Banquete com os deuses\" reúne textos assim. Lembranças do menino sensível e seu deslumbramento diante da magia da grande tela. Confissões de um cinéfilo entusiasta, falando dos filmes, astros e estrelas que marcaram sua vida. Impressões do leitor voraz ao longo de suas aventuras literárias. Devaneios de um amante da música, melodiosos como um bom improviso de jazz. Truffaut, Fellini, Chaplin, Flaubert, Marquês de Sade, Miles Davis, Cartola, Chico Buarque, Chet Baker, Salvador Dali estão todos aqui, neste livro em que Verissimo celebra suas grandes paixões e faz do leitor um convidado especial.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788573028775"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8573028777"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 209,
+        "printType": "BOOK",
+        "categories": [
+          "Language Arts & Disciplines"
+        ],
+        "averageRating": 2,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "3.25.32.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=x-KqNtek2McC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=x-KqNtek2McC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=x-KqNtek2McC&dq=intitle:Banquete+com+os+deuses+inauthor:Luis+Fernando+Verissimo&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=x-KqNtek2McC&dq=intitle:Banquete+com+os+deuses+inauthor:Luis+Fernando+Verissimo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Banquete_com_os_deuses.html?hl=&id=x-KqNtek2McC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=x-KqNtek2McC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em &quot;Banquete com os deuses&quot;, o escritor gaúcho divide com o leitor 73 crônicas divertidas, ternas e peculiares sobre sua relação com a arte e a cultura."
+      }
+    }
+  ]
+}

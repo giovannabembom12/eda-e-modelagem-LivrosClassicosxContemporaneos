@@ -1,0 +1,505 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 7,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "hfGhnJi_PwQC",
+      "etag": "fMIaT/5xnxM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hfGhnJi_PwQC",
+      "volumeInfo": {
+        "title": "Terra Sonâmbula",
+        "authors": [
+          "Mia Couto"
+        ],
+        "publisher": "Caminho",
+        "publishedDate": "2010-09-30",
+        "description": "Primeiro romance do moçambicano Mia Couto, já bem conhecido e apreciado pelo público português, Terra Sonâmbula tem como pano de fundo os recentes tempos de guerra em Moçambique, da qual traça um quadro de um realismo forte e brutal. Dentro deste cenário de pesadelo movimentam-se personagens de uma profunda humanidade, por vezes com uma dimensão mágica e mítica, todos vagueando pela terra destroçada, entre o desespero mais pungente e uma esperança que se recusa a morrer. Terra Sonâmbula é um romance admirável, sem dúvida uma das melhores obras literárias que nos últimos anos se escreveram em português.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789722123587"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9722123580"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 206,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.12.12.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=hfGhnJi_PwQC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=hfGhnJi_PwQC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=hfGhnJi_PwQC&printsec=frontcover&dq=intitle:Terra+son%C3%A2mbula+inauthor:Mia+Couto&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=hfGhnJi_PwQC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=hfGhnJi_PwQC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.53,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.22,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=hfGhnJi_PwQC&rdid=book-hfGhnJi_PwQC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11530000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9220000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Terra_Son%C3%A2mbula-sample-epub.acsm?id=hfGhnJi_PwQC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Terra_Son%C3%A2mbula-sample-pdf.acsm?id=hfGhnJi_PwQC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hfGhnJi_PwQC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Primeiro romance do moçambicano Mia Couto, já bem conhecido e apreciado pelo público português, Terra Sonâmbula tem como pano de fundo os recentes tempos de guerra em Moçambique, da qual traça um quadro de um realismo forte e brutal."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "NkVztgAACAAJ",
+      "etag": "+GJibnb8K54",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/NkVztgAACAAJ",
+      "volumeInfo": {
+        "title": "Terra sonâmbula",
+        "subtitle": "romance",
+        "authors": [
+          "Mia Couto"
+        ],
+        "publishedDate": "1993",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8520905978"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788520905975"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 245,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=NkVztgAACAAJ&dq=intitle:Terra+son%C3%A2mbula+inauthor:Mia+Couto&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=NkVztgAACAAJ&dq=intitle:Terra+son%C3%A2mbula+inauthor:Mia+Couto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Terra_son%C3%A2mbula.html?hl=&id=NkVztgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=NkVztgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "9kXUbz0QLg0C",
+      "etag": "OKlg/oMf2Xw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9kXUbz0QLg0C",
+      "volumeInfo": {
+        "title": "Terra sonâmbula",
+        "authors": [
+          "Mia Couto"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2007-06-11",
+        "description": "Primeiro romance de Mia Couto, Terra Sonâmbula é uma verdadeira aula sobre a velha arte de contar histórias. No Moçambique pós-independência, mergulhado em uma devastadora guerra civil, um velho e um menino empreendem uma viagem recheada de fantasias míticas. Um ônibus incendiado em uma estrada poeirenta serve de abrigo ao velho Tuahir e ao menino Muidinga, em fuga da guerra civil devastadora que grassa por toda parte em Moçambique. Como se sabe, depois de dez anos de guerra anticolonial (1965-75), o país do sudeste africano viu-se às voltas com um longo e sangrento conflito interno que se estendeu de 1976 a 1992. O veículo está cheio de corpos carbonizados. Mas há também um outro corpo à beira da estrada, junto a uma mala que abriga os \"cadernos de Kindzu\", o longo diário do morto em questão. A partir daí, duas histórias são narradas paralelamente: a viagem de Tuahir e Muidinga, e, em flashback, o percurso de Kindzu em busca dos naparamas, guerreiros tradicionais, abençoados pelos feiticeiros, que são, aos olhos do garoto, a única esperança contra os senhores da guerra. Terra Sonâmbula - considerado por júri especial da Feira do Livro de Zimbabwe um dos doze melhores livros africanos do século XX - é um romance em abismo, escrito numa prosa poética que remete a Guimarães Rosa. Couto se vale também de recursos do realismo mágico e da arte narrativa tradicional africana para compor esta bela fábula, que nos ensina que sonhar, mesmo nas condições mais adversas, é um elemento indispensável para se continuar vivendo. * Leitura obrigatória do vestibular da Faculdade Cásper Líbero.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580863345"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580863341"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 171,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.20.21.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=9kXUbz0QLg0C&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=9kXUbz0QLg0C&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=9kXUbz0QLg0C&dq=intitle:Terra+son%C3%A2mbula+inauthor:Mia+Couto&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=9kXUbz0QLg0C&dq=intitle:Terra+son%C3%A2mbula+inauthor:Mia+Couto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Terra_son%C3%A2mbula.html?hl=&id=9kXUbz0QLg0C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9kXUbz0QLg0C&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Primeiro romance de Mia Couto, Terra Sonâmbula é uma verdadeira aula sobre a velha arte de contar histórias."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ouunBAAAQBAJ",
+      "etag": "tU56Tjp41XE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ouunBAAAQBAJ",
+      "volumeInfo": {
+        "title": "Contos do nascer da Terra",
+        "authors": [
+          "Mia Couto"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2014-05-19",
+        "description": "Nesta reunião de contos breves, o premiado escritor Mia Couto conta histórias do cotidiano de Moçambique que tratam da identidade e do imaginário de um povo tão alegre quanto sofrido. Além de ser um dos maiores escritores de língua portuguesa dos nossos dias, recentemente agraciado com o prêmio Camões, Mia Couto trabalhou por alguns anos também como jornalista e contribuiu para diversos veículos de imprensa. A maior parte das histórias que compõem Contos do nascer da Terra foi publicada originalmente em jornais e revistas em 1996, e depois adaptada pelo escritor para este livro, que traz ainda um punhado de contos inéditos. Ao todo são 35 histórias breves que se baseiam no cotidiano quase mágico de Moçambique e exploram a sonora linguagem do português africano, revelando na escrita a identidade de um povo e o domínio muito próprio da cultura e da criatividade literária. Vemos aqui essa África que o Brasil tanto proclama como parte de sua própria matriz surgir na forma de contos que dão conta da diversidade e complexidade do mundo que, começando do outro lado do oceano, está tão presente na alma brasileira.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543800240"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8543800242"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 191,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.15.15.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ouunBAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ouunBAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ouunBAAAQBAJ&dq=intitle:Terra+son%C3%A2mbula+inauthor:Mia+Couto&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ouunBAAAQBAJ&dq=intitle:Terra+son%C3%A2mbula+inauthor:Mia+Couto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Contos_do_nascer_da_Terra.html?hl=&id=ouunBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ouunBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Nesta reunião de contos breves, o premiado escritor Mia Couto conta histórias do cotidiano de Moçambique que tratam da identidade e do imaginário de um povo tão alegre quanto sofrido."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "GXl4YZMFc0UC",
+      "etag": "t0vYIWhZnLw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/GXl4YZMFc0UC",
+      "volumeInfo": {
+        "title": "Um rio chamado tempo, uma casa chamada terra",
+        "authors": [
+          "Mia Couto"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2003-04-08",
+        "description": "O estudante Mariano volta à sua terra natal para o funeral do avô e se descobre em meio a intrigas e segredos familiares. Em Luar-do-Chão, uma misteriosa ilha de acontecimentos fantásticos, ele precisa solucionar um conflito pessoal semelhante ao dilema da África pós-colonialismo. O moçambicano Mia Couto é um dos principais autores africanos de hoje. O retorno de Marianinho a Luar-do-Chão não é exatamente uma volta às suas origens. Ao chegar à ilha natal, incumbido de comandar as cerimônias fúnebres do avô Mariano - de quem recebeu o mesmo nome e de quem era o neto favorito -, ele se descobre um estranho tanto entre os de sua família quanto entre os de sua raça, pois na cidade adquiriu hábitos de um branco. Aos poucos, Marianinho percebe que voltou à ilha para um renascimento.Uma série de intrigas e de segredos familiares envolvem o pai do protagonista, Fulano Malta, sua avó Dulcineusa, os tios Abstinêncio, Ultímio e Admirança, e também as nebulosas circunstâncias em torno da morte de sua mãe, Mariavilhosa. O rapaz descobre também que o falecimento do avô permanece estranhamente incompleto.Trata-se de um momento de passagem, crucial para o protagonista e para o seu lugar de origem. Luar-do-Chão encontra-se num estado de abandono, decadência e miséria. Trata-se também de um impasse cultural, religioso e político, que guarda correspondência com a situação social da África de hoje.Nessa enigmática Luar-do-Chão, onde um rio armazena a memória dos espíritos e a terra sofre com feitiços arcaicos e modernos, a tarefa de Marianinho é encontrar uma forma de levar adiante uma história que, além de pessoal e familiar, na África pós-colonial é também política e de destino humano.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580863338"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580863333"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 192,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.19.18.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=GXl4YZMFc0UC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=GXl4YZMFc0UC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=GXl4YZMFc0UC&dq=intitle:Terra+son%C3%A2mbula+inauthor:Mia+Couto&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=GXl4YZMFc0UC&dq=intitle:Terra+son%C3%A2mbula+inauthor:Mia+Couto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Um_rio_chamado_tempo_uma_casa_chamada_te.html?hl=&id=GXl4YZMFc0UC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=GXl4YZMFc0UC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em Luar-do-Chão, uma misteriosa ilha de acontecimentos fantásticos, ele precisa solucionar um conflito pessoal semelhante ao dilema da África pós-colonialismo. O moçambicano Mia Couto é um dos principais autores africanos de hoje."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "F5tqjwEACAAJ",
+      "etag": "8M3qnrp56kA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/F5tqjwEACAAJ",
+      "volumeInfo": {
+        "title": "Tierra sonámbula",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8420422428"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788420422428"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 296,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Nonfiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=F5tqjwEACAAJ&dq=intitle:Terra+son%C3%A2mbula+inauthor:Mia+Couto&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=F5tqjwEACAAJ&dq=intitle:Terra+son%C3%A2mbula+inauthor:Mia+Couto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Tierra_son%C3%A1mbula.html?hl=&id=F5tqjwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=F5tqjwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "En su primera y brillante novela, Mia Couto denuncia el terrible sufrimiento que conlleva cualquier conflicto bélico"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "1BAwvQEACAAJ",
+      "etag": "35kZXW81NtU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1BAwvQEACAAJ",
+      "volumeInfo": {
+        "title": "TRILOGIA DE MOZAMBIQUE",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8420433497"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788420433493"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 640,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Nonfiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=1BAwvQEACAAJ&dq=intitle:Terra+son%C3%A2mbula+inauthor:Mia+Couto&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=1BAwvQEACAAJ&dq=intitle:Terra+son%C3%A2mbula+inauthor:Mia+Couto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/TRILOGIA_DE_MOZAMBIQUE.html?hl=&id=1BAwvQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1BAwvQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "La obra más ambiciosa de Mia Couto, en un solo volumen."
+      }
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "5NidDwAAQBAJ",
+      "etag": "PaMWRQdLXg4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5NidDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Um lugar bem longe daqui",
+        "subtitle": "O livro que inspirou o filme um lugar bem longe daqui",
+        "authors": [
+          "Delia Owens"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2019-07-29",
+        "description": "Best-seller global com mais de 12 milhões de exemplares vendidos no mundo todo, Um lugar bem longe daqui ganha adaptação para o cinema que entra em cartaz em 1o de setembro. Por anos, boatos sobre Kya Clark, a “Menina do Brejo”, assombraram Barkley Cove, uma calma cidade costeira da Carolina do Norte. Ela, no entanto, não é o que todos dizem. Sensata e inteligente, Kya sobreviveu por anos sozinha no pântano que chama de lar, tendo as gaivotas como amigas e a areia como professora. Abandonada pela mãe, que não conseguiu suportar o marido abusivo e alcoólatra, e depois pelos irmãos, a menina viveu algum tempo na companhia negligente e por vezes brutal do pai, que acabou também por deixá-la. Anos depois, quando dois jovens da cidade ficam intrigados com sua beleza selvagem, Kya se permite experimentar uma nova vida — até que o impensável acontece e um deles é encontrado morto. Ao mesmo tempo uma ode à natureza, um emocionante romance de formação e uma surpreendente história de mistério, Um lugar bem longe daqui relembra que somos moldados pela criança que fomos um dia e que estamos todos sujeitos à beleza e à violência dos segredos que a natureza guarda. A obra foi incluída no clube de livros de Reese Witherspoon, que posteriormente se tornou produtora da adaptação cinematográfica. Com Daisy Edgar Jones (Normal People) no papel da protagonista Kya, o filme tem estreia prevista para 1o de setembro.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551004876"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8551004875"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 389,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.13.12.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=5NidDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=5NidDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=5NidDwAAQBAJ&printsec=frontcover&dq=intitle:Um+lugar+bem+longe+daqui+inauthor:Delia+Owens&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=5NidDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=5NidDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=5NidDwAAQBAJ&rdid=book-5NidDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_lugar_bem_longe_daqui-sample-epub.acsm?id=5NidDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_lugar_bem_longe_daqui-sample-pdf.acsm?id=5NidDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5NidDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Best-seller global com mais de 12 milhões de exemplares vendidos no mundo todo, Um lugar bem longe daqui ganha adaptação para o cinema que entra em cartaz em 1o de setembro."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "5NidDwAAQBAJ",
+      "etag": "fKOZ9ZM+uJg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5NidDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Um lugar bem longe daqui",
+        "subtitle": "O livro que inspirou o filme um lugar bem longe daqui",
+        "authors": [
+          "Delia Owens"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2019-07-29",
+        "description": "Best-seller global com mais de 12 milhões de exemplares vendidos no mundo todo, Um lugar bem longe daqui ganha adaptação para o cinema que entra em cartaz em 1o de setembro. Por anos, boatos sobre Kya Clark, a “Menina do Brejo”, assombraram Barkley Cove, uma calma cidade costeira da Carolina do Norte. Ela, no entanto, não é o que todos dizem. Sensata e inteligente, Kya sobreviveu por anos sozinha no pântano que chama de lar, tendo as gaivotas como amigas e a areia como professora. Abandonada pela mãe, que não conseguiu suportar o marido abusivo e alcoólatra, e depois pelos irmãos, a menina viveu algum tempo na companhia negligente e por vezes brutal do pai, que acabou também por deixá-la. Anos depois, quando dois jovens da cidade ficam intrigados com sua beleza selvagem, Kya se permite experimentar uma nova vida — até que o impensável acontece e um deles é encontrado morto. Ao mesmo tempo uma ode à natureza, um emocionante romance de formação e uma surpreendente história de mistério, Um lugar bem longe daqui relembra que somos moldados pela criança que fomos um dia e que estamos todos sujeitos à beleza e à violência dos segredos que a natureza guarda. A obra foi incluída no clube de livros de Reese Witherspoon, que posteriormente se tornou produtora da adaptação cinematográfica. Com Daisy Edgar Jones (Normal People) no papel da protagonista Kya, o filme tem estreia prevista para 1o de setembro.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551004876"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8551004875"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 389,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.13.12.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=5NidDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=5NidDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=5NidDwAAQBAJ&pg=PT1&dq=intitle:Um+lugar+bem+longe+daqui+inauthor:Delia+Owens&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=5NidDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=5NidDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=5NidDwAAQBAJ&rdid=book-5NidDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_lugar_bem_longe_daqui-sample-epub.acsm?id=5NidDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_lugar_bem_longe_daqui-sample-pdf.acsm?id=5NidDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5NidDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O livro que inspirou o filme um \u003cb\u003elugar bem longe daqui\u003c/b\u003e Delia \u003cb\u003eOwens\u003c/b\u003e. Um \u003cb\u003elugar bem longe daqui\u003c/b\u003e Delia \u003cb\u003eOwens\u003c/b\u003e Tradução de Fernanda Abreu i Copyright © 2018 by Delia \u003cb\u003eOwens\u003c/b\u003e Publicado mediante acordo com. intrínseca."
+      }
+    }
+  ]
+}

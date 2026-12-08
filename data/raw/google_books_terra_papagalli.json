@@ -1,0 +1,147 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "1eZIAQAAQBAJ",
+      "etag": "KFcqSDYvRBQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1eZIAQAAQBAJ",
+      "volumeInfo": {
+        "title": "Terra Papagalli",
+        "authors": [
+          "José Roberto Torero",
+          "Marcus Aurelius Pimenta"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2013-10-10",
+        "description": "Uma paródia bem-humorada da vida de Cosme Fernandes, um dos \"degredados\" que chegaram ao Brasil nos primeiros anos do descobrimento. Décimo mandamento para viver bem na Terra dos Papagaios: \"naquela terra de fomes tantas e lei tão pouca, quem não come é comido\". A sábia conclusão é de Cosme Fernandes, o Bacharel da Cananéia, um dos \"degredados\" que aqui chegaram nos primeiros anos do descobrimento, cuja vida é recriada com saboroso humor na paródia \"Terra Papagalli\", escrita por José Roberto Torero e Marcus Aurelius Pimenta - Terra Papagalli. Cosme Fernandes tem muito o que contar sobre suas experiências em terras brasileiras. Ele logo aprendeu que nesta terra é preciso dar presentes sem parcimônia, fazer alarde de qualquer dificuldade, pois aqui vale mais o colorido do frasco que o próprio remédio, que na terra de Santa Cruz não há quem não troque honradez por honraria. Com mordaz ironia, Pimenta e Torero recontam episódios da história do Brasil, inventam outros tantos, construindo uma narrativa deliciosamente irreverente e crítica. * Leitura obrigatória do vestibular da UNIOESTE.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788579622717"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8579622719"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 183,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.9.9.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=1eZIAQAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=1eZIAQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=1eZIAQAAQBAJ&dq=intitle:Terra+papagalli+inauthor:Jos%C3%A9+Roberto+Torero%3B+Marcus+Aurelius+Pimenta&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=1eZIAQAAQBAJ&dq=intitle:Terra+papagalli+inauthor:Jos%C3%A9+Roberto+Torero%3B+Marcus+Aurelius+Pimenta&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Terra_Papagalli.html?hl=&id=1eZIAQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1eZIAQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A sábia conclusão é de Cosme Fernandes, o Bacharel da Cananéia, um dos &quot;degredados&quot; que aqui chegaram nos primeiros anos do descobrimento, cuja vida é recriada com saboroso humor na paródia &quot;Terra Papagalli&quot;, escrita por José Roberto ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "SfZ1AAAAMAAJ",
+      "etag": "sQ0VZUf44OU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/SfZ1AAAAMAAJ",
+      "volumeInfo": {
+        "title": "Terra papagalli",
+        "authors": [
+          "José Roberto Torero",
+          "Marcus Aurelius Pimenta"
+        ],
+        "publishedDate": "1997",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173006066571"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 204,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=SfZ1AAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=SfZ1AAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=SfZ1AAAAMAAJ&q=intitle:Terra+papagalli+inauthor:Jos%C3%A9+Roberto+Torero%3B+Marcus+Aurelius+Pimenta&dq=intitle:Terra+papagalli+inauthor:Jos%C3%A9+Roberto+Torero%3B+Marcus+Aurelius+Pimenta&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=SfZ1AAAAMAAJ&dq=intitle:Terra+papagalli+inauthor:Jos%C3%A9+Roberto+Torero%3B+Marcus+Aurelius+Pimenta&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Terra_papagalli.html?hl=&id=SfZ1AAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=SfZ1AAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eRoberto Torero\u003c/b\u003e e \u003cb\u003eMarcus Aurelius Pimenta\u003c/b\u003e Projeto gráfico e capa : Ettore Bottini sobre Mapa das Américas , de Johann ... \u003cb\u003eTorero\u003c/b\u003e , José \u003cb\u003eRoberto\u003c/b\u003e . 1963 - Terra \u003cb\u003ePapagalli\u003c/b\u003e / José \u003cb\u003eRoberto Torero\u003c/b\u003e e Marcus Aurelius São Paulo : Companhia&nbsp;..."
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "sAWhDwAAQBAJ",
+      "etag": "utzOgp8Z39U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/sAWhDwAAQBAJ",
+      "volumeInfo": {
+        "title": "O livro dos sonhos",
+        "authors": [
+          "Nina George"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2019-07-08",
+        "description": "Uma história de esperança, amor e coragem em meio a encontros e desencontros. Da autora de A livraria mágica de Paris. Em Londres, a caminho da escola do filho adolescente que até então não conhecia, o bretão Henri Skinner, ex-repórter de guerra, é atropelado. Levado às pressas ao hospital, Henri paira em coma num mundo de sonhos, revivendo os momentos críticos do passado e o segredo que norteou sua atitude-padrão durante a vida: fugir. Após o acidente, Sam — um menino sinestésico e prodígio (integrante da Mensa) de treze anos — passa horas junto ao leito do pai na UTI, todos os dias, à espera de um milagre. E é no hospital que ele conhece Eddie Tomlin, a ex-namorada de Henri que descobre ter sido designada por Henri em seu testamento vital como responsável pelas decisões médicas a serem tomadas enquanto ele estiver inconsciente, além de uma bailarina de doze anos chamada Madelyn Zeidler, também em coma e única sobrevivente do acidente de carro que matou sua família de Oxford. Enquanto esses quatro seres bem diferentes lutam — por esperança, por paciência, pela vida —, acabam unidos de forma indissociável, enfrentando juntos as forças arrebatadoras da perda e do primeiro amor. Uma história verdadeiramente humana, protagonizada por personagens extremamente cativantes, que examina o que consideramos grave e doloroso em contraste com o que vemos como leve e irrisório, O livro dos sonhos é uma delicada contemplação da memória, da transitoriedade e da empatia, questionando com leveza e seriedade o que cada um de nós veria como realmente relevante na vida quando diante da morte.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501117762"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501117765"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 398,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=sAWhDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=sAWhDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=sAWhDwAAQBAJ&dq=intitle:O+livro+dos+sonhos+inauthor:Nina+George&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=sAWhDwAAQBAJ&dq=intitle:O+livro+dos+sonhos+inauthor:Nina+George&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_livro_dos_sonhos.html?hl=&id=sAWhDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=sAWhDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Uma história verdadeiramente humana, protagonizada por personagens extremamente cativantes, que examina o que consideramos grave e doloroso em contraste com o que vemos como leve e irrisório, O livro dos sonhos é uma delicada ..."
+      }
+    }
+  ]
+}

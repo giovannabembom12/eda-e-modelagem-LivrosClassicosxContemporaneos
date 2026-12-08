@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "S1Q6DwAAQBAJ",
+      "etag": "2bKEnHZhcLM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/S1Q6DwAAQBAJ",
+      "volumeInfo": {
+        "title": "O clube dos jardineiros de fumaça",
+        "authors": [
+          "Carol Bensimon"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2017-11-24",
+        "description": "Ambientado na Califórnia e tendo como pano de fundo a descriminalização da maconha, O clube dos jardineiros de fumaça é um retrato magistral da geração hippie. Vencedor do Prêmio Jabuti 2018 na categoria Romance. Em um cenário formado por coníferas milenares, estradas sinuosas e falésias, a região californiana do Triângulo da Esmeralda concentra a maior produção de maconha dos Estados Unidos. É lá que o jovem professor brasileiro Arthur busca recomeçar a vida, depois dos acontecimentos que o levaram a deixar Porto Alegre. Aos poucos, ele se insere na dinâmica local e passa a fazer parte de uma história que começa com a contracultura dos anos 1960 e se estende até o presente. À vida de Arthur e daqueles com quem estabelece vínculos — o atormentado Dusk, a solitária Sylvia, a indecisa Tamara — mistura-se a de personagens reais que participaram do embate que levou à descriminalização do uso da maconha, fazendo deste um poderoso romance panorâmico. Cruzando história e ficção, com uma linguagem original e ousada, a meio caminho entre Brasil e Estados Unidos, Carol Bensimon compõe em O clube dos jardineiros de fumaça um brilhante retrato da geração hippie e de seu legado.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788554510404"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8554510402"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 301,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.7.7.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=S1Q6DwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=S1Q6DwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=S1Q6DwAAQBAJ&dq=intitle:O+clube+dos+jardineiros+de+fuma%C3%A7a+inauthor:Carol+Bensimon&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=S1Q6DwAAQBAJ&dq=intitle:O+clube+dos+jardineiros+de+fuma%C3%A7a+inauthor:Carol+Bensimon&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_clube_dos_jardineiros_de_fuma%C3%A7a.html?hl=&id=S1Q6DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=S1Q6DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Cruzando história e ficção, com uma linguagem original e ousada, a meio caminho entre Brasil e Estados Unidos, Carol Bensimon compõe em O clube dos jardineiros de fumaça um brilhante retrato da geração hippie e de seu legado."
+      }
+    }
+  ]
+}

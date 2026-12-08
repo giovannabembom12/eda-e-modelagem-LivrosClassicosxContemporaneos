@@ -1,0 +1,1686 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "ySk9EAAAQBAJ",
+      "etag": "rAzSq3jr4j4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ySk9EAAAQBAJ",
+      "volumeInfo": {
+        "title": "O Médico e o Monstro",
+        "authors": [
+          "Robert Louis Stevenson"
+        ],
+        "publisher": "Red Tapioca Entretenimento e Com Eireli",
+        "publishedDate": "2021-08-12",
+        "description": "Publicado pela primeira vez em 1886, O Médico e o Monstro é um clássico do autor escocês Robert Louis Stevenson que inspirou desde Vladimir Nabokov e Jorge Luís Borges até Stan Lee. A história se passa em Londres, no século XIX. O médico e pesquisador Henry Jekyll crê que bem e mal existam em todas as pessoas. Jekyll está determinado a provar sua teoria, que é criticada por quase todos que conhece, inclusive por Charles Emery, o pai de sua noiva Beatrix. Após trabalhar incansavelmente em seu laboratório, Jekyll elabora uma fórmula mas, não querendo colocar em risco a vida de ninguém, ele mesmo a bebe. Como resultado, seu lado demoníaco, uma personalidade que ele chama de Mr. Hyde, é revelado. Mas o pior ainda estava por vir.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786586026092"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6586026091"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 97,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ySk9EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ySk9EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ySk9EAAAQBAJ&printsec=frontcover&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=ySk9EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ySk9EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=ySk9EAAAQBAJ&rdid=book-ySk9EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_M%C3%A9dico_e_o_Monstro-sample-epub.acsm?id=ySk9EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_M%C3%A9dico_e_o_Monstro-sample-pdf.acsm?id=ySk9EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ySk9EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Publicado pela primeira vez em 1886, O Médico e o Monstro é um clássico do autor escocês Robert Louis Stevenson que inspirou desde Vladimir Nabokov e Jorge Luís Borges até Stan Lee."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "qjnnDwAAQBAJ",
+      "etag": "jtoooHuWjLE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qjnnDwAAQBAJ",
+      "volumeInfo": {
+        "title": "O Médico e o Monstro",
+        "subtitle": "O Estranho Caso do Dr. Jekyll e do Sr. Hyde",
+        "authors": [
+          "Robert Louis Stevenson"
+        ],
+        "publisher": "Via Leitura",
+        "publishedDate": "2020-05-26",
+        "description": "Misturando elementos de ficção científica e de horror, O Médico e o Monstro é uma das principais novelas góticas do século XIX. Publicado por Robert Louis Stevenson em 1886, o livro é considerado pelo autor de terror Stephen King um dos três grandes clássicos do gênero – ao lado de Drácula e de Frankenstein. O enredo tem início com a descoberta de que o respeitável médico Henry Jekyll deixou como único beneficiário de seu testamento o odioso senhor Hyde. Um ano depois, Hyde espanca um homem até a morte. Enquanto isso, Jekyll se isola cada vez mais em seu laboratório. O advogado Gabriel Utterson se empenhará, então, em descobrir a estranha relação que une esses homens. O Médico e o Monstro traz elementos inovadores ao gênero de horror, como o transtorno de dupla personalidade, por exemplo. Com referências aos assassinatos cometidos por Jack, o estripador, na Londres vitoriana, chegou a inspirar um novo termo no dicionário inglês: Jekyll and Hyde, como são chamadas as pessoas moralmente dúbias.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786587034195"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6587034195"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 102,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=qjnnDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=qjnnDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=qjnnDwAAQBAJ&printsec=frontcover&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=qjnnDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=qjnnDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 3.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=qjnnDwAAQBAJ&rdid=book-qjnnDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 3990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_M%C3%A9dico_e_o_Monstro-sample-epub.acsm?id=qjnnDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qjnnDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O advogado Gabriel Utterson se empenhará, então, em descobrir a estranha relação que une esses homens. O Médico e o Monstro traz elementos inovadores ao gênero de horror, como o transtorno de dupla personalidade, por exemplo."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "jsW2EQAAQBAJ",
+      "etag": "T1B8A/YJtT0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/jsW2EQAAQBAJ",
+      "volumeInfo": {
+        "title": "O MEDICO E O MONSTRO & OUTRAS HISTORIAS",
+        "authors": [
+          "Robert Louis Stevenson"
+        ],
+        "publisher": "Book One Editora Ltda",
+        "description": "O médico e o monstro é considerado um dos melhores livros da história, recordista em adaptação para teatro, cinema e televisão e, ao lado de Frankenstein e Drácula, um dos marcos iniciais do gênero de horror! Será que o ser humano tem dupla natureza – uma boa e a outra ruim – e convive internamente com ambas? Teríamos, então, um lado sombrio, que não costumamos revelar a todos? Neste caso, seria possível separar essas duas personalidades? Sr. Utterson, um advogado londrino, depara-se com a estranha figura do sr. Hyde enquanto faz um de seus passeios dominicais. Então, tenta entender o que aconteceu ao seu amigo e médico Henry Jekyll, que convalesce em uma cama e lhe entrega um misterioso testamento instruindo a passar todos os seus bens ao sr. Hyde, caso morra ou desapareça. Quando uma menina é pisoteada por Hyde, o advogado começa a achar que seu amigo talvez esteja sendo ameaçado por essa figura perversa. É aí que se desencadeia uma história de mistério envolvendo Henry Jekyll e o maligno Hyde. Pouco a pouco, Utterson fica obcecado pela ideia de libertar o doutor Jekyll da presença deste temível monstro. Porém, os acontecimentos vão mostrar a ele que nem tudo é como parece ser e que há algo muito sombrio a ser descoberto.... Autor do clássico A ilha do tesouro e considerado um dos grandes nomes da História da Literatura Mundial, Robert Louis Stevenson é um escritor que vale a pena ser redescoberto ou revisitado. Além de O médico e o monstro, neste livro você poderá conhecer também os contos O diamante do Rajá e O pavilhão nas dunas. Curiosidades sobre O médico e o monstro: − Desde sua primeira publicação em 1886, a história tornou-se um clássico instantâneo, vendendo 40 mil cópias nos primeiros seis meses. − A adaptação de O médico e monstro (1920), estrelada por John Barrymore, ainda na era do cinema mudo, foi o primeiro grande sucesso do gênero. − Em 1931 foi lançada uma segunda adaptação cinematográfica, agora falada, que se tornou um novo sucesso e deu o Oscar de Melhor Ator para Fredric March. − A história influenciou dezenas de outras narrativas e filmes, como Clube da luta, O homem invisível, Capitão Nemo, Van Helsing, e personagens de dupla personalidade, como Hulk, Fera (do universo X-Men) e Duas-Caras (do universo Batman). Também inspirou a HQ A Liga Extraordinária, de Alan Moore.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786587435121"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6587435122"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 261,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=jsW2EQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=jsW2EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=jsW2EQAAQBAJ&printsec=frontcover&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=jsW2EQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=jsW2EQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.79,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.79,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=jsW2EQAAQBAJ&rdid=book-jsW2EQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5790000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5790000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_MEDICO_E_O_MONSTRO_OUTRAS_HISTORIAS-sample-epub.acsm?id=jsW2EQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_MEDICO_E_O_MONSTRO_OUTRAS_HISTORIAS-sample-pdf.acsm?id=jsW2EQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=jsW2EQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Autor do clássico A ilha do tesouro e considerado um dos grandes nomes da História da Literatura Mundial, Robert Louis Stevenson é um escritor que vale a pena ser redescoberto ou revisitado."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "T3MqEAAAQBAJ",
+      "etag": "fGIdAsE4yrw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/T3MqEAAAQBAJ",
+      "volumeInfo": {
+        "title": "O médico e o monstro",
+        "subtitle": "Versão adaptada para neoleitores",
+        "authors": [
+          "Robert Louis Stevenson"
+        ],
+        "publisher": "L&PM Editores",
+        "publishedDate": "2021-04-22",
+        "description": "Este livro é uma versão adaptada para novos leitores! - Todo mundo tem um lado bom e um lado mau. \"O médico e o monstro\" conta como o Dr. Jekyll, um respeitado médico inglês, vai se afastando do convívio com os amigos, ao mesmo tempo em que começa a ficar sob a influência do assustador e misterioso Sr. Hyde. A partir do momento em que alguns crimes brutais passam a assustar os moradores da Londres, um amigo do Dr. Jekyll, o advogado Utterson, começa a suspeitar que algo muito estranho está acontecendo com o médico, e inicia sua própria investigação...",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556661681"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556661686"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 81,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=T3MqEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=T3MqEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=T3MqEAAAQBAJ&printsec=frontcover&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=T3MqEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=T3MqEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=T3MqEAAAQBAJ&rdid=book-T3MqEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_m%C3%A9dico_e_o_monstro-sample-epub.acsm?id=T3MqEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_m%C3%A9dico_e_o_monstro-sample-pdf.acsm?id=T3MqEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=T3MqEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;O médico e o monstro&quot; conta como o Dr. Jekyll, um respeitado médico inglês, vai se afastando do convívio com os amigos, ao mesmo tempo em que começa a ficar sob a influência do assustador e misterioso Sr. Hyde."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Z3zZDQAAQBAJ",
+      "etag": "ud46gaei9g0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Z3zZDQAAQBAJ",
+      "volumeInfo": {
+        "title": "O médico e o monstro",
+        "subtitle": "Ou o estranho caso de Dr Jekyll e Mr Hyde",
+        "authors": [
+          "Robert Louis Stevenson"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2016-12-30",
+        "description": "Robert Louis Stevenson escreveu em seis dias uma história que lhe veio de um pesadelo. Assim nasceu o clássico da literatura O médico e o monstro ou O estranho caso de Dr. Jekyll e Mr. Hyde. O livro é uma intrigante combinação entre história de terror e alegoria moral. É a luta de duas personalidades opostas — uma essencialmente boa e outra o puro mal — pelo controle de um homem. O suspense, a inteligência e o retrato sensível da natureza dupla do Dr. Jekyll revelam a habilidade e a originalidade do autor, e o poder de sua obra reverbera até os dias atuais. Essa nova tradução, feita por Ana Julia Perrotti-Garcia, é uma edição comemorativa do aniversário de 130 anos da publicação original",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501107084"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501107085"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 140,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.30.28.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Z3zZDQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Z3zZDQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Z3zZDQAAQBAJ&printsec=frontcover&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Z3zZDQAAQBAJ&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_m%C3%A9dico_e_o_monstro.html?hl=&id=Z3zZDQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_m%C3%A9dico_e_o_monstro-sample-epub.acsm?id=Z3zZDQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_m%C3%A9dico_e_o_monstro-sample-pdf.acsm?id=Z3zZDQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Z3zZDQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Robert Louis Stevenson escreveu em seis dias uma história que lhe veio de um pesadelo. Assim nasceu o clássico da literatura O médico e o monstro ou O estranho caso de Dr. Jekyll e Mr. Hyde."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "t87J0AEACAAJ",
+      "etag": "6A+6XguxnTA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/t87J0AEACAAJ",
+      "volumeInfo": {
+        "title": "O Médico e o Monstro",
+        "subtitle": "Edição de luxo",
+        "authors": [
+          "Robert Louis Stevenson"
+        ],
+        "publishedDate": "2024-09-06",
+        "description": "Edição de luxo em capa dura, com ilustrações e conteúdos inéditos. Entre eles, o conto Markheim, o prefácio de Nífrido e Evezel do Quarto dos Gêmeos, e um ensaio de H.P Lovecraft sobre o terror. Descubra o fascinante universo e os paradoxos da dualidade humana retratados com a maestria de Robert Louis Stevenson. Nesta edição, o suspense ganha ilustrações noir exclusivas e se entrelaça com a reflexão filosófica, através das páginas de O Médico e o Monstro e Markheim , obras de referência para entender o nascimento do terror contemporâneo. Prepare-se para uma jornada literária que desafia as convenções e explora os abismos da alma humana, nesta edição perfeita para sua coleção de clássicos.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8594484488"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788594484482"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=t87J0AEACAAJ&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=t87J0AEACAAJ&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_M%C3%A9dico_e_o_Monstro.html?hl=&id=t87J0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=t87J0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Nesta edição, o suspense ganha ilustrações noir exclusivas e se entrelaça com a reflexão filosófica, através das páginas de O Médico e o Monstro e Markheim, obras de referência para entender o nascimento do terror contemporâneo."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FRU-EAAAQBAJ",
+      "etag": "CPwDumqYWhE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FRU-EAAAQBAJ",
+      "volumeInfo": {
+        "title": "O médico e o monstro & outras histórias",
+        "authors": [
+          "Robert Louis Stevenson"
+        ],
+        "publisher": "Book One Editora Ltda",
+        "publishedDate": "2021-02-22",
+        "description": "Será que o ser humano tem dupla natureza – uma boa e a outra ruim – e convive internamente com ambas? Teríamos, então, um lado sombrio, que não costumamos revelar a todos? Neste caso, seria possível separar essas duas personalidades? Sr. Utterson, um advogado londrino, depara-se com a estranha figura do sr. Hyde enquanto faz um de seus passeios dominicais. Então, tenta entender o que aconteceu ao seu amigo e médico Henry Jekyll, que convalesce em uma cama e lhe entrega um misterioso testamento instruindo a passar todos os seus bens ao sr. Hyde, caso morra ou desapareça. Quando uma menina é pisoteada por Hyde, o advogado começa a achar que seu amigo talvez esteja sendo ameaçado por essa figura perversa. É aí que se desencadeia uma história de mistério envolvendo Henry Jekyll e o maligno Hyde. Pouco a pouco, Utterson fica obcecado pela ideia de libertar o doutor Jekyll da presença deste temível monstro. Porém, os acontecimentos vão mostrar a ele que nem tudo é como parece ser e que há algo muito sombrio a ser descoberto.... Autor do clássico A ilha do tesouro e considerado um dos grandes nomes da História da Literatura Mundial, Robert Louis Stevenson é um escritor que vale a pena ser redescoberto ou revisitado. Além de O médico e o monstro, neste livro você poderá conhecer também os contos O diamante do Rajá e O pavilhão nas dunas. Curiosidades sobre O médico e o monstro: - Desde sua primeira publicação em 1886, a história tornou-se um clássico instantâneo, vendendo 40 mil cópias nos primeiros seis meses. - A adaptação de O médico e monstro (1920), estrelada por John Barrymore, ainda na era do cinema mudo, foi o primeiro grande sucesso do gênero. - Em 1931 foi lançada uma segunda adaptação cinematográfica, agora falada, que se tornou um novo sucesso e deu o Oscar de Melhor Ator para Fredric March. - A história influenciou dezenas de outras narrativas e filmes, como Clube da luta, O homem invisível, Capitão Nemo, Van Helsing, e personagens de dupla personalidade, como Hulk, Fera (do universo X-Men) e Duas-Caras (do universo Batman). Também inspirou a HQ A Liga Extraordinária, de Alan Moore. Sobre o autor: Robert Louis Stevenson nasceu em Edimburgo, na Escócia, em 1850. Cursou faculdade de Direito, mas se dedicou completamente à carreira de escritor. Mesmo tendo falecido jovem, aos 44 anos de idade, deixou uma extensa obra literária que inclui clássicos como A ilha do tesouro, O médico e o monstro, As novas mil e uma noites, As aventuras de David Balfour, entre outros.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786587435138"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6587435130"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 261,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=FRU-EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=FRU-EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=FRU-EAAAQBAJ&printsec=frontcover&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&cd=7&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=FRU-EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=FRU-EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=FRU-EAAAQBAJ&rdid=book-FRU-EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_m%C3%A9dico_e_o_monstro_outras_hist%C3%B3rias-sample-epub.acsm?id=FRU-EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_m%C3%A9dico_e_o_monstro_outras_hist%C3%B3rias-sample-pdf.acsm?id=FRU-EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FRU-EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Também inspirou a HQ A Liga Extraordinária, de Alan Moore. Sobre o autor: Robert Louis Stevenson nasceu em Edimburgo, na Escócia, em 1850. Cursou faculdade de Direito, mas se dedicou completamente à carreira de escritor."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "2SO1EAAAQBAJ",
+      "etag": "lzyScSP6guU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2SO1EAAAQBAJ",
+      "volumeInfo": {
+        "title": "O médico e o monstro (ou O estranho caso de Dr. Jekyll e Sr. Hyde)",
+        "authors": [
+          "Robert Louis Stevenson"
+        ],
+        "publisher": "Autêntica Editora",
+        "publishedDate": "2023-05-10",
+        "description": "Graças a uma substância química que inventou, o Dr. Jekyll consegue se desdobrar: quando quer, pode ser um ou outro de seus dois \"eus\". E mergulha nessa estranha e inquietante experiência. Mas ele deve tomar muito cuidado para que ninguém perceba que o médico, excelente homem, de físico agradável, se transforma, em alguns momentos, em um monstro hediondo, Edward Hyde, o qual, à noite, nos quarteirões mais sórdidos de Londres, ataca crianças e velhos... O que terá acontecido ao Dr. Jekyll? O honrado médico parece submetido à influência do misterioso Mr. Hyde, homem grosseiro e violento a quem ele, em testamento, deixa sua fortuna. Quando Hyde é acusado de assassinato, os amigos do médico decidem agir: é preciso tirar o célebre Dr. Jekyll das garras desse ser demoníaco antes que seja tarde. Uma das histórias clássicas de terror e mistério mais impressionantes entre os clássicos da literatura universal, O médico e o monstro nos leva a refletir profundamente sobre o bem e o mal que coexistem em cada ser humano e que, exacerbados, podem gerar maravilhas ou trazer para perto o horror e o absurdo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559280780"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6559280780"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 113,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=2SO1EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=2SO1EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=2SO1EAAAQBAJ&printsec=frontcover&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&cd=8&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=2SO1EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=2SO1EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=2SO1EAAAQBAJ&rdid=book-2SO1EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_m%C3%A9dico_e_o_monstro_ou_O_estranho_caso-sample-epub.acsm?id=2SO1EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_m%C3%A9dico_e_o_monstro_ou_O_estranho_caso-sample-pdf.acsm?id=2SO1EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2SO1EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Graças a uma substância química que inventou, o Dr. Jekyll consegue se desdobrar: quando quer, pode ser um ou outro de seus dois &quot;eus&quot;."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "rparBwAAQBAJ",
+      "etag": "aMjaLa8Fhx4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/rparBwAAQBAJ",
+      "volumeInfo": {
+        "title": "O médico e o monstro",
+        "subtitle": "O estranho caso do dr. Jekyll e sr. Hyde",
+        "authors": [
+          "Robert Louis Stevenson"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2015-03-04",
+        "description": "Um médico que faz experimentos no próprio corpo buscando entender as contradições da alma é o mote desse clássico do horror. Poucos clássicos da literatura são tão conhecidos e adorados como O médico e o monstro. Escrito quando o autor tinha trinta e cinco anos de idade, em 1885, o romance foi um sucesso imediato de público e inseriu Robert Louis Stevenson no grupo seleto dos grandes escritores da literatura universal. Ao narrar as experiências de um médico que, numa \"noite maldita\", tomou uma poção fumegante de coloração avermelhada e descobriu \"a dualidade absoluta e primordial do homem\", o autor escocês criou uma história de suspense e horror, em que o perigo iminente não está do lado de fora, mas do lado de dentro, na parte obscura da alma. Esta edição, além de uma introdução de Robert Mighall, Ph. D. em ficção gótica e ciência médico-legal vitoriana na Universidade de Wales, conta com um prefácio do escritor Luiz Alfredo Garcia-Roza, que define o romance como \"um dos mais perfeitos e provavelmente o mais famoso romance de mistério da literatura de língua inglesa\".",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543803166"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8543803160"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 121,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4.5,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.9.11.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=rparBwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=rparBwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=rparBwAAQBAJ&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=rparBwAAQBAJ&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_m%C3%A9dico_e_o_monstro.html?hl=&id=rparBwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=rparBwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Um médico que faz experimentos no próprio corpo buscando entender as contradições da alma é o mote desse clássico do horror. Poucos clássicos da literatura são tão conhecidos e adorados como O médico e o monstro."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xYSTswEACAAJ",
+      "etag": "zjTynOTTS78",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xYSTswEACAAJ",
+      "volumeInfo": {
+        "title": "O médico e o monstro",
+        "authors": [
+          "Robert Louis Stevenson"
+        ],
+        "publishedDate": "1971",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8510065837"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788510065832"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 149,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=xYSTswEACAAJ&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=xYSTswEACAAJ&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_m%C3%A9dico_e_o_monstro.html?hl=&id=xYSTswEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xYSTswEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "2SeEEAAAQBAJ",
+      "etag": "RYkohijcJQM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2SeEEAAAQBAJ",
+      "volumeInfo": {
+        "title": "O Medico E O Monstro",
+        "authors": [
+          "Robert Louis Stevenson"
+        ],
+        "publisher": "Clube de Autores",
+        "publishedDate": "2018-02-16",
+        "description": "O médico e o monstro Seria possível sintetizar a parcela de maldade que nos compõe e nos livrar dela, nos tornando seres inteiramente bons? E caso fosse possível, seria desejável? O médico e o monstro narra a história de um homem respeitado, cujas relações com um personagem sórdido, de aparência grotesca, faz com que seus amigos desconfiem de que ele está sendo vítima de chantagem. Empenhados em ajudá-lo a libertar-se desse suposto explorador, começam a investigar os vínculos entre os dois homens. A psicanálise reafirmaria as ideias propostas no livro, mostrando a presença irrefutável, em cada um de nós, de um Mr. Hyde mau, deformado, inescrupuloso e vingativo, e de um Dr. Jekyll bom, agradável, virtuoso e humano.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "EAN:3410002501332"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 50,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=2SeEEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=2SeEEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=2SeEEAAAQBAJ&pg=PP1&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&cd=11&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=2SeEEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=2SeEEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3.94,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 3.94,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=2SeEEAAAQBAJ&rdid=book-2SeEEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3940000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 3940000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_Medico_E_O_Monstro-sample-pdf.acsm?id=2SeEEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2SeEEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Robert \u003cb\u003eLouis Stevenson\u003c/b\u003e. O \u003cb\u003eMedico e o Monstro\u003c/b\u003e Robert \u003cb\u003eLouis Stevenson\u003c/b\u003e Capa/Arte: CIA Arte Autor: Robert \u003cb\u003eLouis Stevenson\u003c/b\u003e Edição: Clássicos Editora Front Cover."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "yYTeEAAAQBAJ",
+      "etag": "HXphyvj4kAI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yYTeEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Quando Dr. Jekyll and Mr. Hyde encontram O Médico e o Monstro",
+        "subtitle": "Edição bilíngue com tradução comentada",
+        "authors": [
+          "Robert Louis Stevenson",
+          "Ana Julia Perrotti-Garcia",
+          "August Nemo"
+        ],
+        "publisher": "Tacet Books",
+        "publishedDate": "2023-11-17",
+        "description": "Nesta edição especial, bilíngue e comentada, convidamos você a mergulhar na história de \"Dr. Jekyll and Mr. Hyde\" como nunca antes. Com a cuidadosa tradução de Ana Julia Perrotti-Garcia, esta jornada literária revelará os segredos deste clássico de Robert Louis Stevenson. Este livro é o resultado da pesquisa de Ana Julia no programa de pós-graduação da Universidade de São Paulo. A obra trata das dificuldades que os tradutores enfrentam ao lidar com as complexidades da língua, dialeto e referências culturais, religiosas, psicológicas, médicas e históricas desta obra. Quando Dr. Jekyll and Mr. Hyde encontram O Médico e o Monstro é uma oportunidade única de explorar a profundidade e a complexidade desta obra-prima de Stevenson sob uma nova luz. \"O Médico e o Mostro de Stevenson é um texto curto, com um fascínio infinito.\" - Richard Dury, professor de língua e literatura da Universidade de Bergamo (Itália), especialista em Stevenson e fundador do RLS Website.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786589575634"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6589575630"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 336,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=yYTeEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=yYTeEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=yYTeEAAAQBAJ&pg=PP296&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&cd=12&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=yYTeEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=yYTeEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=yYTeEAAAQBAJ&rdid=book-yYTeEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Quando_Dr_Jekyll_and_Mr_Hyde_encontram_O-sample-epub.acsm?id=yYTeEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Quando_Dr_Jekyll_and_Mr_Hyde_encontram_O-sample-pdf.acsm?id=yYTeEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yYTeEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Edição bilíngue com tradução comentada Robert \u003cb\u003eLouis Stevenson\u003c/b\u003e, Ana Julia Perrotti-Garcia, August Nemo. NABOKOV ... \u003cb\u003eMonstro\u003c/b\u003e, Frankenstein \u003cb\u003ee\u003c/b\u003e Drácula (quadrinhos) Coleção Clássicos da Literatura. Tradução Clene Salles, Isney Savoy&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "sNhBCwAAQBAJ",
+      "etag": "8cDa49SXpLY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/sNhBCwAAQBAJ",
+      "volumeInfo": {
+        "title": "O estranho caso do Doutor Jekyll e do Senhor Hyde: The strange case of Dr. Jekyll and Mr. Hyde",
+        "subtitle": "Edição bilíngue português - inglês",
+        "authors": [
+          "Robert Louis Stevenson"
+        ],
+        "publisher": "Editora Landmark LTDA",
+        "publishedDate": "2012-01-01",
+        "description": "Escrito em 1886 pelo escocês Robert Louis Stevenson, o clássico conta a história de Gabriel Utterson, um advogado que acompanha os horrores acontecidos em Londres no final do século 19 por um misterioso homem que comete crimes e provoca a polícia metropolitana. O clima sombrio da capital inglesa contorna a história e dá o tom de mistério, pois mesmo durante o dia, a nevoa deixa a cidade escura, transformando os transeuntes em vultos fantasmagóricos. O contexto histórico do país também é transcrito na trama: avanço nas pesquisas e experimentos científicos, êxodo rural devido a Revolução Industrial que ali se instalara, contraste econômico, centro urbano em estado de caos, fumaça, poluição e aumento dos índices criminais, motivo pelo qual em 1829 foi criada a Scotland Yard, considerado por muitos, sua primeira citação na literatura. Pode-se afirmar que em meio a esta conjuntura, o lado tenebroso da sociedade vitoriana e a dualidade do homem foram discutidas na obra prima de STEVENSON, O ESTRANHO CASO DO DOUTOR JEKYLL E DO SENHOR HYDE, publicado com nova tradução e em edição bilíngue. A questão de todos terem em si o bem, cristalizado em condutas corretas e morais, e o mal, quando as convenções sociais são abstraídas e atos condenáveis são cometidos, é um tema atual e aplicável em diversos setores da vida, talvez seja este um dos motivos que torna O ESTRANHO CASO DO DR. JEKYLL E DO SENHOR HYDE um clássico imortal da literatura, afinal, quantas vezes nos deparamos com várias faces de uma mesma pessoa? A respeito do tema, o médico e escritor inglês Theodore Dalrymple afirma: \"mesmo pessoas iletradas, que nunca leram um livro em suas vidas, fazem uso de Jekyll e Hyde enquanto metáfora\".",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788588781696"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8588781697"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 179,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=sNhBCwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=sNhBCwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=sNhBCwAAQBAJ&pg=PT165&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&cd=13&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=sNhBCwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=sNhBCwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=sNhBCwAAQBAJ&rdid=book-sNhBCwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_estranho_caso_do_Doutor_Jekyll_e_do_Se-sample-epub.acsm?id=sNhBCwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_estranho_caso_do_Doutor_Jekyll_e_do_Se-sample-pdf.acsm?id=sNhBCwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=sNhBCwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Edição bilíngue português - inglês Robert \u003cb\u003eLouis Stevenson\u003c/b\u003e. ROBERT \u003cb\u003eLOUIS\u003c/b\u003e BALFOUR \u003cb\u003eSTEVENSON\u003c/b\u003e Nasceu em 13 de novembro de ... \u003cb\u003eMédico e o Monstro\u003c/b\u003e &quot; , que se tornou um dos clássicos mais adaptado para o cinema , teatro \u003cb\u003ee\u003c/b\u003e televisão . Além&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "JKWTQgAACAAJ",
+      "etag": "j77l5lf+B70",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/JKWTQgAACAAJ",
+      "volumeInfo": {
+        "title": "O médico e o monstro",
+        "subtitle": "o estranho caso do Dr. Jekyll e do Sr. Hyde",
+        "authors": [
+          "Robert Louis Stevenson",
+          "Ana Carolina Vieira Rodriguez"
+        ],
+        "publishedDate": "2003",
+        "description": "O livro 'O médico e o monstro' narra a história de um médico em conflito com sua outra personalidade, e nos deixa a pergunta de se não seria bom se pudéssemos separar as nossas diferentes personalidades para vivê-las mais intensamente.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8533906161"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788533906167"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 32,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=JKWTQgAACAAJ&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=JKWTQgAACAAJ&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_m%C3%A9dico_e_o_monstro.html?hl=&id=JKWTQgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=JKWTQgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "e3D4zwEACAAJ",
+      "etag": "lbvIhoDfa5A",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/e3D4zwEACAAJ",
+      "volumeInfo": {
+        "title": "O médico e o monstro - Boxe Mestres do Terror",
+        "authors": [
+          "Robert Louis Stevenson"
+        ],
+        "publishedDate": "2015-12",
+        "description": "Dr. Jekyll é um renomado médico em Londres. Homem de posses, consegue conciliar seu trabalho diário com seus experimentos científicos, através dos quais busca realizar um desejo secreto. Sua determinação se baseia em uma única convicção: “O homem não é verdadeiramente um ser, mas dois.” Enfim, dr. Jekyll cria uma poção que o permite liberar seu lado mais vil. Na personalidade de Mr. Hyde, as atitudes mais violentas são tomadas, deixando para o médico a integridade dos bons atos. Mas um desfecho surpreendente põe em xeque a aparente liberdade e o controle do médico.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8520934854"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788520934852"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=e3D4zwEACAAJ&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=e3D4zwEACAAJ&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_m%C3%A9dico_e_o_monstro_Boxe_Mestres_do_Te.html?hl=&id=e3D4zwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=e3D4zwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O Médico e o Monstro é um mergulho profundo na psique humana, onde as sombras e luzes da alma entram em conflito, em uma batalha que pode mudar vidas para sempre."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Ca5N0AEACAAJ",
+      "etag": "BHKp0YD6/t8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Ca5N0AEACAAJ",
+      "volumeInfo": {
+        "title": "Quando Dr. Jekyll and Mr. Hyde encontram O Médico e o Monst",
+        "authors": [
+          "Ana Julia Perrotti-Garcia",
+          "Robert Louis Stevenson"
+        ],
+        "publishedDate": "2023-10-19",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6589575622"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786589575627"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Ca5N0AEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Ca5N0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Ca5N0AEACAAJ&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Ca5N0AEACAAJ&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Quando_Dr_Jekyll_and_Mr_Hyde_encontram_O.html?hl=&id=Ca5N0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Ca5N0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O Médico e o Mostro de Stevenson é um texto curto, com um fascínio infinito. Richard Dury, professor de língua e literatura da Universidade de Bergamo (Itália), especialista em Stevenson e fundador do RLS Website."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "jB3_DwAAQBAJ",
+      "etag": "f8f8FxFz/KM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/jB3_DwAAQBAJ",
+      "volumeInfo": {
+        "title": "O CLUBE DOS SUICIDAS - Stevenson",
+        "authors": [
+          "Robert Louis Stevenson"
+        ],
+        "publisher": "LeBooks Editora ",
+        "publishedDate": "2020-09-23",
+        "description": "Robert Louis Stevenson (1850 - 1894) foi um poeta, contista e romancista escocês e suas obras refletiram sua personalidade viajante e aventureira atraindo leitores de todas as idades. Autor de obras inesquecíveis como A Ilha do Tesouro e O Médico e o Monstro, Stevenson é um grande contador de histórias. Daquelas que agarram o leitor até o último ponto final. Em O Clube dos Suicidas, (1878) são narradas quatro histórias, três das quais vividas pelo príncipe Florizel e seu fiel confidente Coronel Geraldine e que se ligam através dos fatos formando uma grande aventura que promete prender o leitor com um brilhante enredo e suas inúmeras reviravoltas.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786587921648"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6587921647"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 154,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.8.8.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=jB3_DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=jB3_DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=jB3_DwAAQBAJ&printsec=frontcover&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&cd=17&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=jB3_DwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=jB3_DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.9,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.9,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=jB3_DwAAQBAJ&rdid=book-jB3_DwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1900000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1900000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_CLUBE_DOS_SUICIDAS_Stevenson-sample-epub.acsm?id=jB3_DwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_CLUBE_DOS_SUICIDAS_Stevenson-sample-pdf.acsm?id=jB3_DwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=jB3_DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Robert Louis Stevenson (1850 - 1894) foi um poeta, contista e romancista escocês e suas obras refletiram sua personalidade viajante e aventureira atraindo leitores de todas as idades."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "T96ikQEACAAJ",
+      "etag": "V28YRlAJo2c",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/T96ikQEACAAJ",
+      "volumeInfo": {
+        "title": "O medico e o monstro",
+        "subtitle": "o estranho caso do Dr. JeKyll e Mr. Hyde",
+        "authors": [
+          "Edla van Steen",
+          "Robert Louis Stevenson"
+        ],
+        "publishedDate": "1988",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8526210467"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788526210462"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 82,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=T96ikQEACAAJ&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=T96ikQEACAAJ&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_medico_e_o_monstro.html?hl=&id=T96ikQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=T96ikQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "R_AdAAAAMAAJ",
+      "etag": "fCP+9DKoTMU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/R_AdAAAAMAAJ",
+      "volumeInfo": {
+        "title": "The Novels and Tales of Robert Louis Stevenson: The merry men and other tales and fables. Strange case of Dr. Jeckyll and Mr. Hyde",
+        "authors": [
+          "Robert Louis Stevenson"
+        ],
+        "publishedDate": "1911",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "NYPL:33433076052574"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 398,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.10.12.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=R_AdAAAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=R_AdAAAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=R_AdAAAAMAAJ&printsec=frontcover&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&cd=19&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=R_AdAAAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=R_AdAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=R_AdAAAAMAAJ&rdid=book-R_AdAAAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/The_Novels_and_Tales_of_Robert_Louis_Ste.epub?id=R_AdAAAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=R_AdAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "jB3_DwAAQBAJ",
+      "etag": "5aOg2G/0jNo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/jB3_DwAAQBAJ",
+      "volumeInfo": {
+        "title": "O CLUBE DOS SUICIDAS - Stevenson",
+        "authors": [
+          "Robert Louis Stevenson"
+        ],
+        "publisher": "LeBooks Editora ",
+        "publishedDate": "2020-09-23",
+        "description": "Robert Louis Stevenson (1850 - 1894) foi um poeta, contista e romancista escocês e suas obras refletiram sua personalidade viajante e aventureira atraindo leitores de todas as idades. Autor de obras inesquecíveis como A Ilha do Tesouro e O Médico e o Monstro, Stevenson é um grande contador de histórias. Daquelas que agarram o leitor até o último ponto final. Em O Clube dos Suicidas, (1878) são narradas quatro histórias, três das quais vividas pelo príncipe Florizel e seu fiel confidente Coronel Geraldine e que se ligam através dos fatos formando uma grande aventura que promete prender o leitor com um brilhante enredo e suas inúmeras reviravoltas.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786587921648"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6587921647"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 154,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.8.8.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=jB3_DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=jB3_DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=jB3_DwAAQBAJ&pg=PT4&dq=intitle:O+m%C3%A9dico+e+o+monstro+inauthor:Robert+Louis+Stevenson&hl=&cd=20&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=jB3_DwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=jB3_DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.9,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.9,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=jB3_DwAAQBAJ&rdid=book-jB3_DwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1900000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1900000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_CLUBE_DOS_SUICIDAS_Stevenson-sample-epub.acsm?id=jB3_DwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_CLUBE_DOS_SUICIDAS_Stevenson-sample-pdf.acsm?id=jB3_DwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=jB3_DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003ee\u003c/b\u003e, em 1880, os dois se casaram. Entre 1880 \u003cb\u003ee\u003c/b\u003e 1887, o casal perambulou pela Inglaterra junto com os filhos de Fanny, período em que \u003cb\u003eStevenson\u003c/b\u003e escreveu suas obras mais conhecidas, A ilha do tesouro \u003cb\u003ee\u003c/b\u003e O \u003cb\u003emédico e o monstro\u003c/b\u003e. Depois da morte&nbsp;..."
+      }
+    }
+  ]
+}

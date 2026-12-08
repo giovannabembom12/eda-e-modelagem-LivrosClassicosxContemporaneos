@@ -1,0 +1,1302 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "j5U6AQAAMAAJ",
+      "etag": "DYCSNFIVu6U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/j5U6AQAAMAAJ",
+      "volumeInfo": {
+        "title": "Cidades mortas",
+        "subtitle": "Contos e impressões",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1920",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "CORNELL:31924021233097"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 252,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.7.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=j5U6AQAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=j5U6AQAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=j5U6AQAAMAAJ&printsec=frontcover&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=j5U6AQAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=j5U6AQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=j5U6AQAAMAAJ&rdid=book-j5U6AQAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Cidades_mortas.epub?id=j5U6AQAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=j5U6AQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "MQo6vwEACAAJ",
+      "etag": "flWVCrpIuw0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/MQo6vwEACAAJ",
+      "volumeInfo": {
+        "title": "Cidades mortas",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1974",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1071201775"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 166,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=MQo6vwEACAAJ&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=MQo6vwEACAAJ&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Cidades_mortas.html?hl=&id=MQo6vwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=MQo6vwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8G2Tmsk6wUMC",
+      "etag": "JBBDlwSgLwE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8G2Tmsk6wUMC",
+      "volumeInfo": {
+        "title": "Cidades Mortas",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publisher": "Globo Livros",
+        "publishedDate": "1923-01-01",
+        "description": "Cidades mortas, publicado em 1919, reúne 25 contos, entre escritos de juventude e textos posteriores. Neles, Monteiro Lobato retrata de forma crítica e bem-humorada, os costumes provincianos dos povoados do interior do Brasil onde o poder é invariavelmente dividido entre o coronel fanfarrão e o vigário que faz acrósticos em latim. Depois da prosperidade promovida pela onda verde dos cafezais, só resta a esses lugarejos decadentes a nostalgia das grandezas de outrora: “Ali tudo foi, nada é. Não se conjugam verbos nos presente. Tudo é pretérito”. Assim se refere Monteiro Lobato a essas cidades no conto de abertura do livro.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525049919"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525049913"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 119,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=8G2Tmsk6wUMC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=8G2Tmsk6wUMC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=8G2Tmsk6wUMC&printsec=frontcover&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=8G2Tmsk6wUMC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=8G2Tmsk6wUMC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=8G2Tmsk6wUMC&rdid=book-8G2Tmsk6wUMC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Cidades_Mortas-sample-epub.acsm?id=8G2Tmsk6wUMC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Cidades_Mortas-sample-pdf.acsm?id=8G2Tmsk6wUMC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8G2Tmsk6wUMC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Cidades mortas, publicado em 1919, reúne 25 contos, entre escritos de juventude e textos posteriores."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "AlvpzgEACAAJ",
+      "etag": "5I6m/7Q3JF8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/AlvpzgEACAAJ",
+      "volumeInfo": {
+        "title": "Cidades mortas",
+        "subtitle": "(contos e impressões) 15 milheiro",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1923",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "LCCN:30007164"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 259,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=AlvpzgEACAAJ&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=AlvpzgEACAAJ&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Cidades_mortas.html?hl=&id=AlvpzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=AlvpzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "lU86QwAACAAJ",
+      "etag": "l3f4LfVrHQw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lU86QwAACAAJ",
+      "volumeInfo": {
+        "title": "Obras completas de Monteiro Lobato",
+        "subtitle": "Literatura geral. Cidades mortas",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1976",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:311837691"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=lU86QwAACAAJ&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=lU86QwAACAAJ&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_completas_de_Monteiro_Lobato.html?hl=&id=lU86QwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lU86QwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "OKDYHAAACAAJ",
+      "etag": "gqF9Rurmtk8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/OKDYHAAACAAJ",
+      "volumeInfo": {
+        "title": "Obras completas",
+        "subtitle": "v.2 - Cidades mortas",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publishedDate": "1946",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:46753723"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=OKDYHAAACAAJ&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=OKDYHAAACAAJ&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_completas.html?hl=&id=OKDYHAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=OKDYHAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "W97uAAAAMAAJ",
+      "etag": "Eo5G15jbYR0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/W97uAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Cidades mortas",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1946",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "IND:30000006711919"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 296,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "3.6.5.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=W97uAAAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=W97uAAAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=W97uAAAAMAAJ&printsec=frontcover&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&cd=7&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=W97uAAAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=W97uAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=W97uAAAAMAAJ&rdid=book-W97uAAAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Cidades_mortas.epub?id=W97uAAAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=W97uAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7qyapwAACAAJ",
+      "etag": "i2R9rnk5x2U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7qyapwAACAAJ",
+      "volumeInfo": {
+        "title": "Obras completas de Monteiro Lobato: Urupês. 2. Cidades mortas. 3. Negrinha. 4. Idéias de Jéca Tatu. 5. A Onda verde e o presidente negro. 6. Na Antevéspera. 7. O Escândalo do petróleo e ferro. 8. Mr. Slang e o Brasil e problema vital. 9. América. 10. Mundo da lua e miscelânea. 11, 12. A Barca de Gleyre, tomo 1-2. 13. Prefácios e entrevistas. 14. Literatura do Minarete. 15. Conferências, artigos e crônicas. 16, 17. Cartas escolhidas, tomo 1-2. 18. Cartas de amor",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1964",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:33027530"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=7qyapwAACAAJ&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=7qyapwAACAAJ&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_completas_de_Monteiro_Lobato_Urup.html?hl=&id=7qyapwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7qyapwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "v1ykEAAAQBAJ",
+      "etag": "fcE7UL0wr2Q",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/v1ykEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Cidades mortas – Conto",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publisher": "Biblioteca Azul ",
+        "description": "Em um texto clássico, Monteiro Lobato descreve o abandono em que ficaram as cidades do Vale do Paraíba paulista após a passagem do ciclo do café. Lamenta a falta de cuidados com a terra, exaurida pelas sucessivas plantações cafeeiras e sem a recomposição necessária para que se mantivesse fértil ao cultivo. A narrativa é construída de modo a criar, constantemente, imagens de desalento e decadência.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525068163"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525068160"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 10,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=v1ykEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=v1ykEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=v1ykEAAAQBAJ&printsec=frontcover&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&cd=9&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=v1ykEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=v1ykEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=v1ykEAAAQBAJ&rdid=book-v1ykEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Cidades_mortas_Conto-sample-epub.acsm?id=v1ykEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Cidades_mortas_Conto-sample-pdf.acsm?id=v1ykEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=v1ykEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em um texto clássico, Monteiro Lobato descreve o abandono em que ficaram as cidades do Vale do Paraíba paulista após a passagem do ciclo do café."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "PJ_T0AEACAAJ",
+      "etag": "Fk1b+g57hME",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/PJ_T0AEACAAJ",
+      "volumeInfo": {
+        "title": "Cidades mortas e outros contos",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publisher": "BOD GmbH DE",
+        "publishedDate": "2019-08-15",
+        "description": "Lobato apresenta a decadência socioeconômica das pequenas cidades do Vale do Paraíba, quando houve a queda da produção de café. Critica os habitantes dessas pequenas cidades que são soberbos, o desprezo pela honestidade e a exploração de trabalhadores. Denuncia a realidade econômica e política apresentando em cada personagens típicos encontrados na sociedade. Também faz duras críticas à literatura marasmática e cita o nome dos escritores Alberto de Oliveira e Bernardo Guimarães.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8594318685"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788594318688"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=PJ_T0AEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=PJ_T0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=PJ_T0AEACAAJ&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=PJ_T0AEACAAJ&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Cidades_mortas_e_outros_contos.html?hl=&id=PJ_T0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=PJ_T0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "wHVVAAAAMAAJ",
+      "etag": "ipFexgGvqmA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wHVVAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Urupês. v. 2. Cidades mortas. v. 3. Negrinha. v. 4. Idéas de Jéca Tatú. v. 5. A onda verde. O presidente negro. v. 6. Na antevespera. v. 7. O escandalo do petroleo. Ferro. v. 8. Mr. Slang e o Brasil. Problema vital. v. 9. America. v. 10. Mundo da lua. Miscelanea. v. 11-12. A barca de Gleyre; quarenta anos de correspondencia literaria entre Monteiro Lobato e Godofredo Rangel. v. 13. Prefacios e entrevistas",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1946",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173023936443"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 330,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.8.5.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=wHVVAAAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=wHVVAAAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=wHVVAAAAMAAJ&printsec=frontcover&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&cd=11&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=wHVVAAAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=wHVVAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=wHVVAAAAMAAJ&rdid=book-wHVVAAAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Urup%C3%AAs_v_2_Cidades_mortas_v_3_Negrinha.epub?id=wHVVAAAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wHVVAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "wpEtAAAAYAAJ",
+      "etag": "SH60lxCFaYY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wpEtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "pt.2]. Cidades mortas. pt.3. Negrinha. pt.4. O macaco que se fez homen",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1948",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059172102898593"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 308,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.2.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=wpEtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=wpEtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=wpEtAAAAYAAJ&printsec=frontcover&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&cd=12&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=wpEtAAAAYAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=wpEtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=wpEtAAAAYAAJ&rdid=book-wpEtAAAAYAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/pt_2_Cidades_mortas_pt_3_Negrinha_pt_4_O.epub?id=wpEtAAAAYAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wpEtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "mYUfAAAAMAAJ",
+      "etag": "7j5RbnEm2Ng",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mYUfAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Contos leves",
+        "subtitle": "Cidades mortas, Negrinha e Macaco que se fez homem",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1941",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015027636532"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 328,
+        "printType": "BOOK",
+        "categories": [
+          "Short stories"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.18.10.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=mYUfAAAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=mYUfAAAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=mYUfAAAAMAAJ&printsec=frontcover&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&cd=13&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=mYUfAAAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=mYUfAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=mYUfAAAAMAAJ&rdid=book-mYUfAAAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Contos_leves.epub?id=mYUfAAAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mYUfAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FZPs0QEACAAJ",
+      "etag": "+TgVisihXZY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FZPs0QEACAAJ",
+      "volumeInfo": {
+        "title": "Cidades mortas e Negrinha",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1964",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1351432"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=FZPs0QEACAAJ&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=FZPs0QEACAAJ&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Cidades_mortas_e_Negrinha.html?hl=&id=FZPs0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FZPs0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "MGtKnQEACAAJ",
+      "etag": "OxMM9OK0Jjo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/MGtKnQEACAAJ",
+      "volumeInfo": {
+        "title": "Contos leves",
+        "subtitle": "(cidades mortas e outros)",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1935",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:254336881"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 247,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=MGtKnQEACAAJ&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=MGtKnQEACAAJ&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Contos_leves.html?hl=&id=MGtKnQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=MGtKnQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "lxoFHAAACAAJ",
+      "etag": "ogrs+kiZI9k",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lxoFHAAACAAJ",
+      "volumeInfo": {
+        "title": "Contes leves",
+        "subtitle": "(Cidades mortas e outros)",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1935",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "LCCN:40001547"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 247,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=lxoFHAAACAAJ&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=lxoFHAAACAAJ&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Contes_leves.html?hl=&id=lxoFHAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lxoFHAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ePJOswEACAAJ",
+      "etag": "S0hLJAJFNQ0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ePJOswEACAAJ",
+      "volumeInfo": {
+        "title": "Urupês. v. 2. Cidades mortas. v. 3. Negrinha. v. 4. Idéas de Jéca Tatú. v. 5. A onda verde. O presidente negro. v. 6. Na antevespera. v. 7. O escandalo do petroleo. Ferro. v. 8. Mr. Slang e o Brasil. Problema vital. v. 9. America. v. 10. Mundo da lua. Miscelanea. v. 11-12. A barca de Gleyre; quarenta anos de correspondencia literaria entre Monteiro Lobato e Godofredo Rangel. v. 13. Prefacios e entrevistas. v. 14. Literatura do minarete. v. 15 Conferencias, artigos e cronica. v. 16-17. Cartas escolhidas. v. 18. Críticas e outras notas",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1961",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:18123330"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ePJOswEACAAJ&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ePJOswEACAAJ&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Urup%C3%AAs_v_2_Cidades_mortas_v_3_Negrinha.html?hl=&id=ePJOswEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ePJOswEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "pr9vrgEACAAJ",
+      "etag": "o1bqnA3AdHk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/pr9vrgEACAAJ",
+      "volumeInfo": {
+        "title": "Urupês. v. 2. Cidades mortas. v. 3. Negrinha. v. 4. Idéas de Jéca Tatú. v. 5. A onda verde. O presidente negro. v. 6. Na antevespera. v. 7. O escandalo do petroleo e ferro. v. 8. Mr. Slang e o Brasil. Problema vital. v. 9. America. v. 10. Mundo da lua. Miscelanea. v. 11-12. A barca de Gleyre; quarenta anos de correspondencia literaria entre Monteiro Lobato e Godofredo Rangel. v. 13. Prefacios e entrevistas. v. 14. Literatura do minarete. v. 15 Conferencias, artigos e cronica. v. 16-17. Cartas escolhidas",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1948",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "LCCN:50023605"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=pr9vrgEACAAJ&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=pr9vrgEACAAJ&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Urup%C3%AAs_v_2_Cidades_mortas_v_3_Negrinha.html?hl=&id=pr9vrgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=pr9vrgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "LCBHAQAAIAAJ",
+      "etag": "5WlRIj5G5HA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/LCBHAQAAIAAJ",
+      "volumeInfo": {
+        "title": "Cidades mortas",
+        "subtitle": "contos e impressoez",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1919",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105048446632"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 222,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.10.12.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=LCBHAQAAIAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=LCBHAQAAIAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=LCBHAQAAIAAJ&pg=PA9&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&cd=19&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=LCBHAQAAIAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=LCBHAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=LCBHAQAAIAAJ&rdid=book-LCBHAQAAIAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Cidades_mortas.epub?id=LCBHAQAAIAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=LCBHAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "contos e impressoez José Bento Monteiro \u003cb\u003eLobato\u003c/b\u003e. velas , nem se guardam mais os nomes dos en- quadrados . E por tudo se agruma o bolor rancido da velhice . São palacios mortos , da cidade \u003cb\u003emorta\u003c/b\u003e . Avultam em numero casas sem janellas , só&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "C6chEAAAQBAJ",
+      "etag": "RjtEr7epYSY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/C6chEAAAQBAJ",
+      "volumeInfo": {
+        "title": "As cidades mortas",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publisher": "EDITORA PANDORGA",
+        "publishedDate": "2021-03-04",
+        "description": "Em Cidades mortas, livro publicado pela primeira vez em 1919, é reunida uma série de contos escritos entre 1900 e 1910. Monteiro Lobato (1882-1948) critica as especificidades do rural brasileiro. Ele o vê como decadente e sem perspectivas de ser reabilitado, porque, segundo entende, caíra em profunda exaustão. Nos contos ambientados na região valparaibana, as imagens elaboradas para falar da decadência são trágicas e mórbidas. A ideia de rural aparece em oposição ao urbano. A construção do urbano, feita por Lobato, é vinculada ao progresso, entendido como modernização ligada ao dinamismo das cidades. O modelo é São Paulo e também a rica Ribeirão Preto, na região do Oeste Paulista. Monteiro Lobato critica a velha elite cafeicultora valparaibana decadentista por seus desperdícios, pelo absenteísmo, pela falta de racionalidade no trato com as lavouras e por suas reclamações de protecionismo governamental. Para o autor, a mentalidade desses perdedores ficou presa ao passado colonial; um obstáculo para o progresso da nação.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788584423859"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8584423850"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 203,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.7.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=C6chEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=C6chEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=C6chEAAAQBAJ&pg=PT154&dq=intitle:Cidades+Mortas+inauthor:Monteiro+Lobato&hl=&cd=20&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=C6chEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=C6chEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=C6chEAAAQBAJ&rdid=book-C6chEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/As_cidades_mortas-sample-epub.acsm?id=C6chEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/As_cidades_mortas-sample-pdf.acsm?id=C6chEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=C6chEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Monteiro \u003cb\u003eLobato\u003c/b\u003e. filhos da experiência , tiveram guarida na choça daquele cérebro , acrescendo - o de mais uns puxados ou telheirinhos . Juízos sobre o Governo , apreciações sobre Suas Majestades , conceitos transmitidos por pais de&nbsp;..."
+      }
+    }
+  ]
+}

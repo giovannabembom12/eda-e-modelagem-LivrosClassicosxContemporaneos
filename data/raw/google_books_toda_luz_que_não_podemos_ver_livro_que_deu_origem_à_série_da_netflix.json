@@ -1,0 +1,202 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "Fx53BwAAQBAJ",
+      "etag": "y/N6xV0W04E",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Fx53BwAAQBAJ",
+      "volumeInfo": {
+        "title": "Toda luz que não podemos ver (Livro que deu origem à série da Netflix)",
+        "authors": [
+          "Anthony Doerr"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2015-04-13",
+        "description": "Um romance sobre autopreservação e generosidade em meio às atrocidades de uma guerra que jamais deve ser esquecida. Marie-Laure vive em Paris, perto do Museu de História Natural, onde seu pai é o chaveiro responsável por cuidar de milhares de fechaduras. Quando a menina fica cega, aos seis anos, o pai constrói uma maquete em miniatura do bairro onde moram para que ela seja capaz de memorizar os caminhos. Na ocupação nazista em Paris, pai e filha fogem para a cidade de Saint-Malo e levam consigo o que talvez seja o mais valioso tesouro do museu. Em uma região de minas na Alemanha, o órfão Werner cresce com a irmã mais nova, encantado pelo rádio que certo dia encontram em uma pilha de lixo. Com a prática, acaba se tornando especialista no aparelho, talento que lhe vale uma vaga em uma escola nazista e, logo depois, uma missão especial: descobrir a fonte das transmissões de rádio responsáveis pela chegada dos Aliados na Normandia. Cada vez mais consciente dos custos humanos de seu trabalho, o rapaz é enviado então para Saint-Malo, onde seu caminho cruza o de Marie-Laure, enquanto ambos tentam sobreviver à Segunda Guerra Mundial. Uma história arrebatadora contada de forma fascinante. Com incrível habilidade para combinar lirismo e uma observação atenta dos horrores da guerra, o premiado autor Anthony Doerr constrói, em Toda luz que não podemos ver, um tocante romance sobre o que há além do mundo visível. Ganhador do Prêmio Pulitzer de Ficção 2015 Best seller VEJA",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580576986"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580576989"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 572,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.37.37.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Fx53BwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Fx53BwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Fx53BwAAQBAJ&printsec=frontcover&dq=intitle:Toda+luz+que+n%C3%A3o+podemos+ver+(Livro+que+deu+origem+%C3%A0+s%C3%A9rie+da+Netflix)+inauthor:Anthony+Doerr%3B+Maria+Carmelita+Dias&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Fx53BwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Fx53BwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Fx53BwAAQBAJ&rdid=book-Fx53BwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Toda_luz_que_n%C3%A3o_podemos_ver_Livro_que-sample-epub.acsm?id=Fx53BwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Toda_luz_que_n%C3%A3o_podemos_ver_Livro_que-sample-pdf.acsm?id=Fx53BwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Fx53BwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Com incrível habilidade para combinar lirismo e uma observação atenta dos horrores da guerra, o premiado autor Anthony Doerr constrói, em Toda luz que não podemos ver, um tocante romance sobre o que há além do mundo visível."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Fx53BwAAQBAJ",
+      "etag": "IVXhCOqLKdw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Fx53BwAAQBAJ",
+      "volumeInfo": {
+        "title": "Toda luz que não podemos ver (Livro que deu origem à série da Netflix)",
+        "authors": [
+          "Anthony Doerr"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2015-04-13",
+        "description": "Um romance sobre autopreservação e generosidade em meio às atrocidades de uma guerra que jamais deve ser esquecida. Marie-Laure vive em Paris, perto do Museu de História Natural, onde seu pai é o chaveiro responsável por cuidar de milhares de fechaduras. Quando a menina fica cega, aos seis anos, o pai constrói uma maquete em miniatura do bairro onde moram para que ela seja capaz de memorizar os caminhos. Na ocupação nazista em Paris, pai e filha fogem para a cidade de Saint-Malo e levam consigo o que talvez seja o mais valioso tesouro do museu. Em uma região de minas na Alemanha, o órfão Werner cresce com a irmã mais nova, encantado pelo rádio que certo dia encontram em uma pilha de lixo. Com a prática, acaba se tornando especialista no aparelho, talento que lhe vale uma vaga em uma escola nazista e, logo depois, uma missão especial: descobrir a fonte das transmissões de rádio responsáveis pela chegada dos Aliados na Normandia. Cada vez mais consciente dos custos humanos de seu trabalho, o rapaz é enviado então para Saint-Malo, onde seu caminho cruza o de Marie-Laure, enquanto ambos tentam sobreviver à Segunda Guerra Mundial. Uma história arrebatadora contada de forma fascinante. Com incrível habilidade para combinar lirismo e uma observação atenta dos horrores da guerra, o premiado autor Anthony Doerr constrói, em Toda luz que não podemos ver, um tocante romance sobre o que há além do mundo visível. Ganhador do Prêmio Pulitzer de Ficção 2015 Best seller VEJA",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580576986"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580576989"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 572,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.37.37.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Fx53BwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Fx53BwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Fx53BwAAQBAJ&pg=PT1&dq=intitle:Toda+luz+que+n%C3%A3o+podemos+ver+(Livro+que+deu+origem+%C3%A0+s%C3%A9rie+da+Netflix)+inauthor:Anthony+Doerr%3B+Maria+Carmelita+Dias&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Fx53BwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Fx53BwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Fx53BwAAQBAJ&rdid=book-Fx53BwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Toda_luz_que_n%C3%A3o_podemos_ver_Livro_que-sample-epub.acsm?id=Fx53BwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Toda_luz_que_n%C3%A3o_podemos_ver_Livro_que-sample-pdf.acsm?id=Fx53BwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Fx53BwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Anthony \u003cb\u003eDoerr\u003c/b\u003e. ANTHONY \u003cb\u003eDOERR\u003c/b\u003e Toda \u003cb\u003eluz que não podemos ver\u003c/b\u003e Copyright © 2014 , Anthony \u003cb\u003eDoerr\u003c/b\u003e TÍTULO ORIGINAL All the. TRADUÇÃO DE \u003cb\u003eMARIA CARMELITA DIAS\u003c/b\u003e intrínseca _____ 7 DE AGOSTO DE 1944."
+      }
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "5XFiCAAAQBAJ",
+      "etag": "/v1J8DPYr8I",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5XFiCAAAQBAJ",
+      "volumeInfo": {
+        "title": "Para todos os amores errados",
+        "authors": [
+          "Clarissa Corrêa"
+        ],
+        "publisher": "Gutemberg",
+        "publishedDate": "2014-10-20",
+        "description": "Muita gente conheceu Clarissa Corrêa ouvindo rumores no Twitter de que Pedro Bial teria se inspirado a escrever um de seus textos para o Big Brother Brasil com uma crônica encontrada na internet. Mas que blogueira seria essa, capaz de aguçar as ideias de Pedro Bial em uma de suas conversas com a participante Maria (ganhadora da edição de 2011)? Clarissa é um mundo de ideias, pensamentos e emoções, que se revelam a nós em palavras. Palavras certeiras, que nos atingem, nos inspiram e nos transformam. Palavras que agora ganham vida nesta bela obra, repleta de crônicas apaixonantes, para apaixonados e desiludidos.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788582352199"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8582352190"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 179,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.7.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=5XFiCAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=5XFiCAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=5XFiCAAAQBAJ&printsec=frontcover&dq=intitle:Para+todos+os+amores+errados+inauthor:Clarissa+Corr%C3%AAa&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=5XFiCAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=5XFiCAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=5XFiCAAAQBAJ&rdid=book-5XFiCAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Para_todos_os_amores_errados-sample-epub.acsm?id=5XFiCAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Para_todos_os_amores_errados-sample-pdf.acsm?id=5XFiCAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5XFiCAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Muita gente conheceu Clarissa Corrêa ouvindo rumores no Twitter de que Pedro Bial teria se inspirado a escrever um de seus textos para o Big Brother Brasil com uma crônica encontrada na internet."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "5XFiCAAAQBAJ",
+      "etag": "VRG51xoOXyU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5XFiCAAAQBAJ",
+      "volumeInfo": {
+        "title": "Para todos os amores errados",
+        "authors": [
+          "Clarissa Corrêa"
+        ],
+        "publisher": "Gutemberg",
+        "publishedDate": "2014-10-20",
+        "description": "Muita gente conheceu Clarissa Corrêa ouvindo rumores no Twitter de que Pedro Bial teria se inspirado a escrever um de seus textos para o Big Brother Brasil com uma crônica encontrada na internet. Mas que blogueira seria essa, capaz de aguçar as ideias de Pedro Bial em uma de suas conversas com a participante Maria (ganhadora da edição de 2011)? Clarissa é um mundo de ideias, pensamentos e emoções, que se revelam a nós em palavras. Palavras certeiras, que nos atingem, nos inspiram e nos transformam. Palavras que agora ganham vida nesta bela obra, repleta de crônicas apaixonantes, para apaixonados e desiludidos.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788582352199"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8582352190"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 179,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.7.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=5XFiCAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=5XFiCAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=5XFiCAAAQBAJ&pg=PT5&dq=intitle:Para+todos+os+amores+errados+inauthor:Clarissa+Corr%C3%AAa&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=5XFiCAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=5XFiCAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=5XFiCAAAQBAJ&rdid=book-5XFiCAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Para_todos_os_amores_errados-sample-epub.acsm?id=5XFiCAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Para_todos_os_amores_errados-sample-pdf.acsm?id=5XFiCAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5XFiCAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Clarissa \u003cb\u003eCorrêa\u003c/b\u003e. Agradecimentos. Dizem que devemos cuidar do que desejamos, pois nossos sonhos podem se tornar realidade. Eu, que adoro viver de sonho, descobri que a realidade pode ser bem melhor do que imaginamos. Para \u003cb\u003etodos os amores\u003c/b\u003e&nbsp;..."
+      }
+    }
+  ]
+}

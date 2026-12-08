@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "nOmnBAAAQBAJ",
+      "etag": "fZj0ysd6eRg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nOmnBAAAQBAJ",
+      "volumeInfo": {
+        "title": "Garoto zigue-zague",
+        "authors": [
+          "David Grossman"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2014-04-23",
+        "description": "A passagem de um garoto para a vida adulta é o ponto de partida deste romance de iniciação que mistura aventura e fantasiaA temática da infância é cara a David Grossman, que escreveu livros como Ver: amor e Duelo. Garoto zigue-zague é um daqueles grandes romances que, embora tematizem a infância e sejam narrados pelo olhar de um personagem jovem, são capazes de conquistar qualquer leitor adulto. Pouco antes de completar treze anos e fazer seu bar mitzvah, Nonny Feierberg - mais conhecido como Nono - embarca em Jerusalém num trem para Haifa, onde deverá encontrar o tio. A princípio, a viagem parece um presente de grego planejado por seu pai, detetive e maior herói de Nono, e Gabi, secretária do Departamento de Investigações Especiais que faz as vezes da mãe que ele perdeu quando criança. Mas Nono nunca chegará de fato ao seu destino. Logo que o trem parte, o garoto embarca numa aventura fantástica na companhia de um sujeito suspeito, mas encantador: Felix Glick. Ao seu lado, Nono conhecerá a atriz Lola Ciperola e passará por experiências mais ou menos terríveis que o ajudarão a compreender melhor sua própria identidade, as fronteiras nem sempre evidentes entre o bem e o mal e as dificuldades de se tornar uma pessoa adulta. \"Uma aventura que lembra Alice no país das maravilhas, com as confusões, medos e fantasias de um garoto de treze anos. \" - Kirkus Reviews\"Grossman tem uma habilidade extraordinária para dar voz aos pensamentos de um adolescente. \" - La Repubblica, Itália\"Leve e divertido, um livro cheio de charme. \" - The New York Times",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543800028"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8543800021"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 356,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.13.13.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=nOmnBAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=nOmnBAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=nOmnBAAAQBAJ&dq=intitle:Garoto+zigue-zague+inauthor:grossman,+david&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=nOmnBAAAQBAJ&dq=intitle:Garoto+zigue-zague+inauthor:grossman,+david&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Garoto_zigue_zague.html?hl=&id=nOmnBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nOmnBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Garoto zigue-zague é um daqueles grandes romances que, embora tematizem a infância e sejam narrados pelo olhar de um personagem jovem, são capazes de conquistar qualquer leitor adulto."
+      }
+    }
+  ]
+}

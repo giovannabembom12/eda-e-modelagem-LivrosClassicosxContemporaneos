@@ -1,0 +1,66 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "Yzh8PgAACAAJ",
+      "etag": "nosfwj3BX/s",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Yzh8PgAACAAJ",
+      "volumeInfo": {
+        "title": "O mundo segundo Laura Ni",
+        "authors": [
+          "Maria Cecília Gomes dos Reis"
+        ],
+        "publishedDate": "2008",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8573264136"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788573264135"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 190,
+        "printType": "BOOK",
+        "categories": [
+          "São Paulo (Brazil)"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Yzh8PgAACAAJ&dq=intitle:O+mundo+segundo+Laura+Ni+inauthor:Maria+Cec%C3%ADlia+Gomes+dos+Reis&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Yzh8PgAACAAJ&dq=intitle:O+mundo+segundo+Laura+Ni+inauthor:Maria+Cec%C3%ADlia+Gomes+dos+Reis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_mundo_segundo_Laura_Ni.html?hl=&id=Yzh8PgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Yzh8PgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

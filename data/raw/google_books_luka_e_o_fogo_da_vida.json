@@ -1,0 +1,67 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "hHRabwAACAAJ",
+      "etag": "8xq+pSiN+QQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hHRabwAACAAJ",
+      "volumeInfo": {
+        "title": "LUKA E O FOGO DA VIDA",
+        "authors": [
+          "SALMAN RUSHDIE",
+          "JOSE RUBENS SIQUEIRA"
+        ],
+        "description": "Luka tem doze anos e sonha em seguir os passos do pai e do irmão mais velho, que já se aventuraram pelo mundo da magia. É então que, sem querer, ele roga uma maldição contra um circo que visita a cidade, cujos animais são maltratados pelo dono, o Capitão Aag. Naquela noite, o circo é destruído por um incêndio. Mas o Capitão Aag se vinga, enfeitiçando o pai de Luka e fazendo-o cair num sono profundo, que acabará por matá-lo se o feitiço não for quebrado. Luka então descobre que o único jeito de salvar o pai é roubando o Fogo da Vida do topo da Montanha do Conhecimento. Ao longo da odisseia de Luka, uma variedade de mitologias se sucede. Além de ser populado por deuses gregos, romanos, astecas, hindus e nórdicos, o livro também faz alusão ao que se poderia chamar de universo mitológico moderno.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8535917160"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535917161"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 208,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=hHRabwAACAAJ&dq=intitle:Luka+e+o+fogo+da+vida+inauthor:Salman+Rushdie%3B+Jos%C3%A9+Rubens+Siqueira&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=hHRabwAACAAJ&dq=intitle:Luka+e+o+fogo+da+vida+inauthor:Salman+Rushdie%3B+Jos%C3%A9+Rubens+Siqueira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/LUKA_E_O_FOGO_DA_VIDA.html?hl=&id=hHRabwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hHRabwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Young Luka travels to the Magic World to steal the Fire of Life needed to bring his storytelling father out of a deep trance."
+      }
+    }
+  ]
+}

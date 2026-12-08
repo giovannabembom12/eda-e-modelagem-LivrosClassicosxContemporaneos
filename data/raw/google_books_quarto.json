@@ -1,0 +1,142 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "vfQSrdKUe-IC",
+      "etag": "+dtS16hADh4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vfQSrdKUe-IC",
+      "volumeInfo": {
+        "title": "Quarto",
+        "authors": [
+          "Emma Donoghue"
+        ],
+        "publisher": "Verus Editora",
+        "publishedDate": "2011-08-15",
+        "description": "Para Jack, um esperto menino de 5 anos, o quarto é o único mundo que conhece. É onde ele nasceu e cresceu, e onde vive com sua mãe, enquanto eles aprendem, leem, comem, dormem e brincam. À noite, sua mãe o fecha em segurança no guarda-roupa, onde ele deve estar dormindo quando o velho Nick vem visitá-la. O quarto é a casa de Jack, mas, para sua mãe, é a prisão onde o velho Nick a mantém há sete anos. Com determinação, criatividade e um imenso amor maternal, a mãe criou ali uma vida para Jack. Mas ela sabe que isso não é suficiente, para nenhum dos dois. Então, ela elabora um ousado plano de fuga, que conta com a bravura de seu filho e com uma boa dose de sorte. O que ela não percebe, porém, é como está despreparada para fazer o plano funcionar.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788576861393"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8576861399"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 356,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.36.35.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=vfQSrdKUe-IC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=vfQSrdKUe-IC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=vfQSrdKUe-IC&pg=PT1&dq=intitle:Quarto+inauthor:Emma+Donoghue%3B+Vera+Ribeiro&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=vfQSrdKUe-IC&dq=intitle:Quarto+inauthor:Emma+Donoghue%3B+Vera+Ribeiro&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Quarto.html?hl=&id=vfQSrdKUe-IC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Quarto-sample-epub.acsm?id=vfQSrdKUe-IC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Quarto-sample-pdf.acsm?id=vfQSrdKUe-IC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vfQSrdKUe-IC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Emma \u003cb\u003eDonoghue\u003c/b\u003e. D74q CIP - BRASIL . CATALOGAÇÃO NA FONTE SINDICATO NACIONAL DOS EDITORES DE LIVROS , RJ \u003cb\u003eDonoghue\u003c/b\u003e , Emma , 1969- Quarto [ recurso eletrônico ] / Emma \u003cb\u003eDonoghue\u003c/b\u003e ; tradução \u003cb\u003eVera Ribeiro\u003c/b\u003e . - Campinas , SP : Verus , 2011&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "qsqkuAAACAAJ",
+      "etag": "3YvslKYLxuc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qsqkuAAACAAJ",
+      "volumeInfo": {
+        "title": "QUARTO",
+        "authors": [
+          "EMMA DONOGHUE",
+          "VERA RIBEIRO"
+        ],
+        "description": "Para Jack, um esperto menino de 5 anos, o quarto é o único mundo que conhece. É onde ele nasceu e cresceu, e onde vive com sua mãe, enquanto eles aprendem, leem, comem, dormem e brincam. À noite, sua mãe o fecha em segurança no guarda-roupa, onde ele deve estar dormindo quando o velho Nick vem visitá-la. O quarto é a casa de Jack, mas, para sua mãe, é a prisão onde o velho Nick a mantém há sete anos. Com determinação, criatividade e um imenso amor maternal, a mãe criou ali uma vida para Jack. Mas ela sabe que isso não é suficiente, para nenhum dos dois. Então, ela elabora um ousado plano de fuga, que conta com a bravura de seu filho e com uma boa dose de sorte. O que ela não percebe, porém, é como está despreparada para fazer o plano funcionar.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8576861313"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788576861317"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 349,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=qsqkuAAACAAJ&dq=intitle:Quarto+inauthor:Emma+Donoghue%3B+Vera+Ribeiro&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=qsqkuAAACAAJ&dq=intitle:Quarto+inauthor:Emma+Donoghue%3B+Vera+Ribeiro&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/QUARTO.html?hl=&id=qsqkuAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qsqkuAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Narrator Jack and his mother, who was kidnapped seven years earlier when she was a 19-year-old college student, celebrate his fifth birthday."
+      }
+    }
+  ]
+}

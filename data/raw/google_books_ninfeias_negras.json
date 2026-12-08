@@ -1,0 +1,104 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "gMmiDQAAQBAJ",
+      "etag": "ZrmRGUYjUeU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/gMmiDQAAQBAJ",
+      "volumeInfo": {
+        "title": "Ninfeias negras",
+        "authors": [
+          "Michel Bussi"
+        ],
+        "publisher": "Editora Arqueiro",
+        "publishedDate": "2017-02-14",
+        "description": "VENCEDOR DE CINCO PRÊMIOS LITERÁRIOS, NINFEIAS NEGRAS FOI O ROMANCE POLICIAL MAIS PREMIADO DA FRANÇA EM SEU LANÇAMENTO. Um assassinato nos jardins de Monet Uma obra-prima desaparecida Só três mulheres sabem o que aconteceu... Giverny é uma cidadezinha mundialmente conhecida, que atrai multidões de turistas todos os anos. Afinal, Claude Monet, um dos maiores nomes do Impressionismo, a imortalizou em seus quadros, com seus jardins, a ponte japonesa e as ninfeias no laguinho. É nesse cenário que um respeitado médico é encontrado morto, e os investigadores encarregados do crime se veem enredados numa trama em que nada é o que parece à primeira vista. Como numa tela impressionista, as pinceladas da narrativa se confundem para, enfim, darem forma a uma história envolvente de morte e mistério em que cada personagem é um enigma à parte – principalmente as protagonistas. Três mulheres intensas, ligadas pelo mistério. Uma menina prodígio de 11 anos que sonha ser uma grande pintora. A professora da única escola local, que deseja uma paixão verdadeira e vida nova, mas está presa num casamento sem amor. E, no centro de tudo, uma senhora idosa que observa o mundo do alto de sua janela.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580416336"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580416337"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 447,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.65.59.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=gMmiDQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=gMmiDQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=gMmiDQAAQBAJ&printsec=frontcover&dq=intitle:Ninfeias+negras+inauthor:Michel+Bussi%3B+Fernanda+Abreu&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=gMmiDQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=gMmiDQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=gMmiDQAAQBAJ&rdid=book-gMmiDQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ninfeias_negras-sample-epub.acsm?id=gMmiDQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ninfeias_negras-sample-pdf.acsm?id=gMmiDQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=gMmiDQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "VENCEDOR DE CINCO PRÊMIOS LITERÁRIOS, NINFEIAS NEGRAS FOI O ROMANCE POLICIAL MAIS PREMIADO DA FRANÇA EM SEU LANÇAMENTO."
+      }
+    }
+  ]
+}

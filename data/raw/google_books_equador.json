@@ -1,0 +1,575 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 8,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "AC_zrQEACAAJ",
+      "etag": "9gAAq2WKqtc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/AC_zrQEACAAJ",
+      "volumeInfo": {
+        "title": "Equador",
+        "authors": [
+          "Miguel Sousa Tavares",
+          "Lilia Moritz Schwarcz"
+        ],
+        "publishedDate": "2013",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9897241159"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789897241154"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 510,
+        "printType": "BOOK",
+        "categories": [
+          "Governors"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=AC_zrQEACAAJ&dq=intitle:Equador+inauthor:Miguel+Sousa+Tavares&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=AC_zrQEACAAJ&dq=intitle:Equador+inauthor:Miguel+Sousa+Tavares&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Equador.html?hl=&id=AC_zrQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=AC_zrQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Equador é um retrato brilhante da sociedade portuguesa nos últimos dias da Monarquia, que traça um paralelo entre os serões mundanos da capital e o ambiente duro e retrógrado das colónias."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "bTtbPSHbGeMC",
+      "etag": "giMSCy2d/Rc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/bTtbPSHbGeMC",
+      "volumeInfo": {
+        "title": "Equador",
+        "authors": [
+          "Miguel Sousa Tavares"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2011-06-17",
+        "description": "No começo do século XX, Luis Bernardo Valença, conhecido intelectual português, é convidado pelo rei d. Carlos a executar uma missão descabida e complicada, que implicará numa abrupta mudança de sua vida. Solteiro e perto dos quarenta anos, ele desfruta das regalias que uma cidade grande como Lisboa tem a oferecer. Aceitar o convite do rei significa abandonar tudo por uma vida nova, na qual, entretanto, poderia colocar em prática suas convicções políticas: contribuir para a efetiva abolição da escravatura na África, assumindo o papel de governador de São Tomé e Príncipe. Mais de um século depois de abolida a escravidão em Portugal, ainda sobram dúvidas se de fato os trabalhadores são empregados e bem tratados. É mesmo difícil esclarecer o limiar entre o trabalho escravo e o assalariado. Muitas vezes, sobretudo em pequenas colônias perdidas no meio da África, um homem que tem contrato assinado pode, mesmo assim, continuar a receber chicotadas de quem não sabe se deve chamar de \"senhor\" ou de \"patrão\". Equador, primeiro romance de Miguel Sousa Tavares, publicado em 2003, trata justamente dessa complexidade política e da dificuldade de definir na prática aquilo que parece claro nos conceitos e na teoria. Mais do que isso, este livro fala das paixões humanas e de como elas interferem nos jogos de poder. Luis Bernardo decide aceitar a missão proposta e é então jogado em uma realidade completamente alheia. Percebe que só a sua inteligência não será suficiente para dar conta do que o espera na ilha de São Tomé e Príncipe, onde chegam apenas dois barcos por mês e a população desconhece os direitos humanos já há muito tempo em voga na Europa. O leitor, acompanhando os passos de Luis Bernardo, vai conhecendo o território e os personagens da ilha por meio das descrições minuciosas do autor; junto do protagonista, percebe a ambiguidade da sua realidade. E não são apenas questões políticas que estão envolvidas nesse cenário: quando Luis é tomado por uma paixão proibida e incontornável, tudo se torna ainda mais confuso e envolvente.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580860856"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580860857"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 439,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.16.18.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=bTtbPSHbGeMC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=bTtbPSHbGeMC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=bTtbPSHbGeMC&printsec=frontcover&dq=intitle:Equador+inauthor:Miguel+Sousa+Tavares&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=bTtbPSHbGeMC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=bTtbPSHbGeMC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=bTtbPSHbGeMC&rdid=book-bTtbPSHbGeMC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Equador-sample-epub.acsm?id=bTtbPSHbGeMC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Equador-sample-pdf.acsm?id=bTtbPSHbGeMC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=bTtbPSHbGeMC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Equador, primeiro romance de Miguel Sousa Tavares, publicado em 2003, trata justamente dessa complexidade política e da dificuldade de definir na prática aquilo que parece claro nos conceitos e na teoria."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "1Zp2KAAACAAJ",
+      "etag": "whKaAMjjibA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1Zp2KAAACAAJ",
+      "volumeInfo": {
+        "title": "Equador",
+        "subtitle": "roman",
+        "authors": [
+          "Miguel Sousa Tavares"
+        ],
+        "publishedDate": "2007",
+        "description": "Luis Bernardo Valença, un brillant mondain lisbonnais, est convoqué par le roi Don Carlos. Ce dernier, sous la pression des Britanniques, le charge de mettre fin au travail forcé dans les plantations de cacao de São Tomé et Principe. Lourde tâche pour un dandy accoutumé à boire du champagne dans les escarpins des dames ! Dans l'archipel du golfe de Guinée, les colons l'attendent de pied ferme...",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "2757802658"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9782757802656"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 556,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=1Zp2KAAACAAJ&dq=intitle:Equador+inauthor:Miguel+Sousa+Tavares&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=1Zp2KAAACAAJ&dq=intitle:Equador+inauthor:Miguel+Sousa+Tavares&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Equador.html?hl=&id=1Zp2KAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1Zp2KAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "LJ0JfAEACAAJ",
+      "etag": "Q/ykhzDAlrI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/LJ0JfAEACAAJ",
+      "volumeInfo": {
+        "title": "Equador",
+        "authors": [
+          "Miguel Sousa Tavares"
+        ],
+        "publishedDate": "2013",
+        "description": "No começo do século XX, Luis Bernardo Valença, conhecido intelectual português, é convidado pelo rei d. Carlos a executar uma missão descabida e complicada, que implicará numa abrupta mudança de sua vida. Solteiro e perto dos quarenta anos, ele desfruta das regalias que uma cidade grande como Lisboa tem a oferecer. Aceitar o convite do rei significa abandonar tudo por uma vida nova, na qual, entretanto, poderia colocar em prática suas convicções políticas - contribuir para a efetiva abolição da escravatura na África, assumindo o papel de governador de São Tomé e Príncipe. Luis Bernardo decide aceitar a missão proposta e é então jogado em uma realidade completamente alheia. Percebe que só a sua inteligência não será suficiente para dar conta do que o espera na ilha de São Tomé e Príncipe, onde chegam apenas dois barcos por mês e a população desconhece os direitos humanos já há muito tempo em voga na Europa. O leitor, acompanhando os passos de Luis Bernardo, vai conhecendo o território e os personagens da ilha através das descrições do autor; junto do protagonista, percebe a ambiguidade da sua realidade. E não são apenas questões políticas que estão envolvidas nesse cenário - quando Luis é tomado por uma paixão proibida e incontornável, tudo se torna ainda mais confuso e envolvente.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8535918981"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535918984"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 544,
+        "printType": "BOOK",
+        "categories": [
+          "Governors"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=LJ0JfAEACAAJ&dq=intitle:Equador+inauthor:Miguel+Sousa+Tavares&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=LJ0JfAEACAAJ&dq=intitle:Equador+inauthor:Miguel+Sousa+Tavares&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Equador.html?hl=&id=LJ0JfAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=LJ0JfAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "bTtbPSHbGeMC",
+      "etag": "JHWZwjdnKps",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/bTtbPSHbGeMC",
+      "volumeInfo": {
+        "title": "Equador",
+        "authors": [
+          "Miguel Sousa Tavares"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2011-06-17",
+        "description": "No começo do século XX, Luis Bernardo Valença, conhecido intelectual português, é convidado pelo rei d. Carlos a executar uma missão descabida e complicada, que implicará numa abrupta mudança de sua vida. Solteiro e perto dos quarenta anos, ele desfruta das regalias que uma cidade grande como Lisboa tem a oferecer. Aceitar o convite do rei significa abandonar tudo por uma vida nova, na qual, entretanto, poderia colocar em prática suas convicções políticas: contribuir para a efetiva abolição da escravatura na África, assumindo o papel de governador de São Tomé e Príncipe. Mais de um século depois de abolida a escravidão em Portugal, ainda sobram dúvidas se de fato os trabalhadores são empregados e bem tratados. É mesmo difícil esclarecer o limiar entre o trabalho escravo e o assalariado. Muitas vezes, sobretudo em pequenas colônias perdidas no meio da África, um homem que tem contrato assinado pode, mesmo assim, continuar a receber chicotadas de quem não sabe se deve chamar de \"senhor\" ou de \"patrão\". Equador, primeiro romance de Miguel Sousa Tavares, publicado em 2003, trata justamente dessa complexidade política e da dificuldade de definir na prática aquilo que parece claro nos conceitos e na teoria. Mais do que isso, este livro fala das paixões humanas e de como elas interferem nos jogos de poder. Luis Bernardo decide aceitar a missão proposta e é então jogado em uma realidade completamente alheia. Percebe que só a sua inteligência não será suficiente para dar conta do que o espera na ilha de São Tomé e Príncipe, onde chegam apenas dois barcos por mês e a população desconhece os direitos humanos já há muito tempo em voga na Europa. O leitor, acompanhando os passos de Luis Bernardo, vai conhecendo o território e os personagens da ilha por meio das descrições minuciosas do autor; junto do protagonista, percebe a ambiguidade da sua realidade. E não são apenas questões políticas que estão envolvidas nesse cenário: quando Luis é tomado por uma paixão proibida e incontornável, tudo se torna ainda mais confuso e envolvente.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580860856"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580860857"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 439,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.16.18.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=bTtbPSHbGeMC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=bTtbPSHbGeMC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=bTtbPSHbGeMC&pg=PP1&dq=intitle:Equador+inauthor:Miguel+Sousa+Tavares&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=bTtbPSHbGeMC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=bTtbPSHbGeMC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=bTtbPSHbGeMC&rdid=book-bTtbPSHbGeMC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Equador-sample-epub.acsm?id=bTtbPSHbGeMC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Equador-sample-pdf.acsm?id=bTtbPSHbGeMC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=bTtbPSHbGeMC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Miguel \u003cb\u003eSousa Tavares\u003c/b\u003e. Miguel \u003cb\u003eSousa Tavares\u003c/b\u003e EQUADOR - COMPANHIA DAS LETRAS Miguel \u003cb\u003eSousa Tavares\u003c/b\u003e Equador Posfácio Lilia Moritz Schwarcz COMPANHIA DAS. Front Cover."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Ca-5AQAACAAJ",
+      "etag": "6eytNQtxKdo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Ca-5AQAACAAJ",
+      "volumeInfo": {
+        "title": "Equador ilustrado",
+        "subtitle": "ilustrada com postais da época",
+        "publishedDate": "2005",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9895551576"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789895551576"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Ca-5AQAACAAJ&dq=intitle:Equador+inauthor:Miguel+Sousa+Tavares&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Ca-5AQAACAAJ&dq=intitle:Equador+inauthor:Miguel+Sousa+Tavares&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Equador_ilustrado.html?hl=&id=Ca-5AQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Ca-5AQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_dQTPQAACAAJ",
+      "etag": "yJ5QWOii15I",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_dQTPQAACAAJ",
+      "volumeInfo": {
+        "title": "Sul",
+        "subtitle": "viagens",
+        "authors": [
+          "Miguel Sousa Tavares"
+        ],
+        "publishedDate": "1999",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "972708494X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789727084944"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 149,
+        "printType": "BOOK",
+        "categories": [
+          "Africa"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=_dQTPQAACAAJ&dq=intitle:Equador+inauthor:Miguel+Sousa+Tavares&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=_dQTPQAACAAJ&dq=intitle:Equador+inauthor:Miguel+Sousa+Tavares&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sul.html?hl=&id=_dQTPQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_dQTPQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "loMvAQAAMAAJ",
+      "etag": "Saai26GFvgE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/loMvAQAAMAAJ",
+      "volumeInfo": {
+        "title": "Anos perdidos",
+        "subtitle": "crónicas, 1995-2001",
+        "authors": [
+          "Miguel Sousa Tavares"
+        ],
+        "publishedDate": "2001",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "WISC:89081076598"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 366,
+        "printType": "BOOK",
+        "categories": [
+          "Portugal"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.4.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=loMvAQAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=loMvAQAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=loMvAQAAMAAJ&q=intitle:Equador+inauthor:Miguel+Sousa+Tavares&dq=intitle:Equador+inauthor:Miguel+Sousa+Tavares&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=loMvAQAAMAAJ&dq=intitle:Equador+inauthor:Miguel+Sousa+Tavares&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anos_perdidos.html?hl=&id=loMvAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=loMvAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

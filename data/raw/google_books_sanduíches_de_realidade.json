@@ -1,0 +1,67 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "NkstAAAAYAAJ",
+      "etag": "hMBs/Q+fKFo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/NkstAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Sanduíches de realidade",
+        "authors": [
+          "Arnaldo Jabor"
+        ],
+        "publishedDate": "1997",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173006112238"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 284,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=NkstAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=NkstAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=NkstAAAAYAAJ&q=intitle:Sandu%C3%ADches+de+realidade+inauthor:Arnaldo+Jabor&dq=intitle:Sandu%C3%ADches+de+realidade+inauthor:Arnaldo+Jabor&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=NkstAAAAYAAJ&dq=intitle:Sandu%C3%ADches+de+realidade+inauthor:Arnaldo+Jabor&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sandu%C3%ADches_de_realidade.html?hl=&id=NkstAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=NkstAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,618 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 8,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "BmrmPAAACAAJ",
+      "etag": "DS4m/5pdvQU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/BmrmPAAACAAJ",
+      "volumeInfo": {
+        "title": "O último suspiro do mouro",
+        "authors": [
+          "Salman Rushdie",
+          "PAULO HENRIQUES BRITTO"
+        ],
+        "publishedDate": "1995",
+        "description": "Em 1988 o aiatolá Khomeini condenou Salman Rushdie à morte por ter escrito um livro que desagradou aos fundamentalistas islâmicos. A resposta do autor foi este romance - uma história, que começa no sul da Índia, no tempo em que a independência ainda era um sonho distante, passa pela Bombaim dos anos 80 e 90 e termina no sul da Espanha, à sombra do Alhambra. Uma história, narrada por um herói picaresco em cujas veias corre sangue português, judeu, árabe e indiano, afirmação viva do indivíduo que escapa às classificações estreitas de todos os sectarismos nacionalistas, étnicos e religiosos.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8571645345"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788571645349"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 451,
+        "printType": "BOOK",
+        "categories": [
+          "Domestic fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=BmrmPAAACAAJ&dq=intitle:O+%C3%BAltimo+suspiro+do+Mouro+inauthor:Salman+Rushdie&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=BmrmPAAACAAJ&dq=intitle:O+%C3%BAltimo+suspiro+do+Mouro+inauthor:Salman+Rushdie&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_%C3%BAltimo_suspiro_do_mouro.html?hl=&id=BmrmPAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=BmrmPAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "r3V-DwAAQBAJ",
+      "etag": "yzSSGp83V+c",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/r3V-DwAAQBAJ",
+      "volumeInfo": {
+        "title": "O Último Suspiro do Mouro",
+        "authors": [
+          "Salman Rushdie"
+        ],
+        "publisher": "D. QUIXOTE",
+        "publishedDate": "2012-09-20",
+        "description": "Ao jeito de As Mil e Uma Noites, o herói- narrador vai passando em revista os acontecimentos e as personagens da sua própria família, desde Cochim, no princípio do século, junto do túmulo de Vasco da Gama, até ao áspero olival andaluz onde, depois de expressar o testemunho dos seus antepassados, ele próprio se extingue de pura exaustão.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789722051149"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9722051148"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 527,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=r3V-DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=r3V-DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=r3V-DwAAQBAJ&pg=PP1&dq=intitle:O+%C3%BAltimo+suspiro+do+Mouro+inauthor:Salman+Rushdie&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=r3V-DwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=r3V-DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 15.27,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=r3V-DwAAQBAJ&rdid=book-r3V-DwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 15270000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_%C3%9Altimo_Suspiro_do_Mouro-sample-epub.acsm?id=r3V-DwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_%C3%9Altimo_Suspiro_do_Mouro-sample-pdf.acsm?id=r3V-DwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=r3V-DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Salman \u003cb\u003eRushdie\u003c/b\u003e. 3.a edição SALMAN \u003cb\u003eRUSHDIE\u003c/b\u003e O \u003cb\u003eÚLTIMO SUSPIRO DO MOURO\u003c/b\u003e DOM QUIXOTE FICÇÃO UNIVERSAL Ficha Técnica Título: O \u003cb\u003eÚltimo Suspiro do Mouro\u003c/b\u003e Título original: Front Cover."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ipLNOwAACAAJ",
+      "etag": "pB1PzZashBQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ipLNOwAACAAJ",
+      "volumeInfo": {
+        "title": "O último suspiro do mouro",
+        "authors": [
+          "Salman Rushdie"
+        ],
+        "publishedDate": "1995",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9722012738"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789722012737"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 525,
+        "printType": "BOOK",
+        "categories": [
+          "Families"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ipLNOwAACAAJ&dq=intitle:O+%C3%BAltimo+suspiro+do+Mouro+inauthor:Salman+Rushdie&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ipLNOwAACAAJ&dq=intitle:O+%C3%BAltimo+suspiro+do+Mouro+inauthor:Salman+Rushdie&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_%C3%BAltimo_suspiro_do_mouro.html?hl=&id=ipLNOwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ipLNOwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "6qg-DwAAQBAJ",
+      "etag": "rWSJkqDe+xY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6qg-DwAAQBAJ",
+      "volumeInfo": {
+        "title": "Pisar o Risco",
+        "authors": [
+          "Salman Rushdie"
+        ],
+        "publisher": "D. QUIXOTE",
+        "publishedDate": "2012-09-20",
+        "description": "Neste seu novo livro de ensaios Salman Rushdie abarca os mais diversos temas que marcaram a última década do século XX e princípios do século XXI. Na sua habitual escrita incisiva, empenhada e muitas vezes divertida, o autor escreve sobre O Feiticeiro de Oz, os U2, a Índia e a literatura indiana, a morte da princesa Diana, o futebol, os confrontos étnicos, políticos e religiosos, o terrorismo e a permeabilidade das fronteiras. Uma visão única sobre a literatura, cultura e política, por um dos maiores livres-pensadores do nosso tempo. Salman Rushdie é autor de dezasseis livros, entre os quais se conta Os Filhos da Meia-noite, que conquistou o Booker Prize em 1981, o Booker of Bookers em 1993 e, em 2008, o Best of the Booker. O Último Suspiro do Mouro foi contemplado com o Withbread Prize em 1995 e com o Prémio Aristeion de Literatura da União Europeia em 1996. Em 2006 Salman Rushdie foi agraciado com o título de Cavaleiro por serviços prestados à literatura. É membro da Royal Society of Literature e Commandeur de l’Ordre des Arts et des Lettres.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789722051255"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9722051253"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 404,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.5.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=6qg-DwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=6qg-DwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=6qg-DwAAQBAJ&dq=intitle:O+%C3%BAltimo+suspiro+do+Mouro+inauthor:Salman+Rushdie&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=6qg-DwAAQBAJ&dq=intitle:O+%C3%BAltimo+suspiro+do+Mouro+inauthor:Salman+Rushdie&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Pisar_o_Risco.html?hl=&id=6qg-DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6qg-DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em 2006 Salman Rushdie foi agraciado com o título de Cavaleiro por serviços prestados à literatura. É membro da Royal Society of Literature e Commandeur de l’Ordre des Arts et des Lettres."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "lKc-DwAAQBAJ",
+      "etag": "UIJR7EJrWZI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lKc-DwAAQBAJ",
+      "volumeInfo": {
+        "title": "O Chão Que Ela Pisa",
+        "authors": [
+          "Salman Rushdie"
+        ],
+        "publisher": "D. QUIXOTE",
+        "publishedDate": "2012-09-20",
+        "description": "O Chão Que Ela Pisa é o acto de imaginação mais arrojado de Salman Rushdie, uma visão dos nossos tempos agitados em mudança. Um relato vivido do íntimo e imperfeito encontro entre o Oriente e o Ocidente, um brilhante refazer do mito de Orfeu. Em resumo: uma história de amor, morte e rock'n'roll. Salman Rushdie é autor de dezasseis livros, entre os quais se conta Os Filhos da Meia-noite, que conquistou o Booker Prize em 1981, o Booker of Bookers em 1993 e, em 2008, o Best of the Booker. O Último Suspiro do Mouro foi contemplado com o Withbread Prize em 1995 e com o Prémio Aristeion de Literatura da União Europeia em 1996. Em 2006 Salman Rushdie foi agraciado com o título de Cavaleiro por serviços prestados à literatura. É membro da Royal Society of Literature e Commandeur de l’Ordre des Arts et des Lettres.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789722051132"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "972205113X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 660,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.6.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=lKc-DwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=lKc-DwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=lKc-DwAAQBAJ&dq=intitle:O+%C3%BAltimo+suspiro+do+Mouro+inauthor:Salman+Rushdie&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=lKc-DwAAQBAJ&dq=intitle:O+%C3%BAltimo+suspiro+do+Mouro+inauthor:Salman+Rushdie&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_Ch%C3%A3o_Que_Ela_Pisa.html?hl=&id=lKc-DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lKc-DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O Chão Que Ela Pisa é o acto de imaginação mais arrojado de Salman Rushdie, uma visão dos nossos tempos agitados em mudança."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "QWmICgAAQBAJ",
+      "etag": "nbrX+r+sYwQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/QWmICgAAQBAJ",
+      "volumeInfo": {
+        "title": "Shalimar, o Palhaço",
+        "authors": [
+          "Salman Rushdie"
+        ],
+        "publisher": "D. QUIXOTE",
+        "publishedDate": "2012-09-20",
+        "description": "Los Angeles, 1993. Maximilian Ophuls é brutalmente assassinado pelo seu motorista muçulmano, Noman Sher Noman, também conhecido por Shalimar, o Palhaço. O que à primeira vista parece ser um crime político . Ophuls tinha sido embaixador dos Estados Unidos na Índia e depois chefe do contra- terrorismo americano . é afinal um caso passional. Shalimar, o Palhaço é uma obra profundamente humana que junta as paixões mais ferozes e os conflitos mais graves do nosso tempo. Uma história de amor. Uma fábula mágica onde os mortos falam. Salman Rushdie é autor de dezasseis livros, entre os quais se conta Os Filhos da Meia-noite, que conquistou o Booker Prize em 1981, o Booker of Bookers em 1993 e, em 2008, o Best of the Booker. O Último Suspiro do Mouro foi contemplado com o Withbread Prize em 1995 e com o Prémio Aristeion de Literatura da União Europeia em 1996. Em 2006 Salman Rushdie foi agraciado com o título de Cavaleiro por serviços prestados à literatura. É membro da Royal Society of Literature e Commandeur de l’Ordre des Arts et des Lettres.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789722051224"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9722051229"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 432,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=QWmICgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=QWmICgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=QWmICgAAQBAJ&printsec=frontcover&dq=intitle:O+%C3%BAltimo+suspiro+do+Mouro+inauthor:Salman+Rushdie&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=QWmICgAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=QWmICgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.74,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.39,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=QWmICgAAQBAJ&rdid=book-QWmICgAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11740000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9390000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Shalimar_o_Palha%C3%A7o-sample-epub.acsm?id=QWmICgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Shalimar_o_Palha%C3%A7o-sample-pdf.acsm?id=QWmICgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=QWmICgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Shalimar, o Palhaço é uma obra profundamente humana que junta as paixões mais ferozes e os conflitos mais graves do nosso tempo. Uma história de amor. Uma fábula mágica onde os mortos falam."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "6Kg-DwAAQBAJ",
+      "etag": "NqV89LCMUOk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6Kg-DwAAQBAJ",
+      "volumeInfo": {
+        "title": "Fúria",
+        "authors": [
+          "Salman Rushdie"
+        ],
+        "publisher": "D. QUIXOTE",
+        "publishedDate": "2012-09-20",
+        "description": "\"O futuro era um casino e toda a gente jogava, e toda a gente esperava ganhar.\", diz-se a determinada altura em \"Fúria\", o novo romance de Salman Rushdie. Mas num casino perde-se mais do que se ganha. E é o que aqui acontece, neste romance que prenuncia o declínio e queda de uma civilização que, as passos largos, caminha para o abismo. Uma civilização desumanizada, onde as pessoas parecem brinquedos ou autómatos. Onde os brinquedos propriamente ditos ganham autonomia através da publicidade e da fama, como acontece com as bonecas de Malik Solanka, personagem principal do romance, um indiano que troca Londres por Nova Iorque e se torna famoso, ele e as suas bonecas, pela televisão. Bonecas sobre as quais ele próprio perderá o controle. A criatura escapa ao criador. Salman Rushdie é autor de dezasseis livros, entre os quais se conta Os Filhos da Meia-noite, que conquistou o Booker Prize em 1981, o Booker of Bookers em 1993 e, em 2008, o Best of the Booker. O Último Suspiro do Mouro foi contemplado com o Withbread Prize em 1995 e com o Prémio Aristeion de Literatura da União Europeia em 1996. Em 2006 Salman Rushdie foi agraciado com o título de Cavaleiro por serviços prestados à literatura. É membro da Royal Society of Literature e Commandeur de l’Ordre des Arts et des Lettres.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789722051248"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9722051245"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 273,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.5.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=6Kg-DwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=6Kg-DwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=6Kg-DwAAQBAJ&dq=intitle:O+%C3%BAltimo+suspiro+do+Mouro+inauthor:Salman+Rushdie&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=6Kg-DwAAQBAJ&dq=intitle:O+%C3%BAltimo+suspiro+do+Mouro+inauthor:Salman+Rushdie&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/F%C3%BAria.html?hl=&id=6Kg-DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6Kg-DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;O futuro era um casino e toda a gente jogava, e toda a gente esperava ganhar.&quot;, diz-se a determinada altura em &quot;Fúria&quot;, o novo romance de Salman Rushdie."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "EjjWEQAAQBAJ",
+      "etag": "r6W5u4ks7oQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/EjjWEQAAQBAJ",
+      "volumeInfo": {
+        "title": "O Último Instante – Um Quinteto de Histórias",
+        "authors": [
+          "Salman Rushdie"
+        ],
+        "publisher": "Dom Quixote",
+        "publishedDate": "2026-05-26",
+        "description": "Uma fascinante exploração da vida, da morte e do que vem à tona no proverbial último instante da vida. Rushdie concentra a sua extraordinária imaginação no último ato da vida com um quinteto de histórias que abrangem os três países nos quais exerceu o seu ofício – Índia, Inglaterra e Estados Unidos da América – e apresentam um elenco de personagens inesquecível. «No Sul» mostra-nos um par de velhos conflituosos – Júnior e Sénior – e a sua tragédia privada num momento de calamidade nacional. Em «A Música de Kahani», uma música-prodígio oriunda dos arrabaldes de Mumbai retratados em Os Filhos da Meia-noite utiliza os seus dotes mágicos para causar a ruína da família rica do marido. Em «Atrasado», o fantasma de um académico de Cambridge recruta a ajuda de uma aluna solitária para exercer vingança sobre a pessoa que o atormentou durante a vida. «Oklahoma» mergulha um jovem escritor numa teia de enganos e mentiras ao procurar descobrir se o seu mentor se matou ou simulou a sua própria morte. Finalmente, «O Velho da Praça» é uma vigorosa parábola bem atual sobre a liberdade de expressão. Será que nos adaptamos à morte, ou insurgimo-nos contra ela? Vivemos o nosso «último instante» serenamente ou com raiva? E como podemos atingir a realização nas nossas vidas se não conhecemos o final das nossas próprias histórias? O Último Instante reflete sobre a vida e a morte, o legado e a identidade, com a visão penetrante e a ilimitada imaginação que fizeram de Salman Rushdie um dos mais aclamados escritores do nosso tempo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789722088831"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9722088831"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 233,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=EjjWEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=EjjWEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=EjjWEQAAQBAJ&printsec=frontcover&dq=intitle:O+%C3%BAltimo+suspiro+do+Mouro+inauthor:Salman+Rushdie&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=EjjWEQAAQBAJ&dq=intitle:O+%C3%BAltimo+suspiro+do+Mouro+inauthor:Salman+Rushdie&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_%C3%9Altimo_Instante_Um_Quinteto_de_Hist%C3%B3.html?hl=&id=EjjWEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_%C3%9Altimo_Instante_Um_Quinteto_de_Hist%C3%B3-sample-epub.acsm?id=EjjWEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_%C3%9Altimo_Instante_Um_Quinteto_de_Hist%C3%B3-sample-pdf.acsm?id=EjjWEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=EjjWEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O Último Instante reflete sobre a vida e a morte, o legado e a identidade, com a visão penetrante e a ilimitada imaginação que fizeram de Salman Rushdie um dos mais aclamados escritores do nosso tempo."
+      }
+    }
+  ]
+}

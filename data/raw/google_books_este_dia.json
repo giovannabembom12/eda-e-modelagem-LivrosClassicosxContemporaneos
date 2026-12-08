@@ -1,0 +1,202 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "zy04EAAAQBAJ",
+      "etag": "eC7SPU3KqpQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zy04EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Este dia",
+        "authors": [
+          "Blanka Lipińska"
+        ],
+        "publisher": "Buzz Editora",
+        "publishedDate": "2021-08-10",
+        "description": "Este dia é a aguardada continuação do best-seller 365 Dias, que inspirou o filme de grande sucesso da Netflix. A vida de Laura Biel na Sicília é quase um conto de fadas: ela tem um marido lindo, apaixonado e dedicado, um bebê a caminho e é cercada por um luxo simplesmente inimaginável: empregados, carros, residências à beira-mar. Tudo isso seria perfeito se não fosse pelo fato de seu marido ser Don Massimo Toricelli, um poderoso chefe da máfia e de Laura estar sendo perseguida por alguém que quer sequestrá-la e matá-la. Laura está prestes a descobrir o que realmente significa ser casada com o homem mais perigoso da Itália.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786586077995"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6586077990"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 481,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=zy04EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=zy04EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=zy04EAAAQBAJ&pg=PT437&dq=intitle:Este+dia+inauthor:Blanka+Lipi%26%23324%3Bska&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=zy04EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=zy04EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=zy04EAAAQBAJ&rdid=book-zy04EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Este_dia-sample-epub.acsm?id=zy04EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Este_dia-sample-pdf.acsm?id=zy04EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zy04EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Blanka \u003cb\u003eLipińska\u003c/b\u003e. até lá... Ou será que tinha? Peguei frios embalados a vácuo, queijos, ovos e algumas outras coisas e comecei a preparar meu café da manhã. Depois que terminei e coloquei tudo na mesa, procurei um banheiro. Ficava ao lado&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "zy04EAAAQBAJ",
+      "etag": "hKgXRavEcAI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zy04EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Este dia",
+        "authors": [
+          "Blanka Lipińska"
+        ],
+        "publisher": "Buzz Editora",
+        "publishedDate": "2021-08-10",
+        "description": "Este dia é a aguardada continuação do best-seller 365 Dias, que inspirou o filme de grande sucesso da Netflix. A vida de Laura Biel na Sicília é quase um conto de fadas: ela tem um marido lindo, apaixonado e dedicado, um bebê a caminho e é cercada por um luxo simplesmente inimaginável: empregados, carros, residências à beira-mar. Tudo isso seria perfeito se não fosse pelo fato de seu marido ser Don Massimo Toricelli, um poderoso chefe da máfia e de Laura estar sendo perseguida por alguém que quer sequestrá-la e matá-la. Laura está prestes a descobrir o que realmente significa ser casada com o homem mais perigoso da Itália.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786586077995"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6586077990"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 481,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=zy04EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=zy04EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=zy04EAAAQBAJ&printsec=frontcover&dq=intitle:Este+dia+inauthor:Blanka+Lipi%26%23324%3Bska&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=zy04EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=zy04EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=zy04EAAAQBAJ&rdid=book-zy04EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Este_dia-sample-epub.acsm?id=zy04EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Este_dia-sample-pdf.acsm?id=zy04EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zy04EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Este dia é a aguardada continuação do best-seller 365 Dias, que inspirou o filme de grande sucesso da Netflix."
+      }
+    }
+  ]
+}

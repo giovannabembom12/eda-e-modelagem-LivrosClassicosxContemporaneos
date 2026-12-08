@@ -1,0 +1,64 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "bYU9LgAACAAJ",
+      "etag": "aGUuMJ4PwMs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/bYU9LgAACAAJ",
+      "volumeInfo": {
+        "title": "Anatol \"on the road\"",
+        "subtitle": "ficção",
+        "authors": [
+          "Anatol Rosenfeld"
+        ],
+        "publishedDate": "2006-01-01",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8527307316"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788527307314"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 269,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=bYU9LgAACAAJ&dq=intitle:Anatol+on+the+road+inauthor:rosenfeld,+anatol&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=bYU9LgAACAAJ&dq=intitle:Anatol+on+the+road+inauthor:rosenfeld,+anatol&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anatol_on_the_road.html?hl=&id=bYU9LgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=bYU9LgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

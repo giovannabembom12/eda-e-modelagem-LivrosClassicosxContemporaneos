@@ -1,0 +1,69 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "r4v9wAEACAAJ",
+      "etag": "5I4y51AERlg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/r4v9wAEACAAJ",
+      "volumeInfo": {
+        "title": "Sobre homens e lagostas",
+        "authors": [
+          "Elizabeth Gilbert",
+          "Rafael Mantovani"
+        ],
+        "publishedDate": "2011",
+        "description": "Em seu romance de estreia, Elizabeth Gilbert, autora do sucesso Comer, Rezar, Amar, publicado pela Objetiva e há três anos na lista do mais vendidos, narra uma história de amor ao mesmo tempo em que explora o universo das comunidades que se beneficiam da pesca de lagosta no litoral do Maine, nos Estados Unidos. As ilhas de Fort Niles e Courne Haven são inimigas há décadas, e os lagosteiros locais sempre estiveram em pé de guerra. É nesse mundo que vive Ruth Thomas, a jovem heroína deste livro. Herdeira de família milionária por parte de mãe, Ruth poderia ter escolhido uma vida de luxo e privilégios, em qualquer lugar do mundo. Mas é na simplicidade da ilha de Fort Niles, onde reside o pai pescador, que ela escolhe morar. Não só por ela ter crescido neste lugar e conhecer todos os pescadores e suas batalhas diárias em conquistar o direito de pesca na região, mas por também aspirar essa vida junto aos lagosteiros. Contrariando a todos da ilha, a jovem perspicaz e desprovida de qualquer romantismo, acaba se envolvendo com um dos maiores inimigos do pai, o aspirante a pescador Owney Wishnell, cujo porte atlético e aspecto reservado fazem Ruth ceder a seus impulsos sexuais e aumentam ainda mais o seu desejo de permanecer na ilha. Em meio às guerras entre os pescadores e um relacionamento proibido, Ruth Thomas sobressai-se como uma mulher de personalidade forte que promete fazer uma revolução, não só na estrutura das duas ilhas, mas na forma como seus moradores veem o mundo a sua volta.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8579621062"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788579621062"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 341,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=r4v9wAEACAAJ&dq=intitle:Sobre+homens+e+lagostas+inauthor:Elizabeth+Gilbert%3B+Rafael+Mantovani&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=r4v9wAEACAAJ&dq=intitle:Sobre+homens+e+lagostas+inauthor:Elizabeth+Gilbert%3B+Rafael+Mantovani&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sobre_homens_e_lagostas.html?hl=&id=r4v9wAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=r4v9wAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

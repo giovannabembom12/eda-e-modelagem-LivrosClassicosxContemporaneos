@@ -1,0 +1,304 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "BVHCEQAAQBAJ",
+      "etag": "vaDkmWklSnQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/BVHCEQAAQBAJ",
+      "volumeInfo": {
+        "title": "A Coragem de Não Agradar",
+        "authors": [
+          "Ichiro Kishimi",
+          "Fumitake Koga"
+        ],
+        "publisher": "Lua de Papel",
+        "publishedDate": "2026-03-03",
+        "description": "Perto de uma cidade milenar, vivia um filósofo que, segundo diziam, ensinava uma verdade irrefutável: a felicidade estava ao alcance de todos. Certo dia, um estudante descontente desafia-o a provar a sua tese. Ao longo das cinco noites seguintes, ambos estabelecem um intenso diálogo (inspirado em Platão), que vai mudar para sempre a vida do aluno. O jovem vinha carregado de certezas. E culpava o mundo pela sua infelicidade. Acontece que o filósofo era tão sábio como paciente e, através das perguntas certas, foi revelando ao estudante uma verdade que é comum a todos. Só existe uma pessoa no mundo que vê o mundo exatamente como nós o vemos: nós próprios. Logo, todo o olhar é subjetivo. E, se tudo é subjetivo, é possível mudar seja o que for – mudando apenas a nossa perspetiva. Como fazê-lo é o que nos ensina este livro libertador. A cada novo diálogo sentimo-nos mais livres, mais perto da “nossa” verdade (a única que interessa) e mais facilmente nos aceitamos – condição primeira para a felicidade. A Coragem de Não Agradar é uma obra extraordinária, cuja mensagem se tornou viral. Tendo vendido mais de 14 milhões de exemplares, está publicado em 44 línguas. Da autoria de um filósofo e um escritor japoneses, Ichiro Kishimi e Fumitake Koga, inspira-se no pensamento do psicólogo Alfred Adler, que inspirou autores como Viktor E. Frankl ou Dale Carnegie.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789892367880"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "989236788X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 243,
+        "printType": "BOOK",
+        "categories": [
+          "Self-Help"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=BVHCEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=BVHCEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=BVHCEQAAQBAJ&printsec=frontcover&dq=intitle:A+coragem+de+n%C3%A3o+agradar+inauthor:Fumitake+Ichiro%3B+Koga&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=BVHCEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=BVHCEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 14.15,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=BVHCEQAAQBAJ&rdid=book-BVHCEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 14150000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Coragem_de_N%C3%A3o_Agradar-sample-epub.acsm?id=BVHCEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Coragem_de_N%C3%A3o_Agradar-sample-pdf.acsm?id=BVHCEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=BVHCEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A Coragem de Não Agradar é uma obra extraordinária, cuja mensagem se tornou viral. Tendo vendido mais de 14 milhões de exemplares, está publicado em 44 línguas."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "BVHCEQAAQBAJ",
+      "etag": "CBkWY2GOsVo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/BVHCEQAAQBAJ",
+      "volumeInfo": {
+        "title": "A Coragem de Não Agradar",
+        "authors": [
+          "Ichiro Kishimi",
+          "Fumitake Koga"
+        ],
+        "publisher": "Lua de Papel",
+        "publishedDate": "2026-03-03",
+        "description": "Perto de uma cidade milenar, vivia um filósofo que, segundo diziam, ensinava uma verdade irrefutável: a felicidade estava ao alcance de todos. Certo dia, um estudante descontente desafia-o a provar a sua tese. Ao longo das cinco noites seguintes, ambos estabelecem um intenso diálogo (inspirado em Platão), que vai mudar para sempre a vida do aluno. O jovem vinha carregado de certezas. E culpava o mundo pela sua infelicidade. Acontece que o filósofo era tão sábio como paciente e, através das perguntas certas, foi revelando ao estudante uma verdade que é comum a todos. Só existe uma pessoa no mundo que vê o mundo exatamente como nós o vemos: nós próprios. Logo, todo o olhar é subjetivo. E, se tudo é subjetivo, é possível mudar seja o que for – mudando apenas a nossa perspetiva. Como fazê-lo é o que nos ensina este livro libertador. A cada novo diálogo sentimo-nos mais livres, mais perto da “nossa” verdade (a única que interessa) e mais facilmente nos aceitamos – condição primeira para a felicidade. A Coragem de Não Agradar é uma obra extraordinária, cuja mensagem se tornou viral. Tendo vendido mais de 14 milhões de exemplares, está publicado em 44 línguas. Da autoria de um filósofo e um escritor japoneses, Ichiro Kishimi e Fumitake Koga, inspira-se no pensamento do psicólogo Alfred Adler, que inspirou autores como Viktor E. Frankl ou Dale Carnegie.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789892367880"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "989236788X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 243,
+        "printType": "BOOK",
+        "categories": [
+          "Self-Help"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=BVHCEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=BVHCEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=BVHCEQAAQBAJ&pg=PP1&dq=intitle:A+coragem+de+n%C3%A3o+agradar+inauthor:Fumitake+Ichiro%3B+Koga&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=BVHCEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=BVHCEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 14.15,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=BVHCEQAAQBAJ&rdid=book-BVHCEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 14150000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Coragem_de_N%C3%A3o_Agradar-sample-epub.acsm?id=BVHCEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Coragem_de_N%C3%A3o_Agradar-sample-pdf.acsm?id=BVHCEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=BVHCEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "\u003cb\u003eIchiro\u003c/b\u003e Kishimi, Fumitake \u003cb\u003eKoga\u003c/b\u003e. IDEJA LUMINOSA 14 MILHÕES DE EXEMPLARES VENDIDOS EM TODO O MUNDO A \u003cb\u003eCORAGEM DE NÃO AGRADAR\u003c/b\u003e Um livro único que pode mudar a sua vida lua de \u003cb\u003eICHIRO\u003c/b\u003e KISHIMI E FUMITAKE \u003cb\u003eKOGA Ichiro\u003c/b\u003e Kishimi e Fumitake \u003cb\u003eKoga\u003c/b\u003e A \u003cb\u003eCORAGEM\u003c/b\u003e&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Z3T2DwAAQBAJ",
+      "etag": "hpliltaWeJ0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Z3T2DwAAQBAJ",
+      "volumeInfo": {
+        "title": "A coragem de ser feliz",
+        "subtitle": "Uma conversa entre um jovem e um filósofo sobre a verdadeira coragem de que precisamos para uma vida plena",
+        "authors": [
+          "Ichiro Kishimi",
+          "Fumitake Koga"
+        ],
+        "publisher": "Primeira Pessoa",
+        "publishedDate": "2020-09-11",
+        "description": "Dos mesmos autores de A coragem de não agradar. Uma conversa entre um jovem e um filósofo sobre a verdadeira coragem de que precisamos para uma vida plena. Com 3,5 milhões de exemplares vendidos, A coragem de não agradar apresentou a conversa entre um jovem e um filósofo com ideias transformadoras baseadas no pensamento de Alfred Adler, um dos mais importantes psicólogos do século XX, comparável a Freud e Jung, mas que foi durante muito tempo esquecido. Três anos depois daquela conversa, o jovem está de volta ao gabinete do filósofo, frustrado porque não conseguiu colocar em prática as ideias que aprendeu. Pacientemente, o filósofo retoma seus ensinamentos, mostrando como a psicologia da coragem de Adler pode ajudar o jovem a se realizar e a ter relacionamentos saudáveis, tratando de questões como: • Não são os eventos passados que determinam quem somos, mas o significado que damos a eles. • Podemos escolher nossos caminhos a qualquer momento, mas é preciso entender por que não é fácil mudar a si mesmo. • Para termos uma vida feliz, não devemos permitir que nosso valor seja decidido por outra pessoa. • Nossa necessidade fundamental é a de pertencimento. • Toda alegria tem base nos relacionamentos interpessoais. • O amor é a mais desafiadora prova de coragem que existe.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555640359"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555640359"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 247,
+        "printType": "BOOK",
+        "categories": [
+          "Psychology"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.33.34.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Z3T2DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Z3T2DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Z3T2DwAAQBAJ&printsec=frontcover&dq=intitle:A+coragem+de+n%C3%A3o+agradar+inauthor:Fumitake+Ichiro%3B+Koga&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Z3T2DwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Z3T2DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.15,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Z3T2DwAAQBAJ&rdid=book-Z3T2DwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6150000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_coragem_de_ser_feliz-sample-epub.acsm?id=Z3T2DwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_coragem_de_ser_feliz-sample-pdf.acsm?id=Z3T2DwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Z3T2DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Dos mesmos autores de A coragem de não agradar."
+      }
+    }
+  ]
+}

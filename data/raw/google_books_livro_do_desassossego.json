@@ -1,0 +1,1360 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "RTuaAAAAIAAJ",
+      "etag": "/HaZKnlig5c",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/RTuaAAAAIAAJ",
+      "volumeInfo": {
+        "title": "Fernando Pessoa, Livro do desassossego",
+        "authors": [
+          "Fernando Pessoa"
+        ],
+        "publishedDate": "1982",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UCSC:32106014717950"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 384,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.6.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=RTuaAAAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=RTuaAAAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=RTuaAAAAIAAJ&q=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=RTuaAAAAIAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fernando_Pessoa_Livro_do_desassossego.html?hl=&id=RTuaAAAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=RTuaAAAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "qhmjswEACAAJ",
+      "etag": "TpVR6ZEC2Ik",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qhmjswEACAAJ",
+      "volumeInfo": {
+        "title": "Obra em prosa de Fernando Pessoa",
+        "subtitle": "Livro do desassossego ; 2",
+        "authors": [
+          "Fernando Pessoa"
+        ],
+        "publishedDate": "1986",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:256526926"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=qhmjswEACAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=qhmjswEACAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obra_em_prosa_de_Fernando_Pessoa.html?hl=&id=qhmjswEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qhmjswEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FYYsQwAACAAJ",
+      "etag": "8Cu259OdF2w",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FYYsQwAACAAJ",
+      "volumeInfo": {
+        "title": "Livro do desassossego por Bernardo Soares",
+        "authors": [
+          "Fernando Pessoa"
+        ],
+        "publishedDate": "1982",
+        "description": "O livro é composto por uma colecção de fragmentos de texto em prosa, tipo diário. É, sobretudo, uma descrição de uma paisagein interior, um relatório do estado de espírito do autor.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:474985022"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 321,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=FYYsQwAACAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=FYYsQwAACAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Livro_do_desassossego_por_Bernardo_Soare.html?hl=&id=FYYsQwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FYYsQwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "etGDAwAAQBAJ",
+      "etag": "/L31gtNeN7w",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/etGDAwAAQBAJ",
+      "volumeInfo": {
+        "title": "Livro do Desassossego",
+        "authors": [
+          "Fernando Pessoa"
+        ],
+        "publisher": "Cultura Móvel",
+        "publishedDate": "2014-05-07",
+        "description": "Uma das maiores obras de Fernando Pessoa, Livro do Desassossego é assinado pelo semi-heterônimo Bernardo Soares. Ajudante de guarda-livros na cidade de Lisboa, ele escreve sua \"autobiografia sem factos\", sem encadeamento narrativo claro e sem uma noção de tempo definida. Ainda assim, foi nesta obra que Fernando Pessoa mais se aproximou do gênero romance. Os temas, adequados a um diário íntimo, são permeados pelo tom de uma intimidade que nunca encontrará ponto de repouso. Na prosa metódica do Livro do Desassossego, Pessoa criou um mundo; e nele faz fluir todas as suas perspectivas poéticas.",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 562,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=etGDAwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=etGDAwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=etGDAwAAQBAJ&printsec=frontcover&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=etGDAwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=etGDAwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 3,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=etGDAwAAQBAJ&rdid=book-etGDAwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3000000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 3000000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Livro_do_Desassossego-sample-epub.acsm?id=etGDAwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Livro_do_Desassossego-sample-pdf.acsm?id=etGDAwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=etGDAwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Uma das maiores obras de Fernando Pessoa, Livro do Desassossego é assinado pelo semi-heterônimo Bernardo Soares."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "L3iP0QEACAAJ",
+      "etag": "yxXZILxTsXM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/L3iP0QEACAAJ",
+      "volumeInfo": {
+        "title": "Livro do desassossego",
+        "subtitle": "por Bernardo Soares",
+        "authors": [
+          "Fernando Pessoa"
+        ],
+        "publishedDate": "1982",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1070349196"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=L3iP0QEACAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=L3iP0QEACAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Livro_do_desassossego.html?hl=&id=L3iP0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=L3iP0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "dnhJswEACAAJ",
+      "etag": "GkruaCc0I/E",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/dnhJswEACAAJ",
+      "volumeInfo": {
+        "title": "Livro do desassossego, por Bernardo Soares",
+        "subtitle": "Livro do desassossego, por Bernardo Soares",
+        "authors": [
+          "Fernando Pessoa"
+        ],
+        "publishedDate": "1986",
+        "description": "I fragmentariske prosatekster af dagbogstypen giver forfatteren en slags rapport om sin sjæletilstand.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:470631379"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "it",
+        "previewLink": "http://books.google.com/books?id=dnhJswEACAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=dnhJswEACAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Livro_do_desassossego_por_Bernardo_Soare.html?hl=&id=dnhJswEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=dnhJswEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "OccgEQAAQBAJ",
+      "etag": "e36CVNHe4Xg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/OccgEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Mensagem e Livro do Desassossego",
+        "authors": [
+          "Fernando Pessoa"
+        ],
+        "publisher": "Folha de S.Paulo",
+        "publishedDate": "2024-09-11",
+        "description": "Este volume promove o encontro de duas das obras mais importantes de Fernando Pessoa: de um lado, Mensagem, publicado um ano antes da morte do poeta e marco incontornável do modernismo português; de outro, Livro do Desassossego, obra aberta por excelência. A primeira, de 1934, é voltada para o lado de fora: a identidade, aqui, não é exatamente a de um poeta, mas sim a de um país inteiro. Dividida em três partes, aborda sebastianismo e as grandes navegações; profundamente líricos e coalhados de referências mitológicas, os poemas são um mergulho na alma de Portugal. A segunda, obra póstuma só reunida e publicada em 1982, é uma viagem para o mundo de dentro: navega-se por um diário fragmentado e inquieto, na voz do mais desconhecido heterônimo de Pessoa, o ajudante de guarda-livros Bernardo Soares. \"Ficamos, pois, cada um entregue a si próprio, na desolação de se sentir viver.\"",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786585641845"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6585641841"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 649,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=OccgEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=OccgEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=OccgEQAAQBAJ&printsec=frontcover&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&cd=7&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=OccgEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=OccgEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 3.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=OccgEQAAQBAJ&rdid=book-OccgEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 3990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Mensagem_e_Livro_do_Desassossego-sample-epub.acsm?id=OccgEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Mensagem_e_Livro_do_Desassossego-sample-pdf.acsm?id=OccgEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=OccgEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Este volume promove o encontro de duas das obras mais importantes de Fernando Pessoa: de um lado, Mensagem, publicado um ano antes da morte do poeta e marco incontornável do modernismo português; de outro, Livro do Desassossego, obra ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "exRTEAAAQBAJ",
+      "etag": "WlZpUZErOsI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/exRTEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Do Livro do Desassossego",
+        "authors": [
+          "FERNANDO PESSOA"
+        ],
+        "publisher": "Editora Bibliomundi",
+        "description": "Mais uma bela obra de Fernando Pessoa",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781526052582"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "152605258X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 33,
+        "printType": "BOOK",
+        "categories": [
+          "Poetry"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.12.10.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=exRTEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=exRTEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=exRTEAAAQBAJ&printsec=frontcover&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=exRTEAAAQBAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Do_Livro_do_Desassossego.html?hl=&id=exRTEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=exRTEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Mais uma bela obra de Fernando Pessoa"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "pGLdEAAAQBAJ",
+      "etag": "6HVweCiLFC8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/pGLdEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Livro do desassossego (Edição revista e atualizada)",
+        "authors": [
+          "Fernando Pessoa"
+        ],
+        "publisher": "Companhia de Bolso",
+        "publishedDate": "2023-12-13",
+        "description": "Obra incontornável de Fernando Pessoa, O livro do desassossego ganha nova edição revista e atualizada com organização do especialista Richard Zenith — autor de Pessoa: Uma biografia — e posfácio inédito da célebre crítica literária Leyla Perrone-Moisés. Publicado pela primeira vez em 1982, quase cinco décadas depois da morte de Fernando Pessoa, o Livro do desassossego se tornou um marco da literatura. Escrito por Bernardo Soares — personagem fictício considerado um \"semi-heterônimo\" de Pessoa pela indiscutível proximidade com o autor —, o volume recolhe cerca de quinhentos fragmentos em prosa que abordam o desconforto do indivíduo em relação à sociedade em que vive. Nos trechos recolhidos neste volume, o tom depressivo ganha forma numa náusea constante que atinge não apenas as dimensões intelectual e afetiva, mas também o plano físico. É como se \"a existência da própria alma\", de acordo com o narrador, fosse capaz de engendrar um permanente \"incômodo dos músculos\". Seja pelo estilo fragmentário, tão representativo dos nossos tempos, seja pelo esforço em buscar significado em uma vida que muitas vezes parece esvaziada de sentido, o Livro do desassossego impressiona por sua radical atualidade.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786554250191"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6554250190"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 990,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=pGLdEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=pGLdEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=pGLdEAAAQBAJ&printsec=frontcover&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=pGLdEAAAQBAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Livro_do_desassossego_Edi%C3%A7%C3%A3o_revista_e.html?hl=&id=pGLdEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Livro_do_desassossego_Edi%C3%A7%C3%A3o_revista_e-sample-epub.acsm?id=pGLdEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Livro_do_desassossego_Edi%C3%A7%C3%A3o_revista_e-sample-pdf.acsm?id=pGLdEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=pGLdEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Obra incontornável de Fernando Pessoa, O livro do desassossego ganha nova edição revista e atualizada com organização do especialista Richard Zenith — autor de Pessoa: Uma biografia — e posfácio inédito da célebre crítica ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "bMi4QAAACAAJ",
+      "etag": "M7DLCeJCbVM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/bMi4QAAACAAJ",
+      "volumeInfo": {
+        "title": "Livro do desassossego",
+        "subtitle": "composto por Bernardo Soares, ajudante de guarda-livros na cidade de Lisboa",
+        "authors": [
+          "Fernando Pessoa"
+        ],
+        "publishedDate": "2003",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "972370496X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789723704969"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 534,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=bMi4QAAACAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=bMi4QAAACAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Livro_do_desassossego.html?hl=&id=bMi4QAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=bMi4QAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "h2dBuQEACAAJ",
+      "etag": "PQ+cC67NOu0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/h2dBuQEACAAJ",
+      "volumeInfo": {
+        "title": "Livro do desassossego",
+        "subtitle": "II",
+        "authors": [
+          "Fernando Pessoa"
+        ],
+        "publishedDate": "1982",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:490066221"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 287,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=h2dBuQEACAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=h2dBuQEACAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Livro_do_desassossego.html?hl=&id=h2dBuQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=h2dBuQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "TSgTAQAAMAAJ",
+      "etag": "4VOl6yinXCE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/TSgTAQAAMAAJ",
+      "volumeInfo": {
+        "title": "Livro do desassossẽgo",
+        "authors": [
+          "Fernando Pessoa"
+        ],
+        "publishedDate": "1961",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "WISC:89079557435"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 116,
+        "printType": "BOOK",
+        "categories": [
+          "Poets, Portuguese"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.5.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=TSgTAQAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=TSgTAQAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=TSgTAQAAMAAJ&q=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=TSgTAQAAMAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Livro_do_desassoss%E1%BA%BDgo.html?hl=&id=TSgTAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=TSgTAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "zoiuMwAACAAJ",
+      "etag": "jcMMQkipG1E",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zoiuMwAACAAJ",
+      "volumeInfo": {
+        "title": "Livro do desassossego por Bernado Soares",
+        "authors": [
+          "Fernando Pessoa",
+          "Maria Aliete Galhoz",
+          "Teresa Sobral Cunha",
+          "Jacinto do Prado Coelho"
+        ],
+        "publishedDate": "1982",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:181792940"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=zoiuMwAACAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=zoiuMwAACAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Livro_do_desassossego_por_Bernado_Soares.html?hl=&id=zoiuMwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zoiuMwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "1ErhwAEACAAJ",
+      "etag": "RACKfTUkSKo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1ErhwAEACAAJ",
+      "volumeInfo": {
+        "title": "Livro do Desassossego",
+        "authors": [
+          "Fernando Pessoa"
+        ],
+        "publishedDate": "2008",
+        "description": "O narrador principal (mas não exclusivo) das centenas de fragmentos que compõem este livro é o \"semi-heterônimo\" Bernardo Soares. Ajudante de guarda-livros na cidade de Lisboa, ele escreve sem encadeamento narrativo claro, sem fatos propriamente ditos e sem uma noção de tempo definida. Ainda assim, foi nesta obra que Fernando Pessoa mais se aproximou do gênero romance. Os temas não deixam de ser adequados a um diário íntimo: a elucidação de estados psíquicos, a descrição das coisas, através dos efeitos que elas exercem sobre a mente, reflexões e devaneios sobre a paixão, a moral, o conhecimento. \"Dono do mundo em mim, como de terras que não posso trazer comigo\", escreve o narrador. Seu tom é sempre o de uma intimidade que não encontrará nunca o ponto de repouso.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8535908498"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535908497"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 559,
+        "printType": "BOOK",
+        "categories": [
+          "Lisbon (Portugal)"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=1ErhwAEACAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=1ErhwAEACAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Livro_do_Desassossego.html?hl=&id=1ErhwAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1ErhwAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Ainda assim, foi nesta obra que Fernando Pessoa mais se aproximou do gênero romance."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Q1hKswEACAAJ",
+      "etag": "o2FuHVMeufs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Q1hKswEACAAJ",
+      "volumeInfo": {
+        "title": "Livro Do Desassossego (Ilustrado)",
+        "authors": [
+          "Fernando Pessoa"
+        ],
+        "publishedDate": "2017-07",
+        "description": "Fernando Ant�nio Nogueira Pessoa (Lisboa, 13 de Junho de 1888 -- Lisboa, 30 de Novembro de 1935), mais conhecido como Fernando Pessoa, foi um poeta, fil�sofo e escritor portugu�s.*Texto adaptado � nova reforma ortogr�fica da l�ngua portuguesa*Com �ndice Ativo*Vers�o atualizada em 28/08/16",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1521729034"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781521729038"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 604,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Q1hKswEACAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Q1hKswEACAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Livro_Do_Desassossego_Ilustrado.html?hl=&id=Q1hKswEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Q1hKswEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Fernando António Nogueira Pessoa (Lisboa, 13 de Junho de 1888 -- Lisboa, 30 de Novembro de 1935), mais conhecido como Fernando Pessoa, foi um poeta, filósofo e escritor português.*Texto adaptado à nova reforma ortográfica da língua ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xJ0kDwAAQBAJ",
+      "etag": "bnR7H0u1UiY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xJ0kDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Livro(s) do desassossego",
+        "authors": [
+          "Fernando Pessoa"
+        ],
+        "publisher": "Global Editora e Distribuidora Ltda",
+        "publishedDate": "2017-05-19",
+        "description": "É o livro da vida de Fernando Pessoa, finalmente editado como o autor queria, respeitando todos os semi-heterônimos que fazem parte dele, devidamente assinados - Vicente Guedes, Barão de Teive e Bernardo Soares. Vale explicar que a expressão \"semi-heterônimo\" é do próprio Pessoa, que considerava como heterônimos apenas três: Alberto Caeiro, Álvaro de Campos e Ricardo Reis. Ainda assim, são vozes muito próprias, que partem de biografias inventadas como personagens de teatro. Não estarem misturados ou até preteridos como em publicações passadas é a grande novidade dessa edição, preparada por uma das mais respeitadas especialistas na obra de Fernando Pessoa, Teresa Rita Lopes. Por isso a sugestão do plural do nome: Livro(s) do Desassossego. Assim como o autor foi vários, o livro também é. A primeira parte é O livro de Vicente Guedes. Os textos nessa época ainda são muito influenciados pela corrente literária simbolista. A segunda parte, O livro do Barão de Teive, já assume um tom mais seco, de um personagem que definiu por si o fim da própria vida. A terceira parte, O livro de Bernardo Soares, é notoriamente parte do que conhecemos como Modernismo. Todos têm introduções que iluminam suas leituras, escritas por Teresa Rita Lopes, em linguagem descomplicada, ainda que contendo profundo conhecimento de causa. Ler essa obra é como espiar as décadas de dedicação aos textos, tanto da parte de Fernando Pessoa quanto dos pesquisadores de seu espólio. Teresa Rita Lopes conta que frequentemente a caligrafia do poeta é indecifrável. Somente a convivência com as leituras por anos e anos de seus poemas, muitos deles escritos à mão, ou mesmo datilografados e corrigidos à mão, é que torna possível a publicação.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788526023536"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8526023535"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 692,
+        "printType": "BOOK",
+        "categories": [
+          "Poetry"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xJ0kDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xJ0kDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=xJ0kDwAAQBAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=xJ0kDwAAQBAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Livro_s_do_desassossego.html?hl=&id=xJ0kDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xJ0kDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "É o livro da vida de Fernando Pessoa, finalmente editado como o autor queria, respeitando todos os semi-heterônimos que fazem parte dele, devidamente assinados - Vicente Guedes, Barão de Teive e Bernardo Soares."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_GKqEAAAQBAJ",
+      "etag": "ubJHpxwWOtg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_GKqEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Para viajar basta existir",
+        "subtitle": "Trechos selecionados de \"Livro do desassossego\", de Fernando Pessoa",
+        "authors": [
+          "Fernando Pessoa"
+        ],
+        "publisher": "Pop Stories",
+        "publishedDate": "2022-10-01",
+        "description": "O \"Livro do desassossego\", de Bernardo Soares – heterônimo de Fernando Pessoa –, reúne fragmentos em prosa de reflexões do poeta português. Em \"Para viajar basta existir\", apresentam-se textos cujo tema recorrente são as viagens, sempre vistas de forma personalíssima, naquilo que provocam no espírito do escritor.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786554112703"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6554112707"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 29,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=_GKqEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=_GKqEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=_GKqEAAAQBAJ&printsec=frontcover&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&cd=17&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=_GKqEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=_GKqEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=_GKqEAAAQBAJ&rdid=book-_GKqEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Para_viajar_basta_existir-sample-epub.acsm?id=_GKqEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Para_viajar_basta_existir-sample-pdf.acsm?id=_GKqEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_GKqEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em &quot;Para viajar basta existir&quot;, apresentam-se textos cujo tema recorrente são as viagens, sempre vistas de forma personalíssima, naquilo que provocam no espírito do escritor."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "EFTgtAEACAAJ",
+      "etag": "pS1pzjvNNSw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/EFTgtAEACAAJ",
+      "volumeInfo": {
+        "title": "Livro Do Desassossego (Ilustrado)",
+        "authors": [
+          "Fernando Pessoa"
+        ],
+        "publishedDate": "2017-09-07",
+        "description": "Fernando António Nogueira Pessoa (Lisboa, 13 de Junho de 1888 -- Lisboa, 30 de Novembro de 1935), mais conhecido como Fernando Pessoa, foi um poeta, filósofo e escritor português. Obs. Há dois livros homônimos (e diferentes do mesmo autor): \"Livro do Desassossego e \"Do livro do desassossego\"*Texto adaptado à nova reforma ortográfica da língua portuguesa*Com Índice Ativo / biografia e ilustrações*Versão Atualizada em 07.09.17",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1549696645"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781549696640"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 604,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=EFTgtAEACAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=EFTgtAEACAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Livro_Do_Desassossego_Ilustrado.html?hl=&id=EFTgtAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=EFTgtAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Fernando António Nogueira Pessoa (Lisboa, 13 de Junho de 1888 -- Lisboa, 30 de Novembro de 1935), mais conhecido como Fernando Pessoa, foi um poeta, filósofo e escritor português."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "yTXvMgAACAAJ",
+      "etag": "ArM/Xvcljmw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yTXvMgAACAAJ",
+      "volumeInfo": {
+        "title": "Livro do desassossego, por Bernardo Soares : 2a parte",
+        "authors": [
+          "Fernando Pessoa"
+        ],
+        "publishedDate": "1989",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8511180834"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788511180831"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 115,
+        "printType": "BOOK",
+        "categories": [
+          "Poets, Portuguese"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=yTXvMgAACAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=yTXvMgAACAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Livro_do_desassossego_por_Bernardo_Soare.html?hl=&id=yTXvMgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yTXvMgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Ax8TAQAAMAAJ",
+      "etag": "pmd5W0AXvLI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Ax8TAQAAMAAJ",
+      "volumeInfo": {
+        "title": "Livro do desassossego",
+        "authors": [
+          "Fernando Pessoa"
+        ],
+        "publishedDate": "2008",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9723711214"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789723711219"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 492,
+        "printType": "BOOK",
+        "categories": [
+          "Poets, Portuguese"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.7.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Ax8TAQAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Ax8TAQAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Ax8TAQAAMAAJ&q=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Ax8TAQAAMAAJ&dq=intitle:Livro+do+desassossego+inauthor:Fernando+Pessoa&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Livro_do_desassossego.html?hl=&id=Ax8TAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Ax8TAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

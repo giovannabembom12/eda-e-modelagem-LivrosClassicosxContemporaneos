@@ -1,0 +1,215 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "nGLDEAAAQBAJ",
+      "etag": "5hmEh2mKzdk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nGLDEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Perdição",
+        "authors": [
+          "Luiz Vilela"
+        ],
+        "publisher": "Record",
+        "publishedDate": "2023-06-05",
+        "description": "Um dos mais talentosos autores brasileiros contemporâneos, contista ímpar, mestre na arte de fazer diálogos, Luiz Vilela é, ainda, capaz de uma linguagem que impressiona pelo tom incisivo. Disputado em sebos, ganhou status de cult justamente pela raridade com que brinda o público com suas coletâneas e romances. Depois de Bóris e Dóris, inédito que marcou sua estreia na Record, ele retorna com o aguardadíssimo Perdição. Romance dividido em três capítulos - O rapaz dos peixes, Pastor das almas e Ninguém - e narrado por Ramon, jornalista do diário de Flor do Campo, típica cidadezinha do interior mineiro, mescla histórias pitorescas sobre a origem do lugar e sobre seus personagens e mitos mais emblemáticos. Como as lendas sobre os monstros Moçalinda, Paupudo, a Cobra-Gigante, que habitaram o lago que banha a cidade e dá sustento a gerações de pescadores. Ex-professor de português, Ramon mudou de carreira após o convite de Carlos Barroso, o Almirante, que decidiu fundar o periódico por já ter feito todas as loucuras que um homem poderia fazer na vida. Menos dirigir um jornal. Cronista sarcástico e ateu, fala de tudo e de todos, enquanto divide a cena com Leo, amigo de infância que se torna pescador sem saber nadar. Depois de anos de fartura, a escassez de peixes ameaça a cidadezinha. Sem saber o que fazer da vida, Leo decide se voltar para Deus. Cooptado pela Igreja Mundial do Senhor Jesus, se muda para o Rio de Janeiro. Bonito e carismático, conhece fama e riqueza. A esposa, deslumbrada com a cidade e o poder do dinheiro, se perde em compras, praias e salões de beleza. O casamento declina e, com ele, a moral de Leo. Fora da Igreja, sem família ou fé, conhece a miséria e a loucura. De volta à terra natal, acaba num hospício. Nada lhe resta a não ser se deixar afundar no lago - num retorno dramático às origens que renegou. Perdição é um romance denso, atual e perturbador. Mais uma prova da habilidade de Vilela em dissecar os sonhos e anseios mais íntimos do ser humano.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555877823"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555877820"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 305,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=nGLDEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=nGLDEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=nGLDEAAAQBAJ&printsec=frontcover&dq=intitle:Perdi%C3%A7%C3%A3o+inauthor:vilela,+luiz&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=nGLDEAAAQBAJ&dq=intitle:Perdi%C3%A7%C3%A3o+inauthor:vilela,+luiz&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Perdi%C3%A7%C3%A3o.html?hl=&id=nGLDEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Perdi%C3%A7%C3%A3o-sample-epub.acsm?id=nGLDEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Perdi%C3%A7%C3%A3o-sample-pdf.acsm?id=nGLDEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nGLDEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Perdição é um romance denso, atual e perturbador. Mais uma prova da habilidade de Vilela em dissecar os sonhos e anseios mais íntimos do ser humano."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "II6dpwAACAAJ",
+      "etag": "+Cg2/gKX3c0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/II6dpwAACAAJ",
+      "volumeInfo": {
+        "title": "Perdição",
+        "subtitle": "romance",
+        "authors": [
+          "Luiz Vilela"
+        ],
+        "publishedDate": "2011-01-01",
+        "description": "O jovem pescador Leonardo, convencido a se tornar um pastor, parte para a capital para exercer sua função e acaba obtendo muito dinheiro com a exploração da fé alheia. Ao começar a enfrentar dificuldades, volta à sua cidade natal, onde vai experimentar a decadência moral e física.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8501095249"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501095244"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 398,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=II6dpwAACAAJ&dq=intitle:Perdi%C3%A7%C3%A3o+inauthor:vilela,+luiz&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=II6dpwAACAAJ&dq=intitle:Perdi%C3%A7%C3%A3o+inauthor:vilela,+luiz&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Perdi%C3%A7%C3%A3o.html?hl=&id=II6dpwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=II6dpwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "nGLDEAAAQBAJ",
+      "etag": "2lo9mGk0lNQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nGLDEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Perdição",
+        "authors": [
+          "Luiz Vilela"
+        ],
+        "publisher": "Record",
+        "publishedDate": "2023-06-05",
+        "description": "Um dos mais talentosos autores brasileiros contemporâneos, contista ímpar, mestre na arte de fazer diálogos, Luiz Vilela é, ainda, capaz de uma linguagem que impressiona pelo tom incisivo. Disputado em sebos, ganhou status de cult justamente pela raridade com que brinda o público com suas coletâneas e romances. Depois de Bóris e Dóris, inédito que marcou sua estreia na Record, ele retorna com o aguardadíssimo Perdição. Romance dividido em três capítulos - O rapaz dos peixes, Pastor das almas e Ninguém - e narrado por Ramon, jornalista do diário de Flor do Campo, típica cidadezinha do interior mineiro, mescla histórias pitorescas sobre a origem do lugar e sobre seus personagens e mitos mais emblemáticos. Como as lendas sobre os monstros Moçalinda, Paupudo, a Cobra-Gigante, que habitaram o lago que banha a cidade e dá sustento a gerações de pescadores. Ex-professor de português, Ramon mudou de carreira após o convite de Carlos Barroso, o Almirante, que decidiu fundar o periódico por já ter feito todas as loucuras que um homem poderia fazer na vida. Menos dirigir um jornal. Cronista sarcástico e ateu, fala de tudo e de todos, enquanto divide a cena com Leo, amigo de infância que se torna pescador sem saber nadar. Depois de anos de fartura, a escassez de peixes ameaça a cidadezinha. Sem saber o que fazer da vida, Leo decide se voltar para Deus. Cooptado pela Igreja Mundial do Senhor Jesus, se muda para o Rio de Janeiro. Bonito e carismático, conhece fama e riqueza. A esposa, deslumbrada com a cidade e o poder do dinheiro, se perde em compras, praias e salões de beleza. O casamento declina e, com ele, a moral de Leo. Fora da Igreja, sem família ou fé, conhece a miséria e a loucura. De volta à terra natal, acaba num hospício. Nada lhe resta a não ser se deixar afundar no lago - num retorno dramático às origens que renegou. Perdição é um romance denso, atual e perturbador. Mais uma prova da habilidade de Vilela em dissecar os sonhos e anseios mais íntimos do ser humano.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555877823"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555877820"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 305,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=nGLDEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=nGLDEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=nGLDEAAAQBAJ&pg=PT123&dq=intitle:Perdi%C3%A7%C3%A3o+inauthor:vilela,+luiz&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=nGLDEAAAQBAJ&dq=intitle:Perdi%C3%A7%C3%A3o+inauthor:vilela,+luiz&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Perdi%C3%A7%C3%A3o.html?hl=&id=nGLDEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Perdi%C3%A7%C3%A3o-sample-epub.acsm?id=nGLDEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Perdi%C3%A7%C3%A3o-sample-pdf.acsm?id=nGLDEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nGLDEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "\u003cb\u003eLuiz\u003c/b\u003e Vilela. &quot; Isso foi um azar . &quot; “ Então ? ” , eu disse . “ É exatamente o que eu estou te dizendo . &quot; &quot; Agora ... &quot; , ele prosseguiu , sem ligar muito para a minha observação , “ quanto à prudência , a única coisa de que eu me lembro&nbsp;..."
+      }
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "jySlEQAAQBAJ",
+      "etag": "NtcUhC4nVek",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/jySlEQAAQBAJ",
+      "volumeInfo": {
+        "title": "A Correspondente",
+        "authors": [
+          "Virginia Adams"
+        ],
+        "publisher": "Casa das Letras",
+        "publishedDate": "2026-01-20",
+        "description": "Viena, 1946: Chana Rosensweig sobreviveu a horrores indescritíveis. Agora, finalmente livre, luta para recomeçar na Viena do pós-guerra. O seu único desejo é cumprir a promessa que fez ao pai: cuidar da mãe e do irmão e seguir a sua paixão pela pastelaria. Contudo, a realidade é traiçoeira. Dividida entre um contrabandista do mercado negro, que lhe oferece proteção e uma forma de fugir da Europa em troca de casamento, e um aprendiz de padeiro que partilha os seus sonhos e a sua paixão, Chana vê-se presa num perigoso triângulo amoroso. Terá de escolher entre seguir a sua ambição ou o seu coração. Carolina do Norte, 2018: Zoe Rosensweig, uma escritora de gastronomia, está de luto pela perda do seu avô, um sobrevivente do Holocausto e o seu último familiar vivo. Consumida pelo desejo de descobrir o que realmente aconteceu à sua família depois da Segunda Guerra Mundial, Zoe torna-se obcecada com o destino da sua tia-avó Chana, que morreu num incêndio num hotel, dois dias antes de embarcar com a família para a América. Mas mergulhar no passado revela-se uma tarefa complexa e perigosa. Para desvendar a verdade, Zoe arriscará a sua carreira, a sua reputação e o único lar que alguma vez conheceu. A Pastelaria Perdida de Viena é uma saga arrebatadora sobre duas mulheres, separadas por décadas, que lutam pela sobrevivência, pelo amor e pela verdade, enquanto enfrentam as profundas e duradouras repercussões da guerra.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789895816910"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "989581691X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 299,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=jySlEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=jySlEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=jySlEQAAQBAJ&printsec=frontcover&dq=intitle:A+correspondente+inauthor:Evans+Virginia&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=jySlEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=jySlEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 16.38,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=jySlEQAAQBAJ&rdid=book-jySlEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 16380000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Correspondente-sample-epub.acsm?id=jySlEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Correspondente-sample-pdf.acsm?id=jySlEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=jySlEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Finalista Melhor Romance de Estreia do Center for Fiction Prize Melhor Romance de Estreia de 2025 dos Goodreads Choice Awards Melhor Livro de Ficção de 2025 dos Goodreads Choice Awards Sybil Van Antwerp sempre usou cartas para dar sentido ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "iRyetwAACAAJ",
+      "etag": "sGeObUrFfqk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/iRyetwAACAAJ",
+      "volumeInfo": {
+        "title": "Geographical, Historical, Political, Philosophical and Mechanical Essays",
+        "subtitle": "Containing, a letter representing, the impropriety of sending forces to Virginia: the importance of taking Fort Frontenac; and that the preservation of Oswego was owing to General Shirley's proceeding thither. And containing objections to those parts of Evans's general map and analysis. Number II.",
+        "authors": [
+          "Lewis Evans"
+        ],
+        "publishedDate": "1756",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:81640812"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 42,
+        "printType": "BOOK",
+        "categories": [
+          "United States"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=iRyetwAACAAJ&dq=intitle:A+correspondente+inauthor:Evans+Virginia&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=iRyetwAACAAJ&dq=intitle:A+correspondente+inauthor:Evans+Virginia&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Geographical_Historical_Political_Philos.html?hl=&id=iRyetwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=iRyetwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "SnIduAAACAAJ",
+      "etag": "tS03g/XmMjE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/SnIduAAACAAJ",
+      "volumeInfo": {
+        "title": "Letter",
+        "subtitle": "To M. Evans",
+        "authors": [
+          "Alaric Alexander Watts",
+          "M. Evans"
+        ],
+        "publishedDate": "1800",
+        "description": "ALS. \"What you have sent won't do, but I will do for you what I can after tomorrow.\"",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:25223714"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 1,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=SnIduAAACAAJ&dq=intitle:A+correspondente+inauthor:Evans+Virginia&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=SnIduAAACAAJ&dq=intitle:A+correspondente+inauthor:Evans+Virginia&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Letter.html?hl=&id=SnIduAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=SnIduAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "ALS. &quot;What you have sent won&#39;t do, but I will do for you what I can after tomorrow.&quot;"
+      }
+    }
+  ]
+}

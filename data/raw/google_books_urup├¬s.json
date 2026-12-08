@@ -1,0 +1,1320 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "SS-MtQEACAAJ",
+      "etag": "7V4x1A8OqGY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/SS-MtQEACAAJ",
+      "volumeInfo": {
+        "title": "Obras completas de Monteiro Lobato",
+        "subtitle": "Literatura geral. Urupês / Monteiro Lobato",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1984",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1027089276"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=SS-MtQEACAAJ&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=SS-MtQEACAAJ&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_completas_de_Monteiro_Lobato.html?hl=&id=SS-MtQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=SS-MtQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "PS8aUVW8PSwC",
+      "etag": "l1qlyWIPcP8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/PS8aUVW8PSwC",
+      "volumeInfo": {
+        "title": "Urupês",
+        "subtitle": "contos",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1923",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "NYPL:33433097982429"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 294,
+        "printType": "BOOK",
+        "categories": [
+          "Brazilian fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.0.1.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=PS8aUVW8PSwC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=PS8aUVW8PSwC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=PS8aUVW8PSwC&printsec=frontcover&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=PS8aUVW8PSwC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=PS8aUVW8PSwC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=PS8aUVW8PSwC&rdid=book-PS8aUVW8PSwC&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Urup%C3%AAs.epub?id=PS8aUVW8PSwC&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=PS8aUVW8PSwC&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "m70CAAAAMAAJ",
+      "etag": "5td67W9xU7k",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/m70CAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Urupês",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1944",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015027636623"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 226,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.5.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=m70CAAAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=m70CAAAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=m70CAAAAMAAJ&printsec=frontcover&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=m70CAAAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=m70CAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=m70CAAAAMAAJ&rdid=book-m70CAAAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Urup%C3%AAs.epub?id=m70CAAAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=m70CAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "il_HQgAACAAJ",
+      "etag": "i/5zikF4cYU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/il_HQgAACAAJ",
+      "volumeInfo": {
+        "title": "Obras completas de Monteiro Lobato",
+        "subtitle": "Literatura geral. Urupês",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1976",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:311837478"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=il_HQgAACAAJ&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=il_HQgAACAAJ&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_completas_de_Monteiro_Lobato.html?hl=&id=il_HQgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=il_HQgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "uVIlPwAACAAJ",
+      "etag": "0H4FbNtWqps",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/uVIlPwAACAAJ",
+      "volumeInfo": {
+        "title": "Obras completas de Monteiro Lobato: 1. série",
+        "subtitle": "Literatura geral. Urupês",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1972",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:315284969"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 155,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=uVIlPwAACAAJ&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=uVIlPwAACAAJ&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_completas_de_Monteiro_Lobato_1_s%C3%A9.html?hl=&id=uVIlPwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=uVIlPwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ytGaEAAAQBAJ",
+      "etag": "JORMMZ+baEg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ytGaEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Urupês",
+        "subtitle": "Literatura",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publisher": "Pop Stories",
+        "publishedDate": "2022-07-01",
+        "description": "Em \"Urupê\" temos a história de Jeca Tatu, um dos personagens mais emblemáticos de Lobato. Homem simples do campo, Jeca leva uma vida marcada pela rotina rural e pela dependência direta daquilo que a natureza oferece. Em sua pequena roça, Jeca passa os dias entre a casa pobre, a terra cansada e o mato que cresce ao redor. Sem grandes planos ou ambições, ele segue a vida como pode, tirando da natureza o pouco que precisa para continuar vivendo. Aos poucos, sua figura vai ganhando o contorno de um símbolo do interior brasileiro. Como o urupê, o fungo que nasce agarrado aos troncos na mata, Jeca permanece ali, preso à terra e ao modo de vida que o cerca.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786554110969"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6554110968"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 26,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ytGaEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ytGaEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ytGaEAAAQBAJ&printsec=frontcover&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=ytGaEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ytGaEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=ytGaEAAAQBAJ&rdid=book-ytGaEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Urup%C3%AAs-sample-epub.acsm?id=ytGaEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Urup%C3%AAs-sample-pdf.acsm?id=ytGaEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ytGaEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em &quot;Urupê&quot; temos a história de Jeca Tatu, um dos personagens mais emblemáticos de Lobato."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "glhAyAEACAAJ",
+      "etag": "rqMCUprd5Ew",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/glhAyAEACAAJ",
+      "volumeInfo": {
+        "title": "Urupês",
+        "subtitle": "(edição ilustrada)",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publishedDate": "2019-07-29",
+        "description": "José Bento Renato Monteiro Lobato (Taubaté, Província de São Paulo, 18 de abril de 1882 - cidade de São Paulo, São Paulo, 4 de julho de 1948) foi um escritor, ativista, diretor e produtor brasileiro.Foi um importante editor de livros inéditos e autor de importantes traduções. Seguido a seu precursor Figueiredo Pimentel (\"Contos da Carochinha\") da literatura infantil brasileira, ficou popularmente conhecido pelo conjunto educativo de sua obra de livros infantis, que constitui aproximadamente a metade da sua produção literária. A outra metade, consistindo de contos (geralmente sobre temas brasileiros), artigos, críticas, crônicas, prefácios, cartas, livros sobre a importância do ferro (Ferro, 1931) e do petróleo (O Escândalo do Petróleo, 1936). Escreveu um único romance, O Presidente Negro, que não alcançou a mesma popularidade que suas obras para crianças, que entre as mais famosas destaca-se Reinações de Narizinho (1931), Caçadas de Pedrinho (1933) e O Picapau Amarelo (1939).\"Urupês\", obra publicada originalmente em 1918, reúne ao todo 14 contos de Monteiro Lobato. Segundo o prefácio da 2a. Edição do livro, esta obra surgiu do artigo \"Velha praga\", publicado originalmente no jornal O Estado de São Paulo no ano de 1914. Na época, Monteiro Lobato dedicava-se ao trabalho na fazenda que recebeu como herança de seu avô e amargava um ano terrível por conta da seca. Além do problema causado pela seca do inverno, Monteiro Lobato estava exausto das constantes queimadas praticadas pelos caboclos. Por conta disso, ele resolveu escrever uma carta de indignação ao jornal, que viu naquele texto algo muito valioso e o publicou fora da seção de cartas dos leitores. \"Velha praga\" causou grande impacto e polêmica, fazendo com que Monteiro Lobato publicasse outros textos que dariam origem ao livro \"Urupês\".Um destes textos, cujo título dá nome ao livro (\"Urupês\"), dá vida ao que seria sua mais famosa personagem: o caboclo Jeca Tatu. Se o índio surgira como modelo ideal do brasileiro para os escritores do Romantismo da fase indianista, a figura do caboclo aparecia como seu substituto moderno - ao que Monteiro Lobato chamou de \"caboclismo\". Porém, o caboclo de Monteiro Lobato não era em nada idealizado, mas ao contrário, trazia suas características negativas enfatizadas e o seu símbolo máximo é a personagem Jeca Tatu.A personagem de Jeca representa toda a miséria e atraso econômico do país de então, e o descaso do governo em relação ao Brasil rural. Jeca Tatu foi caracterizado por Monteiro Lobato como um homem desleixado com sua aparência e higiene pessoal, sempre de pés descalços e que mantinha uma pequena plantação apenas para subsistência. Sem nenhum tipo de educação e cultura, Jeca Tatu era um homem ingênuo e repleto de crendices. Por fim, era visto pelas pessoas como um alcoólatra e preguiçoso. Porém, como afirma Monteiro Lobato, \"Jeca Tatu não é assim, ele está assim\", percebe-se através do texto que Jeca é uma vítima do descaso do governo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "108622177X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781086221770"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 278,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=glhAyAEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=glhAyAEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=glhAyAEACAAJ&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=glhAyAEACAAJ&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Urup%C3%AAs.html?hl=&id=glhAyAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=glhAyAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Urupês&quot;, obra publicada originalmente em 1918, reúne ao todo 14 contos de Monteiro Lobato. Segundo o prefácio da 2a."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "RVATAQAAMAAJ",
+      "etag": "qBZTSede5Yk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/RVATAQAAMAAJ",
+      "volumeInfo": {
+        "title": "Urupês",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1962",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "WISC:89065618720"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 330,
+        "printType": "BOOK",
+        "categories": [
+          "Short stories, Brazilian"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.4.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=RVATAQAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=RVATAQAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=RVATAQAAMAAJ&q=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=RVATAQAAMAAJ&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Urup%C3%AAs.html?hl=&id=RVATAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=RVATAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "E2x7QwAACAAJ",
+      "etag": "PloZXdGfbp0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/E2x7QwAACAAJ",
+      "volumeInfo": {
+        "title": "Obras completas",
+        "subtitle": "de Monteiro Lobato... 1a série : Litteratura geral. Urupês. [Vida e obra de Monteiro Lobato, por Edgard Cavalheiro.]",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1959",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:460318087"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 301,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=E2x7QwAACAAJ&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=E2x7QwAACAAJ&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_completas.html?hl=&id=E2x7QwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=E2x7QwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7qyapwAACAAJ",
+      "etag": "CeUoxgWjiSo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7qyapwAACAAJ",
+      "volumeInfo": {
+        "title": "Obras completas de Monteiro Lobato: Urupês. 2. Cidades mortas. 3. Negrinha. 4. Idéias de Jéca Tatu. 5. A Onda verde e o presidente negro. 6. Na Antevéspera. 7. O Escândalo do petróleo e ferro. 8. Mr. Slang e o Brasil e problema vital. 9. América. 10. Mundo da lua e miscelânea. 11, 12. A Barca de Gleyre, tomo 1-2. 13. Prefácios e entrevistas. 14. Literatura do Minarete. 15. Conferências, artigos e crônicas. 16, 17. Cartas escolhidas, tomo 1-2. 18. Cartas de amor",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1964",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:33027530"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=7qyapwAACAAJ&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=7qyapwAACAAJ&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_completas_de_Monteiro_Lobato_Urup.html?hl=&id=7qyapwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7qyapwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "v6GFzwEACAAJ",
+      "etag": "u/nOZsZZS7A",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/v6GFzwEACAAJ",
+      "volumeInfo": {
+        "title": "Urupês",
+        "subtitle": "Contos",
+        "authors": [
+          "Jose Bento Monteiro Lobato"
+        ],
+        "publisher": "Legare Street Press",
+        "publishedDate": "2022-10-27",
+        "description": "This work has been selected by scholars as being culturally important, and is part of the knowledge base of civilization as we know it. This work is in the \"public domain in the United States of America, and possibly other nations. Within the United States, you may freely copy and distribute this work, as no entity (individual or corporate) has a copyright on the body of the work. Scholars believe, and we concur, that this work is important enough to be preserved, reproduced, and made generally available to the public. We appreciate your support of the preservation process, and thank you for being an important part of keeping this knowledge alive and relevant.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1016870299"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781016870290"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "History"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=v6GFzwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=v6GFzwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=v6GFzwEACAAJ&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=v6GFzwEACAAJ&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Urup%C3%AAs.html?hl=&id=v6GFzwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=v6GFzwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This work has been selected by scholars as being culturally important, and is part of the knowledge base of civilization as we know it. This work is in the &quot;public domain in the United States of America, and possibly other nations."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-K6eGwAACAAJ",
+      "etag": "kMUVH71Ygck",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-K6eGwAACAAJ",
+      "volumeInfo": {
+        "title": "Obras completas",
+        "subtitle": "V.1 - Urupês",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publishedDate": "1946",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:46753700"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=-K6eGwAACAAJ&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=-K6eGwAACAAJ&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_completas.html?hl=&id=-K6eGwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-K6eGwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "SZEkEAAAQBAJ",
+      "etag": "MIQ/hI6jvpw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/SZEkEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Urupês e outros contos",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publisher": "Principis",
+        "publishedDate": "2021-03-18",
+        "description": "Urupês e outros contos retrata de modo crítico a população do Vale do Paraíba, no interior de São Paulo. Outros contos cômicos, como Tempos Modernos, também ajudam a compor esta seleção de textos críticos. Além disso, percebe-se na obra de Monteiro Lobato aspectos que o autor julgava negativos, como a submissão ao capitalismo internacional, o atraso educacional e a falta de criticidade das massas eleitorais.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555523966"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555523964"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 142,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=SZEkEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=SZEkEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=SZEkEAAAQBAJ&printsec=frontcover&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&cd=13&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=SZEkEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=SZEkEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=SZEkEAAAQBAJ&rdid=book-SZEkEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Urup%C3%AAs_e_outros_contos-sample-epub.acsm?id=SZEkEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Urup%C3%AAs_e_outros_contos-sample-pdf.acsm?id=SZEkEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=SZEkEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Urupês e outros contos retrata de modo crítico a população do Vale do Paraíba, no interior de São Paulo."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_WNOmAEACAAJ",
+      "etag": "XiJigpVamu4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_WNOmAEACAAJ",
+      "volumeInfo": {
+        "title": "Urupês",
+        "subtitle": "contos",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1921",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "LCCN:29011329"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 81,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=_WNOmAEACAAJ&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=_WNOmAEACAAJ&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Urup%C3%AAs.html?hl=&id=_WNOmAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_WNOmAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "wHVVAAAAMAAJ",
+      "etag": "Cw1IuNOQwA0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wHVVAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Urupês. v. 2. Cidades mortas. v. 3. Negrinha. v. 4. Idéas de Jéca Tatú. v. 5. A onda verde. O presidente negro. v. 6. Na antevespera. v. 7. O escandalo do petroleo. Ferro. v. 8. Mr. Slang e o Brasil. Problema vital. v. 9. America. v. 10. Mundo da lua. Miscelanea. v. 11-12. A barca de Gleyre; quarenta anos de correspondencia literaria entre Monteiro Lobato e Godofredo Rangel. v. 13. Prefacios e entrevistas",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1946",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173023936443"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 330,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.8.5.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=wHVVAAAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=wHVVAAAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=wHVVAAAAMAAJ&printsec=frontcover&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&cd=15&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=wHVVAAAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=wHVVAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=wHVVAAAAMAAJ&rdid=book-wHVVAAAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Urup%C3%AAs_v_2_Cidades_mortas_v_3_Negrinha.epub?id=wHVVAAAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wHVVAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "wJgtAAAAYAAJ",
+      "etag": "8kKYStcOMOY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wJgtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Urupês",
+        "subtitle": "outros contos e coisas",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1945",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059172102857202"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 200,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.4.4.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=wJgtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=wJgtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=wJgtAAAAYAAJ&printsec=frontcover&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&cd=16&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=wJgtAAAAYAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=wJgtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=wJgtAAAAYAAJ&rdid=book-wJgtAAAAYAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Urup%C3%AAs.epub?id=wJgtAAAAYAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wJgtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "bbI4MwEACAAJ",
+      "etag": "nNpT6XtZOtw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/bbI4MwEACAAJ",
+      "volumeInfo": {
+        "title": "Urupês. [Short Stories. With a Portrait and Illustrations.].",
+        "authors": [
+          "José Bento MONTEIRO LOBATO"
+        ],
+        "publishedDate": "1956",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:561811572"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 300,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=bbI4MwEACAAJ&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=bbI4MwEACAAJ&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Urup%C3%AAs_Short_Stories_With_a_Portrait_an.html?hl=&id=bbI4MwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=bbI4MwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "NfTKdUcNKqkC",
+      "etag": "KGNd1/FglQU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/NfTKdUcNKqkC",
+      "volumeInfo": {
+        "title": "Urupês, outros contos e coisas",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1943",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OSU:32435010948560"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 732,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.0.1.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=NfTKdUcNKqkC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=NfTKdUcNKqkC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=NfTKdUcNKqkC&printsec=frontcover&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&cd=18&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=NfTKdUcNKqkC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=NfTKdUcNKqkC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=NfTKdUcNKqkC&rdid=book-NfTKdUcNKqkC&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Urup%C3%AAs_outros_contos_e_coisas.epub?id=NfTKdUcNKqkC&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=NfTKdUcNKqkC&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "qVykEAAAQBAJ",
+      "etag": "v2wWfXzx854",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qVykEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Urupês – Conto",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publisher": "Biblioteca Azul",
+        "publishedDate": "1918-01-01",
+        "description": "Lançado em 1918, este livro apresenta pela primeira vez um dos personagens mais marcantes da literatura lobatiana: o caipira Jeca Tatu, um “sombrio urupê de pau podre a modorrar silencioso no recesso das grotas”. Com ele, Lobato antecipa uma postura ecológica ao defender o meio ambiente, explorando temas como a queimada e o desmatamento no Vale do Paraíba, alertando, com o conto “Velhas Pragas”, sobre as causas do empobrecimento do solo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525068187"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525068187"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 16,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=qVykEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=qVykEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=qVykEAAAQBAJ&printsec=frontcover&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&cd=19&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=qVykEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=qVykEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=qVykEAAAQBAJ&rdid=book-qVykEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Urup%C3%AAs_Conto-sample-epub.acsm?id=qVykEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Urup%C3%AAs_Conto-sample-pdf.acsm?id=qVykEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qVykEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Com ele, Lobato antecipa uma postura ecológica ao defender o meio ambiente, explorando temas como a queimada e o desmatamento no Vale do Paraíba, alertando, com o conto “Velhas Pragas”, sobre as causas do empobrecimento do solo."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ubnDQwAACAAJ",
+      "etag": "60TgmKCITT8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ubnDQwAACAAJ",
+      "volumeInfo": {
+        "title": "Urupês",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publishedDate": "1994",
+        "description": "Considerado como o verdadeiro precursor da ficção modernista, 'Urupês', o primeiro livro de Lobato, é um livro fora do comum - tanto do ponto de vista literário quanto histórico. Marcou época e foi também um marco divisório em nossa literatura nacionalist",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8511180427"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788511180428"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 179,
+        "printType": "BOOK",
+        "categories": [
+          "Short stories, Brazilian"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ubnDQwAACAAJ&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ubnDQwAACAAJ&dq=intitle:Urup%C3%AAs+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Urup%C3%AAs.html?hl=&id=ubnDQwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ubnDQwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

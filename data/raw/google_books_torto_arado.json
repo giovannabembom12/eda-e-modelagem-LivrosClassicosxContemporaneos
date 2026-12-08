@@ -1,0 +1,239 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "lL2GDwAAQBAJ",
+      "etag": "BSIX2Dgc4o4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lL2GDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Torto Arado (Prémio LeYa 2018)",
+        "authors": [
+          "Itamar Vieira Junior"
+        ],
+        "publisher": "Leya",
+        "publishedDate": "2019-02-01",
+        "description": "Um livro comovente que traz a herança dos clássicos. Bibiana e Belonísia são filhas de trabalhadores de uma fazenda no Sertão da Bahia, descendentes de escravos para quem a abolição nunca passou de uma data marcada no calendário. Intrigadas com uma mala misteriosa sob a cama da avó, pagam o atrevimento de lhe pôr a mão com um acidente que mudará para sempre as suas vidas, tornando-as tão dependentes que uma será até a voz da outra. Porém, com o avançar dos anos, a proximidade vai desfazer-se com a perspectiva que cada uma tem sobre o que as rodeia: enquanto Belonísia parece satisfeita com o trabalho na fazenda e os encantos do pai, Zeca Chapéu Grande, entre velas, incensos e ladainhas, Bibiana percebe desde cedo a injustiça da servidão que há três décadas é imposta à família e decide lutar pelo direito à terra e a emancipação dos trabalhadores. Para isso, porém, é obrigada a partir, separando-se da irmã.Numa trama tecida de segredos antigos que têm quase sempre mulheres por protagonistas, e à sombra de desigualdades que se estendem até hoje no Brasil, Torto Arado é um romance polifónico belo e comovente que conta uma história de vida e morte, combate e redenção, de personagens que atravessaram o tempo sem nunca conseguirem sair do anonimato.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789896605858"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9896605858"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 237,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=lL2GDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=lL2GDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=lL2GDwAAQBAJ&printsec=frontcover&dq=intitle:Torto+arado+inauthor:Itamar+Vieira+Junior&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=lL2GDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=lL2GDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 13.85,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=lL2GDwAAQBAJ&rdid=book-lL2GDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 13850000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Torto_Arado_Pr%C3%A9mio_LeYa_2018-sample-epub.acsm?id=lL2GDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Torto_Arado_Pr%C3%A9mio_LeYa_2018-sample-pdf.acsm?id=lL2GDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lL2GDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Um livro comovente que traz a herança dos clássicos."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "CdOiDwAAQBAJ",
+      "etag": "Rm9ORPDL/64",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/CdOiDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Torto arado",
+        "authors": [
+          "Itamar Vieira Junior"
+        ],
+        "publisher": "Todavia",
+        "publishedDate": "2019-08-07",
+        "description": "Obra literária obrigatória para os vestibulares UEL 2025 e UFSC 2025. Um texto épico e lírico, realista e mágico que revela, para além de sua trama, um poderoso elemento de insubordinação social. Nas profundezas do sertão baiano, as irmãs Bibiana e Belonísia encontram uma velha e misteriosa faca na mala guardada sob a cama da avó. Ocorre então um acidente. E para sempre suas vidas estarão ligadas — a ponto de uma precisar ser a voz da outra. Numa trama conduzida com maestria e com uma prosa melodiosa, o romance conta uma história de vida e morte, de combate e redenção.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786580309320"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6580309326"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 299,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.16.16.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=CdOiDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=CdOiDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=CdOiDwAAQBAJ&pg=PT294&dq=intitle:Torto+arado+inauthor:Itamar+Vieira+Junior&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=CdOiDwAAQBAJ&dq=intitle:Torto+arado+inauthor:Itamar+Vieira+Junior&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Torto_arado.html?hl=&id=CdOiDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Torto_arado-sample-epub.acsm?id=CdOiDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Torto_arado-sample-pdf.acsm?id=CdOiDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=CdOiDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Itamar \u003cb\u003eVieira Junior\u003c/b\u003e. DO AUTOR DE TORTO \u003cb\u003eARADO\u003c/b\u003e DORAMAR OU A ODISSEIA HISTORIAS ITAMAR \u003cb\u003eVIEIRA JUNIOR\u003c/b\u003e Doramar ou a odisseia \u003cb\u003eVieira Junior\u003c/b\u003e , Itamar 9786556921365 160 Compre agora e leia ( Publicidade ) Do mesmo autor de TORTO \u003cb\u003eARADO\u003c/b\u003e, um&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "NFwO0AEACAAJ",
+      "etag": "VHPbrK2l10Y",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/NFwO0AEACAAJ",
+      "volumeInfo": {
+        "title": "Arada torta",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "841933233X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788419332332"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Education"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "ca",
+        "previewLink": "http://books.google.com/books?id=NFwO0AEACAAJ&dq=intitle:Torto+arado+inauthor:Itamar+Vieira+Junior&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=NFwO0AEACAAJ&dq=intitle:Torto+arado+inauthor:Itamar+Vieira+Junior&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Arada_torta.html?hl=&id=NFwO0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=NFwO0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

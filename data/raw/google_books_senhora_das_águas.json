@@ -1,0 +1,449 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 5,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "Fo7T0AEACAAJ",
+      "etag": "2cCuFCRSsDg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Fo7T0AEACAAJ",
+      "volumeInfo": {
+        "title": "Senhora das águas",
+        "authors": [
+          "Pedro Siqueira"
+        ],
+        "publisher": "Editora Sextante",
+        "publishedDate": "2017-03-09",
+        "description": "A maior provação da sua vida pode se transformar na maior benção. No primeiro livro de sua trilogia de ficção dedicada a Nossa Senhora, Pedro Siqueira mantém a escrita próxima do leitor sem deixar de lado assuntos profundos da espiritualidade, mas sempre mostrando que o melhor caminho está no nosso interior. Psicóloga experiente, Gabriela",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "854310484X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543104843"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Fo7T0AEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Fo7T0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Fo7T0AEACAAJ&dq=intitle:Senhora+das+%C3%A1guas+inauthor:Pedro+Siqueira&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Fo7T0AEACAAJ&dq=intitle:Senhora+das+%C3%A1guas+inauthor:Pedro+Siqueira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Senhora_das_%C3%A1guas.html?hl=&id=Fo7T0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Fo7T0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "No primeiro livro de sua trilogia de ficção dedicada a Nossa Senhora, Pedro Siqueira mantém a escrita próxima do leitor sem deixar de lado assuntos profundos da espiritualidade, mas sempre mostrando que o melhor caminho está no nosso ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "MgA1DgAAQBAJ",
+      "etag": "+nHSrekq54k",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/MgA1DgAAQBAJ",
+      "volumeInfo": {
+        "title": "Senhora das águas",
+        "subtitle": "A maior provação da sua vida pode se transformar na maior bênção",
+        "authors": [
+          "Pedro Siqueira"
+        ],
+        "publisher": "Sextante",
+        "publishedDate": "2017-03-13",
+        "description": "Psicóloga experiente, Gabriela sempre tratou a religião como crendice ou truque da mente. Quando sua mãe fica doente, ela acaba se aproximando do capelão do hospital, padre José, mais em busca de apoio do que por uma questão de fé. Após o falecimento da mãe, Gabriela mantém contato com o sacerdote, confortável pelo fato de ele não procurar convertê-la. Porém, depois de pouco mais de um mês, a psicóloga tem uma notícia devastadora: uma grave doença se alastra por seu corpo. Como lidar com a mente dos pacientes se a sua própria já não parece funcionar mais? Ao revelar o caso a padre José, Gabriela recebe um conselho: viajar para Lourdes, uma cidade famosa pelos milagres de cura. Mesmo sem a mínima confiança e determinação, ela decide partir em peregrinação para lá. É nessa jornada que Gabriela começa a relembrar toda a sua vida desde a infância, e assim emergem muitas questões filosóficas e existenciais. Sem saber o que a aguarda na Europa, ela sente que uma presença poderosa a acompanha e que, talvez, lá possa encontrar as respostas para as dúvidas que lhe afligem a alma. No primeiro livro de sua trilogia de ficção dedicada a Nossa Senhora, Pedro Siqueira mantém a escrita próxima do leitor sem deixar de lado assuntos profundos da espiritualidade, mas sempre mostrando que o melhor caminho está no nosso interior.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543104850"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8543104858"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 256,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.56.47.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=MgA1DgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=MgA1DgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=MgA1DgAAQBAJ&printsec=frontcover&dq=intitle:Senhora+das+%C3%A1guas+inauthor:Pedro+Siqueira&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=MgA1DgAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=MgA1DgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=MgA1DgAAQBAJ&rdid=book-MgA1DgAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Senhora_das_%C3%A1guas-sample-epub.acsm?id=MgA1DgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Senhora_das_%C3%A1guas-sample-pdf.acsm?id=MgA1DgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=MgA1DgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "No primeiro livro de sua trilogia de ficção dedicada a Nossa Senhora, Pedro Siqueira mantém a escrita próxima do leitor sem deixar de lado assuntos profundos da espiritualidade, mas sempre mostrando que o melhor caminho está no nosso ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "lh7U0AEACAAJ",
+      "etag": "uKDuOeS2niE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lh7U0AEACAAJ",
+      "volumeInfo": {
+        "title": "Senhora dos ares",
+        "authors": [
+          "Pedro Siqueira"
+        ],
+        "publisher": "Editora Sextante",
+        "publishedDate": "2017-03-08",
+        "description": "No segundo livro da trilogia iniciada com Senhora das águas, Pedro Siqueira constrói mais uma história tocante sobre a busca pela espiritualidade, retomando sua forte conexão com Nossa Senhora. Durante a Segunda Guerra Mundial, uma esquadrilha da Força Aérea dos Estados Unidos não consegue completar uma missão na Itália devido a um fenôme",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8543104866"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543104867"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=lh7U0AEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=lh7U0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=lh7U0AEACAAJ&dq=intitle:Senhora+das+%C3%A1guas+inauthor:Pedro+Siqueira&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=lh7U0AEACAAJ&dq=intitle:Senhora+das+%C3%A1guas+inauthor:Pedro+Siqueira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Senhora_dos_ares.html?hl=&id=lh7U0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lh7U0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "No segundo livro da trilogia iniciada com Senhora das águas, Pedro Siqueira constrói mais uma história tocante sobre a busca pela espiritualidade, retomando sua forte conexão com Nossa Senhora."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "DQA1DgAAQBAJ",
+      "etag": "JkR1KiD3OH4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/DQA1DgAAQBAJ",
+      "volumeInfo": {
+        "title": "Senhora dos ares",
+        "subtitle": "A jornada de um jovem em busca de autoconhecimento e fé",
+        "authors": [
+          "Pedro Siqueira"
+        ],
+        "publisher": "Sextante",
+        "publishedDate": "2017-03-13",
+        "description": "Durante a Segunda Guerra Mundial, uma esquadrilha da Força Aérea dos Estados Unidos não consegue completar uma missão na Itália devido a um fenômeno inexplicável. Quando sobrevoam o monte Gargano, os militares têm uma visão sobrenatural que os aterroriza e os faz voltar para a base. O que poderia ser apenas um ataque militar frustrado acaba se tornando o ponto de partida para a conversão de dois oficiais. Curiosos para desvendar o misterioso evento, Connors e Bloom vão até um convento na cidade de San Giovanni Rotondo, onde pode estar a resposta para suas dúvidas. Muitos anos depois, no leito do hospital, Connors sente que ainda precisa completar a missão de dar um rumo à vida do filho, Rafael, e lhe entrega um envelope, pedindo que o abra após sua morte. Quando é chegada a hora, o rapaz se depara com um bilhete contendo o último pedido de Connors: ele deve partir para uma cidade desconhecida à procura do que o pai chama de \"verdadeiro caminho\". Essa viagem permitirá que o jovem relembre todas as fabulosas histórias do pai e inicie uma jornada de autoconhecimento, abalando seus conceitos sobre a vida, a fé e o amor. No segundo livro da trilogia iniciada com Senhora das águas, Pedro Siqueira constrói mais uma história tocante sobre a busca pela espiritualidade, retomando sua forte conexão com Nossa Senhora.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543104874"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8543104874"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 307,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.58.51.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=DQA1DgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=DQA1DgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=DQA1DgAAQBAJ&printsec=frontcover&dq=intitle:Senhora+das+%C3%A1guas+inauthor:Pedro+Siqueira&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=DQA1DgAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=DQA1DgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.15,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=DQA1DgAAQBAJ&rdid=book-DQA1DgAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6150000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Senhora_dos_ares-sample-epub.acsm?id=DQA1DgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Senhora_dos_ares-sample-pdf.acsm?id=DQA1DgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=DQA1DgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "No segundo livro da trilogia iniciada com Senhora das águas, Pedro Siqueira constrói mais uma história tocante sobre a busca pela espiritualidade, retomando sua forte conexão com Nossa Senhora."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "XS6RDwAAQBAJ",
+      "etag": "q9x94YBTGTk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/XS6RDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Senhora do sol",
+        "subtitle": "Para enfrentar o medo, a melhor arma é a fé",
+        "authors": [
+          "Pedro Siqueira"
+        ],
+        "publisher": "Sextante",
+        "publishedDate": "2019-05-06",
+        "description": "Padre José sempre teve carinho e dedicação aos fiéis da comunidade onde serve. Apaixonado por sua vocação, não perde uma oportunidade de socorrer os que mais precisam. Porém, nunca ia imaginar que essa atitude iria causar uma mudança brusca em sua vida. Certo dia, num ato impulsivo, ele resolve ajudar um rapaz, sem saber que está cometendo um grande erro. Criticado pelas autoridades e pela mídia, o sacerdote se vê obrigado a deixar sua paróquia. Seu refúgio é o Santuário de São Miguel Arcanjo, na cidade italiana de Monte Sant'Angelo. A escolha do lugar não foi aleatória: o próprio arcanjo lhe deu a pista por meio de um mensageiro do céu. Lá, José começa a repensar a própria existência e vocação com a ajuda dos padres residentes. Em meio a esse turbilhão, José não consegue estar presente num momento crucial para sua amiga Gabriela: prestes a dar à luz a filhinha, ela passará por uma cirurgia delicada que pode curá-la do câncer. Seu marido, Rafael, acha difícil manter firme a fé, temendo pela vida das duas. Mas talvez o anjo da guarda venha em seu auxílio...",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543107585"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "854310758X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 272,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.38.34.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=XS6RDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=XS6RDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=XS6RDwAAQBAJ&printsec=frontcover&dq=intitle:Senhora+das+%C3%A1guas+inauthor:Pedro+Siqueira&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=XS6RDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=XS6RDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.15,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=XS6RDwAAQBAJ&rdid=book-XS6RDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6150000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Senhora_do_sol-sample-epub.acsm?id=XS6RDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Senhora_do_sol-sample-pdf.acsm?id=XS6RDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=XS6RDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Padre José sempre teve carinho e dedicação aos fiéis da comunidade onde serve."
+      }
+    }
+  ]
+}

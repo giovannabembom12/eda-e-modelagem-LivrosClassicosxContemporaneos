@@ -1,0 +1,259 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 4,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "GrYtAAAAYAAJ",
+      "etag": "D3YBGsbUKi4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/GrYtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Bebel que a cidade comeu",
+        "subtitle": "romance",
+        "authors": [
+          "Ignácio de Loyola Brandão"
+        ],
+        "publishedDate": "1978",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173022910615"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 358,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=GrYtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=GrYtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=GrYtAAAAYAAJ&q=intitle:Bebel+que+a+cidade+comeu+inauthor:Ign%C3%A1cio+de+Loyola+Brand%C3%A3o&dq=intitle:Bebel+que+a+cidade+comeu+inauthor:Ign%C3%A1cio+de+Loyola+Brand%C3%A3o&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=GrYtAAAAYAAJ&dq=intitle:Bebel+que+a+cidade+comeu+inauthor:Ign%C3%A1cio+de+Loyola+Brand%C3%A3o&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Bebel_que_a_cidade_comeu.html?hl=&id=GrYtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=GrYtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "IP6B0QEACAAJ",
+      "etag": "eX74pg6HH7M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/IP6B0QEACAAJ",
+      "volumeInfo": {
+        "title": "Bebel que a cidade comeu",
+        "authors": [
+          "Ignácio de Loyola Brandão"
+        ],
+        "publishedDate": "1996",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8526003291"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788526003293"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Brazilian fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=IP6B0QEACAAJ&dq=intitle:Bebel+que+a+cidade+comeu+inauthor:Ign%C3%A1cio+de+Loyola+Brand%C3%A3o&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=IP6B0QEACAAJ&dq=intitle:Bebel+que+a+cidade+comeu+inauthor:Ign%C3%A1cio+de+Loyola+Brand%C3%A3o&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Bebel_que_a_cidade_comeu.html?hl=&id=IP6B0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=IP6B0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "GrYtAAAAYAAJ",
+      "etag": "l0vZOA6ra8E",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/GrYtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Bebel que a cidade comeu",
+        "subtitle": "romance",
+        "authors": [
+          "Ignácio de Loyola Brandão"
+        ],
+        "publishedDate": "1978",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173022910615"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 358,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=GrYtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=GrYtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=GrYtAAAAYAAJ&q=intitle:Bebel+que+a+cidade+comeu+inauthor:Ign%C3%A1cio+de+Loyola+Brand%C3%A3o&dq=intitle:Bebel+que+a+cidade+comeu+inauthor:Ign%C3%A1cio+de+Loyola+Brand%C3%A3o&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=GrYtAAAAYAAJ&dq=intitle:Bebel+que+a+cidade+comeu+inauthor:Ign%C3%A1cio+de+Loyola+Brand%C3%A3o&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Bebel_que_a_cidade_comeu.html?hl=&id=GrYtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=GrYtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "romance Ignácio de \u003cb\u003eLoyola Brandão\u003c/b\u003e. IGNÁCIO DE \u003cb\u003eLOYOLA BRANDÃO\u003c/b\u003e Nascido em Araraquara aos 31 de julho de 1936. Iniciou em jornalismo aos 16 anos no jornal &quot; Correio Popular &quot; . Aos 20 anos , mudou - se para São Paulo . Trabalhou no jornal&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "d_U8AAAAYAAJ",
+      "etag": "A7fO0kDsbPo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/d_U8AAAAYAAJ",
+      "volumeInfo": {
+        "title": "O menino que não teve medo do medo",
+        "authors": [
+          "Ignácio de Loyola Brandão"
+        ],
+        "publishedDate": "2005",
+        "description": "Em O menino que não teve medo do medo, o narrador-personagem, um menino, conta como o seu comportamento e o das pessoas de sua cidade se transformaram depois do aparecimento de uns cães. Há seis noites os cachorros rosnavam, uivavam, gemiam. (...) De dia, os cachorros desapareciam, misteriosamente. (...) Era coisa diferente, um perigo novo e ninguém tinha ideia de como enfrentar. Os cidadãos sentem-se desprotegidos porque as autoridades nada fazem para pôr um fim à situação. Ignácio de Loyola Brandão, tomando o ponto de vista do menino, cria uma história em que, por meio do absurdo das situações apresentadas, o leitor depara-se com uma situação maior e mais complexa do que pode parecer no início. Ação, suspense, mistério, crítica social, ambiguidade entre o real e o irreal. Uma excelente leitura para iniciar o aluno na prazerosa tarefa de desvendar os segredos de um bom texto literário.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173019058420"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 54,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.6.4.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=d_U8AAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=d_U8AAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=d_U8AAAAYAAJ&q=intitle:Bebel+que+a+cidade+comeu+inauthor:Ign%C3%A1cio+de+Loyola+Brand%C3%A3o&dq=intitle:Bebel+que+a+cidade+comeu+inauthor:Ign%C3%A1cio+de+Loyola+Brand%C3%A3o&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=d_U8AAAAYAAJ&dq=intitle:Bebel+que+a+cidade+comeu+inauthor:Ign%C3%A1cio+de+Loyola+Brand%C3%A3o&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_menino_que_n%C3%A3o_teve_medo_do_medo.html?hl=&id=d_U8AAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=d_U8AAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 4,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "yQFlEQAAQBAJ",
+      "etag": "stragB94V8U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yQFlEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Coisa de rico",
+        "subtitle": "A vida dos endinheirados brasileiros",
+        "authors": [
+          "Michel Alcoforado"
+        ],
+        "publisher": "Todavia",
+        "publishedDate": "2025-08-08",
+        "description": "MAIS DE 100.000 EXEMPLARES VENDIDOS LIVRO MAIS VENDIDO DE NÃO-FICÇÃO EM 2025 NA LISTA DA VEJA Um mergulho preciso e mordaz no mundo dos endinheirados brasileiros. Há um traço comum a boa parte dos endinheirados brasileiros: eles não se consideram ricos. Não existe um critério absoluto para a riqueza no Brasil. Sempre haverá alguém com mais dinheiro, mais pompa, mais patrimônio, mais próximo do topo da pirâmide. Logo, os ricos são sempre os outros. Com base nessa constatação, o antropólogo Michel Alcoforado faz um mergulho no mundo das elites brasileiras e destrincha tipos facilmente reconhecíveis: o casal emergente da Barra da Tijuca que vai a Miami comprar roupas de grife, a herdeira de uma família tradicional que leva uma vida longe dos holofotes na Suíça, o embaixador carioca inconformado que o Itamaraty não é o mesmo desde o aumento de vagas para a carreira diplomática. Capaz de traduzir um vasto repertório antropológico numa descrição analítica e cheia de humor, o autor traz para este livro a experiência acumulada de anos atuando como \"antropólogo do luxo\". Durante a pesquisa, ficou claro que, a partir de um certo patamar, aos ricos não interessa mais o tamanho da conta bancária, mas os códigos que precisam dominar para fazer parte das altas rodas. Exibir grifes espalhafatosas faz sentido para os emergentes empenhados em ostentar a nova posição, mas é sinal de arrivismo aos olhos de um rico tradicional, que tende a optar por roupas discretas e só reconhecíveis por quem domina o mesmo repertório. O jogo de distinção está em toda a parte: na escolha dos bairros para morar, na arquitetura e na decoração das casas, nos destinos de viagem, nos estudos e na linguagem. Coisa de rico examina as regras desse jogo. Com verve de comunicador tarimbado, Michel Alcoforado faz um diagnóstico mordaz e preciso das contradições da elite brasileira.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556928593"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556928593"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 222,
+        "printType": "BOOK",
+        "categories": [
+          "Social Science"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.9.11.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=yQFlEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=yQFlEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=yQFlEQAAQBAJ&printsec=frontcover&dq=intitle:Coisa+de+rico+inauthor:Alcoforado+Michel&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=yQFlEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=yQFlEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=yQFlEQAAQBAJ&rdid=book-yQFlEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Coisa_de_rico-sample-epub.acsm?id=yQFlEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Coisa_de_rico-sample-pdf.acsm?id=yQFlEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yQFlEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Coisa de rico examina as regras desse jogo. Com verve de comunicador tarimbado, Michel Alcoforado faz um diagnóstico mordaz e preciso das contradições da elite brasileira."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "yQFlEQAAQBAJ",
+      "etag": "dW6ZlHK99uY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yQFlEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Coisa de rico",
+        "subtitle": "A vida dos endinheirados brasileiros",
+        "authors": [
+          "Michel Alcoforado"
+        ],
+        "publisher": "Todavia",
+        "publishedDate": "2025-08-08",
+        "description": "MAIS DE 100.000 EXEMPLARES VENDIDOS LIVRO MAIS VENDIDO DE NÃO-FICÇÃO EM 2025 NA LISTA DA VEJA Um mergulho preciso e mordaz no mundo dos endinheirados brasileiros. Há um traço comum a boa parte dos endinheirados brasileiros: eles não se consideram ricos. Não existe um critério absoluto para a riqueza no Brasil. Sempre haverá alguém com mais dinheiro, mais pompa, mais patrimônio, mais próximo do topo da pirâmide. Logo, os ricos são sempre os outros. Com base nessa constatação, o antropólogo Michel Alcoforado faz um mergulho no mundo das elites brasileiras e destrincha tipos facilmente reconhecíveis: o casal emergente da Barra da Tijuca que vai a Miami comprar roupas de grife, a herdeira de uma família tradicional que leva uma vida longe dos holofotes na Suíça, o embaixador carioca inconformado que o Itamaraty não é o mesmo desde o aumento de vagas para a carreira diplomática. Capaz de traduzir um vasto repertório antropológico numa descrição analítica e cheia de humor, o autor traz para este livro a experiência acumulada de anos atuando como \"antropólogo do luxo\". Durante a pesquisa, ficou claro que, a partir de um certo patamar, aos ricos não interessa mais o tamanho da conta bancária, mas os códigos que precisam dominar para fazer parte das altas rodas. Exibir grifes espalhafatosas faz sentido para os emergentes empenhados em ostentar a nova posição, mas é sinal de arrivismo aos olhos de um rico tradicional, que tende a optar por roupas discretas e só reconhecíveis por quem domina o mesmo repertório. O jogo de distinção está em toda a parte: na escolha dos bairros para morar, na arquitetura e na decoração das casas, nos destinos de viagem, nos estudos e na linguagem. Coisa de rico examina as regras desse jogo. Com verve de comunicador tarimbado, Michel Alcoforado faz um diagnóstico mordaz e preciso das contradições da elite brasileira.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556928593"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556928593"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 222,
+        "printType": "BOOK",
+        "categories": [
+          "Social Science"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.9.11.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=yQFlEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=yQFlEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=yQFlEQAAQBAJ&pg=PT41&dq=intitle:Coisa+de+rico+inauthor:Alcoforado+Michel&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=yQFlEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=yQFlEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=yQFlEQAAQBAJ&rdid=book-yQFlEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Coisa_de_rico-sample-epub.acsm?id=yQFlEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Coisa_de_rico-sample-pdf.acsm?id=yQFlEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yQFlEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eMichel\u003c/b\u003e Pinçon e Monique Pinçon-Charlot veem os châteaux como regiões morais, fontes de identidade nas quais as famílias têm a chance de se lembrar dos grandes feitos dos antepassados e colocar em prática, no presente, a própria&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vb8V0gEACAAJ",
+      "etag": "sgU9YDdDLc8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vb8V0gEACAAJ",
+      "volumeInfo": {
+        "title": "Coisa de rico",
+        "authors": [
+          "Michel Alcoforado"
+        ],
+        "publishedDate": "2026",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9895776713"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789895776719"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=vb8V0gEACAAJ&dq=intitle:Coisa+de+rico+inauthor:Alcoforado+Michel&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=vb8V0gEACAAJ&dq=intitle:Coisa+de+rico+inauthor:Alcoforado+Michel&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Coisa_de_rico.html?hl=&id=vb8V0gEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vb8V0gEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ypIIAQAAIAAJ",
+      "etag": "yc1Ovvdb2oQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ypIIAQAAIAAJ",
+      "volumeInfo": {
+        "title": "Mariana Alcoforado : cartas",
+        "authors": [
+          "Maria da Graça Freire"
+        ],
+        "publishedDate": "1962",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105129767823"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 60,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ypIIAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ypIIAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ypIIAQAAIAAJ&q=intitle:Coisa+de+rico+inauthor:Alcoforado+Michel&dq=intitle:Coisa+de+rico+inauthor:Alcoforado+Michel&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ypIIAQAAIAAJ&dq=intitle:Coisa+de+rico+inauthor:Alcoforado+Michel&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Mariana_Alcoforado_cartas.html?hl=&id=ypIIAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ypIIAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "aqwtAAAAYAAJ",
+      "etag": "09BCxgOoEC4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/aqwtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Uma janela em Copacabana",
+        "authors": [
+          "Luiz Alfredo García-Roza"
+        ],
+        "publishedDate": "2001",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173012152565"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 228,
+        "printType": "BOOK",
+        "categories": [
+          "Assassination"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=aqwtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=aqwtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=aqwtAAAAYAAJ&q=intitle:Uma+janela+em+Copacabana+inauthor:Luiz+Alfredo+Garcia-roza&dq=intitle:Uma+janela+em+Copacabana+inauthor:Luiz+Alfredo+Garcia-roza&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=aqwtAAAAYAAJ&dq=intitle:Uma+janela+em+Copacabana+inauthor:Luiz+Alfredo+Garcia-roza&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Uma_janela_em_Copacabana.html?hl=&id=aqwtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=aqwtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "hEu0KGrsWNMC",
+      "etag": "rW7kIumx5fs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hEu0KGrsWNMC",
+      "volumeInfo": {
+        "title": "Berenice procura",
+        "authors": [
+          "Luiz Alfredo Garcia-Roza"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2005-11-18",
+        "description": "Um menino de dois anos, filho de diplomata, brinca na praia de Copacabana sob os olhos vigilantes da babá. Ele tem uma das mãos ocupada com uma pá, que carrega com orgulho, e a outra entretida em recolher objetos do chão. Quando avista um morrote de areia, resolve pôr o utensílio de plástico em ação e começa a cavar. Até que encontra um corpo. Esse seria mais um caso para o inspetor Espinosa - se Luiz Alfredo Garcia-Roza não tivesse decidido dar um descanso ao personagem de seus cinco romances anteriores. No lugar dele, o autor apresenta Berenice, uma taxista de 34 anos, também carioca, que corre todas as manhãs para agüentar o tranco de mais de dez horas diárias de trabalho. Berenice mora com a mãe e o filho; seu ex-marido, Domingos, faz visitas regulares aos três. Mais regulares do que Berenice gostaria, aliás. Domingos é jornalista free-lancer. Colabora com alguns jornais, repassando notícias que recolhe em hospitais e delegacias. Graças a essas conexões, e numa tentativa de se reaproximar da ex-mulher, vira seu informante sobre o assassinato do travesti Valéria - enterrado nas areias de Copacabana e encontrado pelo pequeno estrangeiro com sua pá. Cansada de ser apenas uma \"caixa de ressonância da cidade\", um vazio onde as vozes dos passageiros ecoam, trazendo opiniões que entram e saem sem deixar nada, Berenice se envolve emocionalmente com o caso de Valéria e passa a comportar-se como detetive. E é através dela que Garcia-Roza nos apresenta um submundo inóspito da Cidade Maravilhosa, povoado por habitantes de galerias de águas pluviais e esgotos, órfãos criados por travestis, e delinqüentes que vivem de furtar turistas.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580862515"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580862515"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 186,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.17.16.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=hEu0KGrsWNMC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=hEu0KGrsWNMC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=hEu0KGrsWNMC&dq=intitle:Uma+janela+em+Copacabana+inauthor:Luiz+Alfredo+Garcia-roza&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=hEu0KGrsWNMC&dq=intitle:Uma+janela+em+Copacabana+inauthor:Luiz+Alfredo+Garcia-roza&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Berenice_procura.html?hl=&id=hEu0KGrsWNMC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hEu0KGrsWNMC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Até que encontra um corpo. Esse seria mais um caso para o inspetor Espinosa - se Luiz Alfredo Garcia-Roza não tivesse decidido dar um descanso ao personagem de seus cinco romances anteriores."
+      }
+    }
+  ]
+}

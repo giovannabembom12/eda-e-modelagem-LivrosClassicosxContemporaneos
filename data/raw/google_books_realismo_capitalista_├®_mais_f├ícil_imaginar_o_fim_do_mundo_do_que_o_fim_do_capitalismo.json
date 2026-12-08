@@ -1,0 +1,204 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "Pnf8DwAAQBAJ",
+      "etag": "9iJEg68usu4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Pnf8DwAAQBAJ",
+      "volumeInfo": {
+        "title": "Realismo Capitalista",
+        "subtitle": "É mais fácil imaginar o fim do mundo do que o fim do capitalismo?",
+        "authors": [
+          "Mark Fisher"
+        ],
+        "publisher": "Autonomia Literária",
+        "publishedDate": "2020-09-11",
+        "description": "Após 1989, o capitalismo se apresentou com sucesso como o único sistema político-econômico aparentemente viável no mundo – uma situação que só começou a ser questionada para fora dos círculos mais duros da esquerda a partir da crise bancária de 2008, quando começa-se a entender a urgência de se desmontar a ideia de que \"não existe alternativa\". Este livro, escrito pelo filósofo e crítico cultural britânico Mark Fisher, desnuda o desenvolvimento e as principais características do \"realismo capitalista\", conceito que delineia a estrutura ideológica em que estamos vivendo. Usando exemplos de política, filmes, ficção, trabalho e educação, argumenta que o \"realismo capitalista\" captura todas as áreas da experiência contemporânea. Mas também mostra que, devido a uma série de inconsistências e falhas internas ao programa de realidade do Capital, o capitalismo é, de fato, tudo — menos realista. \"Realismo capitalista\" revela que a ideologia está hoje assentada positiva e diretamente na crueza material do capital. Sobre um chão a partir do qual não se veem alternativas no horizonte, ocorre que é possível revolver o solo: a fratura e a revolução estão estruturalmente sob os pés. — Alysson Leandro Mascaro, professor da USP \"Um clássico cult\". –– Hua Hsu, The New Yorker \"Uma leitura rápida e divertida\". — Socialist Standard \"Uma leitura provocativa e necessária... para quem quiser falar seriamente sobre a política da educação hoje\". — Times Higher Educational Supplement \"Mark Fisher foi o líder intelectual de uma geração\" — Alex Niven, New Staterman \"Mark Fisher foi prolífico, penetrante, espirituoso, humano e onívoro\" — Meagan Day, Jacobin",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786587233123"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6587233120"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 144,
+        "printType": "BOOK",
+        "categories": [
+          "Social Science"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.5.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Pnf8DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Pnf8DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Pnf8DwAAQBAJ&printsec=frontcover&dq=intitle:Realismo+capitalista:+%C3%A9+mais+f%C3%A1cil+imaginar+o+fim+do+mundo+do+que+o+fim+do+capitalismo%3F+inauthor:Mark+Fisher&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Pnf8DwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Pnf8DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Pnf8DwAAQBAJ&rdid=book-Pnf8DwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Realismo_Capitalista-sample-epub.acsm?id=Pnf8DwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Realismo_Capitalista-sample-pdf.acsm?id=Pnf8DwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Pnf8DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Este livro, escrito pelo filósofo e crítico cultural britânico Mark Fisher, desnuda o desenvolvimento e as principais características do &quot;realismo capitalista&quot;, conceito que delineia a estrutura ideológica em que estamos vivendo."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Pnf8DwAAQBAJ",
+      "etag": "nFPSfCEcNxs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Pnf8DwAAQBAJ",
+      "volumeInfo": {
+        "title": "Realismo Capitalista",
+        "subtitle": "É mais fácil imaginar o fim do mundo do que o fim do capitalismo?",
+        "authors": [
+          "Mark Fisher"
+        ],
+        "publisher": "Autonomia Literária",
+        "publishedDate": "2020-09-11",
+        "description": "Após 1989, o capitalismo se apresentou com sucesso como o único sistema político-econômico aparentemente viável no mundo – uma situação que só começou a ser questionada para fora dos círculos mais duros da esquerda a partir da crise bancária de 2008, quando começa-se a entender a urgência de se desmontar a ideia de que \"não existe alternativa\". Este livro, escrito pelo filósofo e crítico cultural britânico Mark Fisher, desnuda o desenvolvimento e as principais características do \"realismo capitalista\", conceito que delineia a estrutura ideológica em que estamos vivendo. Usando exemplos de política, filmes, ficção, trabalho e educação, argumenta que o \"realismo capitalista\" captura todas as áreas da experiência contemporânea. Mas também mostra que, devido a uma série de inconsistências e falhas internas ao programa de realidade do Capital, o capitalismo é, de fato, tudo — menos realista. \"Realismo capitalista\" revela que a ideologia está hoje assentada positiva e diretamente na crueza material do capital. Sobre um chão a partir do qual não se veem alternativas no horizonte, ocorre que é possível revolver o solo: a fratura e a revolução estão estruturalmente sob os pés. — Alysson Leandro Mascaro, professor da USP \"Um clássico cult\". –– Hua Hsu, The New Yorker \"Uma leitura rápida e divertida\". — Socialist Standard \"Uma leitura provocativa e necessária... para quem quiser falar seriamente sobre a política da educação hoje\". — Times Higher Educational Supplement \"Mark Fisher foi o líder intelectual de uma geração\" — Alex Niven, New Staterman \"Mark Fisher foi prolífico, penetrante, espirituoso, humano e onívoro\" — Meagan Day, Jacobin",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786587233123"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6587233120"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 144,
+        "printType": "BOOK",
+        "categories": [
+          "Social Science"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.5.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Pnf8DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Pnf8DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Pnf8DwAAQBAJ&pg=PP1&dq=intitle:Realismo+capitalista:+%C3%A9+mais+f%C3%A1cil+imaginar+o+fim+do+mundo+do+que+o+fim+do+capitalismo%3F+inauthor:Mark+Fisher&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Pnf8DwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Pnf8DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Pnf8DwAAQBAJ&rdid=book-Pnf8DwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Realismo_Capitalista-sample-epub.acsm?id=Pnf8DwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Realismo_Capitalista-sample-pdf.acsm?id=Pnf8DwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Pnf8DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "É \u003cb\u003emais fácil imaginar o fim do mundo do que o fim do capitalismo\u003c/b\u003e? Mark \u003cb\u003eFisher\u003c/b\u003e. realismo \u003cb\u003ecapitalista é mais fácil imaginar o fim do mundo do que o fim do capitalismo\u003c/b\u003e mark \u003cb\u003efisher\u003c/b\u003e Sumário É \u003cb\u003emais fácil imaginar o fim do mundo\u003c/b\u003e do. Front Cover."
+      }
+    }
+  ]
+}

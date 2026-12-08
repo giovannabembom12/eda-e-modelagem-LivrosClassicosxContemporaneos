@@ -1,0 +1,135 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "0QARAQAAMAAJ",
+      "etag": "q1tSH17Shc4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0QARAQAAMAAJ",
+      "volumeInfo": {
+        "title": "O burlador de Sevilha",
+        "authors": [
+          "João Gabriel de Lima"
+        ],
+        "publishedDate": "2003",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "WISC:89082970443"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 158,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=0QARAQAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=0QARAQAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=0QARAQAAMAAJ&q=intitle:O+burlador+de+Sevilha+inauthor:Lima:+De&dq=intitle:O+burlador+de+Sevilha+inauthor:Lima:+De&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=0QARAQAAMAAJ&dq=intitle:O+burlador+de+Sevilha+inauthor:Lima:+De&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_burlador_de_Sevilha.html?hl=&id=0QARAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0QARAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "LrotAAAAYAAJ",
+      "etag": "AOpdWsDLwwY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/LrotAAAAYAAJ",
+      "volumeInfo": {
+        "title": "O burlador de Sevilha",
+        "subtitle": "romance",
+        "authors": [
+          "João Gabriel de Lima"
+        ],
+        "publishedDate": "2000",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173006572624"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 144,
+        "printType": "BOOK",
+        "categories": [
+          "Brazilian fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.6.6.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=LrotAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=LrotAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=LrotAAAAYAAJ&q=intitle:O+burlador+de+Sevilha+inauthor:Lima:+De&dq=intitle:O+burlador+de+Sevilha+inauthor:Lima:+De&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=LrotAAAAYAAJ&dq=intitle:O+burlador+de+Sevilha+inauthor:Lima:+De&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_burlador_de_Sevilha.html?hl=&id=LrotAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=LrotAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eBurlador\u003c/b\u003e a concretizava agora . Mas a ele não cabia ter fantasias . Ao contrário para conseguir seu intuito , precisava realizar as alheias . - A prescrição do \u003cb\u003eBurlador\u003c/b\u003e incluía a regravação da voz em algumas faixas , com algumas&nbsp;..."
+      }
+    }
+  ]
+}

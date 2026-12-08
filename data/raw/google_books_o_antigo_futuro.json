@@ -1,0 +1,171 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "mxefzwEACAAJ",
+      "etag": "4/xvG5EjBrk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mxefzwEACAAJ",
+      "volumeInfo": {
+        "title": "O antigo futuro",
+        "authors": [
+          "Luiz Ruffato"
+        ],
+        "publishedDate": "2022",
+        "description": "\"Síntese de um país que condenou a população pobre a uma vida de violências e restrita unicamente à subsistência, O antigo futuro apresenta diferentes gerações de uma mesma família numa luta por dignidade que parece não ter fim. Nos Estados Unidos, Alex leva uma vida típica de imigrante: trabalha muito, economiza o quanto pode, desconfia de todos e tem dificuldade para fazer amigos. Nos poucos períodos de descanso entre as jornadas exaustivas, rememora episódios de seu passado e o motivo que o fez deixar o bairro de classe média baixa onde morava em São Paulo: o assassinato do irmão e do cunhado num assalto. Numa sucessão de flashbacks, conhecemos a relação ao mesmo tempo próxima e distante de Alex com o pai e os irmãos, a ausência da mãe, a timidez da juventude e seus sonhos frustrados. Mas o que parecia ser a história de uma única pessoa acaba se tornando um complexo panorama da vida brasileira no século XX. De estrutura vertiginosa, dividido em cem breves capítulos, O antigo futuro explora numa prosa direta e requintada a permanência e a transformação de padrões familiares ao longo do tempo, num país que parece não apresentar saídas. Após mais de duas décadas de sua estreia no romance, Luiz Ruffato segue como uma das vozes mais inventivas da literatura nacional.\"--Amazon.com.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6559211428"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559211425"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Brazilian fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=mxefzwEACAAJ&dq=intitle:O+antigo+futuro+inauthor:Luiz+Ruffato&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=mxefzwEACAAJ&dq=intitle:O+antigo+futuro+inauthor:Luiz+Ruffato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_antigo_futuro.html?hl=&id=mxefzwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mxefzwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Síntese de um país que condenou a população pobre a uma vida de violências e restrita unicamente à subsistência, O antigo futuro apresenta diferentes gerações de uma mesma família numa luta por dignidade que parece não ter fim."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "moGUEAAAQBAJ",
+      "etag": "ghQXvLp3fSA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/moGUEAAAQBAJ",
+      "volumeInfo": {
+        "title": "O antigo futuro",
+        "authors": [
+          "Luiz Ruffato"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2022-12-05",
+        "description": "Síntese de um país que condenou a população pobre a uma vida de violências e restrita unicamente à subsistência, O antigo futuro apresenta diferentes gerações de uma mesma família numa luta por dignidade que parece não ter fim. Nos Estados Unidos, Alex leva uma vida típica de imigrante: trabalha muito, economiza o quanto pode, desconfia de todos e tem dificuldade para fazer amigos. Nos poucos períodos de descanso entre as jornadas exaustivas, rememora episódios de seu passado e o motivo que o fez deixar o bairro de classe média baixa onde morava em São Paulo: o assassinato do irmão e do cunhado num assalto. Numa sucessão de flashbacks, conhecemos a relação ao mesmo tempo próxima e distante de Alex com o pai e os irmãos, a ausência da mãe, a timidez da juventude e seus sonhos frustrados. Mas o que parecia ser a história de uma única pessoa acaba se tornando um complexo panorama da vida brasileira no século XX. De estrutura vertiginosa, dividido em cem breves capítulos, O antigo futuro explora numa prosa direta e requintada a permanência e a transformação de padrões familiares ao longo do tempo, num país que parece não apresentar saídas. Após mais de duas décadas de sua estreia no romance, Luiz Ruffato segue como uma das vozes mais inventivas da literatura nacional.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557827437"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "655782743X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 211,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=moGUEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=moGUEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=moGUEAAAQBAJ&pg=PP2&dq=intitle:O+antigo+futuro+inauthor:Luiz+Ruffato&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=moGUEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=moGUEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.38,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=moGUEAAAQBAJ&rdid=book-moGUEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5380000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_antigo_futuro-sample-epub.acsm?id=moGUEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=moGUEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Luiz \u003cb\u003eRuffato\u003c/b\u003e. LUIZ \u003cb\u003eRUFFATO\u003c/b\u003e O \u003cb\u003eantigo futuro\u003c/b\u003e COMPANHIA DAS LETRAS Sumário IV III II I Sobre o autor Créditos A."
+      }
+    }
+  ]
+}

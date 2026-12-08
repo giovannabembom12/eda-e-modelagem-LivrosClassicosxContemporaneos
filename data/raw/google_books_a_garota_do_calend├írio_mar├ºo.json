@@ -1,0 +1,81 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "xTHDDAAAQBAJ",
+      "etag": "8KsN8p+8LPs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xTHDDAAAQBAJ",
+      "volumeInfo": {
+        "title": "A garota do calendário: Março",
+        "authors": [
+          "Audrey Carlan"
+        ],
+        "publisher": "Verus Editora",
+        "publishedDate": "2016-07-22",
+        "description": "Fenômeno editorial nos Estados Unidos com mais de 2,5 milhões de cópias vendidas Mia Saunders precisa de dinheiro. Muito dinheiro. Ela tem um ano para pagar o agiota que está ameaçando a vida de seu pai por causa de uma dívida de jogo. Um milhão de dólares, para ser mais exato. A missão de Mia é simples: trabalhar como acompanhante de luxo na empresa de sua tia e pagar mensalmente a dívida. Um mês em uma nova cidade com um homem rico, com quem ela não precisa transar se não quiser? Dinheiro fácil. Parte do plano é manter o seu coração selado e os olhos na recompensa. Ao menos era assim que deveria ser... Mia vai passar o mês de março em Chicago com o empresário Anthony Fasano, que a contrata para fingir ser noiva dele. A princípio Mia não entende por que um homem tão lindo e másculo precisa de uma falsa noiva, mas ela está prestes a descobrir...",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788576865391"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8576865394"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 174,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.31.30.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xTHDDAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xTHDDAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=xTHDDAAAQBAJ&pg=PT1&dq=intitle:A+garota+do+calend%C3%A1rio:+Mar%C3%A7o+inauthor:Audrey+Carlan%3B+Andreia+Barboza&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=xTHDDAAAQBAJ&dq=intitle:A+garota+do+calend%C3%A1rio:+Mar%C3%A7o+inauthor:Audrey+Carlan%3B+Andreia+Barboza&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_garota_do_calend%C3%A1rio_Mar%C3%A7o.html?hl=&id=xTHDDAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_garota_do_calend%C3%A1rio_Mar%C3%A7o-sample-epub.acsm?id=xTHDDAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_garota_do_calend%C3%A1rio_Mar%C3%A7o-sample-pdf.acsm?id=xTHDDAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xTHDDAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Audrey \u003cb\u003eCarlan\u003c/b\u003e. Audrey \u003cb\u003eCarlan\u003c/b\u003e A \u003cb\u003egarota DO CALENDARIO MARÇO\u003c/b\u003e Tradução \u003cb\u003eAndréia Barboza\u003c/b\u003e VERUS EDITORA Editora Raïssa Castro Coordenadora editorial Ana Paula Gomes Copidesque Lígia."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1289 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "1EQtAAAAYAAJ",
+      "etag": "eli0+jssK40",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1EQtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Estorvo",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publishedDate": "1991",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173006251132"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 150,
+        "printType": "BOOK",
+        "categories": [
+          "Brazil"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=1EQtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=1EQtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=1EQtAAAAYAAJ&q=intitle:Estorvo+inauthor:Chico+Buarque&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=1EQtAAAAYAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Estorvo.html?hl=&id=1EQtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1EQtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "O9FCEAAAQBAJ",
+      "etag": "83nq2U/oqNQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/O9FCEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Estorvo – Edição comemorativa de 30 anos",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2021-10-22",
+        "description": "Edição comemorativa de 30 anos do primeiro romance de Chico Buarque, com ampla fortuna crítica e projeto gráfico especial. Estorvo foi lançado pela primeira vez em 1991. Recepcionado pela crítica de forma praticamente unânime, a estreia de Chico Buarque no romance foi um acontecimento nas mais diferentes esferas da cultura e deu início à longa carreira literária do autor. Em 2021, trinta anos depois, a Companhia das Letras relança este que é um de seus maiores sucessos, em uma edição especial com textos de Roberto Schwarz, Sérgio Sant'Anna, Marisa Lajolo e Augusto Massi. No livro, o leitor é mergulhado em um universo de delírio e digressões — característica que viria a ser reconhecida como recorrente na ficção buarquiana, assim como o cenário carioca — ao acompanhar o narrador em um nebuloso vagar pela cidade, após se deparar com um desconhecido em sua porta. A fuga do que não reconhece leva o homem a um incessante ziguezaguear por locais já conhecidos, como o sítio da família, a boutique da ex-mulher e o edifício de um velho amigo. Uma metáfora ao Brasil da época, Estorvo é um marco para a literatura brasileira e, passadas três décadas, se mantém atual, assim como a obra de Chico Buarque.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557825662"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557825666"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 179,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=O9FCEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=O9FCEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=O9FCEAAAQBAJ&printsec=frontcover&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=O9FCEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=O9FCEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.15,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=O9FCEAAAQBAJ&rdid=book-O9FCEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6150000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Estorvo_Edi%C3%A7%C3%A3o_comemorativa_de_30_anos-sample-epub.acsm?id=O9FCEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=O9FCEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Edição comemorativa de 30 anos do primeiro romance de Chico Buarque, com ampla fortuna crítica e projeto gráfico especial."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7hXtzgEACAAJ",
+      "etag": "ByFPWpFnsOU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7hXtzgEACAAJ",
+      "volumeInfo": {
+        "title": "Estorvo",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publishedDate": "2021",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6559213110"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559213115"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 208,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=7hXtzgEACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=7hXtzgEACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Estorvo.html?hl=&id=7hXtzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7hXtzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "O9FCEAAAQBAJ",
+      "etag": "Amgq5tuw4Pg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/O9FCEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Estorvo – Edição comemorativa de 30 anos",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2021-10-22",
+        "description": "Edição comemorativa de 30 anos do primeiro romance de Chico Buarque, com ampla fortuna crítica e projeto gráfico especial. Estorvo foi lançado pela primeira vez em 1991. Recepcionado pela crítica de forma praticamente unânime, a estreia de Chico Buarque no romance foi um acontecimento nas mais diferentes esferas da cultura e deu início à longa carreira literária do autor. Em 2021, trinta anos depois, a Companhia das Letras relança este que é um de seus maiores sucessos, em uma edição especial com textos de Roberto Schwarz, Sérgio Sant'Anna, Marisa Lajolo e Augusto Massi. No livro, o leitor é mergulhado em um universo de delírio e digressões — característica que viria a ser reconhecida como recorrente na ficção buarquiana, assim como o cenário carioca — ao acompanhar o narrador em um nebuloso vagar pela cidade, após se deparar com um desconhecido em sua porta. A fuga do que não reconhece leva o homem a um incessante ziguezaguear por locais já conhecidos, como o sítio da família, a boutique da ex-mulher e o edifício de um velho amigo. Uma metáfora ao Brasil da época, Estorvo é um marco para a literatura brasileira e, passadas três décadas, se mantém atual, assim como a obra de Chico Buarque.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557825662"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557825666"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 179,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=O9FCEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=O9FCEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=O9FCEAAAQBAJ&pg=PT70&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=O9FCEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=O9FCEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.15,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=O9FCEAAAQBAJ&rdid=book-O9FCEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6150000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Estorvo_Edi%C3%A7%C3%A3o_comemorativa_de_30_anos-sample-epub.acsm?id=O9FCEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=O9FCEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Chico \u003cb\u003eBuarque\u003c/b\u003e. As crianças dos limões passam correndo, e penso que é hora de eu também descer para casa. Mas ao chegar à ponte de tábuas, encontro- a tomada por três pastores-alemães, que ofegam. Um pouco adiante está um dos gêmeos&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "SSGyDwAAQBAJ",
+      "etag": "Pw0seJBZHXM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/SSGyDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Estorvo",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publisher": "COMPANHIA DAS LETRAS",
+        "publishedDate": "2019-09-27",
+        "description": "CHICO BUARQUE - PRÉMIO CAMÕES 2019 Estorvo é o primeiro romance de Chico Buarque e venceu o Prémio Jabuti. Recomendado pelo Plano Nacional de Leitura Plano Nacional de Leitura Literatura - 15-18 anos - Maiores de 18 anos O nosso narrador dorme quando a campainha toca e lhe interrompe o sono. Espreita pelo olho mágico e não reconhece o homem de fato e gravata que procura por si. A campainha insiste, o olho mágico distorce o rosto do outro lado da porta. E isto é o que basta para o narrador fugir de casa e cair numa espiral obsessiva, uma viagem de regresso a lugares esquecidos, de reencontros e recordações estranhamente familiares, uma odisseia que acaba por ser um exílio dentro de si mesmo. Estorvo, o primeiro romance de Chico Buarque, é um texto notável, que se mantém constantemente no limite entre o sonho e a vigília, entre a realidade e a alucinação. E o olho mágico que separa os dois homens talvez seja a melhor metáfora da visão deformada com que o narrador, e o leitor com ele, olha o mundo que lhe é tão familiar e ao mesmo tempo tão distante. E talvez uma metáfora do mundo em que vivemos, em que é tão fácil sentirmo-nos sós. Os elogios da crítica: «O que sobressai é a escrita mais exigente da literatura. Ponto para este cantor e compositor de grande renome, que consegue a proeza de que não o reconheçam nessa obra, a não ser pela assinatura, e por uma de suas qualidades nem sempre bem observadas: o humor fino, muitas vezes cruel, mas em tudo ajustado ao drama brasileiro, que atualmente se representa na boca do lixo em que se transformou a comunicação de massa no país.» Sérgio Sant'anna, Jornal do Brasil «Este romance de Chico Buarque, logo à primeira leitura, afirma-se como uma demonstração exemplar disso mesmo. Estorvo é, quanto a mim, uma peregrinação alucinada em demanda das raízes perdidas, através dum percurso existencial povoado de assombro e de solidão. Aqui todas as funções de equilíbrio das estruturas sociais - família, amizade, poder - perdem a sua consistência formal logo ao primeiro embate e entram em ruptura quando o olhar do protagonista (e do escritor) se prolonga sobre elas.» José Cardoso Pires, Folha de S. Paulo « Estorvo é um livro brilhante, escrito com engenho e mão leve. [...] Esta disposição absurda de continuar igual em circunstâncias impossíveis é a forte metáfora que Chico Buarque inventou para o Brasil contemporâneo, cujo livro talvez tenha escrito.» Roberto Schwarz, Veja «É um belo livro, esse Estorvo de Chico Buarque. Como o título sugere, está longe de ser uma leitura fácil. Muito bem escrito, palavra por palavra (#) Não há descrição que não seja exata, perfeita, acabada em si mesma; para isto não basta \"escrever bem\"; é preciso uma acuidade intelectual, um poder de observação, que Chico Buarque revela ter à maravilha.» Marcelo Coelho, Folha de S. Paulo",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789896658960"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "989665896X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 118,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=SSGyDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=SSGyDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=SSGyDwAAQBAJ&pg=PT76&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=SSGyDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=SSGyDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=SSGyDwAAQBAJ&rdid=book-SSGyDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Estorvo-sample-epub.acsm?id=SSGyDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Estorvo-sample-pdf.acsm?id=SSGyDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=SSGyDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Chico \u003cb\u003eBuarque\u003c/b\u003e. cogitação, será exposta na sala por um policial, e seu conteúdo revolvido na presença do inspetor e dos bombeiros. O odor desabafado apagará os vestígios de gás no apartamento. 8."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8YB-tQEACAAJ",
+      "etag": "/q1u4L+nsDE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8YB-tQEACAAJ",
+      "volumeInfo": {
+        "title": "Chico Buarque",
+        "subtitle": "songbook",
+        "authors": [
+          "Francisco Buarque de Buarque de Hollanda"
+        ],
+        "publishedDate": "2000",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1029262558"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 219,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=8YB-tQEACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=8YB-tQEACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Chico_Buarque.html?hl=&id=8YB-tQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8YB-tQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8UMtAAAAYAAJ",
+      "etag": "nO7v06ahCIE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8UMtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Chico Buarque de Hollanda",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publishedDate": "1980",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059172119296096"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 116,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=8UMtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=8UMtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=8UMtAAAAYAAJ&q=intitle:Estorvo+inauthor:Chico+Buarque&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=8UMtAAAAYAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Chico_Buarque_de_Hollanda.html?hl=&id=8UMtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8UMtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "qPu1xwEACAAJ",
+      "etag": "TqpdxldoG0A",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qPu1xwEACAAJ",
+      "volumeInfo": {
+        "title": "Chico Buarque",
+        "subtitle": "letra e musica 1",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publishedDate": "1990",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:940044525"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 296,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=qPu1xwEACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=qPu1xwEACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Chico_Buarque.html?hl=&id=qPu1xwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qPu1xwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "dq5tzgEACAAJ",
+      "etag": "CWO0OxMYojc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/dq5tzgEACAAJ",
+      "volumeInfo": {
+        "title": "Chico Buarque",
+        "subtitle": "anotações com arte 2005",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publishedDate": "2005",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1244874512"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 174,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=dq5tzgEACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=dq5tzgEACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Chico_Buarque.html?hl=&id=dq5tzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=dq5tzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "mg5QtwAACAAJ",
+      "etag": "9iD/Q4Otcog",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mg5QtwAACAAJ",
+      "volumeInfo": {
+        "title": "A arte maior de Chico Buarque",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publishedDate": "1983",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:757204673"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=mg5QtwAACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=mg5QtwAACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_arte_maior_de_Chico_Buarque.html?hl=&id=mg5QtwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mg5QtwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_WKyAAAAIAAJ",
+      "etag": "+veNGRRXruk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_WKyAAAAIAAJ",
+      "volumeInfo": {
+        "title": "O rei de Ramos",
+        "subtitle": "comédia musical",
+        "authors": [
+          "Dias Gomes"
+        ],
+        "publishedDate": "1979",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105130782159"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 156,
+        "printType": "BOOK",
+        "categories": [
+          "Musicals"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=_WKyAAAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=_WKyAAAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=_WKyAAAAIAAJ&q=intitle:Estorvo+inauthor:Chico+Buarque&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=_WKyAAAAIAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_rei_de_Ramos.html?hl=&id=_WKyAAAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_WKyAAAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "f15aAAAAMAAJ",
+      "etag": "YfseNaIvHIA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/f15aAAAAMAAJ",
+      "volumeInfo": {
+        "title": "A imagem do som de Chico Buarque",
+        "subtitle": "80 composições de Chico Buarque interpretadas por 80 artistas contemporâneos",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publishedDate": "1999",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173007405683"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 192,
+        "printType": "BOOK",
+        "categories": [
+          "Art and music"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.9.7.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=f15aAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=f15aAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=f15aAAAAMAAJ&q=intitle:Estorvo+inauthor:Chico+Buarque&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=f15aAAAAMAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_imagem_do_som_de_Chico_Buarque.html?hl=&id=f15aAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=f15aAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "P_x-nQEACAAJ",
+      "etag": "9DtOllWwMNs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/P_x-nQEACAAJ",
+      "volumeInfo": {
+        "title": "A banda",
+        "subtitle": "manuscritos de Chico Buarque de Hollanda",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publishedDate": "1966",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:65744739"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=P_x-nQEACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=P_x-nQEACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_banda.html?hl=&id=P_x-nQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=P_x-nQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "EuYBrgEACAAJ",
+      "etag": "DrrxiEVqFMY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/EuYBrgEACAAJ",
+      "volumeInfo": {
+        "title": "Court-circuit",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publishedDate": "2015-03-05",
+        "description": "Un homme sur le retour, pris dans les labyrinthes de sa mémoire. Dans des passions passées qui se confondent avec un présent fait de mensonges et de trompe-l'oeil. C'est Benjamin Zambraia. Collé le dos au mur. Douze balles dans la peau. Pourquoi ? Comment ? Dans quelle galère s'est embarqué cet ex-mannequin ? Pourquoi au-delà de l'apparence, de l'existence lisse, la violence est-elle toujours là, dans les méandres de la vie et de la ville ? Les pouvoirs de l'ombre, maffieux ou militaires, sont aussi dangereux que les jeux de l'imaginaire. Benjamin en fait l'expérience. Chico Buarque poursuit son chemin dans un monde où le désir de fuir et d'échapper au réel se heurte constamment au quotidien.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "2070462900"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9782070462902"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 190,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=EuYBrgEACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=EuYBrgEACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Court_circuit.html?hl=&id=EuYBrgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=EuYBrgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "hQ0aPwAACAAJ",
+      "etag": "wbKEwr6pcwc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hQ0aPwAACAAJ",
+      "volumeInfo": {
+        "title": "Chico Buarque",
+        "subtitle": "letra e música ; incluindo, Carta ao Chico de Tom Jobim e Gol de Letras de Humberto Werneck",
+        "authors": [
+          "Chico Buarque",
+          "Humberto Werneck",
+          "Tom Jobim"
+        ],
+        "publishedDate": "1997",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:46758815"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=hQ0aPwAACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=hQ0aPwAACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Chico_Buarque.html?hl=&id=hQ0aPwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hQ0aPwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7Rf9cQAACAAJ",
+      "etag": "USLFaCRSJUQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7Rf9cQAACAAJ",
+      "volumeInfo": {
+        "title": "Calabar",
+        "subtitle": "O elogio da traição. Letras de Chico Buarque e Ruy Guerra. Música de Chico Buarque",
+        "authors": [
+          "Chico Buarque de Hollanda",
+          "Ruy Guerra"
+        ],
+        "publishedDate": "1980",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:633490641"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 120,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=7Rf9cQAACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=7Rf9cQAACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Calabar.html?hl=&id=7Rf9cQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7Rf9cQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Lud6oAEACAAJ",
+      "etag": "oHSQJkeD6xU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Lud6oAEACAAJ",
+      "volumeInfo": {
+        "title": "Gora d'água",
+        "subtitle": "de Chico Buarque e Paulo Pontes",
+        "authors": [
+          "Chico Buarque",
+          "Paulo Pontes"
+        ],
+        "publishedDate": "1978",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:873316311"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Lud6oAEACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Lud6oAEACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Gora_d_%C3%A1gua.html?hl=&id=Lud6oAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Lud6oAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "5lqMzgEACAAJ",
+      "etag": "jXlSfWmmOGw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5lqMzgEACAAJ",
+      "volumeInfo": {
+        "title": "Chico Buarque, letra e música",
+        "subtitle": "incluindo Gol de letras de Humberto Werneck e Carta ao Chico de Tom Jobim",
+        "authors": [
+          "Chico Buarque de Hollanda (Schriftsteller, Musiker)"
+        ],
+        "publishedDate": "1989",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8571640807"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788571640801"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=5lqMzgEACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=5lqMzgEACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Chico_Buarque_letra_e_m%C3%BAsica.html?hl=&id=5lqMzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5lqMzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "GQP9zQEACAAJ",
+      "etag": "NqlIPJot4Ts",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/GQP9zQEACAAJ",
+      "volumeInfo": {
+        "title": "Budapeste",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publishedDate": "2009",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:817107963"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=GQP9zQEACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=GQP9zQEACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Budapeste.html?hl=&id=GQP9zQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=GQP9zQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "lG91PQAACAAJ",
+      "etag": "6P/Q6F9R4jE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lG91PQAACAAJ",
+      "volumeInfo": {
+        "title": "Fazenda modelo",
+        "subtitle": "novela peciaria",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publishedDate": "1982",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:11366386"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 140,
+        "printType": "BOOK",
+        "categories": [
+          "Brazilian fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=lG91PQAACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=lG91PQAACAAJ&dq=intitle:Estorvo+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fazenda_modelo.html?hl=&id=lG91PQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lG91PQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

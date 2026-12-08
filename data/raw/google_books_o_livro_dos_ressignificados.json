@@ -1,0 +1,129 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "Qy_dtAEACAAJ",
+      "etag": "8D4zZY/Rwo0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Qy_dtAEACAAJ",
+      "volumeInfo": {
+        "title": "O livro dos ressignificados",
+        "authors": [
+          "Akapoeta"
+        ],
+        "publishedDate": "2017",
+        "description": "Antes aprisionadas na formalidade dos dicionários, palavras como 'girassol', 'Deus', 'sonho', 'tatuagem', 'cafuné' e muitas outras são libertadas por João Doederlein - que assina com o pseudônimo AKA Poeta - neste seu primeiro livro. Elas são repensadas a partir das experiências pessoais do autor, de vinte anos, e de sua geração, mesclando romantismo bem resolvido, paixão, isolamento e um dia a dia que respira tecnologia e cultura pop. Combinando textos que se tornaram sucesso nas redes sociais com material inédito, o autor acha novos significados para os signos do zodíaco, para clichês como 'paixão', 'saudade', 'match' e 'crush'. Uma história de amor correspondido entre um jovem e sua musa - a escrita.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8584390812"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788584390816"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 216,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Qy_dtAEACAAJ&dq=intitle:O+livro+dos+ressignificados+inauthor:Jo%C3%A3o+Doederlein&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Qy_dtAEACAAJ&dq=intitle:O+livro+dos+ressignificados+inauthor:Jo%C3%A3o+Doederlein&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_livro_dos_ressignificados.html?hl=&id=Qy_dtAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Qy_dtAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "yXruAAAAMAAJ",
+      "etag": "kuhL4C4hf54",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yXruAAAAMAAJ",
+      "volumeInfo": {
+        "title": "O livro de amor de João de Deus",
+        "authors": [
+          "João de Deus"
+        ],
+        "publishedDate": "1921",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "IND:39000004447889"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 334,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.12.4.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=yXruAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=yXruAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=yXruAAAAMAAJ&dq=intitle:O+livro+dos+ressignificados+inauthor:Jo%C3%A3o+Doederlein&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=yXruAAAAMAAJ&dq=intitle:O+livro+dos+ressignificados+inauthor:Jo%C3%A3o+Doederlein&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_livro_de_amor_de_Jo%C3%A3o_de_Deus.html?hl=&id=yXruAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yXruAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

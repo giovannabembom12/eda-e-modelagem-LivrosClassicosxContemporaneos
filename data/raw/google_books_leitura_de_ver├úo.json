@@ -1,0 +1,1368 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 18,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "FelvEAAAQBAJ",
+      "etag": "KoUcOwADMSg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FelvEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Leitura de verão",
+        "authors": [
+          "Emily Henry"
+        ],
+        "publisher": "Verus",
+        "publishedDate": "2022-06-06",
+        "description": "Em Leitura de verão, uma escritora de romances que não acredita mais no amor e um escritor literário sufocado pela rotina se envolvem em um desafio que pode subverter tudo o que eles sempre pensaram sobre o que é ser feliz. Augustus Everett é um aclamado autor de ficção literária. January Andrews escreve romances best-seller. Enquanto ela cria seus \"felizes para sempre\", ele mata todos os seus personagens. Eles definitivamente são polos opostos. A única coisa que têm em comum é que, durante três meses, vão morar em casas de praia vizinhas, ambos falidos e paralisados por um bloqueio criativo. Até que, em uma noite nebulosa, uma coisa leva à outra e eles fazem um acordo que tem o objetivo de arrancá-los da zona de conforto: Augustus vai passar o verão redigindo um livro com final feliz, e January vai escrever o próximo clássico da literatura. Ela vai levá-lo a viagens de campo dignas de uma comédia romântica, e ele a acompanhará em entrevistas com sobreviventes de um culto de suicídio (obviamente). Cada um vai finalizar um livro e ninguém vai se apaixonar. Será? \"Este livro vai arrebatar os leitores. A narração em primeira pessoa de January é poética e efervescente, o cenário praiano de cidade pequena é encantador, e o romance é de derreter qualquer um.\" - Booklist \"Uma abordagem genuína sobre segundas chances, na vida e no amor.\" - Kirkus Reviews \"Os leitores com certeza vão se apaixonar por esta visão honesta e metalinguística do gênero do romance.\" - Publishers Weekly \"O fato de Emily Henry conseguir, de uma só vez, provocar emoções fortes e manter a qualidade literária é prova de sua imensa habilidade como escritora.\" - Entertainment Weekly \" Leitura de verão é uma lufada de ar fresco. Meu coração doeu por January, e Gus é de tirar o fôlego. Um romance picante, inteligente e perspicaz. Fiquei completamente envolvida!\" - Josie Silver, autora de Um dia em dezembro \"Deliciosamente romântico e sagazmente tocante, Leitura de verão é repleto de provocações ágeis e prosa envolvente. A leitura perfeita para qualquer lugar.\" - Christina Lauren, autora de O amor e outras coisas e The Unhoneymooners",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559240661"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6559240665"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 370,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=FelvEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=FelvEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=FelvEAAAQBAJ&printsec=frontcover&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=FelvEAAAQBAJ&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Leitura_de_ver%C3%A3o.html?hl=&id=FelvEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Leitura_de_ver%C3%A3o-sample-epub.acsm?id=FelvEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Leitura_de_ver%C3%A3o-sample-pdf.acsm?id=FelvEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FelvEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em Leitura de verão, uma escritora de romances que não acredita mais no amor e um escritor literário sufocado pela rotina se envolvem em um desafio que pode subverter tudo o que eles sempre pensaram sobre o que é ser feliz."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "adL2EAAAQBAJ",
+      "etag": "YhxHZbStZfc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/adL2EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Box Emily Henry",
+        "authors": [
+          "Emily Henry"
+        ],
+        "publisher": "Verus",
+        "publishedDate": "2024-04-22",
+        "description": "As quatro comédias românticas deliciosas de Emily Henry reunidas pela primeira vez em um box que vai deixar os fãs apaixonados. Leitura de verão Em Leitura de verão, uma escritora de romances que não acredita mais no amor e um escritor literário sufocado pela rotina se envolvem em um desafio que pode subverter tudo o que eles sempre pensaram sobre o que é ser feliz. Augustus Everett é um aclamado autor de ficção literária. January Andrews escreve romances best-seller. Eles definitivamente são polos opostos. A única coisa que têm em comum é que, durante três meses, vão morar em casas de praia vizinhas, ambos falidos e paralisados por um bloqueio criativo. Cada um vai finalizar um livro e ninguém vai se apaixonar. Será? De férias com você Dois melhores amigos. Dez viagens de verão. Uma última chance de se apaixonar. Poppy e Alex. Alex e Poppy. Eles não têm nada em comum. Ela é uma garota rebelde; ele usa calça cáqui. Ela tem um desejo insaciável de viajar; ele prefere ficar em casa lendo um livro. E de alguma forma, desde uma fatídica carona na faculdade há muitos anos, os dois são melhores amigos. Até dois anos atrás... quando eles estragaram tudo. E, desde então, não se falaram mais. Agora Poppy tem uma semana para consertar as coisas. Será que algo mais ainda pode dar errado? Loucos por livros Loucos por livros vai aquecer o coração dos leitores e mostrar um pouquinho dos bastidores do mercado editorial. Os livros são a vida de Nora Stephens — e ela definitivamente não é o tipo de heroína dos livros. Não é a garota impulsiva, nem a descontraída, muito menos a imagem da meiguice. E é por isso que Nora concorda em passar o verão em Sunshine Falls, Carolina do Norte, quando Libby implora por uma viagem de irmãs. Mas, em vez de piqueniques no campo ou encontros inesperados com um belo médico, ou quem sabe com um barman musculoso, Nora esbarra em Charlie Lastra, um editor ranzinza que ela conhece de Nova York. Seria um daqueles encontros fofos se não fosse o fato de que eles já se viram antes — e nunca foi fofo. Mas, à medida que se veem juntos repetidas vezes, o que eles descobrem pode acabar por deslindar as histórias cuidadosamente elaboradas que eles escreveram sobre si mesmos. Lugar feliz Lugar feliz traz a história de um casal que ainda não sabe se quer ficar junto ou separado. Harriet e Wyn são o casal dos sonhos desde a faculdade. Só que agora — por razões sobre as quais não conversam — eles não combinam mais. Faz cinco meses que Harriet e Wyn terminaram, e ainda não contaram aos seus melhores amigos. Assim, continuam dividindo o maior quarto da casa no Maine onde sua turma de amigos passa férias há uma década. Porque a casa no Maine está à venda, e esta é a última semana que os amigos terão para ficar juntos no paraíso. Depois de anos apaixonados, não deve ser tão difícil fingir por apenas uma semana, na frente das pessoas que conhecem os dois como ninguém... certo?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559243044"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6559243044"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 1630,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=adL2EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=adL2EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=adL2EAAAQBAJ&printsec=frontcover&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=adL2EAAAQBAJ&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Box_Emily_Henry.html?hl=&id=adL2EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Box_Emily_Henry-sample-epub.acsm?id=adL2EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Box_Emily_Henry-sample-pdf.acsm?id=adL2EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=adL2EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "As quatro comédias românticas deliciosas de Emily Henry reunidas pela primeira vez em um box que vai deixar os fãs apaixonados."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "mSHIzwEACAAJ",
+      "etag": "E3zuxVtuZxI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mSHIzwEACAAJ",
+      "volumeInfo": {
+        "title": "Leitura de verão",
+        "subtitle": "dois escritores e uma temporada na praia",
+        "authors": [
+          "Emily Henry"
+        ],
+        "publishedDate": "2022",
+        "description": "Augustus Everett é um aclamado autor de ficção literária. January Andrews escreve romances best-seller. Enquanto ela cria seus “felizes para sempre”, ele mata todos os seus personagens. Eles definitivamente são polos opostos. A única coisa que têm em comum é que, durante três meses, vão morar em casas de praia vizinhas, ambos falidos e paralisados por um bloqueio criativo. Até que, em uma noite nebulosa, uma coisa leva à outra e eles fazem um acordo que tem o objetivo de arrancá-los da zona de conforto: Augustus vai passar o verão redigindo um livro com final feliz, e January vai escrever o próximo clássico da literatura. Ela vai levá-lo a viagens de campo dignas de uma comédia romântica, e ele a acompanhará em entrevistas com sobreviventes de um culto de suicídio (obviamente). Cada um vai finalizar um livro e ninguém vai se apaixonar. Será?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6559240630"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559240630"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Authors"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=mSHIzwEACAAJ&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=mSHIzwEACAAJ&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Leitura_de_ver%C3%A3o.html?hl=&id=mSHIzwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mSHIzwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Augustus Everett é um aclamado autor de ficção literária."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FelvEAAAQBAJ",
+      "etag": "7Z9EFp3kcRs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FelvEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Leitura de verão",
+        "authors": [
+          "Emily Henry"
+        ],
+        "publisher": "Verus",
+        "publishedDate": "2022-06-06",
+        "description": "Em Leitura de verão, uma escritora de romances que não acredita mais no amor e um escritor literário sufocado pela rotina se envolvem em um desafio que pode subverter tudo o que eles sempre pensaram sobre o que é ser feliz. Augustus Everett é um aclamado autor de ficção literária. January Andrews escreve romances best-seller. Enquanto ela cria seus \"felizes para sempre\", ele mata todos os seus personagens. Eles definitivamente são polos opostos. A única coisa que têm em comum é que, durante três meses, vão morar em casas de praia vizinhas, ambos falidos e paralisados por um bloqueio criativo. Até que, em uma noite nebulosa, uma coisa leva à outra e eles fazem um acordo que tem o objetivo de arrancá-los da zona de conforto: Augustus vai passar o verão redigindo um livro com final feliz, e January vai escrever o próximo clássico da literatura. Ela vai levá-lo a viagens de campo dignas de uma comédia romântica, e ele a acompanhará em entrevistas com sobreviventes de um culto de suicídio (obviamente). Cada um vai finalizar um livro e ninguém vai se apaixonar. Será? \"Este livro vai arrebatar os leitores. A narração em primeira pessoa de January é poética e efervescente, o cenário praiano de cidade pequena é encantador, e o romance é de derreter qualquer um.\" - Booklist \"Uma abordagem genuína sobre segundas chances, na vida e no amor.\" - Kirkus Reviews \"Os leitores com certeza vão se apaixonar por esta visão honesta e metalinguística do gênero do romance.\" - Publishers Weekly \"O fato de Emily Henry conseguir, de uma só vez, provocar emoções fortes e manter a qualidade literária é prova de sua imensa habilidade como escritora.\" - Entertainment Weekly \" Leitura de verão é uma lufada de ar fresco. Meu coração doeu por January, e Gus é de tirar o fôlego. Um romance picante, inteligente e perspicaz. Fiquei completamente envolvida!\" - Josie Silver, autora de Um dia em dezembro \"Deliciosamente romântico e sagazmente tocante, Leitura de verão é repleto de provocações ágeis e prosa envolvente. A leitura perfeita para qualquer lugar.\" - Christina Lauren, autora de O amor e outras coisas e The Unhoneymooners",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559240661"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6559240665"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 370,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=FelvEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=FelvEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=FelvEAAAQBAJ&pg=PT154&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=FelvEAAAQBAJ&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Leitura_de_ver%C3%A3o.html?hl=&id=FelvEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Leitura_de_ver%C3%A3o-sample-epub.acsm?id=FelvEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Leitura_de_ver%C3%A3o-sample-pdf.acsm?id=FelvEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FelvEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Emily \u003cb\u003eHenry\u003c/b\u003e. sem a menor discrição , fazendo sinal de que tínhamos outras opções no carro . Quando voltamos , abri o porta - malas e deitei o banco de trás , revelando o arranjo de travesseiros e cobertores que havia arrumado , assim&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "TqzNEAAAQBAJ",
+      "etag": "PK4mZigZPeU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/TqzNEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Lugar feliz",
+        "authors": [
+          "Emily Henry"
+        ],
+        "publisher": "Verus",
+        "publishedDate": "2023-08-07",
+        "description": "Novo romance de Emily Henry, autora do hit Leitura de verão. Com diálogos espertos, charme e coração, Lugar feliz traz a história de um casal indeciso, presos numa mentira. E dos melhores amigos deles, que a vida está levando em direções diferentes. Harriet e Wyn são o casal dos sonhos desde a faculdade — eles sempre foram perfeitos juntos, como sal e pimenta, mel e chá, queijo e goiabada. Só que agora — por razões sobre as quais não conversam — eles não combinam mais. Faz cinco meses que Harriet e Wyn terminaram, e ainda não contaram aos seus melhores amigos. Assim, continuam dividindo o maior quarto da casa no Maine onde sua turma de amigos passa férias há uma década. Todo ano, por uma semana vibrante e colorida, eles dão uma pausa na rotina e vão beber vinho, se empanturrar de queijo e frutos do mar e curtir a praia com as suas pessoas favoritas. Só que este ano Harriet e Wyn estão mentindo na cara dura enquanto tentam disfarçar que ainda se querem desesperadamente. Porque a casa no Maine está à venda, e esta é a última semana que os amigos terão para ficar juntos no paraíso. Harriet e Wyn não querem estragar as férias, então fingem que está tudo bem. Ela vai continuar sendo a médica-residente motivada que jamais começa uma briga, e ele, o cara charmoso e descontraído que nunca deixa transparecer os problemas. É um plano infalível — se você olhar bem de longe e com óculos de sol com manchas de protetor solar nas lentes. Depois de anos apaixonados, não deve ser tão difícil fingir por apenas uma semana, na frente das pessoas que conhecem os dois como ninguém... certo? \"Mais um hit da campeã. A mulher não erra.\" — Taylor Jenkins Reid \"Esperto, ensolarado, sexy e uma história maravilhosa sobre amizade feminina.\" — Beth O'leary \"Um livro que mexe com o nosso coração, sobre a importância da família que escolhemos, a dor de nos distanciar de quem amamos e o triunfo de reencontrar essas pessoas — e a nós mesmos.\" — Ali Hazelwood \"Tem os ingredientes certos para se tornar um clássico da comédia romântica.\" — Publishers Weekly \" Lugar feliz prova que Henry é uma escritora sem defeitos; sua obra é tão habilmente composta quanto a playlist de verão perfeita.\" — Bookpage \"Com intuição, delicadeza e perspicácia, Henry nos oferece prosecco e brisa do mar para acompanhar meditações surpreendentes sobre amizade, perda e vida adulta.\" — The Oprah Magazine \"Um romance banho-maria e uma ode à família que escolhemos e da qual precisamos quando as coisas ficam muito complicadas... A mestra das leituras de verão nos fisga mais uma vez.\" — People \"Uma leitura encantadora e de aquecer o coração sobre uma segunda chance no amor.\" — Usa Today",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559242122"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6559242129"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 432,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=TqzNEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=TqzNEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=TqzNEAAAQBAJ&printsec=frontcover&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=TqzNEAAAQBAJ&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Lugar_feliz.html?hl=&id=TqzNEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Lugar_feliz-sample-epub.acsm?id=TqzNEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Lugar_feliz-sample-pdf.acsm?id=TqzNEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=TqzNEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Novo romance de Emily Henry, autora do hit Leitura de verão. Com diálogos espertos, charme e coração, Lugar feliz traz a história de um casal indeciso, presos numa mentira."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-kaMEAAAQBAJ",
+      "etag": "WADvncguLmw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-kaMEAAAQBAJ",
+      "volumeInfo": {
+        "title": "De férias com você",
+        "authors": [
+          "Emily Henry"
+        ],
+        "publisher": "Verus",
+        "publishedDate": "2022-10-31",
+        "description": "De férias com você é o romance best-seller de Emily Henry, autora do hit Leitura de verão. Esta é uma história que faz rir e suspirar, em um tributo a filmes clássicos de comédia romântica, como Harry e Sally, Dois melhores amigos. Dez viagens de verão. Uma última chance de se apaixonar. Poppy e Alex. Alex e Poppy. Eles não têm nada em comum. Ela é uma garota rebelde; ele usa calça cáqui. Ela tem um desejo insaciável de viajar; ele prefere ficar em casa lendo um livro. E de alguma forma, desde uma fatídica carona na faculdade há muitos anos, os dois são melhores amigos. Durante a maior parte do tempo, Poppy e Alex moram longe um do outro — ela em Nova York, ele em sua pequena cidade natal —, mas todo verão, há dez anos, embarcam juntos em uma semana deliciosa de férias. Até dois anos atrás... quando eles estragaram tudo. E, desde então, não se falaram mais. Poppy tem todas as coisas de que precisa, mas se sente estagnada. E, se alguém lhe pergunta quando foi a última vez que se sentiu realmente feliz, ela sabe que foi naquela viagem final com Alex. Por isso decide convencer seu melhor amigo a saírem de férias juntos mais uma vez — pôr tudo em pratos limpos, fazer dar certo. Milagrosamente, ele concorda. Agora Poppy tem uma semana para consertar as coisas. E, quem sabe, contornar a grande verdade que permanece em silêncio no meio de sua amizade aparentemente perfeita. Será que algo mais ainda pode dar errado? \"Emily Henry é a nova autora que vou comprar sem nem pensar, e De férias com você é a distração perfeita: uma fuga emocionante, divertida e doce que gostaríamos que durasse para sempre.\" - Jodi Picoult, autora de Um milhão de pequenas coisas \" De férias com você é um romance encantador que se desenvolve lentamente, cheio de tensão sexual e possibilidades tentadoras. Fiquei apaixonada por Alex e Poppy e adorei viajar pelo mundo com eles.\" - Beth O'Leary, autora de Teto para dois",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559241415"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6559241416"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 392,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-kaMEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-kaMEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=-kaMEAAAQBAJ&printsec=frontcover&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=-kaMEAAAQBAJ&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/De_f%C3%A9rias_com_voc%C3%AA.html?hl=&id=-kaMEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/De_f%C3%A9rias_com_voc%C3%AA-sample-epub.acsm?id=-kaMEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/De_f%C3%A9rias_com_voc%C3%AA-sample-pdf.acsm?id=-kaMEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-kaMEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "De férias com você é o romance best-seller de Emily Henry, autora do hit Leitura de verão."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "752fzgEACAAJ",
+      "etag": "BZWnoxn6eFQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/752fzgEACAAJ",
+      "volumeInfo": {
+        "title": "Emily Henry 3-Book Boxed Set",
+        "authors": [
+          "Emily Henry"
+        ],
+        "publishedDate": "2022-05-03",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0593546520"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780593546529"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=752fzgEACAAJ&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=752fzgEACAAJ&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Emily_Henry_3_Book_Boxed_Set.html?hl=&id=752fzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=752fzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "DfF1EQAAQBAJ",
+      "etag": "g2l20iimZik",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/DfF1EQAAQBAJ",
+      "volumeInfo": {
+        "title": "Kit Emily Henry",
+        "authors": [
+          "Emily Henry",
+          "Ana Chinellato"
+        ],
+        "publisher": "Verus",
+        "publishedDate": "2025-07-28",
+        "description": "Kit especial para quem gosta de romances com diálogos espertos e personagens que ficam no coração. Emily Henry entrega histórias de amor profundas e divertidas em Uma vida e tanto, seu lançamento mais recente, e no sucesso Nem te conto. Uma vida e tanto Alice Scott é uma otimista incorrigível que ainda sonha em publicar seu grande sucesso. Hayden Anderson é um mal-humorado vencedor do Prêmio Pulitzer. Os dois viajam para a ilha Little Crescent pelo mesmo motivo: disputar a chance de escrever a biografia da mulher que se diz Margaret Ives, a idosa herdeira de uma das mais comentadas e escandalosas famílias do século XX. Apesar do tamanho do desafio, três coisas mantêm Alice confiante: ela é muito carismática e tem um mês inteirinho para conquistar a senhora; está pronta para finalmente impressionar sua família com uma publicação séria; e o premiado Hayden Anderson não para de encará-la com um olhar de dar nos nervos, o que deve significar que está preocupado com a competição. O problema é que Margaret só conta pequenos trechos de sua história para cada um, e eles não podem trocar informações graças a um acordo de confidencialidade e a uma atração forte e meio inconveniente que rola sempre que se encontram. Pelo jeito, parece que a história dos dois, assim como a de Margaret, pode se tornar um mistério, uma tragédia ou uma história de amor... dependendo de quem a contar. Nem te conto Daphne sempre adorou a maneira como seu noivo, Peter, contava a história deles. Como eles se conheceram (em um dia de ventania), se apaixonaram (por causa de um chapéu errante) e voltaram para a cidade natal dele à beira do lago para começar a vida juntos. Ele era muito bom em contar tudo isso... até o momento em que percebeu que estava apaixonado por sua melhor amiga de infância, Petra. É assim que Daphne começa sua nova história: presa na bela cidadezinha de Waning Bay, no Michigan, sem amigos nem família, mas com o emprego dos sonhos como bibliotecária infantil (que mal paga as contas) e morando no apartamento da única pessoa que consegue entender sua situação, o ex de Petra, Miles Nowak. Desalinhado e caótico, Miles é o exato oposto da prática e discreta Daphne. Eles conseguem evitar um ao outro na maior parte do tempo, até que um dia, enquanto afogam as mágoas, fazem uma tênue amizade e um plano. Se esse plano envolve a publicação de fotos sugestivas dos dois juntos em aventuras de verão, bem... quem pode culpá-los? Mas é tudo fingimento, claro, porque não tem como Daphne começar o novo capítulo da sua vida se apaixonando pelo ex da atual noiva do seu ex-noivo... certo?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559244485"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6559244482"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 820,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=DfF1EQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=DfF1EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=DfF1EQAAQBAJ&printsec=frontcover&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=DfF1EQAAQBAJ&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Kit_Emily_Henry.html?hl=&id=DfF1EQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Kit_Emily_Henry-sample-epub.acsm?id=DfF1EQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Kit_Emily_Henry-sample-pdf.acsm?id=DfF1EQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=DfF1EQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Emily Henry entrega histórias de amor profundas e divertidas em Uma vida e tanto, seu lançamento mais recente, e no sucesso Nem te conto."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "deoTEQAAQBAJ",
+      "etag": "lplN947Zdg8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/deoTEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Emily Henry 3-Book Boxed Set",
+        "subtitle": "Beach Read, People We Meet on Vacation, and Book Lovers",
+        "authors": [
+          "Emily Henry"
+        ],
+        "publisher": "Penguin Group",
+        "publishedDate": "2024-11-26",
+        "description": "From #1 New York Times bestselling author Emily Henry comes a sparkling and stylish boxed set of the first three novels that started the phenomenon: Beach Read, People We Meet on Vacation, and Book Lovers. Showcasing Emily Henry's trademark elevated romantic fiction, these three novels are filled to the brim with wit, banter, and joy, while also being relatable, genuinely funny, and cathartic, as Emily tackles themes that resonate deeply with her readers. Beach Read A romance author who no longer believes in love and a literary writer stuck in a rut engage in a summer-long challenge that may just upend everything they believe about happily-ever-afters. People We Meet on Vacation Alex and Poppy are the best of friends, and every summer they have taken one glorious week of vacation together--until two years ago, when they ruined everything. Now, Poppy wants her best friend back and convinces Alex to go on one more trip together: one week to fix everything. Book Lovers A cutthroat literary agent agrees to accompany her sister on a trip to Sunshine Falls, NC, in order to become the heroine in her own story, only to keep bumping into the brooding editor from back in the city.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780593953662"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0593953665"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 402,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=deoTEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=deoTEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=deoTEQAAQBAJ&printsec=frontcover&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=deoTEQAAQBAJ&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Emily_Henry_3_Book_Boxed_Set.html?hl=&id=deoTEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Emily_Henry_3_Book_Boxed_Set-sample-pdf.acsm?id=deoTEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=deoTEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Showcasing Emily Henry&#39;s trademark elevated romantic fiction, these three novels are filled to the brim with wit, banter, and joy, while also being relatable, genuinely funny, and cathartic, as Emily tackles themes that resonate deeply with ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ECFf0QEACAAJ",
+      "etag": "T/5HGTy+OrA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ECFf0QEACAAJ",
+      "volumeInfo": {
+        "title": "Emily Henry 4 Books Collection Set: Book Lovers, Beach Read, People We Meet on Vacation & Happy Place",
+        "authors": [
+          "Emily Henry"
+        ],
+        "publishedDate": "2022-04-13",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798998881114"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ECFf0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ECFf0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=ECFf0QEACAAJ&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ECFf0QEACAAJ&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Emily_Henry_4_Books_Collection_Set_Book.html?hl=&id=ECFf0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ECFf0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "rR10EAAAQBAJ",
+      "etag": "YvGsfB578I4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/rR10EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Romance de Verão",
+        "authors": [
+          "Emily Henry"
+        ],
+        "publisher": "Quinta Essência",
+        "publishedDate": "2022-06-01",
+        "description": "January é uma escritora romântica e uma otimista por natureza. Augustus é um escritor literário indiferente ao amor e frio por opção. Mas January e Gus têm em comum mais do que pensam. Ambos estão: Falidos. Paralisados por bloqueios criativos. Obrigados a escrever bestsellers antes que o verão acabe. A morar ao lado um do outro. O resultado? Uma aposta para trocar de género literário e ver quem é publicado primeiro. Durante o verão, Augustus vai escrever uma história feliz, enquanto January vai escrever o próximo Grande Romance Americano. O risco? Ao contarem as histórias um do outro, as suas vidas poderão ficar viradas do avesso. Mas ela vai levá-lo em visitas de pesquisa dignas de um filme de Hollywood, e ele vai detestar. E ele vai apresentá-la a sobreviventes de um culto mortífero no meio do nada (obviamente) e ela vai ficar indiferente. Certo? Ambos terminarão os seus livros e ninguém se apaixonará. A sério. Mesmo a sério. É isso que vai acontecer.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789896614119"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9896614113"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 309,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=rR10EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=rR10EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=rR10EAAAQBAJ&printsec=frontcover&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&cd=11&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=rR10EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=rR10EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 12.86,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=rR10EAAAQBAJ&rdid=book-rR10EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 12860000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Romance_de_Ver%C3%A3o-sample-epub.acsm?id=rR10EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Romance_de_Ver%C3%A3o-sample-pdf.acsm?id=rR10EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=rR10EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O resultado? Uma aposta para trocar de género literário e ver quem é publicado primeiro. Durante o verão, Augustus vai escrever uma história feliz, enquanto January vai escrever o próximo Grande Romance Americano. O risco?"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "9mIrEAAAQBAJ",
+      "etag": "eUZEXi6qIRc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9mIrEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Beach Read",
+        "authors": [
+          "Emily Henry"
+        ],
+        "publisher": "Penguin",
+        "publishedDate": "2021-05-25",
+        "description": "THE INSTANT NEW YORK TIMES BESTSELLER FROM THE #1 NEW YORK TIMES BESTSELLING AUTHOR OF PEOPLE WE MEET ON VACATION! \"Original, sparkling bright, and layered with feeling.\"--Sally Thorne, author of The Hating Game A romance writer who no longer believes in love and a literary writer stuck in a rut engage in a summer-long challenge that may just upend everything they believe about happily ever afters. Augustus Everett is an acclaimed author of literary fiction. January Andrews writes bestselling romance. When she pens a happily ever after, he kills off his entire cast. They're polar opposites. In fact, the only thing they have in common is that for the next three months, they're living in neighboring beach houses, broke, and bogged down with writer's block. Until, one hazy evening, one thing leads to another and they strike a deal designed to force them out of their creative ruts: Augustus will spend the summer writing something happy, and January will pen the next Great American Novel. She'll take him on field trips worthy of any rom-com montage, and he'll take her to interview surviving members of a backwoods death cult (obviously). Everyone will finish a book and no one will fall in love. Really.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780593336120"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0593336127"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 354,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=9mIrEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=9mIrEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=9mIrEAAAQBAJ&printsec=frontcover&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=9mIrEAAAQBAJ&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Beach_Read.html?hl=&id=9mIrEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9mIrEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "THE INSTANT NEW YORK TIMES BESTSELLER FROM THE #1 NEW YORK TIMES BESTSELLING AUTHOR OF PEOPLE WE MEET ON VACATION!"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "jJLxEAAAQBAJ",
+      "etag": "GC62K//sY7I",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/jJLxEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Beach Read",
+        "subtitle": "Deluxe Edition",
+        "authors": [
+          "Emily Henry"
+        ],
+        "publisher": "Penguin",
+        "publishedDate": "2024-10-01",
+        "description": "Emily Henry’s beloved New York Times bestselling novel now in this stunning hardcover collector’s edition featuring: • A shimmering revamped cover • Sunset sky art endpapers and sprayed edges • Gold foil stamped case, and... • A new introduction from the author and a bonus January and Gus epilogue, “The Layover” A romance writer who no longer believes in love and a literary writer stuck in a rut engage in a summer-long challenge that may just upend everything they believe about happily ever afters. Augustus Everett is an acclaimed author of literary fiction. January Andrews writes bestselling romance. When she pens a Happily Ever After, he kills off his entire cast. They’re polar opposites. In fact, the only thing they have in common is that for the next three months they’re living in neighboring beach houses, broke and bogged down with writer’s block. Then one hazy evening, one thing leads to another and they strike a deal designed to force them out of their creative ruts: Augustus will spend the summer writing something happy, and January will pen the next Great American Novel. She’ll take him on field trips worthy of any rom-com montage, and he’ll take her to interview surviving members of a backwoods death cult (obviously). Everyone will finish a book and no one will fall in love. Really. “A tender, thoughtful, and very funny book…it’s not only convincing but infectious.”—The New York Times Book Review",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780593817414"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0593817419"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 401,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=jJLxEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=jJLxEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=jJLxEAAAQBAJ&printsec=frontcover&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=jJLxEAAAQBAJ&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Beach_Read.html?hl=&id=jJLxEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=jJLxEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Emily Henry’s beloved New York Times bestselling novel now in this stunning hardcover collector’s edition featuring: • A shimmering revamped cover • Sunset sky art endpapers and sprayed edges • Gold foil stamped case, and... • A ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "CMFCEQAAQBAJ",
+      "etag": "kRLX2fj5beo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/CMFCEQAAQBAJ",
+      "volumeInfo": {
+        "title": "The Emily Henry Collection",
+        "authors": [
+          "Emily Henry"
+        ],
+        "publisher": "Random House",
+        "publishedDate": "2025-02-13",
+        "description": "No one can write a love story like Emily Henry! This special collection features four of her classic titles: Beach Read, You and Me on Vacation, Book Lovers and Happy Place. Read on for characters you will wish you were your friends, settings that will have you booking flights, and delectable slow burn romance... PRAISE FOR EMILY HENRY 'The master of witty repartee' Daily Mail 'I've loved every single one of her books more than the previous' Ali Hazelwood 'The book that you just know all the girls are going to be reading by the side of the pool this summer... ' The Mirror 'My newest automatic-buy author' Jodi Picoult 'This book is an utter delight' Prima 'Emily Henry has become one of my favourite authors' Beth O'Leary 'Emily Henry's books are a gift, the perfect balance between steamy and sweet' V. E Schwab 'A joyful and cathartic romcom that is truly the funniest of stories' The Skinny 'Nobody does it quite like Emily Henry' Casey McQuiston 'The queen of rom-coms is back' Refinery29 'Our generation's answer to Nora Ephron' Sophie Cousens 'As a storyteller, Henry is in a class of her own' Elle Kennedy",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781405971713"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1405971711"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 702,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=CMFCEQAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=CMFCEQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=CMFCEQAAQBAJ&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=CMFCEQAAQBAJ&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Emily_Henry_Collection.html?hl=&id=CMFCEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=CMFCEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&#39; The Mirror &#39;My newest automatic-buy author&#39; Jodi Picoult &#39;This book is an utter delight&#39; Prima &#39;Emily Henry has become one of my favourite authors&#39; Beth O&#39;Leary &#39;Emily Henry&#39;s books are a gift, the perfect balance between steamy and sweet ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ygDUzQEACAAJ",
+      "etag": "zkaHj1wNJCs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ygDUzQEACAAJ",
+      "volumeInfo": {
+        "title": "You and Me on Vacation",
+        "authors": [
+          "Emily Henry"
+        ],
+        "publisher": "Penguin Books Limited",
+        "publishedDate": "2021-07-20",
+        "description": "Ever since a fateful car share home from college many years ago, Alex and Poppy are the very best of friends. For most of the year they live far apart but every summer, for a decade, they have taken one glorious week of vacation together. Until two years ago, when they ruined everything. Poppy decides to convince her best friend to take one more vacation together Now she has a week to fix everything",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0241992230"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780241992234"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ygDUzQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ygDUzQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=ygDUzQEACAAJ&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ygDUzQEACAAJ&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/You_and_Me_on_Vacation.html?hl=&id=ygDUzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ygDUzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "TWO FRIENDS."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "antCEQAAQBAJ",
+      "etag": "MMB1SAzOCJI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/antCEQAAQBAJ",
+      "volumeInfo": {
+        "title": "People We Meet on Vacation",
+        "subtitle": "Deluxe Edition",
+        "authors": [
+          "Emily Henry"
+        ],
+        "publisher": "Penguin Group",
+        "publishedDate": "2025-08-19",
+        "description": "Emily Henry’s dazzling New York Times bestselling novel now in this special hardcover collector’s edition with: • A gleaming redesigned cover • Stunning illustrated endpapers and matching sprayed edges that will take you poolside in sunny Palm Springs • A copper foil–stamped case, and… • A new letter from the author and exclusive postcard art Two best friends. Ten summer trips. One last chance to fall in love. Poppy and Alex. Alex and Poppy. They have nothing in common. She’s a wild child; he wears khakis. She has insatiable wanderlust; he prefers to stay home with a book. And somehow, ever since a fateful car share home from college many years ago, they are the very best of friends. For most of the year they live far apart—she’s in New York City, and he’s in their small hometown—but every summer, for a decade, they have taken one glorious week of vacation together. Until two years ago, when they ruined everything. They haven't spoken since. Poppy has everything she should want, but she’s stuck in a rut. When someone asks when she was last truly happy, she knows, without a doubt, it was on that ill-fated, final trip with Alex. And so, she decides to convince her best friend to take one more vacation together—lay everything on the table, make it all right. Miraculously, he agrees. Now she has a week to fix everything. If only she can get around the one big truth that has always stood quietly in the middle of their seemingly perfect relationship. What could possibly go wrong?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780593956229"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0593956222"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 385,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=antCEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=antCEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=antCEQAAQBAJ&printsec=frontcover&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=antCEQAAQBAJ&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/People_We_Meet_on_Vacation.html?hl=&id=antCEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/People_We_Meet_on_Vacation-sample-pdf.acsm?id=antCEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=antCEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "NOW A NETFLIX FILM! • Emily Henry’s dazzling New York Times bestselling novel now in this special hardcover collector’s edition with: • A gleaming redesigned cover • Stunning illustrated endpapers and matching sprayed edges that ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "qgnUEQAAQBAJ",
+      "etag": "GX6f/ASFohQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qgnUEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Sem volta",
+        "authors": [
+          "Emily Henry",
+          "Brittany Cavallaro"
+        ],
+        "publisher": "Verus",
+        "publishedDate": "2026-05-04",
+        "description": "Winona e Lucille precisam fugir, então saem pelas estradas numa aventura em busca de quem são e da liberdade de poder viver a própria vida. Sem volta traz a escrita envolvente de Emily Henry, junto com Brittany Cavallaro, para o público jovem adulto. Apesar de parecerem viver vidas opostas, Winona e Lucille têm mais em comum do que muitos acreditam: se sentem impotentes, injustiçadas e traídas por quem deveria protegê-las. Lucille trabalha há anos na lanchonete com a mãe, sempre pensando na nova vida que tanto deseja quando se formar no ensino médio. Mas, sempre que junta dinheiro para esse sonho, precisa pagar uma conta ou consertar algo... geralmente culpa do irmão mais velho, o protegido da mãe que vive arrumando desculpas para não trabalhar e que, além de não ajudar, começou a traficar debaixo do teto delas. Já Winona vive numa mansão e tem roupas, acessórios e carros de luxo. Entretanto, tudo é escolhido e controlado pelo pai desde que a mãe dela morreu, dez anos antes. Winona não pode comer na hora errada, falar na hora errada nem pensar quando não deve. Seu pai é calculista e conhece tudo e todos, fechando um cerco sufocante ao redor da filha. Numa noite, elas percebem que não podem mais esperar a formatura para começar a viver a vida que tanto sonham. Munidas apenas com um plano grandioso para escapar da cidadezinha do interior de uma vez por todas, elas só precisam arrumar alguns — muitos — dólares... e um conversível vermelho também não seria má ideia. Quando Winona e Lucille finalmente dão um basta, despejam toda a fúria que sentem na estrada, a caminho de uma vida nova. \"Uma afiada união de comédia sombria capaz de arrancar gargalhadas, feminismo feroz e amizade comovente.\" - Jeff Zentner, vencedor do Morris Award e autor de Dias de despedida)",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559244997"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6559244997"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 290,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=qgnUEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=qgnUEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=qgnUEQAAQBAJ&printsec=frontcover&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=qgnUEQAAQBAJ&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sem_volta.html?hl=&id=qgnUEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Sem_volta-sample-epub.acsm?id=qgnUEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Sem_volta-sample-pdf.acsm?id=qgnUEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qgnUEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Sem volta traz a escrita envolvente de Emily Henry, junto com Brittany Cavallaro, para o público jovem adulto."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "id2UEAAAQBAJ",
+      "etag": "EhBXzYm6hDI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/id2UEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Doidos por Livros",
+        "authors": [
+          "Emily Henry"
+        ],
+        "publisher": "Quinta Essência",
+        "publishedDate": "2022-10-01",
+        "description": "Nora vive para os livros. É agente literária e defende os seus escritores apaixonadamente. Charlie é editor literário e tem o dom de publicar bestsellers. E é o inimigo n. o 1 de Nora. Nora adora a sua profissão e não se imagina a viver noutro sítio que não Nova Iorque. O que ela não adora é a sua vida amorosa. Já perdeu relações suficientes por não se conformar com o papel de namorada dócil e caseira. Está farta! Por isso, quando a sua irmã, Libby, lhe propõe uma viagem a duas, Nora aceita. Sunshine Falls, uma amorosa vila na Carolina do Norte onde decorre a ação do bestseller do momento, está longe de ser o seu destino de férias ideal. Mas Libby escolheu esta radical mudança de cenário de propósito para incentivar a irmã a viver a vida de forma real e autêntica e não apenas através dos livros. Durante um mês, Libby tudo fará para que Nora seja a protagonista da sua própria história (romântica, de preferência). Mas em vez de piqueniques em prados, encontros casuais com um atraente médico de província ou lenhador escultural, Nora está sempre a dar de caras com... Charlie, que teve a lata de rejeitar um dos seus livros, anos antes. Nora não é nenhuma heroína. Charlie está longe de ser um herói. Mas à medida que continuam a esbarrar um no outro – numa série de coincidências típicas dos melhores romances –, o que descobrem sobre si próprios supera (de longe!) a ficção.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789896615345"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9896615349"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 355,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=id2UEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=id2UEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=id2UEAAAQBAJ&printsec=frontcover&dq=intitle:Leitura+de+ver%C3%A3o+inauthor:Emily+Henry&hl=&cd=18&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=id2UEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=id2UEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 14.09,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=id2UEAAAQBAJ&rdid=book-id2UEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 14090000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Doidos_por_Livros-sample-epub.acsm?id=id2UEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Doidos_por_Livros-sample-pdf.acsm?id=id2UEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=id2UEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Nora vive para os livros. É agente literária e defende os seus escritores apaixonadamente."
+      }
+    }
+  ]
+}

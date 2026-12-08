@@ -1,0 +1,366 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 4,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "jcMBDgAAQBAJ",
+      "etag": "zBy4HI+GhAI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/jcMBDgAAQBAJ",
+      "volumeInfo": {
+        "title": "A prisão do rei",
+        "authors": [
+          "Victoria Aveyard"
+        ],
+        "publisher": "Editora Seguinte",
+        "publishedDate": "2017-03-06",
+        "description": "No terceiro volume da série que já vendeu mais de 250 mil exemplares no Brasil, tudo vai queimar. Mare Barrow foi capturada e passa os dias presa no palácio, impotente sem seu poder, atormentada por seus erros. Ela está à mercê do garoto por quem um dia se apaixonou, um jovem dissimulado que a enganou e traiu. Agora rei, Maven continua com os planos de sua mãe, fazendo de tudo para manter o controle de Norta — e de sua prisioneira. Enquanto Mare tenta aguentar o peso sufocante das Pedras Silenciosas, o resto da Guarda Escarlate se organiza, treinando e expandindo. Com a rebelião cada vez mais forte, eles param de agir sob as sombras e se preparam para a guerra. Entre eles está Cal, um prateado em meio aos vermelhos. Incapaz de decidir a que lado dedicar sua lealdade, o príncipe exilado só tem uma certeza: ele não vai descansar enquanto não trouxer Mare de volta.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543808338"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8543808332"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 501,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.9.10.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=jcMBDgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=jcMBDgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=jcMBDgAAQBAJ&printsec=frontcover&dq=intitle:A+pris%C3%A3o+do+rei+inauthor:Victoria+Aveyard&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=jcMBDgAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=jcMBDgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 3.03,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=jcMBDgAAQBAJ&rdid=book-jcMBDgAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 3030000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_pris%C3%A3o_do_rei-sample-epub.acsm?id=jcMBDgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_pris%C3%A3o_do_rei-sample-pdf.acsm?id=jcMBDgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=jcMBDgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "No terceiro volume da série que já vendeu mais de 250 mil exemplares no Brasil, tudo vai queimar."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "sl3jDwAAQBAJ",
+      "etag": "kkmZUF/Mrxs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/sl3jDwAAQBAJ",
+      "volumeInfo": {
+        "title": "A Jaula do Rei",
+        "authors": [
+          "Victoria Aveyard"
+        ],
+        "publisher": "Chá das Cinco",
+        "publishedDate": "2020-05-01",
+        "description": "Quando a faísca da rapariga-relâmpago se apaga, quem ilumina o caminho para a rebelião? Mare Barrow foi capturada e está impotente sem o seu poder, vivendo atormentada pelos erros do passado. Ela está à mercê do rapaz por quem um dia se apaixonou, um jovem dissimulado que a enganou e traiu. Agora rei, Maven continua com os planos da sua mãe, fazendo de tudo para manter o controlo de Norta - e de sua prisioneira. Enquanto Mare tenta aguentar o peso sufocante da Pedra Silenciosa, a Guarda Escarlate organiza-se, deixando de agir nas sombras e preparando- se para a guerra. Entre os guerreiros esta Cal, o principe exilado, que no meio das dúvidas tem apenas uma certeza: ele não vai descansar enquanto não trouxer Mare de volta. Sangue vermelho e prateado correra pelas ruas. A guerra está a chegar...",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789897732867"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9897732861"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 547,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=sl3jDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=sl3jDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=sl3jDwAAQBAJ&pg=PT61&dq=intitle:A+pris%C3%A3o+do+rei+inauthor:Victoria+Aveyard&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=sl3jDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=sl3jDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 15.2,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=sl3jDwAAQBAJ&rdid=book-sl3jDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 15200000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Jaula_do_Rei-sample-epub.acsm?id=sl3jDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Jaula_do_Rei-sample-pdf.acsm?id=sl3jDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=sl3jDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Victoria \u003cb\u003eAveyard\u003c/b\u003e. com um encolher de ombros forçado. — E perco a oportunidade de pintar as mãos de sangue Prateado ... \u003cb\u003eprisão\u003c/b\u003e. Uma \u003cb\u003eprisão\u003c/b\u003e em que estive encarcerada. A morrer de fome, negligenciada, forçada a ver as pessoas à minha&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "I__4CQAAQBAJ",
+      "etag": "1c5CJFgtp8M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/I__4CQAAQBAJ",
+      "volumeInfo": {
+        "title": "A rainha vermelha",
+        "authors": [
+          "Victoria Aveyard"
+        ],
+        "publisher": "Editora Seguinte",
+        "publishedDate": "2015-06-09",
+        "description": "Nesta fantasia repleta de ação, romance e muitas reviravoltas, a ordem da sociedade é ameaçada quando Mare Barrow, uma jovem comum de sangue vermelho, descobre que tem um poder até então exclusivo à elite de sangue prateado. O mundo de Mare Barrow é dividido pelo sangue: vermelho ou prateado. Mare e sua família são vermelhos: plebeus, humildes, destinados a servir uma elite prateada cujos poderes sobrenaturais os tornam quase deuses. Mare rouba o que pode para ajudar sua família a sobreviver e não tem esperanças de escapar do vilarejo miserável onde mora. Entretanto, numa reviravolta do destino, ela consegue um emprego no palácio real, onde, em frente ao rei e a toda a nobreza, descobre que tem um poder misterioso... Mas como isso seria possível, se seu sangue é vermelho? Em meio às intrigas dos nobres prateados, as ações da garota vão desencadear uma dança violenta e fatal, que colocará príncipe contra príncipe - e Mare contra seu próprio coração.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543803548"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8543803543"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 409,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 5,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.14.14.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=I__4CQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=I__4CQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=I__4CQAAQBAJ&pg=PT85&dq=intitle:A+pris%C3%A3o+do+rei+inauthor:Victoria+Aveyard&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=I__4CQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=I__4CQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.61,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=I__4CQAAQBAJ&rdid=book-I__4CQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4610000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_rainha_vermelha-sample-epub.acsm?id=I__4CQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_rainha_vermelha-sample-pdf.acsm?id=I__4CQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=I__4CQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eprisão\u003c/b\u003e são apenas algumas. Resumindo, você é pobre, rude, imoral, limitada, simplória, amarga, teimosa: uma chaga em ... \u003cb\u003erei\u003c/b\u003e levanta. A essa proximidade, posso ver que sua coroa é extremamente afiada. As pontas podem matar. Ele&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "A9YuvgAACAAJ",
+      "etag": "ymzHQ53iOlQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/A9YuvgAACAAJ",
+      "volumeInfo": {
+        "title": "COROA CRUEL",
+        "authors": [
+          "VICTORIA AVEYARD",
+          "CRISTIAN CLEMENTE"
+        ],
+        "description": "Duas mulheres - uma vermelha e uma prateada - contam sua história e revelam seus segredos. Em \"Canção da rainha\", o leitor terá acesso ao diário da nobre prateada Coriane Jacos, que se torna a primeira esposa do rei Tiberias VI e dá à luz o príncipe herdeiro, Cal - tudo isso enquanto luta para sobreviver em meio às intrigas da corte. Já em \"Cicatrizes de aço\", o leitor terá uma visão de dentro da Guarda Escarlate a partir da perspectiva de Diana Farley, uma das líderes da rebelião vermelha, que tenta expandir o movimento para Norta - e acaba encontrando Mare Barrow pelo caminho. Esta edição traz, ainda, um mapa de Norta e um trecho exclusivo de \"Espada de vidro\", o segundo volume da série \"A Rainha Vermelha\".",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "856576592X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788565765923"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 232,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=A9YuvgAACAAJ&dq=intitle:A+pris%C3%A3o+do+rei+inauthor:Victoria+Aveyard&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=A9YuvgAACAAJ&dq=intitle:A+pris%C3%A3o+do+rei+inauthor:Victoria+Aveyard&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/COROA_CRUEL.html?hl=&id=A9YuvgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=A9YuvgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

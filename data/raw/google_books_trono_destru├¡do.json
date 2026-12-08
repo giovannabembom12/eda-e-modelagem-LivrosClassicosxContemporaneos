@@ -1,0 +1,340 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 4,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "ZAaSDwAAQBAJ",
+      "etag": "+ClDd10XYH0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZAaSDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Trono destruído",
+        "subtitle": "Coletânea definitiva da série A Rainha Vermelha",
+        "authors": [
+          "Victoria Aveyard"
+        ],
+        "publisher": "Editora Seguinte",
+        "publishedDate": "2019-05-17",
+        "description": "Nesta coletânea, que encerra a série A Rainha Vermelha, você vai descobrir mais sobre o universo avassalador da saga que já vendeu mais de meio milhão de exemplares no Brasil. Trono destruído é uma coletânea essencial para todos os leitores da série best-seller de Victoria Aveyard que ficaram com vontade de passar mais tempo com os personagens depois do fim de Tempestade de guerra. Com design especial, o livro traz os dois contos já publicados (\"Canção da rainha\" e \"Cicatrizes de aço\"), além de quatro histórias inéditas que darão aos leitores mais um vislumbre de seus personagens favoritos e a chance de conhecer caras novas. O volume ainda conta com mapas exclusivos, bandeiras, registros sobre a história de Norta e muito mais!",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788554514006"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8554514009"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 548,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.5.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ZAaSDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ZAaSDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ZAaSDwAAQBAJ&printsec=frontcover&dq=intitle:Trono+destru%C3%ADdo+inauthor:Aveyard+Victoria&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=ZAaSDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ZAaSDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 3.03,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=ZAaSDwAAQBAJ&rdid=book-ZAaSDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 3030000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Trono_destru%C3%ADdo-sample-epub.acsm?id=ZAaSDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZAaSDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Trono destruído é uma coletânea essencial para todos os leitores da série best-seller de Victoria Aveyard que ficaram com vontade de passar mais tempo com os personagens depois do fim de Tempestade de guerra."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ZAaSDwAAQBAJ",
+      "etag": "s6s3pcLYx94",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZAaSDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Trono destruído",
+        "subtitle": "Coletânea definitiva da série A Rainha Vermelha",
+        "authors": [
+          "Victoria Aveyard"
+        ],
+        "publisher": "Editora Seguinte",
+        "publishedDate": "2019-05-17",
+        "description": "Nesta coletânea, que encerra a série A Rainha Vermelha, você vai descobrir mais sobre o universo avassalador da saga que já vendeu mais de meio milhão de exemplares no Brasil. Trono destruído é uma coletânea essencial para todos os leitores da série best-seller de Victoria Aveyard que ficaram com vontade de passar mais tempo com os personagens depois do fim de Tempestade de guerra. Com design especial, o livro traz os dois contos já publicados (\"Canção da rainha\" e \"Cicatrizes de aço\"), além de quatro histórias inéditas que darão aos leitores mais um vislumbre de seus personagens favoritos e a chance de conhecer caras novas. O volume ainda conta com mapas exclusivos, bandeiras, registros sobre a história de Norta e muito mais!",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788554514006"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8554514009"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 548,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.5.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ZAaSDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ZAaSDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ZAaSDwAAQBAJ&pg=PT127&dq=intitle:Trono+destru%C3%ADdo+inauthor:Aveyard+Victoria&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=ZAaSDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ZAaSDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 3.03,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=ZAaSDwAAQBAJ&rdid=book-ZAaSDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 3030000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Trono_destru%C3%ADdo-sample-epub.acsm?id=ZAaSDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZAaSDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Coletânea definitiva da série A Rainha Vermelha \u003cb\u003eVictoria\u003c/b\u003e Aveyard. Penso melhor no meu plano . Deixo os outros esperarem um pouco mais . Entro no alojamento sozinha , de cabeça erguida . Não sei por que fui escolhida , por que o Comando&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "qKabEAAAQBAJ",
+      "etag": "E9lOC0DYZsg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qKabEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Trono Partido",
+        "authors": [
+          "Victoria Aveyard"
+        ],
+        "publisher": "Saida de Emergência",
+        "publishedDate": "2022-11-10",
+        "description": "O regresso ao mundo fascinante e implacável de Rainha Vermelha Com Trono Partido, Victoria Aveyard oferece-nos uma visão completamente nova do mundo obscuro e perigoso de Norta, dos reinos vizinhos e das personagens mais queridas da icónica série Rainha Vermelha. Com mapas exclusivos, registos sobre a história de Norta e detalhes inéditos, Trono Partido é uma coletânea de textos sobre a lealdade, o poder, a amizade e as escolhas difíceis entre o coração e a razão num mundo em conflito. Cal, Mare, Maven, mas também Coriane, Farley e Evangeline estão de regresso para nos mostrar que, apesar das dificuldades, a esperança é o farol que nos deve guiar e estar sempre presente nas nossas vidas.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789897734915"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9897734910"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 469,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=qKabEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=qKabEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=qKabEAAAQBAJ&pg=PA12&dq=intitle:Trono+destru%C3%ADdo+inauthor:Aveyard+Victoria&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=qKabEAAAQBAJ&dq=intitle:Trono+destru%C3%ADdo+inauthor:Aveyard+Victoria&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Trono_Partido.html?hl=&id=qKabEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Trono_Partido-sample-pdf.acsm?id=qKabEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qKabEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "\u003cb\u003eVictoria\u003c/b\u003e Aveyard. A alteração climática provocou sistemas de tem- pestades mortais , tanto em terra como no mar ... \u003cb\u003edestruído\u003c/b\u003e a maior parte do continente em que agora * Caldeira de Yellowstone . ( N. de T. ) vivemos . No tempo dos&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "nG4hzgEACAAJ",
+      "etag": "5NGsqOXQHdM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nG4hzgEACAAJ",
+      "volumeInfo": {
+        "title": "Trono destrozado",
+        "authors": [
+          "Victoria Aveyard"
+        ],
+        "publishedDate": "2020",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8412030427"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788412030426"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 619,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=nG4hzgEACAAJ&dq=intitle:Trono+destru%C3%ADdo+inauthor:Aveyard+Victoria&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=nG4hzgEACAAJ&dq=intitle:Trono+destru%C3%ADdo+inauthor:Aveyard+Victoria&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Trono_destrozado.html?hl=&id=nG4hzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nG4hzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Regresa al deslumbrante y letal mundo de La Reina Roja con este libro imprescindible que le pone el verdadero punto final a la exitosa serie de Victoria Aveyard.&quot;_Solapa ant."
+      }
+    }
+  ]
+}

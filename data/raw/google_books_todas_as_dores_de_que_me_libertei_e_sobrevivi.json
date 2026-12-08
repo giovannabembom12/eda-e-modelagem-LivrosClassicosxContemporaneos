@@ -1,0 +1,202 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "kz0yEAAAQBAJ",
+      "etag": "xXZrgluQZJI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kz0yEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Todas as dores de que me libertei. E sobrevivi.",
+        "authors": [
+          "Felipe Rocha"
+        ],
+        "publisher": "Astral Cultural",
+        "publishedDate": "2021-07-05",
+        "description": "ALGUMAS DORES PARECEM ETERNAS, mas não são. Assim como alguns amores, se é que podemos chamá-los assim. Amadurecer também está em aprender a deixar para trás o que acreditamos amar, mas que, no fundo, nos machuca. E, muitas vezes, esse processo dói. Dói, mas ele traz a cura e, com ela, vem a liberdade. Emergir dessa névoa intoxicante é transformador. E, melhor do que descobrir que ninguém morre de amor, é ter a certeza de que a vida depois das lágrimas é ainda mais colorida, cheia de recomeços e, claro, novas paixões.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555661422"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555661429"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 228,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Nonfiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=kz0yEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=kz0yEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=kz0yEAAAQBAJ&printsec=frontcover&dq=intitle:Todas+as+dores+de+que+me+libertei.+E+sobrevivi.+inauthor:Felipe+Rocha&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=kz0yEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=kz0yEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=kz0yEAAAQBAJ&rdid=book-kz0yEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Todas_as_dores_de_que_me_libertei_E_sobr-sample-epub.acsm?id=kz0yEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Todas_as_dores_de_que_me_libertei_E_sobr-sample-pdf.acsm?id=kz0yEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kz0yEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "ALGUMAS DORES PARECEM ETERNAS, mas não são."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "kz0yEAAAQBAJ",
+      "etag": "arx2NwSnABo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kz0yEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Todas as dores de que me libertei. E sobrevivi.",
+        "authors": [
+          "Felipe Rocha"
+        ],
+        "publisher": "Astral Cultural",
+        "publishedDate": "2021-07-05",
+        "description": "ALGUMAS DORES PARECEM ETERNAS, mas não são. Assim como alguns amores, se é que podemos chamá-los assim. Amadurecer também está em aprender a deixar para trás o que acreditamos amar, mas que, no fundo, nos machuca. E, muitas vezes, esse processo dói. Dói, mas ele traz a cura e, com ela, vem a liberdade. Emergir dessa névoa intoxicante é transformador. E, melhor do que descobrir que ninguém morre de amor, é ter a certeza de que a vida depois das lágrimas é ainda mais colorida, cheia de recomeços e, claro, novas paixões.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555661422"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555661429"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 228,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Nonfiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=kz0yEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=kz0yEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=kz0yEAAAQBAJ&pg=PT100&dq=intitle:Todas+as+dores+de+que+me+libertei.+E+sobrevivi.+inauthor:Felipe+Rocha&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=kz0yEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=kz0yEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=kz0yEAAAQBAJ&rdid=book-kz0yEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Todas_as_dores_de_que_me_libertei_E_sobr-sample-epub.acsm?id=kz0yEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Todas_as_dores_de_que_me_libertei_E_sobr-sample-pdf.acsm?id=kz0yEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kz0yEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Felipe \u003cb\u003eRocha\u003c/b\u003e. CONFIANÇA. Minhas feridas do passado \u003cb\u003eme\u003c/b\u003e fizeram ser uma pessoa mais fechada. E minhas cicatrizes de outros desamores cobriram, mas também calaram, muitos sentimentos que deveriam estar ali, transparentes em meus olhos, para&nbsp;..."
+      }
+    }
+  ]
+}

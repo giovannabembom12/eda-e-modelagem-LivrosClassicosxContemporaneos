@@ -1,0 +1,156 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "7hAxCwAAQBAJ",
+      "etag": "jQGHP1Oo0rg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7hAxCwAAQBAJ",
+      "volumeInfo": {
+        "title": "É agora... ou nunca",
+        "authors": [
+          "Marian Keyes"
+        ],
+        "publisher": "Editora Bertrand Brasil",
+        "publishedDate": "2015-12-11",
+        "description": "O destino entrará em cena sem pedir licença, mudando as vidas de três amigos de forma totalmente inesperada e muito divertida! Tara, Katherine e Fintan são amigos inseparáveis. Tara namora há dois anos, mas a relação está cada dia pior. Katherine se desiludiu aos 19 anos e nunca mais se abriu para o amor. Até que Fintan, o ponto de equilíbrio na amizade dessa dupla, revela que tem uma séria doença. Com isso, as duas amigas prometem fazer tudo que o amigo pedir. Graças às suas exigências malucas, Fintan assistirá de camarote às mudanças – para melhor, claro – nas vidas de Tara e Katherine.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788528616286"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8528616282"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 854,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.30.28.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=7hAxCwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=7hAxCwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=7hAxCwAAQBAJ&pg=PT3&dq=intitle:%C3%89+agora...+ou+nunca+inauthor:Marian+Keyes%3B+Renato+Motta&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=7hAxCwAAQBAJ&dq=intitle:%C3%89+agora...+ou+nunca+inauthor:Marian+Keyes%3B+Renato+Motta&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/%C3%89_agora_ou_nunca.html?hl=&id=7hAxCwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/%C3%89_agora_ou_nunca-sample-epub.acsm?id=7hAxCwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/%C3%89_agora_ou_nunca-sample-pdf.acsm?id=7hAxCwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7hAxCwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eno\u003c/b\u003e Brasil Produced in Brazil Cip-Brasil. Catalogação na fonte Sindicato Nacional dos Editores de Livros. RJ K55e \u003cb\u003eKeyes\u003c/b\u003e, Marian, 1963- 11. ed. É \u003cb\u003eagora\u003c/b\u003e... \u003cb\u003eou nunca\u003c/b\u003e [recurso eletrônico] / Marian \u003cb\u003eKeyes\u003c/b\u003e; tradução \u003cb\u003eRenato Motta\u003c/b\u003e. - 11. ed&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7hAxCwAAQBAJ",
+      "etag": "64iPd3AhnM0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7hAxCwAAQBAJ",
+      "volumeInfo": {
+        "title": "É agora... ou nunca",
+        "authors": [
+          "Marian Keyes"
+        ],
+        "publisher": "Editora Bertrand Brasil",
+        "publishedDate": "2015-12-11",
+        "description": "O destino entrará em cena sem pedir licença, mudando as vidas de três amigos de forma totalmente inesperada e muito divertida! Tara, Katherine e Fintan são amigos inseparáveis. Tara namora há dois anos, mas a relação está cada dia pior. Katherine se desiludiu aos 19 anos e nunca mais se abriu para o amor. Até que Fintan, o ponto de equilíbrio na amizade dessa dupla, revela que tem uma séria doença. Com isso, as duas amigas prometem fazer tudo que o amigo pedir. Graças às suas exigências malucas, Fintan assistirá de camarote às mudanças – para melhor, claro – nas vidas de Tara e Katherine.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788528616286"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8528616282"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 854,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.30.28.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=7hAxCwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=7hAxCwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=7hAxCwAAQBAJ&printsec=frontcover&dq=intitle:%C3%89+agora...+ou+nunca+inauthor:Marian+Keyes%3B+Renato+Motta&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=7hAxCwAAQBAJ&dq=intitle:%C3%89+agora...+ou+nunca+inauthor:Marian+Keyes%3B+Renato+Motta&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/%C3%89_agora_ou_nunca.html?hl=&id=7hAxCwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/%C3%89_agora_ou_nunca-sample-epub.acsm?id=7hAxCwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/%C3%89_agora_ou_nunca-sample-pdf.acsm?id=7hAxCwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7hAxCwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O destino entrará em cena sem pedir licença, mudando as vidas de três amigos de forma totalmente inesperada e muito divertida!"
+      }
+    }
+  ]
+}

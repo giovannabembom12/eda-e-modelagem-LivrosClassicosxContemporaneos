@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "PNfi7SjeQ-4C",
+      "etag": "hc0XrH6mVlA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/PNfi7SjeQ-4C",
+      "volumeInfo": {
+        "title": "No buraco",
+        "authors": [
+          "Tony Bellotto"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2010-09-21",
+        "description": "Neste romance de Tony Belloto, as aventuras de Teo Zanquis - ex-ídolo do rock nacional, guitarrista decadente e solitário de uma banda de um único sucesso - são narradas com humor ácido e contundente, ao lado de emoções intensamente humanas. Teo Zanquis está na praia, em Ipanema, falando consigo mesmo. E a história que ele conta é a sua própria, a de um guitarrista de uma banda de rock de um único sucesso nos anos 80, cujos discos só podem ser encontrados em sebos musicais do centro de São Paulo. A vida profissional e artística de Zanquis atingiu muito rápido seu apogeu para, em seguida, com a mesma rapidez, mergulhar no mais retumbante esquecimento. Mimetizando às avessas sua história de vida, Tony Bellotto põe em cena, em No buraco, um tipo solitário, que caminha sem ilusões para a velhice ruminando as estripulias de seus tempos de glória e juventude. Mas isso não impede que Teo busque o amor no corpo de uma jovem coreana, nem que estreite laços de amizade com figuras de quem ele jamais imaginaria se aproximar em seus tempos de semi-ídolo do rock nacional, como a dona Gladys, velha e excêntrica vizinha da quitinete onde ele mora. A história de Teo, narrada num tom confessional que praticamente embute o leitor na pele do personagem, acaba resvalando num curioso plot detetivesco de desfecho tão inesperado quanto brilhante, narrado com um humor ácido e contundente.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580860191"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580860199"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 207,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.17.17.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=PNfi7SjeQ-4C&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=PNfi7SjeQ-4C&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=PNfi7SjeQ-4C&dq=intitle:No+buraco+inauthor:Tony+Bellotto&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=PNfi7SjeQ-4C&dq=intitle:No+buraco+inauthor:Tony+Bellotto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/No_buraco.html?hl=&id=PNfi7SjeQ-4C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=PNfi7SjeQ-4C&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Mimetizando às avessas sua história de vida, Tony Bellotto põe em cena, em No buraco, um tipo solitário, que caminha sem ilusões para a velhice ruminando as estripulias de seus tempos de glória e juventude."
+      }
+    }
+  ]
+}

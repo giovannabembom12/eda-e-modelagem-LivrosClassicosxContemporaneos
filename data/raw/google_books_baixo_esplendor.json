@@ -1,0 +1,261 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "YckcEAAAQBAJ",
+      "etag": "3lTr6ThR9tM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/YckcEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Baixo esplendor",
+        "authors": [
+          "Marçal Aquino"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2021-04-09",
+        "description": "O retorno de Marçal Aquino à cena literária, dezesseis anos depois do sucesso de Eu receberia as piores notícias dos seus lindos lábios. O ano é 1973, um dos períodos mais duros da ditadura militar no Brasil. É num ambiente contaminado pela paranoia que se move Miguel, um agente do setor de Inteligência da polícia civil cuja especialidade é se infiltrar em quadrilhas sob investigação. Numa das operações, ele se aproxima de um grupo de ladrões de carga, tornando-se íntimo de Ingo, o chefe, que não só apadrinha sua entrada no bando como lhe apresenta a irmã, Nádia, com quem Miguel inicia um relacionamento que tem no sexo seu ponto de combustão. Profissionalmente vaidoso, Miguel acredita que, na hora adequada, não terá dificuldades para romper os laços surgidos durante a operação. Mas as coisas não saem como ele imagina: apaixonado por Nádia, o policial se vê surpreendido por dúvidas sobre de que lado irá ficar quando o cerco se fechar sobre a quadrilha. Com uma prosa ágil e intensa, Aquino confirma seu nome entre os melhores da ficção brasileira contemporânea. O mundo do crime nunca foi tão sensual quanto em Baixo esplendor.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557821534"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557821539"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 267,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=YckcEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=YckcEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=YckcEAAAQBAJ&printsec=frontcover&dq=intitle:Baixo+esplendor+inauthor:Mar%C3%A7al+Aquino&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=YckcEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=YckcEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.61,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=YckcEAAAQBAJ&rdid=book-YckcEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4610000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Baixo_esplendor-sample-epub.acsm?id=YckcEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=YckcEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O retorno de Marçal Aquino à cena literária, dezesseis anos depois do sucesso de Eu receberia as piores notícias dos seus lindos lábios."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "YckcEAAAQBAJ",
+      "etag": "gvNNdRnqQ9c",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/YckcEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Baixo esplendor",
+        "authors": [
+          "Marçal Aquino"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2021-04-09",
+        "description": "O retorno de Marçal Aquino à cena literária, dezesseis anos depois do sucesso de Eu receberia as piores notícias dos seus lindos lábios. O ano é 1973, um dos períodos mais duros da ditadura militar no Brasil. É num ambiente contaminado pela paranoia que se move Miguel, um agente do setor de Inteligência da polícia civil cuja especialidade é se infiltrar em quadrilhas sob investigação. Numa das operações, ele se aproxima de um grupo de ladrões de carga, tornando-se íntimo de Ingo, o chefe, que não só apadrinha sua entrada no bando como lhe apresenta a irmã, Nádia, com quem Miguel inicia um relacionamento que tem no sexo seu ponto de combustão. Profissionalmente vaidoso, Miguel acredita que, na hora adequada, não terá dificuldades para romper os laços surgidos durante a operação. Mas as coisas não saem como ele imagina: apaixonado por Nádia, o policial se vê surpreendido por dúvidas sobre de que lado irá ficar quando o cerco se fechar sobre a quadrilha. Com uma prosa ágil e intensa, Aquino confirma seu nome entre os melhores da ficção brasileira contemporânea. O mundo do crime nunca foi tão sensual quanto em Baixo esplendor.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557821534"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557821539"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 267,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=YckcEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=YckcEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=YckcEAAAQBAJ&pg=PP2&dq=intitle:Baixo+esplendor+inauthor:Mar%C3%A7al+Aquino&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=YckcEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=YckcEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.61,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=YckcEAAAQBAJ&rdid=book-YckcEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4610000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Baixo_esplendor-sample-epub.acsm?id=YckcEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=YckcEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Marçal \u003cb\u003eAquino\u003c/b\u003e. MARÇAL \u003cb\u003eAQUINO\u003c/b\u003e Baixo \u003cb\u003eesplendor\u003c/b\u003e COMPANHIA DAS LETRAS Sumário SUOR 1. 2. 3. 4. 5. SÊMEN 1. 2."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "D7QtAAAAYAAJ",
+      "etag": "rFpcPg63sQ4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/D7QtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Faroestes",
+        "authors": [
+          "Marçal Aquino"
+        ],
+        "publishedDate": "2001",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173010381018"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 124,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.8.6.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=D7QtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=D7QtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=D7QtAAAAYAAJ&q=intitle:Baixo+esplendor+inauthor:Mar%C3%A7al+Aquino&dq=intitle:Baixo+esplendor+inauthor:Mar%C3%A7al+Aquino&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=D7QtAAAAYAAJ&dq=intitle:Baixo+esplendor+inauthor:Mar%C3%A7al+Aquino&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Faroestes.html?hl=&id=D7QtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=D7QtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

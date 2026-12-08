@@ -1,0 +1,206 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "CNbkCgAAQBAJ",
+      "etag": "W1LjrK8mM98",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/CNbkCgAAQBAJ",
+      "volumeInfo": {
+        "title": "Minha Julieta",
+        "authors": [
+          "Leisa Rayven"
+        ],
+        "publisher": "Alt",
+        "publishedDate": "2015-11-10",
+        "description": "A apaixonante sequência de Meu Romeu. É possível consertar um coração partido? Talentoso e sedutor, Ethan Holt conquistou o coração de Cassie Taylor quando os dois eram apenas estudantes de teatro. O namoro não deu certo e anos depois, os dois se reencontraram como estrelas de uma montagem contemporânea de Romeu e Julieta na Broadway. O que parecia a grande chance para a carreira de Cassie, se revelou um turbulento reencontro com o seu primeiro amor. Para Ethan, era a chance de admitir seus erros. Contracenando juntos mais uma vez, as dolorosas lembranças do passado voltam à tona ao mesmo tempo em que relembram a incrível química que têm um com o outro. No transcorrer dos ensaios, Cassie terá que decidir se dará a ele uma nova, e última, chance. Com cenas de tirar o fôlego e capítulos que alternam entre o passado e o presente, Minha Julieta esclarece as perguntas que ficaram no ar e revela se a versão contemporânea desta clássica história de amor encontra seu final feliz.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525061799"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525061794"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 378,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=CNbkCgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=CNbkCgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=CNbkCgAAQBAJ&printsec=frontcover&dq=intitle:Minha+Julieta+inauthor:rayven,+leisa&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=CNbkCgAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=CNbkCgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.67,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.74,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=CNbkCgAAQBAJ&rdid=book-CNbkCgAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9670000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7740000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Minha_Julieta-sample-epub.acsm?id=CNbkCgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Minha_Julieta-sample-pdf.acsm?id=CNbkCgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=CNbkCgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Com cenas de tirar o fôlego e capítulos que alternam entre o passado e o presente, Minha Julieta esclarece as perguntas que ficaram no ar e revela se a versão contemporânea desta clássica história de amor encontra seu final feliz."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "CNbkCgAAQBAJ",
+      "etag": "+Y8U89Tn+hA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/CNbkCgAAQBAJ",
+      "volumeInfo": {
+        "title": "Minha Julieta",
+        "authors": [
+          "Leisa Rayven"
+        ],
+        "publisher": "Alt",
+        "publishedDate": "2015-11-10",
+        "description": "A apaixonante sequência de Meu Romeu. É possível consertar um coração partido? Talentoso e sedutor, Ethan Holt conquistou o coração de Cassie Taylor quando os dois eram apenas estudantes de teatro. O namoro não deu certo e anos depois, os dois se reencontraram como estrelas de uma montagem contemporânea de Romeu e Julieta na Broadway. O que parecia a grande chance para a carreira de Cassie, se revelou um turbulento reencontro com o seu primeiro amor. Para Ethan, era a chance de admitir seus erros. Contracenando juntos mais uma vez, as dolorosas lembranças do passado voltam à tona ao mesmo tempo em que relembram a incrível química que têm um com o outro. No transcorrer dos ensaios, Cassie terá que decidir se dará a ele uma nova, e última, chance. Com cenas de tirar o fôlego e capítulos que alternam entre o passado e o presente, Minha Julieta esclarece as perguntas que ficaram no ar e revela se a versão contemporânea desta clássica história de amor encontra seu final feliz.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525061799"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525061794"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 378,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=CNbkCgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=CNbkCgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=CNbkCgAAQBAJ&pg=PT3&dq=intitle:Minha+Julieta+inauthor:rayven,+leisa&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=CNbkCgAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=CNbkCgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.67,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.74,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=CNbkCgAAQBAJ&rdid=book-CNbkCgAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9670000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7740000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Minha_Julieta-sample-epub.acsm?id=CNbkCgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Minha_Julieta-sample-pdf.acsm?id=CNbkCgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=CNbkCgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eLeisa\u003c/b\u003e Minha \u003cb\u003eJulieta\u003c/b\u003e / \u003cb\u003eLeisa\u003c/b\u003e Rayven ; tradução Fal Azevedo. - 1. ed. - São Paulo : Globo, 2015. 352 p. ; 23 cm. Tradução de: Broken \u003cb\u003eJuliet\u003c/b\u003e ISBN 978-85-250-6179-9 1. Ficção juvenil americana. I. Azevedo, Fal. II. Título. 15-26342 CDD: 813&nbsp;..."
+      }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "nnPowAEACAAJ",
+      "etag": "aCLPiVkWsHQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nnPowAEACAAJ",
+      "volumeInfo": {
+        "title": "Nosso grão mais fino",
+        "authors": [
+          "José Luiz Passos"
+        ],
+        "publishedDate": "2009",
+        "description": "Nosso grão mais fino conta a história de Vicente e Ana, dois amantes que ao longo de várias madrugadas relembram pessoas e fatos do passado. Quando jovens suas vidas tomaram rumos diferentes, e agora, enquanto ela vive um casamento malogrado, e ele, nas ruínas de uma família decadente, poderão finalmente acertar as contas com o passado. Vicente, o narrador apaixonado deste romance, revive com Ana Corama - escritora de livros infantis - fatos do passado: a misteriosa morte do pai de Ana numa travessia de zepelim, que mudou o rumo de suas vidas; as caçadas que Vicente e seu irmão Zelino empreendiam quando jovens; uma viagem que ele e a amada fizeram ainda novos à usina de açúcar que primeiro os uniu. Aos poucos, eles reconstituem uma história de amor velada, incestuosa, pois foi o tio de Vicente quem se casou com Ana. Lançado como aposta da Alfaguara na sequência de Galiléia, do cearense Ronaldo Correia de Brito, Nosso grão mais fino retoma tradições consagradas da literatura brasileira para construir uma narrativa totalmente nova. Assim como Correia de Brito, José Luiz Passos, um dos mais promissores autores da nova geração, faz uma viagem de volta da metrópole para o campo – neste caso, ao abordar o universo decadente das famílias herdeiras da indústria canavieira. Segundo o crítico e poeta Fernando Paixão, que assina a orelha deste romance, “contra aqueles que podem considerar o ambiente da usina de açúcar, na primeira metade do século passado, como um “tema regional, já visto”, é importante ressaltar o caráter universal da trama, uma história de “paixão e ciúmes camuflados, conflito de irmãos e legado familiar”.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8560281797"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788560281794"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 157,
+        "printType": "BOOK",
+        "categories": [
+          "Brazilian fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=nnPowAEACAAJ&dq=intitle:Nosso+gr%C3%A3o+mais+fino+inauthor:Jos%C3%A9+Luiz+Passos&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=nnPowAEACAAJ&dq=intitle:Nosso+gr%C3%A3o+mais+fino+inauthor:Jos%C3%A9+Luiz+Passos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Nosso_gr%C3%A3o_mais_fino.html?hl=&id=nnPowAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nnPowAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

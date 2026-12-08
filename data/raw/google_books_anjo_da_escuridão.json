@@ -1,0 +1,68 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "3spBLgEACAAJ",
+      "etag": "eOu6mLpBMGA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3spBLgEACAAJ",
+      "volumeInfo": {
+        "title": "ANJO DA ESCURIDAO",
+        "authors": [
+          "SIDNEY SHELDON",
+          "TILLY BAGSHAWE",
+          "MICHELE GERHARDT"
+        ],
+        "publishedDate": "2012-07-27",
+        "description": "Um rico negociador de artes é brutalmente assassinado em sua mansão em Hollywood Hills. No chão do quarto, Andrew Jakes está amarrado ao corpo nu de sua jovem e bela esposa, violentamente espancada e estuprada. O detetive Danny McGuire, comovido com a tragédia da mulher, empenha-se na busca do culpado. Mas todos os seus esforços mostram-se em vão, e Angela Jakes desaparece misteriosamente depois de doar sua milionária herança. Anos depois, Danny está casado e trabalha como agente da Intepol na França quando é procurado por Matt Daley, filho do homem assassinado. Danny não hesita em seguir as promissoras evidências que apontam para um único suspeito- uma assassina que está sempre um passo à frente de todos e que pode estar a um triz de encontrar sua nova vítima.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8501099333"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501099334"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=3spBLgEACAAJ&dq=intitle:Anjo+da+escurid%C3%A3o+inauthor:Tilly+Bagshawe%3B+Sidney+Sheldon%3B+Michele+Gerhardt&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=3spBLgEACAAJ&dq=intitle:Anjo+da+escurid%C3%A3o+inauthor:Tilly+Bagshawe%3B+Sidney+Sheldon%3B+Michele+Gerhardt&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/ANJO_DA_ESCURIDAO.html?hl=&id=3spBLgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3spBLgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "When elderly multimillionaire art dealer, Andrew Jakes, is found brutally murdered in his ransacked Hollywood home, his young wife raped and beaten, and his art and jewels stolen, the motive seems pretty clear."
+      }
+    }
+  ]
+}

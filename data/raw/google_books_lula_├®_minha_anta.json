@@ -1,0 +1,72 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "UnJlAAAAMAAJ",
+      "etag": "sU5m6tif4q8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UnJlAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Lula é minha anta",
+        "authors": [
+          "Diogo Mainardi"
+        ],
+        "publishedDate": "2007",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015073642830"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 244,
+        "printType": "BOOK",
+        "categories": [
+          "History"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=UnJlAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=UnJlAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=UnJlAAAAMAAJ&q=intitle:LULA+%C3%89+MINHA+ANTA+inauthor:Diogo+Mainardi&dq=intitle:LULA+%C3%89+MINHA+ANTA+inauthor:Diogo+Mainardi&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=UnJlAAAAMAAJ&dq=intitle:LULA+%C3%89+MINHA+ANTA+inauthor:Diogo+Mainardi&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Lula_%C3%A9_minha_anta.html?hl=&id=UnJlAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UnJlAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

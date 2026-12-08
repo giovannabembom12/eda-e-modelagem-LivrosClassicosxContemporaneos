@@ -1,0 +1,554 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 6,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "3dtNBAAAQBAJ",
+      "etag": "yznDLlMlko8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3dtNBAAAQBAJ",
+      "volumeInfo": {
+        "title": "Paixão crônica",
+        "authors": [
+          "Martha Medeiros"
+        ],
+        "publisher": "L&PM Editores",
+        "publishedDate": "2014-08-11",
+        "description": "Todas as pessoas querem deixar alguns vestígios para a posteridade. Deixar alguma marca. É a velha história do livro, do filho e da árvore, o trio que supostamente nos imortaliza. Porém filhos somem no mundo, árvores são cortadas, livros mofam em sebos. A única coisa que nos imortaliza – mesmo – é a memória de quem amou a gente. Trecho da crônica \"O sentido da vida\" Amor, paixão, desejo, traição, separação. Martha Medeiros, uma das cronistas mais lidas do país, sempre foi uma excepcional observadora desses ambíguos sentimentos que pontuam a experiência humana. A presente antologia reúne os melhores textos de seus 20 anos de carreira sobre Amor e dor, Sexo e Homens, mulheres e assemelhados – e renova nossa disposição para amar e ser amado.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525431639"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "852543163X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 232,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.10.10.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=3dtNBAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=3dtNBAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=3dtNBAAAQBAJ&printsec=frontcover&dq=intitle:Paix%C3%A3o+cr%C3%B4nica+inauthor:Martha+Medeiros&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=3dtNBAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=3dtNBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=3dtNBAAAQBAJ&rdid=book-3dtNBAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Paix%C3%A3o_cr%C3%B4nica-sample-epub.acsm?id=3dtNBAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Paix%C3%A3o_cr%C3%B4nica-sample-pdf.acsm?id=3dtNBAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3dtNBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Martha Medeiros, uma das cronistas mais lidas do país, sempre foi uma excepcional observadora desses ambíguos sentimentos que pontuam a experiência humana."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "3dtNBAAAQBAJ",
+      "etag": "niqsn0IEDVE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3dtNBAAAQBAJ",
+      "volumeInfo": {
+        "title": "Paixão crônica",
+        "authors": [
+          "Martha Medeiros"
+        ],
+        "publisher": "L&PM Editores",
+        "publishedDate": "2014-08-11",
+        "description": "Todas as pessoas querem deixar alguns vestígios para a posteridade. Deixar alguma marca. É a velha história do livro, do filho e da árvore, o trio que supostamente nos imortaliza. Porém filhos somem no mundo, árvores são cortadas, livros mofam em sebos. A única coisa que nos imortaliza – mesmo – é a memória de quem amou a gente. Trecho da crônica \"O sentido da vida\" Amor, paixão, desejo, traição, separação. Martha Medeiros, uma das cronistas mais lidas do país, sempre foi uma excepcional observadora desses ambíguos sentimentos que pontuam a experiência humana. A presente antologia reúne os melhores textos de seus 20 anos de carreira sobre Amor e dor, Sexo e Homens, mulheres e assemelhados – e renova nossa disposição para amar e ser amado.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525431639"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "852543163X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 232,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.10.10.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=3dtNBAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=3dtNBAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=3dtNBAAAQBAJ&pg=PT1&dq=intitle:Paix%C3%A3o+cr%C3%B4nica+inauthor:Martha+Medeiros&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=3dtNBAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=3dtNBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=3dtNBAAAQBAJ&rdid=book-3dtNBAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Paix%C3%A3o_cr%C3%B4nica-sample-epub.acsm?id=3dtNBAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Paix%C3%A3o_cr%C3%B4nica-sample-pdf.acsm?id=3dtNBAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3dtNBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Martha \u003cb\u003eMedeiros\u003c/b\u003e. Martha \u003cb\u003eMedeiros\u003c/b\u003e PAIXÃO \u003cb\u003eCRONICA\u003c/b\u003e 101 \u003cb\u003ecrônicas\u003c/b\u003e sobre : Amor e dor Sexo Homens , mulheres e assemelhados L &amp; PM40 ANOS Apresentação No dia 8 de julho de 1994 , um."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "987njgEACAAJ",
+      "etag": "NVCWEvPG0pY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/987njgEACAAJ",
+      "volumeInfo": {
+        "title": "Paixão crônica",
+        "subtitle": "101 crônicas sobre: amor e dor, sexo, homens, mulheres e assemelhados",
+        "publishedDate": "2014",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8525431508"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525431509"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 248,
+        "printType": "BOOK",
+        "categories": [
+          "Brazilian literature"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=987njgEACAAJ&dq=intitle:Paix%C3%A3o+cr%C3%B4nica+inauthor:Martha+Medeiros&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=987njgEACAAJ&dq=intitle:Paix%C3%A3o+cr%C3%B4nica+inauthor:Martha+Medeiros&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Paix%C3%A3o_cr%C3%B4nica.html?hl=&id=987njgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=987njgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "EZp2DwAAQBAJ",
+      "etag": "mFa6qUvoQZQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/EZp2DwAAQBAJ",
+      "volumeInfo": {
+        "title": "Fora de mim",
+        "authors": [
+          "Martha Medeiros"
+        ],
+        "publisher": "L&PM Pocket",
+        "publishedDate": "2018-11-09",
+        "description": "Em \"Fora de mim\", Martha Medeiros, a autora best-seller que externou as ânsias e os sentimentos de mais de uma geração de mulheres, se dedica a esmiuçar uma situação única: o luto pelo fim de um relacionamento cheio de paixão visceral, fora dos conformes do bom senso, do tipo que deixa a pessoa de quatro, fora de si, irreconhecível. Um romance delicioso, de se ler num fôlego só, sobre gente como a gente, que conquistará a todos que já perderam a cabeça por uma paixão.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525438256"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525438251"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 92,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=EZp2DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=EZp2DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=EZp2DwAAQBAJ&printsec=frontcover&dq=intitle:Paix%C3%A3o+cr%C3%B4nica+inauthor:Martha+Medeiros&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=EZp2DwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=EZp2DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=EZp2DwAAQBAJ&rdid=book-EZp2DwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Fora_de_mim-sample-epub.acsm?id=EZp2DwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Fora_de_mim-sample-pdf.acsm?id=EZp2DwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=EZp2DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em &quot;Fora de mim&quot;, Martha Medeiros, a autora best-seller que externou as ânsias e os sentimentos de mais de uma geração de mulheres, se dedica a esmiuçar uma situação única: o luto pelo fim de um relacionamento cheio de paixão ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-VHcEAAAQBAJ",
+      "etag": "IY+WUFx3IJM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-VHcEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Selma e Sinatra",
+        "authors": [
+          "Martha Medeiros"
+        ],
+        "publisher": "L&PM Pocket",
+        "publishedDate": "2023-10-28",
+        "description": "Guta, jornalista na casa dos quarenta anos, é contratada para escrever a biografia de Selma – a diva da música brasileira, agora uma senhora elegante e altiva. Porém, o depoimento para o livro não sai conforme o planejado: a biografada parece recusar a se abrir, e nada na sua vida parece fugir da ordem e da normalidade mais enfadonhas. Até que... Este romance, cheio de diálogos sagazes e divertidos, é o segundo romance de Martha Medeiros, lançado em 2005. Mostra o embate entre duas mulheres de gerações diferentes, com visões diferentes da vida, mas que encontram algo em comum. Como afirma a diva a certa altura, \"a gente nunca agrada todo mundo. Aliás, quase sempre não agradamos ninguém\".",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556664088"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556664081"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 66,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-VHcEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-VHcEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=-VHcEAAAQBAJ&printsec=frontcover&dq=intitle:Paix%C3%A3o+cr%C3%B4nica+inauthor:Martha+Medeiros&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=-VHcEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=-VHcEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=-VHcEAAAQBAJ&rdid=book--VHcEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Selma_e_Sinatra-sample-epub.acsm?id=-VHcEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Selma_e_Sinatra-sample-pdf.acsm?id=-VHcEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-VHcEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Até que... Este romance, cheio de diálogos sagazes e divertidos, é o segundo romance de Martha Medeiros, lançado em 2005."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FIUEEAAAQBAJ",
+      "etag": "XDuJYlruK04",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FIUEEAAAQBAJ",
+      "volumeInfo": {
+        "title": "A claridade lá fora",
+        "authors": [
+          "Martha Medeiros"
+        ],
+        "publisher": "L&PM Editores",
+        "publishedDate": "2020-10-21",
+        "description": "Tradutora. Poliglota. Intelectual. Apreciadora de vinhos. Ligia é uma mulher de opiniões fortes, cabeça feita – ou pelo menos esse é o conceito que tem de si. Sua existência tranquila e alheia é perturbada subitamente quando sua parceria com Nuno, seu marido, é colocada em xeque. Agora ela precisa reaprender a viver, se deparando com escolhas e questionamentos que não imaginava voltar a enfrentar. Neste que é seu quinto romance, Martha Medeiros nos oferece uma prosa envolvente e contemporânea que tem o ritmo acelerado da vida, convidando o leitor a se entregar a uma dança. Você aceita ser seu par?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556660998"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "655666099X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 247,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.4.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=FIUEEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=FIUEEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=FIUEEAAAQBAJ&printsec=frontcover&dq=intitle:Paix%C3%A3o+cr%C3%B4nica+inauthor:Martha+Medeiros&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=FIUEEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=FIUEEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=FIUEEAAAQBAJ&rdid=book-FIUEEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_claridade_l%C3%A1_fora-sample-epub.acsm?id=FIUEEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_claridade_l%C3%A1_fora-sample-pdf.acsm?id=FIUEEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FIUEEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Neste que é seu quinto romance, Martha Medeiros nos oferece uma prosa envolvente e contemporânea que tem o ritmo acelerado da vida, convidando o leitor a se entregar a uma dança. Você aceita ser seu par?"
+      }
+    }
+  ]
+}

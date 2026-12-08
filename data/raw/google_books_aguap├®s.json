@@ -1,0 +1,202 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "5huZAwAAQBAJ",
+      "etag": "3NvAqi8OID8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5huZAwAAQBAJ",
+      "volumeInfo": {
+        "title": "Aguapés",
+        "authors": [
+          "Jhumpa Lahiri"
+        ],
+        "publisher": "Globo Livros",
+        "publishedDate": "2014-05-19",
+        "description": "“Neste novo país enorme, parecia não haver lugar para o país anterior. Não havia nenhuma ligação entre os dois; a única ligação era ele. Aqui a vida deixava de tolhê-lo ou de atacá-lo. Aqui a humanidade não estava sempre empurrando, forçando, correndo como que perseguida por um fogaréu.” Dificilmente outras palavras narrariam tão bem a sensação de estar em outro país, o choque cultural, a memória longe, “em casa”. E o que é uma casa afinal? É onde está o coração? Essas e outras questões são postas a exame no novo romance de Jhumpa Lahiri, Aguapés, finalista do Man Booker Prizer e do National Book Award de 2013. Lahiri amplia o terreno de sua ficção nesta história que se passa tanto na Índia como nos Estados Unidos, com os ingredientes das tradições ocidental e oriental: a jornada de dois irmãos rumo ao desconhecido, ao risco, os conflitos de uma mulher ainda presa ao passado e o aspecto político de um país no caos de uma revolução. Pelas aventuras e escolhas de Subhash e Udayan Mitra, um nos Estados Unidos e outro na Índia, acompanhamos o quanto a perspectiva pessoal e subjetiva desses dois irmãos ecoa em uma base histórica, da fundação da Índia como um todo e de sua relação com os ingleses e com a língua inglesa, em que as geografias são reatualizadas a cada instante. Exílio, retorno e destino, temas fundadores da literatura clássica, passam por reavaliação em Aguapés, em um processo de descobertas pessoais e paixões de seus personagens e da própria narrativa, que nos conta tudo com uma voz suave e comovente.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525056825"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525056820"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 382,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=5huZAwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=5huZAwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=5huZAwAAQBAJ&printsec=frontcover&dq=intitle:Aguap%C3%A9s+inauthor:Jhumpa+Lahiri&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=5huZAwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=5huZAwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.67,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.74,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=5huZAwAAQBAJ&rdid=book-5huZAwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9670000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7740000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Aguap%C3%A9s-sample-epub.acsm?id=5huZAwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Aguap%C3%A9s-sample-pdf.acsm?id=5huZAwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5huZAwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "E o que é uma casa afinal? É onde está o coração? Essas e outras questões são postas a exame no novo romance de Jhumpa Lahiri, Aguapés, finalista do Man Booker Prizer e do National Book Award de 2013."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "5huZAwAAQBAJ",
+      "etag": "grDhfnF/WkY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5huZAwAAQBAJ",
+      "volumeInfo": {
+        "title": "Aguapés",
+        "authors": [
+          "Jhumpa Lahiri"
+        ],
+        "publisher": "Globo Livros",
+        "publishedDate": "2014-05-19",
+        "description": "“Neste novo país enorme, parecia não haver lugar para o país anterior. Não havia nenhuma ligação entre os dois; a única ligação era ele. Aqui a vida deixava de tolhê-lo ou de atacá-lo. Aqui a humanidade não estava sempre empurrando, forçando, correndo como que perseguida por um fogaréu.” Dificilmente outras palavras narrariam tão bem a sensação de estar em outro país, o choque cultural, a memória longe, “em casa”. E o que é uma casa afinal? É onde está o coração? Essas e outras questões são postas a exame no novo romance de Jhumpa Lahiri, Aguapés, finalista do Man Booker Prizer e do National Book Award de 2013. Lahiri amplia o terreno de sua ficção nesta história que se passa tanto na Índia como nos Estados Unidos, com os ingredientes das tradições ocidental e oriental: a jornada de dois irmãos rumo ao desconhecido, ao risco, os conflitos de uma mulher ainda presa ao passado e o aspecto político de um país no caos de uma revolução. Pelas aventuras e escolhas de Subhash e Udayan Mitra, um nos Estados Unidos e outro na Índia, acompanhamos o quanto a perspectiva pessoal e subjetiva desses dois irmãos ecoa em uma base histórica, da fundação da Índia como um todo e de sua relação com os ingleses e com a língua inglesa, em que as geografias são reatualizadas a cada instante. Exílio, retorno e destino, temas fundadores da literatura clássica, passam por reavaliação em Aguapés, em um processo de descobertas pessoais e paixões de seus personagens e da própria narrativa, que nos conta tudo com uma voz suave e comovente.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525056825"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525056820"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 382,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=5huZAwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=5huZAwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=5huZAwAAQBAJ&pg=PT63&dq=intitle:Aguap%C3%A9s+inauthor:Jhumpa+Lahiri&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=5huZAwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=5huZAwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.67,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.74,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=5huZAwAAQBAJ&rdid=book-5huZAwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9670000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7740000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Aguap%C3%A9s-sample-epub.acsm?id=5huZAwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Aguap%C3%A9s-sample-pdf.acsm?id=5huZAwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5huZAwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Jhumpa \u003cb\u003eLahiri\u003c/b\u003e. ouviu passos subindo pela escada e então a batida da aldraba de ferro na porta do apartamento. Ouviu abrirem a porta, o criado dizendo que entrasse. Naquela tarde, por acaso, todos estavam fora, inclusive Manash, e ela&nbsp;..."
+      }
+    }
+  ]
+}

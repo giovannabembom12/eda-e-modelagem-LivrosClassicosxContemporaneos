@@ -1,0 +1,307 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "98A9DwAAQBAJ",
+      "etag": "bYUNNl0H4sE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/98A9DwAAQBAJ",
+      "volumeInfo": {
+        "title": "Ordem vermelha",
+        "subtitle": "Filhos da degradação vol. 1",
+        "authors": [
+          "Felipe Castilho"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2017-12-07",
+        "description": "No primeiro ato desta jornada épica, duas guerreiras estão dispostas a tudo para desmascarar uma mentira milenar... Cumprindo sua missão milenar, as seis raças coexistem em relativa paz. Até que a kaorsh Yanisha descobre um segredo capaz de abalar as estruturas do Palácio. Junto com a esposa, Raazi, ela arquiteta um plano tão corajoso quanto arriscado, que terá como cenário o Festival da Morte. Na última edição do Festival, o falcoeiro Aelian perdeu o pai. O jovem não se lembra de como era ser livre, mas nunca esqueceu como é ter uma família. Ao voltar à Arena, ele vai testemunhar acontecimentos que mudarão definitivamente sua vida. Afinal, o que pode vir depois da queda de uma deusa? Ordem Vermelha: Filhos da Degradação é o início da jornada de um grupo improvável de heróis lutando pela liberdade de um povo. Um épico sobre resistir à opressão, lutar contra o status quo e construir bravamente o próprio destino.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551002704"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8551002708"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 584,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.21.21.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=98A9DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=98A9DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=98A9DwAAQBAJ&printsec=frontcover&dq=intitle:Ordem+vermelha+inauthor:Felipe+Castilho&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=98A9DwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=98A9DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=98A9DwAAQBAJ&rdid=book-98A9DwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ordem_vermelha-sample-epub.acsm?id=98A9DwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ordem_vermelha-sample-pdf.acsm?id=98A9DwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=98A9DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Afinal, o que pode vir depois da queda de uma deusa? Ordem Vermelha: Filhos da Degradação é o início da jornada de um grupo improvável de heróis lutando pela liberdade de um povo."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "YQ_iEAAAQBAJ",
+      "etag": "xbKvX5mdKts",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/YQ_iEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Ordem Vermelha",
+        "subtitle": "Crianças do silêncio Vol. 2",
+        "authors": [
+          "Felipe Castilho"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2023-12-04",
+        "description": "Matar uma deusa não foi suficiente. Na aguardada continuação da emblemática série Ordem Vermelha, a vingança só estará completa se Untherak ruir. Raazi e Yanisha arriscaram a própria vida para revelar a farsa da deusa Una, na esperança de acabar com um sistema de servidão milenar. Esse feito foi o estopim de uma grande rebelião, que o exército maculado esmagou de forma violenta e traiçoeira. Aqueles que conseguiram escapar dos muros de Untherak adentraram um deserto imenso, talvez infinito, onde não parece haver nada além de areia. Porém, é nesse território inóspito que uma vingança vem sendo planejada há gerações pela última representante de um povo esquecido. Enquanto isso, o falcoeiro Aelian, desgarrado de seus amigos, expande as fronteiras da própria mente, aprende a manipular os elementos essenciais da carne e da alma e faz descobertas chocantes sobre a verdadeira origem das seis raças. O mundo é muito mais vasto do que todos eles jamais imaginaram... e a verdade sobre Untherak, muito mais devastadora. Ordem Vermelha: Crianças do Silêncio encerra a jornada épica iniciada em Filhos da Degradação, no universo cocriado por Rodrigo Bastos Didier e Victor Hugo Sousa. Uma narrativa ambiciosa e memorável sobre heróis despedaçados lutando em defesa de seus ideais e avançando rumo a um destino inevitável.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551009222"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8551009222"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 681,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=YQ_iEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=YQ_iEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=YQ_iEAAAQBAJ&printsec=frontcover&dq=intitle:Ordem+vermelha+inauthor:Felipe+Castilho&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=YQ_iEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=YQ_iEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=YQ_iEAAAQBAJ&rdid=book-YQ_iEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ordem_Vermelha-sample-epub.acsm?id=YQ_iEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ordem_Vermelha-sample-pdf.acsm?id=YQ_iEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=YQ_iEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Ordem Vermelha: Crianças do Silêncio encerra a jornada épica iniciada em Filhos da Degradação, no universo cocriado por Rodrigo Bastos Didier e Victor Hugo Sousa."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "98A9DwAAQBAJ",
+      "etag": "q6UiKPfqf5M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/98A9DwAAQBAJ",
+      "volumeInfo": {
+        "title": "Ordem vermelha",
+        "subtitle": "Filhos da degradação vol. 1",
+        "authors": [
+          "Felipe Castilho"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2017-12-07",
+        "description": "No primeiro ato desta jornada épica, duas guerreiras estão dispostas a tudo para desmascarar uma mentira milenar... Cumprindo sua missão milenar, as seis raças coexistem em relativa paz. Até que a kaorsh Yanisha descobre um segredo capaz de abalar as estruturas do Palácio. Junto com a esposa, Raazi, ela arquiteta um plano tão corajoso quanto arriscado, que terá como cenário o Festival da Morte. Na última edição do Festival, o falcoeiro Aelian perdeu o pai. O jovem não se lembra de como era ser livre, mas nunca esqueceu como é ter uma família. Ao voltar à Arena, ele vai testemunhar acontecimentos que mudarão definitivamente sua vida. Afinal, o que pode vir depois da queda de uma deusa? Ordem Vermelha: Filhos da Degradação é o início da jornada de um grupo improvável de heróis lutando pela liberdade de um povo. Um épico sobre resistir à opressão, lutar contra o status quo e construir bravamente o próprio destino.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551002704"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8551002708"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 584,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.21.21.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=98A9DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=98A9DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=98A9DwAAQBAJ&pg=PT492&dq=intitle:Ordem+vermelha+inauthor:Felipe+Castilho&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=98A9DwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=98A9DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=98A9DwAAQBAJ&rdid=book-98A9DwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ordem_vermelha-sample-epub.acsm?id=98A9DwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ordem_vermelha-sample-pdf.acsm?id=98A9DwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=98A9DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Filhos da degradação vol. 1 Felipe \u003cb\u003eCastilho\u003c/b\u003e. lutava com os maculados tentando não se ater ao fato de que aquelas criaturas já tinham sido kaorshs, anões ou sinfos — de sangue quente e \u003cb\u003evermelho\u003c/b\u003e, como seus amigos e aliados —, Aelian&nbsp;..."
+      }
+    }
+  ]
+}

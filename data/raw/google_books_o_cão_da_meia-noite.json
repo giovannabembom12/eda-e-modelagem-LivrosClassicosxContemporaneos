@@ -1,0 +1,199 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "TblVXwAACAAJ",
+      "etag": "mOYiw074XgY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/TblVXwAACAAJ",
+      "volumeInfo": {
+        "title": "O cão da meia-noite",
+        "authors": [
+          "Marcos Rey"
+        ],
+        "publishedDate": "2005",
+        "description": "Em 'O Cão da Meia-noite' o leitor vai se deparar com uma infinidade de tipos urbanos, que a sensibilidade do autor recolheu pelas ruas e avenidas de São Paulo, em textos verdadeiramente antológicos. Os contos escritos por Marcos Rey ultrapassam todos os obstáculos e, de uma certa maneira, brincam com as estruturas. Seus personagens contam seus sonhos e dissabores, seus amores e desesperanças, suas vitórias e suas derrotas...",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8526009958"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788526009950"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 214,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=TblVXwAACAAJ&dq=intitle:O+c%C3%A3o+da+meia-noite+inauthor:Marcos+Rey&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=TblVXwAACAAJ&dq=intitle:O+c%C3%A3o+da+meia-noite+inauthor:Marcos+Rey&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_c%C3%A3o_da_meia_noite.html?hl=&id=TblVXwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=TblVXwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7XlfAAAAMAAJ",
+      "etag": "TFov2UiMhyo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7XlfAAAAMAAJ",
+      "volumeInfo": {
+        "title": "O cão da meia-noite",
+        "subtitle": "contos",
+        "authors": [
+          "Marcos Rey"
+        ],
+        "publishedDate": "1997",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015047110443"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 188,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.9.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=7XlfAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=7XlfAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=7XlfAAAAMAAJ&q=intitle:O+c%C3%A3o+da+meia-noite+inauthor:Marcos+Rey&dq=intitle:O+c%C3%A3o+da+meia-noite+inauthor:Marcos+Rey&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=7XlfAAAAMAAJ&dq=intitle:O+c%C3%A3o+da+meia-noite+inauthor:Marcos+Rey&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_c%C3%A3o_da_meia_noite.html?hl=&id=7XlfAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7XlfAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "YK1cBAAAQBAJ",
+      "etag": "dubRO3N+RPY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/YK1cBAAAQBAJ",
+      "volumeInfo": {
+        "title": "O pêndulo da noite",
+        "authors": [
+          "Marcos Rey"
+        ],
+        "publisher": "Global Editora e Distribuidora Ltda",
+        "publishedDate": "2015-09-04",
+        "description": "Em O Pêndulo da Noite encontramos um Marcos Rey em plena forma: irônico, cético em relação à humanidade, por vezes debochado. As narrativas deslizam como um carro numa pista de alta velocidade. Texto exato, sem palavras a mais e sem preciosismos, a gíria bem empregada, quando necessário o palavrão. Diálogos vivos. Personagens marcados pela existência, ásperos, prisioneiros do sistema de vida da cidade grande moderna (São Paulo), alguns vivendo em quitinetes mínimas, fábricas de neuroses, ou em pensões baratas. São vigaristas de todas as espécies, assaltantes, prostitutas, psicopatas, jornalistas que mal ganham para comer, espertalhões, artistas de sucesso, ingênuos (o que seria dos espertos sem eles?). E também ricaços da alta sociedade, satirizados de maneira implacável. Neste mundo quase pitoresco, a um dedo da marginalidade, predomina um sentimento de amarga frustração e de permanente solidão, uma absoluta incapacidade de comunicação entre os seres humanos, perdidos na selva de pedra, como animais de espécies diferentes. Cada um procura enganar o outro, na busca de suas conveniências, vantagens pessoais ou prazeres imediatos (\"Mustang Cor de Sangue\"). Há os frustrados, que perdem qualquer escrúpulo para alcançar seus fins, mas que podem apenas estar cavando a própria ruína, como no sarcástico \"O Dicionarista\". Mas, o autor acredita que nem tudo está perdido, pelo menos enquanto houver otários como o personagem de \"O Bolha\", ou figuras com um resto de sentimento humano como o herói de \"O Cão da Meia-noite\", um dos mais belos contos de animais da literatura brasileira, ponto alto do livro, ao lado de \"Eu e Meu Fusca\". Um livro com \"a força de uma denúncia\", como observa João Antonio, que achará o seu lugar \"aos trompaços, socos e pontapés\", tal como as coisas acontecem na sociedade brasileira atual.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788526016910"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8526016911"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 162,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "3.424.341.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=YK1cBAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=YK1cBAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=YK1cBAAAQBAJ&dq=intitle:O+c%C3%A3o+da+meia-noite+inauthor:Marcos+Rey&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=YK1cBAAAQBAJ&dq=intitle:O+c%C3%A3o+da+meia-noite+inauthor:Marcos+Rey&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_p%C3%AAndulo_da_noite.html?hl=&id=YK1cBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=YK1cBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em O Pêndulo da Noite encontramos um Marcos Rey em plena forma: irônico, cético em relação à humanidade, por vezes debochado."
+      }
+    }
+  ]
+}

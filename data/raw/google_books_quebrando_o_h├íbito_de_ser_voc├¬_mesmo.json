@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "b4_U0AEACAAJ",
+      "etag": "ZgOTO74Gv1E",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/b4_U0AEACAAJ",
+      "volumeInfo": {
+        "title": "Quebrando o Hábito de ser você mesmo",
+        "authors": [
+          "Joe Dispenza"
+        ],
+        "publisher": "Citadel Grupo Editorial",
+        "publishedDate": "2018-02-15",
+        "description": "Você não está condenado por seus genes e programado para ser de uma determinada maneira no restante de sua vida. Está emergindo uma nova ciência que habilita todos os seres humanos a criarem a realidade que preferirem. Neste livro, o renomado autor, palestrante, pesquisador e quiroprático Dr. Joe Dispenza combina os campos da física quântica, neurociência, química cerebral, biologia e genética para mostrar o que é realmente possível. Não só você vai ter o conhecimento necessário para alterar qualquer aspecto de si mesmo, mas também receberá as ferramentas, passo a passo, para aplicar o que aprendeu, de modo a promover as mudanças necessárias em qualquer área de sua vida. O Dr. Joe desmistifica os estudos antigos e preenche a lacuna entre a ciência e a espiritualidade. Através de suas eficazes oficinas e palestras, milhares de pessoas em 24 países diferentes têm utilizado esses princípios para mudar de dentro para fora. Quando você quebra o hábito de ser você mesmo e realmente muda sua mente, sua vida jamais será a mesma!",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8568014321"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788568014325"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Health & Fitness"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=b4_U0AEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=b4_U0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=b4_U0AEACAAJ&dq=intitle:Quebrando+o+h%C3%A1bito+de+ser+voc%C3%AA+mesmo+inauthor:Joe+Dispenza&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=b4_U0AEACAAJ&dq=intitle:Quebrando+o+h%C3%A1bito+de+ser+voc%C3%AA+mesmo+inauthor:Joe+Dispenza&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Quebrando_o_H%C3%A1bito_de_ser_voc%C3%AA_mesmo.html?hl=&id=b4_U0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=b4_U0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Neste livro, o renomado autor, palestrante, pesquisador e quiroprático Dr. Joe Dispenza combina os campos da física quântica, neurociência, química cerebral, biologia e genética para mostrar o que é realmente possível."
+      }
+    }
+  ]
+}

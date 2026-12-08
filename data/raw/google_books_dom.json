@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "TPHRDwAAQBAJ",
+      "etag": "xbn5JhPWaF0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/TPHRDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Dom",
+        "authors": [
+          "Tony Bellotto"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2020-04-01",
+        "description": "Em seu novo romance, Tony Bellotto narra a história alucinante de Pedro Dom, jovem de classe média que se tornou chefe de uma quadrilha de roubo de residências no Rio de Janeiro dos anos 2000. Para sustentar o vício em cocaína ou simplesmente pela emoção, Pedro Dom passou a roubar. Nascido em 1981 numa família carioca de classe média, aos vinte anos ele já era um assaltante procurado. No romance, Tony Bellotto conta não apenas a trajetória de um jovem fora da lei — desde a adolescência até sua morte em 2005, aos 23 anos, quando foi baleado pela polícia —, mas a história de um país marcado por profundas desigualdades sociais, de uma guerra às drogas que parece infinita, de uma máquina estatal cujos agentes corruptos rivalizam com aqueles que já perderam ou estão prestes a perder as esperanças. À medida que descortina o panorama dramático da vida de Pedro, em especial sua relação com o pai — um agente da polícia aposentado que durante anos trabalhou no combate ao tráfico e fez parte do Esquadrão da Morte na ditadura —, a narrativa de Bellotto alcança um ritmo vertiginoso, de impacto profundo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788554516819"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8554516818"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 314,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.6.6.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=TPHRDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=TPHRDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=TPHRDwAAQBAJ&dq=intitle:Dom+inauthor:bellotto,+tony&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=TPHRDwAAQBAJ&dq=intitle:Dom+inauthor:bellotto,+tony&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Dom.html?hl=&id=TPHRDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=TPHRDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em seu novo romance, Tony Bellotto narra a história alucinante de Pedro Dom, jovem de classe média que se tornou chefe de uma quadrilha de roubo de residências no Rio de Janeiro dos anos 2000."
+      }
+    }
+  ]
+}

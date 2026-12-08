@@ -1,0 +1,579 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 10,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "ftFiswEACAAJ",
+      "etag": "8NH0ERTTSFQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ftFiswEACAAJ",
+      "volumeInfo": {
+        "title": "Clarissa",
+        "authors": [
+          "Erico Verissimo"
+        ],
+        "publishedDate": "1979",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:816947366"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 197,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ftFiswEACAAJ&dq=intitle:Clarissa+inauthor:Erico+Verissimo&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ftFiswEACAAJ&dq=intitle:Clarissa+inauthor:Erico+Verissimo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Clarissa.html?hl=&id=ftFiswEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ftFiswEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "My_4wAEACAAJ",
+      "etag": "5Kh5h8WmuxE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/My_4wAEACAAJ",
+      "volumeInfo": {
+        "title": "Clarissa",
+        "authors": [
+          "Erico Veríssimo"
+        ],
+        "publishedDate": "2005",
+        "description": "Clarissa vem de uma cidadezinha do interior para estudar na capital, Porto Alegre, onde mora na pensão de tia Eufrasina. Com os olhos voltados para o futuro, Clarissa é o contraponto de Amaro, outro morador da pensão, músico malsucedido preso a sonhos passados que o presente recusa-se a concretizar. Através do olhar de uma adolescente alegre e otimista, Erico Verissimo revela não só a realidade de uma pensão pequeno-burguesa, mas também a situação do Brasil e do mundo na década de 30, com todo seu deslumbramento e iniquidade.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8535907270"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535907278"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 214,
+        "printType": "BOOK",
+        "categories": [
+          "Brazilian fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=My_4wAEACAAJ&dq=intitle:Clarissa+inauthor:Erico+Verissimo&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=My_4wAEACAAJ&dq=intitle:Clarissa+inauthor:Erico+Verissimo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Clarissa.html?hl=&id=My_4wAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=My_4wAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Published in 1933, the first novel by Erico Verissimo comes the discovery of a young thirteen year old who moved from the countryside to the capital of Rio Grande do Sul. Optimistic, confident, Clarissa lives in her aunt&#39;s guesthouse."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "WiKCSwAACAAJ",
+      "etag": "LhBGZimLk40",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WiKCSwAACAAJ",
+      "volumeInfo": {
+        "title": "Clarissa",
+        "subtitle": "romance",
+        "authors": [
+          "Erico Veríssimo"
+        ],
+        "publishedDate": "197?",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:466691219"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 214,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=WiKCSwAACAAJ&dq=intitle:Clarissa+inauthor:Erico+Verissimo&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=WiKCSwAACAAJ&dq=intitle:Clarissa+inauthor:Erico+Verissimo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Clarissa.html?hl=&id=WiKCSwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WiKCSwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "9eUBoQEACAAJ",
+      "etag": "q3b2uYtKPVQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9eUBoQEACAAJ",
+      "volumeInfo": {
+        "title": "Clarissa",
+        "subtitle": "romance",
+        "authors": [
+          "Erico Verissimo"
+        ],
+        "publishedDate": "1900",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:860601388"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 215,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=9eUBoQEACAAJ&dq=intitle:Clarissa+inauthor:Erico+Verissimo&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=9eUBoQEACAAJ&dq=intitle:Clarissa+inauthor:Erico+Verissimo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Clarissa.html?hl=&id=9eUBoQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9eUBoQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ZJHimQEACAAJ",
+      "etag": "OfhTsRcP1ME",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZJHimQEACAAJ",
+      "volumeInfo": {
+        "title": "Clarissa. Romance. 3a Edição",
+        "authors": [
+          "Erico Veríssimo"
+        ],
+        "publishedDate": "1955",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:504831851"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=ZJHimQEACAAJ&dq=intitle:Clarissa+inauthor:Erico+Verissimo&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ZJHimQEACAAJ&dq=intitle:Clarissa+inauthor:Erico+Verissimo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Clarissa_Romance_3a_Edi%C3%A7%C3%A3o.html?hl=&id=ZJHimQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZJHimQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "CAH2MgEACAAJ",
+      "etag": "sNRQ2HHcblw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/CAH2MgEACAAJ",
+      "volumeInfo": {
+        "title": "Clarissa. 3a Edição, Etc",
+        "authors": [
+          "Erico Veríssimo"
+        ],
+        "publishedDate": "1960",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:504831858"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 173,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=CAH2MgEACAAJ&dq=intitle:Clarissa+inauthor:Erico+Verissimo&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=CAH2MgEACAAJ&dq=intitle:Clarissa+inauthor:Erico+Verissimo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Clarissa_3a_Edi%C3%A7%C3%A3o_Etc.html?hl=&id=CAH2MgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=CAH2MgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "9e8dAQAAIAAJ",
+      "etag": "6PKDlmDTEhc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9e8dAQAAIAAJ",
+      "volumeInfo": {
+        "title": "Clarissa",
+        "authors": [
+          "Erico Veríssimo"
+        ],
+        "publishedDate": "1984",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105040367364"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 236,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.11.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=9e8dAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=9e8dAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=9e8dAQAAIAAJ&q=intitle:Clarissa+inauthor:Erico+Verissimo&dq=intitle:Clarissa+inauthor:Erico+Verissimo&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=9e8dAQAAIAAJ&dq=intitle:Clarissa+inauthor:Erico+Verissimo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Clarissa.html?hl=&id=9e8dAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9e8dAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Erico \u003cb\u003eVeríssimo\u003c/b\u003e. Clarissa foi publicado pela primeira vez em 1933 . Esta é sua 45a edição . Copyright 1933 by Erico \u003cb\u003eVerissimo\u003c/b\u003e Copyright 1978 by Mafalda Volpe \u003cb\u003eVerissimo\u003c/b\u003e Clarissa \u003cb\u003eVerissimo\u003c/b\u003e Jaffe Luis Fernando \u003cb\u003eVerissimo\u003c/b\u003e Proibida a&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "TKiiPgAACAAJ",
+      "etag": "VJmy2pitV7k",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/TKiiPgAACAAJ",
+      "volumeInfo": {
+        "title": "Clarissa",
+        "subtitle": "caminhos cruzados",
+        "authors": [
+          "Erico Veríssimo",
+          "Afrânio dos Santos Coutinho",
+          "Wilson Martins",
+          "Antônio Olinto"
+        ],
+        "publishedDate": "1966",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:257178383"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=TKiiPgAACAAJ&dq=intitle:Clarissa+inauthor:Erico+Verissimo&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=TKiiPgAACAAJ&dq=intitle:Clarissa+inauthor:Erico+Verissimo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Clarissa.html?hl=&id=TKiiPgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=TKiiPgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "HUA0zwEACAAJ",
+      "etag": "rlgdS5NPoaM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/HUA0zwEACAAJ",
+      "volumeInfo": {
+        "title": "Clarissa",
+        "subtitle": "novela",
+        "authors": [
+          "Erico Verissimo"
+        ],
+        "publishedDate": "1942",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1317853049"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 227,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=HUA0zwEACAAJ&dq=intitle:Clarissa+inauthor:Erico+Verissimo&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=HUA0zwEACAAJ&dq=intitle:Clarissa+inauthor:Erico+Verissimo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Clarissa.html?hl=&id=HUA0zwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=HUA0zwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "q8ZawAEACAAJ",
+      "etag": "MCCh/P+u15I",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/q8ZawAEACAAJ",
+      "volumeInfo": {
+        "title": "Clarissa, Noite, Sonata",
+        "authors": [
+          "Erico Veríssimo"
+        ],
+        "publishedDate": "1960",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "LCCN:61047422"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 344,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=q8ZawAEACAAJ&dq=intitle:Clarissa+inauthor:Erico+Verissimo&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=q8ZawAEACAAJ&dq=intitle:Clarissa+inauthor:Erico+Verissimo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Clarissa_Noite_Sonata.html?hl=&id=q8ZawAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=q8ZawAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

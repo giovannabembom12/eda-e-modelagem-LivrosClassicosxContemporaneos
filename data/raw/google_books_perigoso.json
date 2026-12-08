@@ -1,0 +1,168 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "B4MgEQAAQBAJ",
+      "etag": "uoKjvwQeiXk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/B4MgEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Perigoso! Este livro contém coelhos!",
+        "authors": [
+          "Tim Warnes"
+        ],
+        "publisher": "Ciranda Cultural",
+        "publishedDate": "2024-09-10",
+        "description": "O melhor amigo do Bob, uma coisa escamosa, encontrou um chapéu. Havia uma etiqueta nele que dizia: PERIGO! NÃO TOQUE! Tire isso! gritou Bob. Pode ser perigoso! Então, de dentro da cartola saltou um coelho. E depois outro! E outro! Mas os coelhos não são perigosos. São? Uma história hilária sobre amizade. E rótulos...",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786553845084"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6553845085"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 32,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.1.0.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=B4MgEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=B4MgEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=B4MgEQAAQBAJ&printsec=frontcover&dq=intitle:Perigoso!+inauthor:Tim+Warnes&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=B4MgEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=B4MgEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=B4MgEQAAQBAJ&rdid=book-B4MgEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Perigoso_Este_livro_cont%C3%A9m_coelhos-sample-epub.acsm?id=B4MgEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Perigoso_Este_livro_cont%C3%A9m_coelhos-sample-pdf.acsm?id=B4MgEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=B4MgEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O melhor amigo do Bob, uma coisa escamosa, encontrou um chapéu."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "SX52jwEACAAJ",
+      "etag": "7lyKbmUPKPY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/SX52jwEACAAJ",
+      "volumeInfo": {
+        "title": "Perigoso!",
+        "authors": [
+          "Tim Warnes"
+        ],
+        "publishedDate": "2014",
+        "description": "\"Mole loves labelling things, but when he comes across a strange thing, he doesn't know what to call it. It's lumpy and bumpy, and has snippy-snappy teeth. Could it be dangerous? Look out, Mole!\" -- record for an English edition.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9727931642"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789727931644"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 25,
+        "printType": "BOOK",
+        "categories": [
+          "Alligators"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=SX52jwEACAAJ&dq=intitle:Perigoso!+inauthor:Tim+Warnes&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=SX52jwEACAAJ&dq=intitle:Perigoso!+inauthor:Tim+Warnes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Perigoso.html?hl=&id=SX52jwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=SX52jwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Mole loves labelling things, but when he comes across a strange thing, he doesn&#39;t know what to call it. It&#39;s lumpy and bumpy, and has snippy-snappy teeth. Could it be dangerous? Look out, Mole!&quot; -- record for an English edition."
+      }
+    }
+  ]
+}

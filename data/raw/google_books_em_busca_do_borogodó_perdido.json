@@ -1,0 +1,139 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "hYotAAAAYAAJ",
+      "etag": "+MZhcYFwUg4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hYotAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Em busca do borogodó perdido",
+        "authors": [
+          "Joaquim Ferreira dos Santos"
+        ],
+        "publisher": "Editora Objetiva",
+        "publishedDate": "2005",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173018824393"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 228,
+        "printType": "BOOK",
+        "categories": [
+          "Brazil"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=hYotAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=hYotAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=hYotAAAAYAAJ&q=intitle:Em+busca+do+borogod%C3%B3+perdido+inauthor:Joaquim+Ferreira+dos+Santos&dq=intitle:Em+busca+do+borogod%C3%B3+perdido+inauthor:Joaquim+Ferreira+dos+Santos&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=hYotAAAAYAAJ&dq=intitle:Em+busca+do+borogod%C3%B3+perdido+inauthor:Joaquim+Ferreira+dos+Santos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Em_busca_do_borogod%C3%B3_perdido.html?hl=&id=hYotAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hYotAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Joaquim \u003cb\u003eFerreira dos Santos\u003c/b\u003e. rias , esse princípio básico do jornalismo . Ver , ouvir e relatar – o meu com molho , por favor . O repórter - que - anota - no - bloquinho é a versão pós - mo- derna do cidadão que sentava nas praças&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "hYotAAAAYAAJ",
+      "etag": "SO9IIwqY+DU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hYotAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Em busca do borogodó perdido",
+        "authors": [
+          "Joaquim Ferreira dos Santos"
+        ],
+        "publisher": "Editora Objetiva",
+        "publishedDate": "2005",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173018824393"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 228,
+        "printType": "BOOK",
+        "categories": [
+          "Brazil"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=hYotAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=hYotAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=hYotAAAAYAAJ&q=intitle:Em+busca+do+borogod%C3%B3+perdido+inauthor:Joaquim+Ferreira+dos+Santos&dq=intitle:Em+busca+do+borogod%C3%B3+perdido+inauthor:Joaquim+Ferreira+dos+Santos&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=hYotAAAAYAAJ&dq=intitle:Em+busca+do+borogod%C3%B3+perdido+inauthor:Joaquim+Ferreira+dos+Santos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Em_busca_do_borogod%C3%B3_perdido.html?hl=&id=hYotAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hYotAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,888 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 9,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "OtcuDwAAQBAJ",
+      "etag": "xHWhFW4WjPU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/OtcuDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Como agarrar uma herdeira",
+        "authors": [
+          "Julia Quinn"
+        ],
+        "publisher": "Editora Arqueiro",
+        "publishedDate": "2017-10-13",
+        "description": "Um dos livros mais românticos – e engraçados – de Julia Quinn, Como agarrar uma herdeira inaugura a série Agentes da Coroa. Quando Caroline Trent é sequestrada por engano por Blake Ravenscroft, não faz o menor esforço para se libertar das garras do agente perigosamente sedutor. Afinal, está mesmo querendo escapar do casamento forçado com um homem que só se interessa pela fortuna que ela herdou. Blake a confundiu com a famosa espiã espanhola Carlotta De Leon, e Caroline não vai se preocupar em esclarecer nada até completar 21 anos, dali a seis semanas, quando passará a controlar a própria herança milionária. Enquanto isso, é muito mais conveniente ficar escondida ao lado desse sequestrador misterioso. A missão de Blake era levar \"Carlotta\" à justiça, e não se apaixonar por ela. Depois de anos de intriga e espionagem a serviço da Coroa, o coração dele ficou frio e insensível, mas essa prisioneira se prova uma verdadeira tentação que o desarma completamente.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580417609"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580417600"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 365,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.77.69.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=OtcuDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=OtcuDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=OtcuDwAAQBAJ&printsec=frontcover&dq=intitle:Como+agarrar+uma+herdeira+(Agentes+da+Coroa+%E2%80%93+Livro+1)+inauthor:Julia+Quinn%3B+Ana+Rodrigues&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=OtcuDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=OtcuDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=OtcuDwAAQBAJ&rdid=book-OtcuDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Como_agarrar_uma_herdeira-sample-epub.acsm?id=OtcuDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Como_agarrar_uma_herdeira-sample-pdf.acsm?id=OtcuDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=OtcuDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Um dos livros mais românticos – e engraçados – de Julia Quinn, Como agarrar uma herdeira inaugura a série Agentes da Coroa."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "OtcuDwAAQBAJ",
+      "etag": "xlyBFt2ibMc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/OtcuDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Como agarrar uma herdeira",
+        "authors": [
+          "Julia Quinn"
+        ],
+        "publisher": "Editora Arqueiro",
+        "publishedDate": "2017-10-13",
+        "description": "Um dos livros mais românticos – e engraçados – de Julia Quinn, Como agarrar uma herdeira inaugura a série Agentes da Coroa. Quando Caroline Trent é sequestrada por engano por Blake Ravenscroft, não faz o menor esforço para se libertar das garras do agente perigosamente sedutor. Afinal, está mesmo querendo escapar do casamento forçado com um homem que só se interessa pela fortuna que ela herdou. Blake a confundiu com a famosa espiã espanhola Carlotta De Leon, e Caroline não vai se preocupar em esclarecer nada até completar 21 anos, dali a seis semanas, quando passará a controlar a própria herança milionária. Enquanto isso, é muito mais conveniente ficar escondida ao lado desse sequestrador misterioso. A missão de Blake era levar \"Carlotta\" à justiça, e não se apaixonar por ela. Depois de anos de intriga e espionagem a serviço da Coroa, o coração dele ficou frio e insensível, mas essa prisioneira se prova uma verdadeira tentação que o desarma completamente.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580417609"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580417600"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 365,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.77.69.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=OtcuDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=OtcuDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=OtcuDwAAQBAJ&pg=PT5&dq=intitle:Como+agarrar+uma+herdeira+(Agentes+da+Coroa+%E2%80%93+Livro+1)+inauthor:Julia+Quinn%3B+Ana+Rodrigues&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=OtcuDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=OtcuDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=OtcuDwAAQBAJ&rdid=book-OtcuDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Como_agarrar_uma_herdeira-sample-epub.acsm?id=OtcuDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Como_agarrar_uma_herdeira-sample-pdf.acsm?id=OtcuDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=OtcuDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Julia \u003cb\u003eQuinn\u003c/b\u003e. Q64c Título original: To Catch an Heiress Copyright © 1998 por ... \u003cb\u003elivro\u003c/b\u003e pode ser utilizada ou reproduzida sob quaisquer meios existentes sem autorização por escrito dos editores. tradução: \u003cb\u003eAna Rodrigues\u003c/b\u003e ... \u003cb\u003eAgentes da Coroa\u003c/b\u003e&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-lExDwAAQBAJ",
+      "etag": "Ue5LZmP37QQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-lExDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Como se casar com um marquês",
+        "authors": [
+          "Julia Quinn"
+        ],
+        "publisher": "Editora Arqueiro",
+        "publishedDate": "2017-10-13",
+        "description": "\"Julia Quinn é a rainha dos romances de época.\" – Goodreads Elizabeth Hotchkiss precisa se casar com um homem rico, e bem rápido. Com três irmãos mais novos para sustentar, ela sabe que não lhe resta outra alternativa. Então, quando encontra o livro Como se casar com um marquês na biblioteca de lady Danbury, para quem trabalha como dama de companhia, ela não pensa duas vezes: coloca o exemplar na bolsa e leva para casa. Incentivada por uma das irmãs, Elizabeth decide encontrar um homem qualquer para praticar as técnicas ensinadas no pequeno manual. É quando surge James Siddons, marquês de Riverdale e sobrinho de lady Danbury, que o convocou para salvá-la de um chantagista. Para realizar a investigação, ele finge ser outra pessoa. E o primeiro nome na sua lista de suspeitos é justamente... Elizabeth Hotchkiss. Intrigado pela atraente jovem com o curioso livrinho de regras, James galantemente se oferece para ajudá-la a conseguir um marido, deixando-a praticar as técnicas com ele. Afinal, quanto mais tempo passar na companhia de Elizabeth, mais perto estará de descobrir se ela é culpada. Mas quando o treinamento se torna perfeito demais, James decide que só há uma regra que vale a pena seguir: que Elizabeth se case com seu marquês.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580417623"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580417627"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 379,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.70.63.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-lExDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-lExDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=-lExDwAAQBAJ&pg=PT5&dq=intitle:Como+agarrar+uma+herdeira+(Agentes+da+Coroa+%E2%80%93+Livro+1)+inauthor:Julia+Quinn%3B+Ana+Rodrigues&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=-lExDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=-lExDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=-lExDwAAQBAJ&rdid=book--lExDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Como_se_casar_com_um_marqu%C3%AAs-sample-epub.acsm?id=-lExDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Como_se_casar_com_um_marqu%C3%AAs-sample-pdf.acsm?id=-lExDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-lExDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Julia \u003cb\u003eQuinn\u003c/b\u003e. Q64c Título original: How to Marry a Marquis Copyright © 1999 ... \u003cb\u003elivro\u003c/b\u003e pode ser utilizada ou reproduzida sob quaisquer meios existentes sem autorização por escrito dos editores. tradução: \u003cb\u003eAna Rodrigues\u003c/b\u003e ... \u003cb\u003eAgentes da Coroa\u003c/b\u003e&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-lExDwAAQBAJ",
+      "etag": "3r1MX3fyW+0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-lExDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Como se casar com um marquês",
+        "authors": [
+          "Julia Quinn"
+        ],
+        "publisher": "Editora Arqueiro",
+        "publishedDate": "2017-10-13",
+        "description": "\"Julia Quinn é a rainha dos romances de época.\" – Goodreads Elizabeth Hotchkiss precisa se casar com um homem rico, e bem rápido. Com três irmãos mais novos para sustentar, ela sabe que não lhe resta outra alternativa. Então, quando encontra o livro Como se casar com um marquês na biblioteca de lady Danbury, para quem trabalha como dama de companhia, ela não pensa duas vezes: coloca o exemplar na bolsa e leva para casa. Incentivada por uma das irmãs, Elizabeth decide encontrar um homem qualquer para praticar as técnicas ensinadas no pequeno manual. É quando surge James Siddons, marquês de Riverdale e sobrinho de lady Danbury, que o convocou para salvá-la de um chantagista. Para realizar a investigação, ele finge ser outra pessoa. E o primeiro nome na sua lista de suspeitos é justamente... Elizabeth Hotchkiss. Intrigado pela atraente jovem com o curioso livrinho de regras, James galantemente se oferece para ajudá-la a conseguir um marido, deixando-a praticar as técnicas com ele. Afinal, quanto mais tempo passar na companhia de Elizabeth, mais perto estará de descobrir se ela é culpada. Mas quando o treinamento se torna perfeito demais, James decide que só há uma regra que vale a pena seguir: que Elizabeth se case com seu marquês.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580417623"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580417627"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 379,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.70.63.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-lExDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-lExDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=-lExDwAAQBAJ&printsec=frontcover&dq=intitle:Como+agarrar+uma+herdeira+(Agentes+da+Coroa+%E2%80%93+Livro+1)+inauthor:Julia+Quinn%3B+Ana+Rodrigues&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=-lExDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=-lExDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=-lExDwAAQBAJ&rdid=book--lExDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Como_se_casar_com_um_marqu%C3%AAs-sample-epub.acsm?id=-lExDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Como_se_casar_com_um_marqu%C3%AAs-sample-pdf.acsm?id=-lExDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-lExDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Julia Quinn é a rainha dos romances de época.&quot; – Goodreads Elizabeth Hotchkiss precisa se casar com um homem rico, e bem rápido."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "BZnZDQAAQBAJ",
+      "etag": "UW77urj7aS0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/BZnZDQAAQBAJ",
+      "volumeInfo": {
+        "title": "Uma noite como esta",
+        "authors": [
+          "Julia Quinn"
+        ],
+        "publisher": "Editora Arqueiro",
+        "publishedDate": "2017-04-18",
+        "description": "Os livros do Quarteto Smythe-Smith já venderam 290 mil livros no Brasil. “O segundo livro do Quarteto Smythe-Smith é romântico, engraçado e simplesmente encantador.” – Lancashire Evening Post Anne Wynter pode não ser quem diz ser, mas está se saindo muito bem como governanta de três jovens Smythe-Smiths. Seu trabalho é bastante desafiador e muitas vezes inclui: se esconder em um depósito de instrumentos musicais, interpretar a rainha má em uma peça e cuidar dos ferimentos do irresistível conde de Winstead. Após anos se esquivando de avanços indesejados, este é o primeiro homem que a deixa verdadeiramente tentada, e está cada vez mais difícil para ela lembrar que uma governanta não deveria flertar com um nobre. Daniel Smythe-Smith pode estar em perigo, mas isso não impede o jovem conde de se apaixonar. Quando vê uma mulher misteriosa no concerto anual na casa de sua família, promete fazer de tudo para conhecê-la, mesmo que isso signifique passar os dias na companhia de uma menina de 10 anos que pensa que é um unicórnio. O problema é que Daniel tem um inimigo que prometeu matá-lo. Mas, ainda assim, no momento em que vê Anne ser ameaçada, ele não mede esforços para salvá-la e garantir seu felizes para sempre.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580416657"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580416655"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 347,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.70.70.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=BZnZDQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=BZnZDQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=BZnZDQAAQBAJ&printsec=frontcover&dq=intitle:Como+agarrar+uma+herdeira+(Agentes+da+Coroa+%E2%80%93+Livro+1)+inauthor:Julia+Quinn%3B+Ana+Rodrigues&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=BZnZDQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=BZnZDQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=BZnZDQAAQBAJ&rdid=book-BZnZDQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Uma_noite_como_esta-sample-epub.acsm?id=BZnZDQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Uma_noite_como_esta-sample-pdf.acsm?id=BZnZDQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=BZnZDQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Os livros do Quarteto Smythe-Smith já venderam 290 mil livros no Brasil. “O segundo livro do Quarteto Smythe-Smith é romântico, engraçado e simplesmente encantador.” – Lancashire Evening Post Anne Wynter pode não ser quem diz ser ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-8oKEQAAQBAJ",
+      "etag": "+l62pGfzXpc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-8oKEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Como Fisgar Uma Herdeira",
+        "authors": [
+          "Julia Quinn"
+        ],
+        "publisher": "ASA",
+        "publishedDate": "2024-05-01",
+        "description": "A CATÁSTROFE: Caroline Trent é sequestrada por Blake Ravenscroft. A SURPRESA: Caroline não tenta sequer fugir ao implacável agente da coroa. O MOTIVO: A jovem anda a esquivar-se a várias propostas de casamento indesejadas. Faltam apenas 6 semanas para fazer 21 anos e tomar posse da sua herança... passar esse tempo escondida – e ainda por cima na excitante companhia de um misterioso (e fascinante) captor –, é deveras conveniente. E talvez até um nadinha romântico. A CONTRARIEDADE: Blake pensa ter raptado a esquiva espia Carlotta De Leon, e a sua missão é levá-la à justiça, não perder-se de amores. O agente tem um coração impenetrável, mas “Carlotta” consegue desarmá-lo, e da maneira mais deliciosa! A GRANDE DÚVIDA: E se o impossível se tornar possível... poderá este improvável casal estar destinado ao amor?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789892361123"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9892361121"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 318,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-8oKEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-8oKEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=-8oKEQAAQBAJ&printsec=frontcover&dq=intitle:Como+agarrar+uma+herdeira+(Agentes+da+Coroa+%E2%80%93+Livro+1)+inauthor:Julia+Quinn%3B+Ana+Rodrigues&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=-8oKEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=-8oKEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 15.2,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=-8oKEQAAQBAJ&rdid=book--8oKEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 15200000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Como_Fisgar_Uma_Herdeira-sample-epub.acsm?id=-8oKEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Como_Fisgar_Uma_Herdeira-sample-pdf.acsm?id=-8oKEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-8oKEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A CATÁSTROFE: Caroline Trent é sequestrada por Blake Ravenscroft."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "R6AjEAAAQBAJ",
+      "etag": "Dq6N0AsgkXo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/R6AjEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Esplêndida",
+        "subtitle": "A história de Emma",
+        "authors": [
+          "Julia Quinn"
+        ],
+        "publisher": "Arqueiro",
+        "publishedDate": "2021-04-15",
+        "description": "“Um livro leve e de narrativa ágil, com um delicioso toque de humor.” – RT Book Reviews Esplêndida é o romance de estreia de Julia Quinn e inaugura a trilogia Damas Rebeldes. Consagrada autora da série Os Bridgertons, que se tornou um verdadeiro fenômeno de audiência na Netflix, Julia Quinn já vendeu mais de 3 milhões de livros no Brasil. Existem duas coisas que todos sabem sobre Alexander Ridgely. A primeira é que ele é o duque de Ashbourne. E a segunda, que é um solteiro convicto. Isso até uma linda jovem se jogar na frente de uma carruagem para salvar a vida do sobrinho dele. Ela é tudo que Alex nunca pensou que desejaria em uma mulher: inteligente e engraçada, cheia de princípios e corajosa. Mas é uma criada, inadequada para um nobre. A menos que, talvez, ela não seja bem o que parece... A herdeira americana Emma Dunster pode estar cercada por ingleses, mas isso não significa que pretenda se casar com um, mesmo tendo concordado em participar de uma temporada em Londres. Quando ela sai da casa dos primos vestida como criada, só quer um último gostinho de anonimato antes de ser apresentada à sociedade. Em vez disso, vai parar nos braços de um duque perigosamente lindo. Em pouco tempo, fica claro para Emma que o amor floresce quando menos se espera e é capaz de derreter até o mais teimoso dos corações.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555651027"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555651024"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 394,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.64.57.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=R6AjEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=R6AjEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=R6AjEAAAQBAJ&printsec=frontcover&dq=intitle:Como+agarrar+uma+herdeira+(Agentes+da+Coroa+%E2%80%93+Livro+1)+inauthor:Julia+Quinn%3B+Ana+Rodrigues&hl=&cd=7&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=R6AjEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=R6AjEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=R6AjEAAAQBAJ&rdid=book-R6AjEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Espl%C3%AAndida-sample-epub.acsm?id=R6AjEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=R6AjEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "“Um livro leve e de narrativa ágil, com um delicioso toque de humor.” – RT Book Reviews Esplêndida é o romance de estreia de Julia Quinn e inaugura a trilogia Damas Rebeldes."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-P4_EAAAQBAJ",
+      "etag": "GJA6pRjVrL0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-P4_EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Indomável",
+        "subtitle": "A história de Henry",
+        "authors": [
+          "Julia Quinn"
+        ],
+        "publisher": "Arqueiro",
+        "publishedDate": "2021-10-05",
+        "description": "Indomável nos apresenta a história da irreverente Henry e completa a trilogia Damas Rebeldes, que inaugurou a carreira de Julia Quinn, autora de Os Bridgertons. Os livros de Julia Quinn ultrapassaram a marca de 3 milhões de exemplares vendidos no Brasil. Henrietta Barrett, que atende desde pequena pelo apelido de Henry, nunca seguiu as regras impostas pela sociedade. Prefere calças a vestidos e, em vez de frequentar chás e bailes e fazer aulas de artesanato, administra pessoalmente a propriedade de seu idoso tutor, localizada em um canto remoto da Cornualha. Mas quando seu guardião morre, as terras que Henry tanto adora vão parar nas mãos de um primo distante, um homem que pode ameaçar a vida que está acostumada a levar e também o ganha-pão das pessoas que ela mais ama. William Dunford, o solteiro mais esquivo de Londres, fica surpreso ao saber que herdou uma propriedade, um título... e uma pupila decidida a expulsá-lo o mais rápido possível da Cornualha. Henry está determinada a continuar administrando Stannage Park sem a ajuda do novo lorde, embora o charme que ele exala quase a faça esquecer as próprias convicções. Mas Dunford tem certeza de que pode mudar as coisas para melhor, começando por sua pupila indomável. Só que transformar Henry em uma dama faz com que ela se torne não apenas a queridinha da alta sociedade, mas também uma tentação irresistível para o homem que pensava que nunca seria conquistado...",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555652178"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555652179"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 392,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.49.45.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-P4_EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-P4_EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=-P4_EAAAQBAJ&printsec=frontcover&dq=intitle:Como+agarrar+uma+herdeira+(Agentes+da+Coroa+%E2%80%93+Livro+1)+inauthor:Julia+Quinn%3B+Ana+Rodrigues&hl=&cd=8&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=-P4_EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=-P4_EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=-P4_EAAAQBAJ&rdid=book--P4_EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Indom%C3%A1vel-sample-epub.acsm?id=-P4_EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-P4_EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Indomável nos apresenta a história da irreverente Henry e completa a trilogia Damas Rebeldes, que inaugurou a carreira de Julia Quinn, autora de Os Bridgertons."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "T5nZDQAAQBAJ",
+      "etag": "G+9m5cTXqIc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/T5nZDQAAQBAJ",
+      "volumeInfo": {
+        "title": "Simplesmente o paraíso",
+        "authors": [
+          "Julia Quinn"
+        ],
+        "publisher": "Editora Arqueiro",
+        "publishedDate": "2017-03-10",
+        "description": "Julia Quinn apresenta o adoravelmente desafinado Quarteto Smythe-Smith, que conquistou os leitores antes mesmo que as cortinas se abrissem. Como violinista, Honoria deixa muito a desejar. Mesmo assim, nunca deixaria de se apresentar no concerto anual das Smythe-Smiths, tradição entre as jovens solteiras da família. Todo ano, ela toca no recital na esperança de que algum belo cavalheiro na plateia esteja em busca de uma esposa, não de uma musicista. Marcus Holroyd tem uma missão. Ao deixar a Inglaterra, seu melhor amigo pediu que ele tomasse conta de sua irmã Honoria, impedindo que ela se case com um homem inadequado. O problema é que ninguém é bom o bastante. Para Marcus, o marido da jovem precisaria conhecê-la bem (de preferência, desde a infância, como ele), saber do que ela gosta (doces de todo tipo) e o que a aflige (como a tristeza pelo exílio do irmão). Será que o homem ideal para Honoria é justamente o que sempre esteve ao seu lado afastando todo e qualquer pretendente?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580416633"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580416639"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 340,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.73.68.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=T5nZDQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=T5nZDQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=T5nZDQAAQBAJ&printsec=frontcover&dq=intitle:Como+agarrar+uma+herdeira+(Agentes+da+Coroa+%E2%80%93+Livro+1)+inauthor:Julia+Quinn%3B+Ana+Rodrigues&hl=&cd=9&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=T5nZDQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=T5nZDQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=T5nZDQAAQBAJ&rdid=book-T5nZDQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Simplesmente_o_para%C3%ADso-sample-epub.acsm?id=T5nZDQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Simplesmente_o_para%C3%ADso-sample-pdf.acsm?id=T5nZDQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=T5nZDQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Julia Quinn apresenta o adoravelmente desafinado Quarteto Smythe-Smith, que conquistou os leitores antes mesmo que as cortinas se abrissem."
+      }
+    }
+  ]
+}

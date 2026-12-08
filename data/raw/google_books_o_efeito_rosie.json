@@ -1,0 +1,81 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "dTy3DAAAQBAJ",
+      "etag": "wCEHiXjJbgc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/dTy3DAAAQBAJ",
+      "volumeInfo": {
+        "title": "O efeito Rosie",
+        "authors": [
+          "Graeme Simsion"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2016-07-22",
+        "description": "A aguardada sequência do best-seller internacional O projeto Rosie. O projeto Rosie foi concluído, e Don e sua amada estão morando em Nova York. Ele é professor na Universidade de Columbia, e Rosie cursa o primeiro ano do programa de doutorado em medicina. Tudo vai muito bem até o dia em que ela anuncia: \"Estamos grávidos.\" Diante do desafio ainda maior do que encontrar uma esposa, Don não vê alternativa a não ser iniciar o Projeto Bebê. Ao tentar definir os protocolos para se tornar pai, usando seu estilo de pesquisa peculiar e suas habilidades sociais – ainda baixíssimas –, Don, é claro, acaba se metendo em várias confusões e mal-entendidos. Agora ele corre o risco de ser processado, deportado, de perder a credibilidade profissional e, o pior, de perder Rosie para sempre. Prepare-se para rir, chorar e se emocionar novamente com o professor de genética mais carismático de todos os tempos.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501107824"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501107824"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 393,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.29.27.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=dTy3DAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=dTy3DAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=dTy3DAAAQBAJ&pg=PP3&dq=intitle:O+efeito+Rosie+inauthor:Graeme+Simsion%3B+Ana+Carolina+Mesquita&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=dTy3DAAAQBAJ&dq=intitle:O+efeito+Rosie+inauthor:Graeme+Simsion%3B+Ana+Carolina+Mesquita&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_efeito_Rosie.html?hl=&id=dTy3DAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_efeito_Rosie-sample-epub.acsm?id=dTy3DAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_efeito_Rosie-sample-pdf.acsm?id=dTy3DAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=dTy3DAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Graeme \u003cb\u003eSimsion\u003c/b\u003e. S621e CIP - BRASIL . CATALOGAÇÃO NA PUBLICAÇÃO SINDICATO NACIONAL DOS EDITORES DE LIVROS , RJ \u003cb\u003eSimsion\u003c/b\u003e , Graeme O \u003cb\u003eefeito Rosie\u003c/b\u003e [ recurso eletrônico ] / Graeme \u003cb\u003eSimsion\u003c/b\u003e ; tradução \u003cb\u003eAna Carolina Mesquita\u003c/b\u003e . - 1. ed . - Rio de&nbsp;..."
+      }
+    }
+  ]
+}

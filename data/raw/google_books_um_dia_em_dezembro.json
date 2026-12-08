@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "lQl0DwAAQBAJ",
+      "etag": "xaQZGyUd7Dc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lQl0DwAAQBAJ",
+      "volumeInfo": {
+        "title": "Um dia em dezembro",
+        "authors": [
+          "Josie Silver"
+        ],
+        "publisher": "Editora Bertrand Brasil",
+        "publishedDate": "2018-10-29",
+        "description": "Uma história de amor inesquecível, comovente e emocionante; para fãs de Jojo Moyes e David Nicholls. Laurie não acredita em amor à primeira vista. Afinal de contas, a vida não é a cena de um filme romântico. Mas, então, em uma manhã de dezembro fria e com neve, o ônibus de dois andares em que voltava para casa para em um ponto. Ao olhar para baixo, ela o vê. Por um segundo transcendental, seus olhos se encontram... e então o ônibus começa a andar. Depois de muitos meses com a esperança de cruzar novamente com ele, Laurie acha que nunca mais verá o garoto do ônibus. No entanto, um ano depois, em uma festa de Natal, sua melhor amiga, Sarah, apresenta o novo namorado, o grande amor de sua vida. Para seu profundo desespero e surpresa, ele é ninguém menos que o garoto do ônibus. Determinada a esquecê-lo, Laurie segue com sua vida. Mas e se o destino tiver outros planos?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788528623857"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8528623858"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 417,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.7.7.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=lQl0DwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=lQl0DwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=lQl0DwAAQBAJ&dq=intitle:Um+dia+em+dezembro+inauthor:Josie+Silver&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=lQl0DwAAQBAJ&dq=intitle:Um+dia+em+dezembro+inauthor:Josie+Silver&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Um_dia_em_dezembro.html?hl=&id=lQl0DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lQl0DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Uma história de amor inesquecível, comovente e emocionante; para fãs de Jojo Moyes e David Nicholls."
+      }
+    }
+  ]
+}

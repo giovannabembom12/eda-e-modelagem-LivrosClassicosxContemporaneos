@@ -1,0 +1,501 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 5,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "vC84EAAAQBAJ",
+      "etag": "aT5UabItjY4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vC84EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Os dois morrem no final",
+        "authors": [
+          "Adam Silvera"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2021-10-04",
+        "description": "Emocionante e inesquecível, aguardado livro de Adam Silvera chega ao Brasil em outubro No dia 5 de setembro, pouco depois da meia-noite, Mateo Torrez e Rufus Emeterio recebem uma ligação da Central da Morte. A notícia é devastadora: eles vão morrer naquele mesmo dia. Os dois não se conhecem, mas, por motivos diferentes, estão à procura de um amigo com quem compartilhar os últimos momentos, uma conexão verdadeira que ajude a diminuir um pouco a angústia e a solidão que sentem. Por sorte, existe um aplicativo para isso, e é graças a ele que Rufus e Mateo vão se encontrar para uma última grande aventura: viver uma vida inteira em um único dia. Uma história sensível e emocionante, Os dois morrem no final nos lembra o que significa estar vivo. Com seu olhar único, Adam Silvera mostra que cada segundo importa, e mesmo que não haja vida sem morte, nem amor sem perda, tudo pode mudar em 24 horas.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555603033"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555603038"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 334,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.21.18.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=vC84EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=vC84EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=vC84EAAAQBAJ&printsec=frontcover&dq=intitle:Os+dois+morrem+no+final+inauthor:Adam+Silvera&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=vC84EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=vC84EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=vC84EAAAQBAJ&rdid=book-vC84EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_dois_morrem_no_final-sample-epub.acsm?id=vC84EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_dois_morrem_no_final-sample-pdf.acsm?id=vC84EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vC84EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Com seu olhar único, Adam Silvera mostra que cada segundo importa, e mesmo que não haja vida sem morte, nem amor sem perda, tudo pode mudar em 24 horas."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_y8TEQAAQBAJ",
+      "etag": "oL9S8MVOKFc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_y8TEQAAQBAJ",
+      "volumeInfo": {
+        "title": "No Final Morrem os Dois",
+        "authors": [
+          "Adam Silvera"
+        ],
+        "publisher": "SECRET SOCIETY",
+        "publishedDate": "2024-07-22",
+        "description": "Uma história inesquecível sobre a vida, a perda e a capacidade de fazermos cada dia contar como se fosse o último. O que farias se só tivesses 24 horas para viver? Mateo e Rufus não se conhecem, mas ambos recebem a notícia de que vão morrer dentro de 24 horas. Em busca de companhia para viver o seu último dia, entram numa aplicação chamada Último Amigo e encontram-se para uma derradeira e intensa aventura. Sem morte, não há vida. Sem perda, não há amor. Os elogios da crítica: «Dois jovens refletem com honestidade e fervor sobre o destino, a injustiça e o significado da vida, até que a amizade que os une se transforma em algo mais.» - Publishers Weekly",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789895832842"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9895832842"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 402,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=_y8TEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=_y8TEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=_y8TEQAAQBAJ&printsec=frontcover&dq=intitle:Os+dois+morrem+no+final+inauthor:Adam+Silvera&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=_y8TEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=_y8TEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 14.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 14.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=_y8TEQAAQBAJ&rdid=book-_y8TEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 14990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 14990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/No_Final_Morrem_os_Dois-sample-epub.acsm?id=_y8TEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/No_Final_Morrem_os_Dois-sample-pdf.acsm?id=_y8TEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_y8TEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Uma história inesquecível sobre a vida, a perda e a capacidade de fazermos cada dia contar como se fosse o último."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vC84EAAAQBAJ",
+      "etag": "w0nwzdgRZHg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vC84EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Os dois morrem no final",
+        "authors": [
+          "Adam Silvera"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2021-10-04",
+        "description": "Emocionante e inesquecível, aguardado livro de Adam Silvera chega ao Brasil em outubro No dia 5 de setembro, pouco depois da meia-noite, Mateo Torrez e Rufus Emeterio recebem uma ligação da Central da Morte. A notícia é devastadora: eles vão morrer naquele mesmo dia. Os dois não se conhecem, mas, por motivos diferentes, estão à procura de um amigo com quem compartilhar os últimos momentos, uma conexão verdadeira que ajude a diminuir um pouco a angústia e a solidão que sentem. Por sorte, existe um aplicativo para isso, e é graças a ele que Rufus e Mateo vão se encontrar para uma última grande aventura: viver uma vida inteira em um único dia. Uma história sensível e emocionante, Os dois morrem no final nos lembra o que significa estar vivo. Com seu olhar único, Adam Silvera mostra que cada segundo importa, e mesmo que não haja vida sem morte, nem amor sem perda, tudo pode mudar em 24 horas.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555603033"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555603038"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 334,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.21.18.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=vC84EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=vC84EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=vC84EAAAQBAJ&pg=PT27&dq=intitle:Os+dois+morrem+no+final+inauthor:Adam+Silvera&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=vC84EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=vC84EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=vC84EAAAQBAJ&rdid=book-vC84EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_dois_morrem_no_final-sample-epub.acsm?id=vC84EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_dois_morrem_no_final-sample-pdf.acsm?id=vC84EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vC84EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Adam \u003cb\u003eSilvera\u003c/b\u003e. ninguém tem esse poder. E então tive que preencher uma solicitação para que o Departamento da Juventude enviasse um policial só para o caso de a mãe ser a responsável pela morte, o que, acredite ou não, não é a coisa mais&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "3mhREQAAQBAJ",
+      "etag": "ENzl3jV4BXw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3mhREQAAQBAJ",
+      "volumeInfo": {
+        "title": "O sobrevivente quer morrer no final",
+        "subtitle": "Central da Morte – vol. 3",
+        "authors": [
+          "Adam Silvera"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2025-05-06",
+        "description": "No terceiro livro do universo do best-seller Os dois morrem no final, desconhecidos vão descobrir que viver nem sempre é fácil, mas o amor pode tornar cada segundo inesquecível Após o sucesso de Os dois morrem no final e O primeiro a morrer no final, que já venderam mais de 230 mil exemplares no Brasil, Adam Silvera lança uma nova trama emocionante do mesmo universo. Em O sobrevivente quer morrer no final, vamos reencontrar personagens marcantes e acompanhar a história de amor de Paz Dario e Alano Rosa. Toda noite, Paz fica acordado à espera da ligação da Central da Morte — serviço que anuncia o Dia Final das pessoas, para que possam aproveitar seus últimos momentos antes de deixar este mundo. Depois de um evento traumático que mudou seu futuro para sempre, Paz não quer mais fingir que gosta de viver. Só que seu celular nunca toca. Alano é o herdeiro do império milionário da Central da Morte. E, apesar de a empresa incentivar as pessoas a viverem com alegria e coragem, nem tudo são flores. Graças ao pai, ele não se sente no controle nem da própria existência. Mesmo sendo superprotegido, o garoto é vítima de um ataque violento, e seu Dia Final pode estar mais perto do que ele imagina. O destino une Paz e Alano em um lugar bastante inusitado. E agora cabe aos dois abraçar o acaso, enfrentar os desafios e garantir que ninguém morra no final. Juntos, eles vão descobrir que viver nem sempre é fácil, mas o amor pode tornar cada segundo inesquecível. Este livro contém temas sensíveis relacionados à saúde mental.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551013311"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8551013319"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 601,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=3mhREQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=3mhREQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=3mhREQAAQBAJ&printsec=frontcover&dq=intitle:Os+dois+morrem+no+final+inauthor:Adam+Silvera&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=3mhREQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=3mhREQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 14.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=3mhREQAAQBAJ&rdid=book-3mhREQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 14990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_sobrevivente_quer_morrer_no_final-sample-epub.acsm?id=3mhREQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_sobrevivente_quer_morrer_no_final-sample-pdf.acsm?id=3mhREQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3mhREQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em O sobrevivente quer morrer no final, vamos reencontrar personagens marcantes e acompanhar a história de amor de Paz Dario e Alano Rosa."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "3yiLEQAAQBAJ",
+      "etag": "ZNSwy/SNn64",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3yiLEQAAQBAJ",
+      "volumeInfo": {
+        "title": "O Sobrevivente Quer Morrer no Final",
+        "authors": [
+          "Adam Silvera"
+        ],
+        "publisher": "SECRET SOCIETY",
+        "publishedDate": "2025-10-06",
+        "description": "No regresso ao universo Death Cast do mega bestseller de Adam Silvera, dois desconhecidos vão descobrir que o amor pode tornar cada segundo inesquecível. E se quisesses receber uma chamada da Previsão-de-Morte? Paz Dario decide que está farto de esperar pela Previsão-de-Morte. Se eles dizem que ele não vai morrer, ele terá de provar que estão errados. Mas é então que um rapaz salva a sua vida. Alano Rosa é o herdeiro do império da Previsão-de-Morte, mas não se sente no controlo da sua própria existência. E com a Guarda da Morte a ameaçar Alano, o seu Último Dia pode estar mais próximo do que ele pensa. O destino une Paz e Alano, mas agora cabe aos rapazes sobreviver às provações trágicas que se avizinham para que ninguém morra no final.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789895894611"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9895894619"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 694,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=3yiLEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=3yiLEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=3yiLEQAAQBAJ&printsec=frontcover&dq=intitle:Os+dois+morrem+no+final+inauthor:Adam+Silvera&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=3yiLEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=3yiLEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 12.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 12.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=3yiLEQAAQBAJ&rdid=book-3yiLEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 12990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 12990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_Sobrevivente_Quer_Morrer_no_Final-sample-epub.acsm?id=3yiLEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_Sobrevivente_Quer_Morrer_no_Final-sample-pdf.acsm?id=3yiLEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3yiLEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "No regresso ao universo Death Cast do mega bestseller de Adam Silvera, dois desconhecidos vão descobrir que o amor pode tornar cada segundo inesquecível."
+      }
+    }
+  ]
+}

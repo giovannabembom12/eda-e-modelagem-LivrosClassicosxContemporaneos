@@ -1,0 +1,405 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 4,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "xkAqDwAAQBAJ",
+      "etag": "SWJdsD3S/u0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xkAqDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Sorrisos Quebrados",
+        "authors": [
+          "Sofia Silva"
+        ],
+        "publisher": "Editora Valentina",
+        "publishedDate": "2017-08-25",
+        "description": "É na escuridão que brilha o amor verdadeiro. Paola: Perante Deus, meu marido prometeu me amar. Cuidar de mim. Ser meu amigo. Perante todos, disse que me amava. Que seríamos felizes. Viveríamos para sempre juntos. Mentiu em tudo. Até que um dia ele me disse que me mataria. E não mentiu. A partir desse dia, vivi escondida no meu mundo, até André aparecer. André: Eu não procurava nada. Não queria ninguém. Não depois de tudo que vivera. Meu coração estava escondido na escuridão, até Paola surgir com suas cores, pintando minha vida. Sorrisos Quebrados é um romance de cores entre duas pessoas quebradas por relacionamentos passados. Uma história de superação dos próprios medos e de promessas.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788558890465"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8558890463"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 270,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.7.8.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xkAqDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xkAqDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=xkAqDwAAQBAJ&printsec=frontcover&dq=intitle:Sorrisos+Quebrados+inauthor:Sofia+Silva&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=xkAqDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=xkAqDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=xkAqDwAAQBAJ&rdid=book-xkAqDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Sorrisos_Quebrados-sample-epub.acsm?id=xkAqDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Sorrisos_Quebrados-sample-pdf.acsm?id=xkAqDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xkAqDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Não depois de tudo que vivera. Meu coração estava escondido na escuridão, até Paola surgir com suas cores, pintando minha vida. Sorrisos Quebrados é um romance de cores entre duas pessoas quebradas por relacionamentos passados."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xkAqDwAAQBAJ",
+      "etag": "gaT9Viy44NA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xkAqDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Sorrisos Quebrados",
+        "authors": [
+          "Sofia Silva"
+        ],
+        "publisher": "Editora Valentina",
+        "publishedDate": "2017-08-25",
+        "description": "É na escuridão que brilha o amor verdadeiro. Paola: Perante Deus, meu marido prometeu me amar. Cuidar de mim. Ser meu amigo. Perante todos, disse que me amava. Que seríamos felizes. Viveríamos para sempre juntos. Mentiu em tudo. Até que um dia ele me disse que me mataria. E não mentiu. A partir desse dia, vivi escondida no meu mundo, até André aparecer. André: Eu não procurava nada. Não queria ninguém. Não depois de tudo que vivera. Meu coração estava escondido na escuridão, até Paola surgir com suas cores, pintando minha vida. Sorrisos Quebrados é um romance de cores entre duas pessoas quebradas por relacionamentos passados. Uma história de superação dos próprios medos e de promessas.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788558890465"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8558890463"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 270,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.7.8.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xkAqDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xkAqDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=xkAqDwAAQBAJ&pg=PT8&dq=intitle:Sorrisos+Quebrados+inauthor:Sofia+Silva&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=xkAqDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=xkAqDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=xkAqDwAAQBAJ&rdid=book-xkAqDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Sorrisos_Quebrados-sample-epub.acsm?id=xkAqDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Sorrisos_Quebrados-sample-pdf.acsm?id=xkAqDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xkAqDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Sofia \u003cb\u003eSilva\u003c/b\u003e. Eu não me apaixonei pela sua força me encantei com a sua beleza me atraí pelas suas curvas. Não. Essas eu também amo. Mas amei-a pelo seu sorriso Fraco Desproporcional \u003cb\u003eQuebrado\u003c/b\u003e. Ele é o meu favorito e o mais lindo de todos&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "It98DwAAQBAJ",
+      "etag": "pk9KZwhl0tI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/It98DwAAQBAJ",
+      "volumeInfo": {
+        "title": "Corações Quebrados",
+        "authors": [
+          "Sofia Silva"
+        ],
+        "publisher": "Editora Valentina",
+        "publishedDate": "2018-11-30",
+        "description": "Com mais de um milhão de leituras no Wattpad, chegará às livrarias brasileiras o segundo volume da Série QUEBRADOS. CORAÇÕES QUEBRADOS aborda a depressão, o luto e a deficiência física. Entre as dores da perda e a incapacidade de seguir em frente, Emília vive os seus dias numa clínica. Está estagnada. É nesse inferno pessoal que ela conhecerá Diogo, alguém que também foi vitimado por uma tragédia. Será que é possível dois corações quebrados encontrarem a felicidade? Numa sociedade onde a nossa aparência continua a valer mais do que a essência, é difícil continuar a jornada da vida quando tudo nos é arrancado. Passamos os dias a olhar a capa das pessoas. Julgamos sem compreender que nunca conheceremos totalmente uma história sem ler cada página. Sem compreender o seu início, meio e fim. Duas pessoas fisicamente distantes. Dois corações quebrados pela vida. Dois sotaques que se misturam entre a dor, o riso e o amor. Por isso, olhem sim a capa de cada pessoa, mas virem a página.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788558890793"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "855889079X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 361,
+        "printType": "BOOK",
+        "categories": [
+          "Drama"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=It98DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=It98DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=It98DwAAQBAJ&printsec=frontcover&dq=intitle:Sorrisos+Quebrados+inauthor:Sofia+Silva&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=It98DwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=It98DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=It98DwAAQBAJ&rdid=book-It98DwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Cora%C3%A7%C3%B5es_Quebrados-sample-epub.acsm?id=It98DwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Cora%C3%A7%C3%B5es_Quebrados-sample-pdf.acsm?id=It98DwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=It98DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Julgamos sem compreender que nunca conheceremos totalmente uma história sem ler cada página. Sem compreender o seu início, meio e fim. Duas pessoas fisicamente distantes. Dois corações quebrados pela vida."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "VOqjDwAAQBAJ",
+      "etag": "pXzOM4u0+7s",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/VOqjDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Destinos Quebrados",
+        "subtitle": "Há amores que nunca terminam",
+        "authors": [
+          "Sofia Silva"
+        ],
+        "publisher": "Editora Valentina",
+        "publishedDate": "2019-08-02",
+        "description": "Há um tempo você disse que todos temos o direito de quebrar, mas se esqueceu de dizer que poucos nos ajudam a colar os cacos que ficam soltos dentro de nós. Após um final de relacionamento amargo, sofrido, Rafaela e Leonardo seguiram as suas vidas. Ela no Brasil e ele em Portugal. Embora renomados profissionais, ambos continuam presos a um passado que os atormenta. A questões que ficaram sem resposta. Dez anos depois, são forçados a um reencontro doloroso sem imaginarem que esse momento trará consigo segredos que ficaram enterrados. E, talvez, alguns devessem permanecer por lá. DESTINOS QUEBRADOS é um romance dramático sobre a construção e destruição do amor pelo orgulho e pelo preconceito. Sobre a nossa capacidade de resiliência e perdão.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788558890915"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8558890919"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 261,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=VOqjDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=VOqjDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=VOqjDwAAQBAJ&printsec=frontcover&dq=intitle:Sorrisos+Quebrados+inauthor:Sofia+Silva&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=VOqjDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=VOqjDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=VOqjDwAAQBAJ&rdid=book-VOqjDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Destinos_Quebrados-sample-epub.acsm?id=VOqjDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Destinos_Quebrados-sample-pdf.acsm?id=VOqjDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=VOqjDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "E, talvez, alguns devessem permanecer por lá. DESTINOS QUEBRADOS é um romance dramático sobre a construção e destruição do amor pelo orgulho e pelo preconceito. Sobre a nossa capacidade de resiliência e perdão."
+      }
+    }
+  ]
+}

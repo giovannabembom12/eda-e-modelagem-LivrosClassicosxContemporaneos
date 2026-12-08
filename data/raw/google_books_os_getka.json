@@ -1,0 +1,156 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "uSsSJbYCiu8C",
+      "etag": "1o13eK2ETSc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/uSsSJbYCiu8C",
+      "volumeInfo": {
+        "title": "Os Getka",
+        "authors": [
+          "Leticia Wierzchowski"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2011-04-06",
+        "description": "Neste romance de Leticia Wierzchowski, o narrador é um escritor mergulhado nas lembranças de Lylia, a mulher por quem ele foi apaixonado desde a infância. Os capítulos alternam as épocas da vida do narrador, entremeando as memórias dos verões na casa azul, onde Lylia era a presença mais forte; passagens do casamento com Isabela, que, após a paixão inicial, perde aos poucos o sentido; o reencontro quando jovens, o descompasso entre o desejo de ficarem juntos e as circunstâncias que os afastavam.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501093554"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501093556"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 153,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.25.26.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=uSsSJbYCiu8C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=uSsSJbYCiu8C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=uSsSJbYCiu8C&printsec=frontcover&dq=intitle:Os+Getka+inauthor:Leticia+Wierzchowski&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=uSsSJbYCiu8C&dq=intitle:Os+Getka+inauthor:Leticia+Wierzchowski&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Os_Getka.html?hl=&id=uSsSJbYCiu8C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_Getka-sample-epub.acsm?id=uSsSJbYCiu8C&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_Getka-sample-pdf.acsm?id=uSsSJbYCiu8C&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=uSsSJbYCiu8C&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Neste romance de Leticia Wierzchowski, o narrador é um escritor mergulhado nas lembranças de Lylia, a mulher por quem ele foi apaixonado desde a infância."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "uSsSJbYCiu8C",
+      "etag": "71c/lk0DiZw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/uSsSJbYCiu8C",
+      "volumeInfo": {
+        "title": "Os Getka",
+        "authors": [
+          "Leticia Wierzchowski"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2011-04-06",
+        "description": "Neste romance de Leticia Wierzchowski, o narrador é um escritor mergulhado nas lembranças de Lylia, a mulher por quem ele foi apaixonado desde a infância. Os capítulos alternam as épocas da vida do narrador, entremeando as memórias dos verões na casa azul, onde Lylia era a presença mais forte; passagens do casamento com Isabela, que, após a paixão inicial, perde aos poucos o sentido; o reencontro quando jovens, o descompasso entre o desejo de ficarem juntos e as circunstâncias que os afastavam.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501093554"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501093556"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 153,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.25.26.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=uSsSJbYCiu8C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=uSsSJbYCiu8C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=uSsSJbYCiu8C&pg=PT30&dq=intitle:Os+Getka+inauthor:Leticia+Wierzchowski&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=uSsSJbYCiu8C&dq=intitle:Os+Getka+inauthor:Leticia+Wierzchowski&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Os_Getka.html?hl=&id=uSsSJbYCiu8C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_Getka-sample-epub.acsm?id=uSsSJbYCiu8C&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_Getka-sample-pdf.acsm?id=uSsSJbYCiu8C&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=uSsSJbYCiu8C&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Leticia \u003cb\u003eWierzchowski\u003c/b\u003e. a fim de chamar a mãe. Mas eu não. Eu permaneci ali, sobre a poça de água que escorrera do meu calção de helanca, esfregando nervosamente os pés sujos de areia, tentando conter meu coração que batia mais do que os&nbsp;..."
+      }
+    }
+  ]
+}

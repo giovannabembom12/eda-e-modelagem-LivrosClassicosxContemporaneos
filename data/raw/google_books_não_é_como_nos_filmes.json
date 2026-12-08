@@ -1,0 +1,822 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 9,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "gpUeEQAAQBAJ",
+      "etag": "QknkE7JouH8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/gpUeEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Não é como nos filmes",
+        "subtitle": "(Melhor do que nos filmes – vol. 2)",
+        "authors": [
+          "Lynn Painter"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2024-11-04",
+        "description": "Fenômeno literário no Brasil e no mundo, Melhor do que nos filmes ganha sequência recheada de referências aos filmes de comédia romântica Wes e Liz viveram uma história de amor inesquecível e foram juntos para a Universidade da Califórnia. Mas o universo parecia ter outros planos para eles. De uma hora para outra, a vida de Wes virou de ponta-cabeça, e ele precisou voltar para casa e tomar uma decisão inesperada: terminar com Liz. Dois anos depois, Wes convence os treinadores, ganha outra chance no time e volta à universidade. Mais maduro e determinado, ele vai fazer de tudo para reconquistar a garota dos seus sonhos. E conta com um plano perfeito para isso. Liz, por outro lado, não parece disposta a facilitar as coisas. Afinal, não é tão simples perdoar o garoto que partiu seu coração. Além disso, ela precisa conciliar as aulas com um emprego e um estágio superimportante, mas o reencontro com Wes abala suas certezas. E tudo fica mais complicado quando ela começa a acompanhar a equipe de beisebol para um documentário. Só que... Liz tem um novo namorado. Então talvez seja tarde demais para Wes reconquistar a garota que ele ama. Será que os dois estão dispostos a reescrever essa história? Ou será que, na vida real, o “felizes para sempre” não é como nos filmes? Muito aguardada pelos fãs, a sequência do best-seller Melhor do que nos filmes faz inúmeras referências às músicas da Taylor Swift e a clássicos da comédia romântica e alterna os pontos de vista entre Wes e Liz.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551014165"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8551014161"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 385,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.9.9.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=gpUeEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=gpUeEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=gpUeEQAAQBAJ&printsec=frontcover&dq=intitle:N%C3%A3o+%C3%A9+como+nos+filmes+inauthor:Lynn+Painter&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=gpUeEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=gpUeEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=gpUeEQAAQBAJ&rdid=book-gpUeEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/N%C3%A3o_%C3%A9_como_nos_filmes-sample-epub.acsm?id=gpUeEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/N%C3%A3o_%C3%A9_como_nos_filmes-sample-pdf.acsm?id=gpUeEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=gpUeEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Então talvez seja tarde demais para Wes reconquistar a garota que ele ama. Será que os dois estão dispostos a reescrever essa história? Ou será que, na vida real, o “felizes para sempre” não é como nos filmes?"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "danMEQAAQBAJ",
+      "etag": "nNZrbT6qdnE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/danMEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Isto Não Acontece Nos Filmes",
+        "authors": [
+          "Lynn Painter"
+        ],
+        "publisher": "Marcador Editora",
+        "publishedDate": "2023-07-06",
+        "description": "Elizabeth Buxbaum sempre soube que o seu vizinho não daria um bom namorado. Apesar de todos acharem que Wesley Bennett era simpático e muito bonito, Liz tinha a certeza de que, na verdade, era um chato de primeira. Já Michael Young era diferente. O amor de infância de Liz estava à altura dos protagonistas das comédias românticas de que ela tanto gostava, só que se mudara para longe quando os dois ainda eram crianças. Dez anos volvidos, ele estava de volta, mais atraente e encantador do que nunca. Esbarrar com ele na escola parecia um sinal do Universo. O último ano do secundário exigia gestos grandiosos, um baile inesquecível e momentos apaixonantes. Por isso, romântica incurável, Liz estava determinada a fazer qualquer coisa para conquistar o verdadeiro amor. Até pedir ajuda ao vizinho irritante. O plano era infalível: fazer com que Michael reparasse nela e a convidasse para o tão sonhado baile de fim de ano. Mas à medida que Wes e Liz se aproximam, ela vai questionar tudo o que sabe sobre o amor e descobrir que talvez o seu «felizes para sempre» seja surpreendente… e melhor do que poderia imaginar.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789897546389"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9897546383"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 255,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=danMEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=danMEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=danMEQAAQBAJ&printsec=frontcover&dq=intitle:N%C3%A3o+%C3%A9+como+nos+filmes+inauthor:Lynn+Painter&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=danMEQAAQBAJ&dq=intitle:N%C3%A3o+%C3%A9+como+nos+filmes+inauthor:Lynn+Painter&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Isto_N%C3%A3o_Acontece_Nos_Filmes.html?hl=&id=danMEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Isto_N%C3%A3o_Acontece_Nos_Filmes-sample-epub.acsm?id=danMEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Isto_N%C3%A3o_Acontece_Nos_Filmes-sample-pdf.acsm?id=danMEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=danMEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Elizabeth Buxbaum sempre soube que o seu vizinho não daria um bom namorado."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "pWPMEQAAQBAJ",
+      "etag": "poxYcjVWSeQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/pWPMEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Não É Nada Como Nos Filmes",
+        "authors": [
+          "Lynn Painter"
+        ],
+        "publisher": "Marcador Editora",
+        "publishedDate": "2025-03-05",
+        "description": "Muito aguardada pelos fãs, esta é a continuação do êxito Isto não Acontece nos Filmes, com inúmeras referências às músicas de Taylor Swift e a clássicos da comédia romântica, alternando os pontos de vista entre o Wes e a Liz. Durante alguns meses maravilhosos, o Wes teve a rapariga dos seus sonhos: a obstinada Liz. Mas quando os dois estavam prestes a partir para o primeiro ano da faculdade, deu-se uma tragédia. O Wes teve de lidar com as consequências, acabando por perder a Liz. Meses mais tarde, encontram-se ambos na faculdade. Agora, mais maduro, o Wes sabe que destroçou o coração da Liz quando acabou tudo, mas está determinado a fazer com que ela se volte a apaixonar por ele. O Wes conhece-a melhor do que ninguém e tem um plano infalível para a reconquistar, com grandes gestos dignos das comédias românticas que ela adora. Só que a Liz não quer nada disso! Ele tem de se armar em herói de comédia romântica para descobrir como a reconquistar. E pior, a Liz tem um novo amigo... Mesmo assim, o Wes não desiste, adaptando os seus planos e esforçando-se por chamar a atenção da Liz e reconquistar o seu afeto. Quando percebe que os seus esforços não o levam a lado nenhum, fi ca a pensar se a relação deles terá mesmo acabado para sempre…",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789897548048"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9897548041"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 388,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=pWPMEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=pWPMEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=pWPMEQAAQBAJ&printsec=frontcover&dq=intitle:N%C3%A3o+%C3%A9+como+nos+filmes+inauthor:Lynn+Painter&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=pWPMEQAAQBAJ&dq=intitle:N%C3%A3o+%C3%A9+como+nos+filmes+inauthor:Lynn+Painter&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/N%C3%A3o_%C3%89_Nada_Como_Nos_Filmes.html?hl=&id=pWPMEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/N%C3%A3o_%C3%89_Nada_Como_Nos_Filmes-sample-epub.acsm?id=pWPMEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/N%C3%A3o_%C3%89_Nada_Como_Nos_Filmes-sample-pdf.acsm?id=pWPMEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=pWPMEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Muito aguardada pelos fãs, esta é a continuação do êxito Isto não Acontece nos Filmes, com inúmeras referências às músicas de Taylor Swift e a clássicos da comédia romântica, alternando os pontos de vista entre o Wes e a Liz."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "pkDPEAAAQBAJ",
+      "etag": "YzTadoljuMg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/pkDPEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Amor por engano",
+        "authors": [
+          "Lynn Painter"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2023-08-22",
+        "description": "Nova comédia romântica adulta da autora de Melhor do que nos filmesmostra como uma mensagem enviada por engano pode levar à pessoa certa Depois de ser demitida e descobrir que seu namorado estava tendo um caso com uma colega de trabalho, Olivia decide fechar esse ciclo desastroso queimando as cartas que seu ex lhe escrevia. Ela só não esperava que, ao fazer isso, acabaria incendiando o prédio inteiro. Sem emprego, sem casa e sem namorado, Olivia vai morar com o irmão e o amigo irritante — e extremamente gato — dele, Colin Beck. Tudo parece estar dando errado, mas, quando ela recebe uma mensagem sensual de um número desconhecido, sua vida começa a ficar mais emocionante. O que deveria ter sido um engano acaba se transformando num relacionamento envolvente — mesmo que ela não saiba a identidade do Cara do Número Desconhecido. Colin Beck sempre considerou Olivia a irmã mais nova e insuportável do seu melhor amigo. Mas aquela garotinha destrambelhada que ele conhecia se tornou uma mulher atraente e divertida. Quando Olivia se muda para seu apartamento e uma vontade incontrolável de ficar cada vez mais perto dela começa a surgir, a preocupação toma conta de Colin. Ele tem certeza de que consegue manter distância de Olivia, até descobrir que ela é a garota anônima com quem vem tendo conversas picantes há semanas, desde que mandou uma mensagem sem querer para o número dela. Olivia e Colin não se suportam, mas a química entre eles é inegável, e, por mais que tentem, não conseguem ficar longe um do outro. Será que um engano pode fazer esse casal improvável dar certo?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555606263"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555606266"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 274,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "4.18.13.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=pkDPEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=pkDPEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=pkDPEAAAQBAJ&printsec=frontcover&dq=intitle:N%C3%A3o+%C3%A9+como+nos+filmes+inauthor:Lynn+Painter&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=pkDPEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=pkDPEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=pkDPEAAAQBAJ&rdid=book-pkDPEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Amor_por_engano-sample-epub.acsm?id=pkDPEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Amor_por_engano-sample-pdf.acsm?id=pkDPEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=pkDPEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Nova comédia romântica adulta da autora de Melhor do que nos filmesmostra como uma mensagem enviada por engano pode levar à pessoa certa Depois de ser demitida e descobrir que seu namorado estava tendo um caso com uma colega de trabalho, ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "wFzHEQAAQBAJ",
+      "etag": "kReYE9IFHI8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wFzHEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Confusões do amor",
+        "authors": [
+          "Lynn Painter"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2026-05-04",
+        "description": "Uma faxineira precisa urgentemente de um lugar para ficar e um milionário está atrás de uma namorada de mentira para um evento importante. O acordo que os dois estão prestes a fazer é certeza de confusão e talvez de algo a mais... A faxineira Abi Mariano está numa enrascada: seu apartamento foi interditado por causa de uma infestação, e agora ela precisa de um lugar para ficar durante uma semana. Com a rotina dividida entre os estudos e dois empregos, ela não tem tempo de procurar nem dinheiro para um hotel, então se vê sem opções. A solução diante do desespero se apresenta como num passe de mágica quando o proprietário da cobertura onde ela faz faxina sai da cidade por exatamente sete dias. Em condições normais, Abi jamais pensaria nisso, mas ele de fato nunca aparece em casa (e ela nunca o viu na vida). Ela se arrisca, dorme na casa do patrão e tudo vai muito bem... até que encontra dois estranhos na cozinha. São os pais do dono da cobertura, e, por mais estranho que seja, eles parecem saber tudo sobre Abi — não como a faxineira, mas a namorada do filho. Declan Powell é daqueles que colocam a carreira em primeiro lugar a qualquer custo. Após abrir caminho até chegar a um cargo executivo em sua empresa, já ambiciona voos bem maiores. Quando seus pais mencionam ter conhecido sua namorada, “Abby”, ele quase se engasga. Que bom ouvir como ela foi adorável, mas ele na verdade não tem namorada nenhuma: tudo não passa de uma invenção para que a família e os figurões da empresa parem de pressioná-lo e o vejam como um adulto que não foge de compromissos. Após finalmente descobrir quem Abi (e não Abby) é de fato, Declan lhe faz uma proposta: se ela fingir ser sua namorada, ele lhe dará qualquer coisa enquanto durar o acordo entre os dois. Que mal isso poderia fazer? Afinal, são só negócios, nenhum prazer envolvido... Certo?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551014974"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8551014978"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 323,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=wFzHEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=wFzHEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=wFzHEQAAQBAJ&printsec=frontcover&dq=intitle:N%C3%A3o+%C3%A9+como+nos+filmes+inauthor:Lynn+Painter&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=wFzHEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=wFzHEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=wFzHEQAAQBAJ&rdid=book-wFzHEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Confus%C3%B5es_do_amor-sample-epub.acsm?id=wFzHEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Confus%C3%B5es_do_amor-sample-pdf.acsm?id=wFzHEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wFzHEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Uma faxineira precisa urgentemente de um lugar para ficar e um milionário está atrás de uma namorada de mentira para um evento importante."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "cQxIEQAAQBAJ",
+      "etag": "NeGvXT8npLU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/cQxIEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Sorte no amor",
+        "subtitle": "Quem se apaixonar primeiro ganha",
+        "authors": [
+          "Lynn Painter"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2025-06-02",
+        "description": "Novo livro de Lynn Painter traz um romance improvável entre duas pessoas que fazem uma aposta curiosa: quem se apaixonar primeiro ganha Após levar um fora do namorado, Hallie Piper não poderia estar se sentindo mais infeliz e rejeitada. Quando achava que já havia atingido o fundo do poço, ela vai trabalhar como bartender em uma festa de casamento onde conhece Jack, um dos padrinhos — que também acabou de terminar com a namorada. Ele é charmoso, sexy e carismático, mas Hallie não esperava ficar totalmente bêbada e ir para a cama com ele. Depois de uma noite quente, ela sai de fininho do quarto de hotel onde foram parar, constrangida e desejando nunca mais olhar na cara de Jack. Hallie, então, decide que é hora de virar a página e se tornar uma adulta responsável. Ela se muda, corta o cabelo, compra roupas e faz um perfil num app de relacionamentos, determinada a achar um novo amor. Só que Hallie acaba encontrando quem menos esperava: Jack. Curiosa, ela manda uma mensagem só de brincadeira. E após concordarem que não estão interessados um no outro, o que era para ser apenas implicância vira amizade. Os dois estão no app à procura do par ideal e, para tornar a busca mais emocionante, decidem apostar: quem achar o amor primeiro ganha. Com o tempo, no entanto, os limites começam a ficar confusos, e os dois passam a questionar o que sentem um pelo outro. Será que Jack e Hallie serão capazes de deixar os sentimentos falarem mais alto e finalmente apostar um no outro? Do mesmo universo de Amor por engano, Sorte no amor também é uma comédia divertida e com toques picantes que Lynn Painter escreveu para seus fãs adultos, que vêm formando um público cada vez mais numeroso.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551010525"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8551010522"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 257,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=cQxIEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=cQxIEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=cQxIEQAAQBAJ&printsec=frontcover&dq=intitle:N%C3%A3o+%C3%A9+como+nos+filmes+inauthor:Lynn+Painter&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=cQxIEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=cQxIEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=cQxIEQAAQBAJ&rdid=book-cQxIEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Sorte_no_amor-sample-epub.acsm?id=cQxIEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Sorte_no_amor-sample-pdf.acsm?id=cQxIEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=cQxIEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Do mesmo universo de Amor por engano, Sorte no amor também é uma comédia divertida e com toques picantes que Lynn Painter escreveu para seus fãs adultos, que vêm formando um público cada vez mais numeroso."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "XPfiEQAAQBAJ",
+      "etag": "IXMtaPb5A84",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/XPfiEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Nada é por acaso",
+        "authors": [
+          "Lynn Painter"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2026-08-03",
+        "description": "Um latte roubado acaba resultando em um encontro dos sonhos, mas tem um detalhe: eles descobrem que trabalham na mesma empresa e não podem se relacionar Isabella Shay acaba de conseguir o emprego dos seus sonhos, mas logo no primeiro dia está atrasadíssima e precisando muito de um café. Aflita na fila da cafeteria, ela ouve a barista chamar “Amy” três vezes, sem resposta. E então, apesar de ser cem por cento honesta, Izzy faz o impensável: em um momento de fraqueza, diz “sou eu”, baixinho, e pega aquele pumpkin spice latte que estava dando sopa. Era exatamente a bebida que ela tinha pedido e pela qual havia pagado, a única diferença era o seu lugar na fila (ou seja, lá no fim). Além disso, com sua bebida na mão, ela estaria pronta para enfrentar aquele dia e qualquer energia negativa que o universo jogasse contra ela por conta dessa mentirinha. Mas quando Izzy se vira e esbarra no cara mais atraente que ela já viu na vida, derrubando o café todo na camisa e na gravata impecáveis dele, ela percebe que o encontro dos dois é muito mais especial do que parece. Energia negativa? Parece que não! A química entre eles é inegável, e o papo é rápido, mas flui lindamente. Até que, na hora de se despedir, ele diz: “Então acho que nos vemos amanhã, Amy .” Izzy se convence de que pode resolver esse mal-entendido no dia seguinte. Só que, quando chega ao escritório e conhece o vice-presidente que lidera o seu departamento, percebe que se trata simplesmente de Blake Phillips, o gatinho da cafeteria. E o homem pode ter sido charmoso com “Amy”, mas é arrogante e mal-humorado com Izzy e não vê a menor graça na explicação dela para a troca de nome. Dia após dia, no entanto, uma atração começa a rolar entre os dois, e eles precisam arranjar uma maneira de trabalhar juntos sem arrancar a cabeça (ou as roupas) um do outro.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551018842"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8551018841"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 304,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=XPfiEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=XPfiEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=XPfiEQAAQBAJ&printsec=frontcover&dq=intitle:N%C3%A3o+%C3%A9+como+nos+filmes+inauthor:Lynn+Painter&hl=&cd=7&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=XPfiEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=XPfiEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=XPfiEQAAQBAJ&rdid=book-XPfiEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Nada_%C3%A9_por_acaso-sample-epub.acsm?id=XPfiEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Nada_%C3%A9_por_acaso-sample-pdf.acsm?id=XPfiEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=XPfiEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Um latte roubado acaba resultando em um encontro dos sonhos, mas tem um detalhe: eles descobrem que trabalham na mesma empresa e não podem se relacionar Isabella Shay acaba de conseguir o emprego dos seus sonhos, mas logo no primeiro dia ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "gpUeEQAAQBAJ",
+      "etag": "tpkVm0xzukA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/gpUeEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Não é como nos filmes",
+        "subtitle": "(Melhor do que nos filmes – vol. 2)",
+        "authors": [
+          "Lynn Painter"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2024-11-04",
+        "description": "Fenômeno literário no Brasil e no mundo, Melhor do que nos filmes ganha sequência recheada de referências aos filmes de comédia romântica Wes e Liz viveram uma história de amor inesquecível e foram juntos para a Universidade da Califórnia. Mas o universo parecia ter outros planos para eles. De uma hora para outra, a vida de Wes virou de ponta-cabeça, e ele precisou voltar para casa e tomar uma decisão inesperada: terminar com Liz. Dois anos depois, Wes convence os treinadores, ganha outra chance no time e volta à universidade. Mais maduro e determinado, ele vai fazer de tudo para reconquistar a garota dos seus sonhos. E conta com um plano perfeito para isso. Liz, por outro lado, não parece disposta a facilitar as coisas. Afinal, não é tão simples perdoar o garoto que partiu seu coração. Além disso, ela precisa conciliar as aulas com um emprego e um estágio superimportante, mas o reencontro com Wes abala suas certezas. E tudo fica mais complicado quando ela começa a acompanhar a equipe de beisebol para um documentário. Só que... Liz tem um novo namorado. Então talvez seja tarde demais para Wes reconquistar a garota que ele ama. Será que os dois estão dispostos a reescrever essa história? Ou será que, na vida real, o “felizes para sempre” não é como nos filmes? Muito aguardada pelos fãs, a sequência do best-seller Melhor do que nos filmes faz inúmeras referências às músicas da Taylor Swift e a clássicos da comédia romântica e alterna os pontos de vista entre Wes e Liz.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551014165"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8551014161"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 385,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.9.9.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=gpUeEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=gpUeEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=gpUeEQAAQBAJ&pg=PT330&dq=intitle:N%C3%A3o+%C3%A9+como+nos+filmes+inauthor:Lynn+Painter&hl=&cd=8&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=gpUeEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=gpUeEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=gpUeEQAAQBAJ&rdid=book-gpUeEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/N%C3%A3o_%C3%A9_como_nos_filmes-sample-epub.acsm?id=gpUeEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/N%C3%A3o_%C3%A9_como_nos_filmes-sample-pdf.acsm?id=gpUeEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=gpUeEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "(Melhor do que nos \u003cb\u003efilmes\u003c/b\u003e – vol. 2) Lynn \u003cb\u003ePainter\u003c/b\u003e. E o terno amplificava aquela beleza toda, elevando-a a um nível impressionante. Quase engoli o chiclete quando ele apareceu à minha porta para me buscar. — Achei que a versão da Lily&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "danMEQAAQBAJ",
+      "etag": "8VKNUBmm2Js",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/danMEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Isto Não Acontece Nos Filmes",
+        "authors": [
+          "Lynn Painter"
+        ],
+        "publisher": "Marcador Editora",
+        "publishedDate": "2023-07-06",
+        "description": "Elizabeth Buxbaum sempre soube que o seu vizinho não daria um bom namorado. Apesar de todos acharem que Wesley Bennett era simpático e muito bonito, Liz tinha a certeza de que, na verdade, era um chato de primeira. Já Michael Young era diferente. O amor de infância de Liz estava à altura dos protagonistas das comédias românticas de que ela tanto gostava, só que se mudara para longe quando os dois ainda eram crianças. Dez anos volvidos, ele estava de volta, mais atraente e encantador do que nunca. Esbarrar com ele na escola parecia um sinal do Universo. O último ano do secundário exigia gestos grandiosos, um baile inesquecível e momentos apaixonantes. Por isso, romântica incurável, Liz estava determinada a fazer qualquer coisa para conquistar o verdadeiro amor. Até pedir ajuda ao vizinho irritante. O plano era infalível: fazer com que Michael reparasse nela e a convidasse para o tão sonhado baile de fim de ano. Mas à medida que Wes e Liz se aproximam, ela vai questionar tudo o que sabe sobre o amor e descobrir que talvez o seu «felizes para sempre» seja surpreendente… e melhor do que poderia imaginar.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789897546389"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9897546383"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 255,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=danMEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=danMEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=danMEQAAQBAJ&pg=PT113&dq=intitle:N%C3%A3o+%C3%A9+como+nos+filmes+inauthor:Lynn+Painter&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=danMEQAAQBAJ&dq=intitle:N%C3%A3o+%C3%A9+como+nos+filmes+inauthor:Lynn+Painter&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Isto_N%C3%A3o_Acontece_Nos_Filmes.html?hl=&id=danMEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Isto_N%C3%A3o_Acontece_Nos_Filmes-sample-epub.acsm?id=danMEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Isto_N%C3%A3o_Acontece_Nos_Filmes-sample-pdf.acsm?id=danMEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=danMEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Lynn \u003cb\u003ePainter\u003c/b\u003e. Isto fez - me sorrir . O que é que estás a ver ? Acho que a fala certa é « O que é que tens vestido ? &gt;&gt; Eu não conseguia parar de sorrir aquilo era tão incrivelmente do Wes . Era estranho o facto de falar com ele ser tão&nbsp;..."
+      }
+    }
+  ]
+}

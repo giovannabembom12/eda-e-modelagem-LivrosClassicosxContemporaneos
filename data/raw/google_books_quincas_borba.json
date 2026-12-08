@@ -1,0 +1,1355 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "zpc6uAAACAAJ",
+      "etag": "uvudI2iI5F4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zpc6uAAACAAJ",
+      "volumeInfo": {
+        "title": "Obras completas de Machado de Assis",
+        "subtitle": "Quincas Borba",
+        "authors": [
+          "Joaquim Maria Machado de Assis"
+        ],
+        "publishedDate": "1961",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:314005587"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=zpc6uAAACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=zpc6uAAACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_completas_de_Machado_de_Assis.html?hl=&id=zpc6uAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zpc6uAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "zwF7mwEACAAJ",
+      "etag": "YZEEzvSF86M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zwF7mwEACAAJ",
+      "volumeInfo": {
+        "title": "Edições críticas de obras de Machado de Assis",
+        "subtitle": "Quincas Borba",
+        "authors": [
+          "Joaquim María Machado de de Assis"
+        ],
+        "publishedDate": "1975",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:830750375"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=zwF7mwEACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=zwF7mwEACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Edi%C3%A7%C3%B5es_cr%C3%ADticas_de_obras_de_Machado.html?hl=&id=zwF7mwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zwF7mwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "TbFcAAAAQBAJ",
+      "etag": "AmIaUFB6fY4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/TbFcAAAAQBAJ",
+      "volumeInfo": {
+        "title": "Quincas Borba",
+        "authors": [
+          "Machado de Assis"
+        ],
+        "publisher": "Google, Inc.",
+        "publishedDate": "2013-07-10",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 364,
+        "printType": "BOOK",
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.full.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=TbFcAAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=TbFcAAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=TbFcAAAAQBAJ&printsec=frontcover&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=TbFcAAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=TbFcAAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=TbFcAAAAQBAJ&rdid=book-TbFcAAAAQBAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "downloadLink": "http://books.google.com/books/download/Quincas_Borba.epub?id=TbFcAAAAQBAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "downloadLink": "http://books.google.com/books/download/Quincas_Borba.pdf?id=TbFcAAAAQBAJ&hl=&output=pdf&sig=ACfU3U1IMMOEeKXpFQGa-V_zH0bIkTRNlQ&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=TbFcAAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "RzXmEAAAQBAJ",
+      "etag": "Wfty4OSi3MM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/RzXmEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Quincas Borba",
+        "subtitle": "Explorando la sociedad brasileña del siglo XIX a través de la ambición y la moralidad en una obra literaria impactante",
+        "authors": [
+          "Machado De Assis"
+        ],
+        "publisher": "Good Press",
+        "publishedDate": "2023-12-05",
+        "description": "Quincas Borba, escrita por el renombrado autor Machado de Assis, es una obra literaria que se destaca por su profunda exploración de la condición humana y la sociedad brasileña del siglo XIX. La novela, escrita en un estilo realista con tintes de ironía y sarcasmo, sigue la vida de Rubião, un ingenuo hombre de campo que hereda una gran fortuna y se sumerge en un mundo de corrupción y locura. A través de esta historia, Assis reflexiona sobre la ambición, la moralidad y la fragilidad de la naturaleza humana, brindando al lector una visión fascinante de la sociedad brasileña de la época. Machado de Assis, considerado uno de los más grandes escritores de la literatura brasileña, utilizó su profunda comprensión de la sociedad y la psicología humanas para crear una obra maestra que sigue siendo relevante en la actualidad. Su aguda crítica social y su estilo literario único hacen de Quincas Borba una lectura obligada para aquellos interesados en la literatura brasileña y en la exploración de las complejidades de la condición humana. Recomiendo encarecidamente Quincas Borba a todos aquellos que buscan una novela profunda y perspicaz que desafíe sus percepciones y los sumerja en un mundo de intrigas y reflexiones sobre la naturaleza humana.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "EAN:8596547687535"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 371,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Criticism"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=RzXmEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=RzXmEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=RzXmEAAAQBAJ&printsec=frontcover&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=RzXmEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=RzXmEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=RzXmEAAAQBAJ&rdid=book-RzXmEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Quincas_Borba-sample-epub.acsm?id=RzXmEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Quincas_Borba-sample-pdf.acsm?id=RzXmEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=RzXmEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Quincas Borba&quot;, escrito por el aclamado autor brasileño Machado de Assis, es una novela rica en ironía y crítica social, publicada por primera vez en 1891."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "wHDCzwEACAAJ",
+      "etag": "kVSKiaUuPAc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wHDCzwEACAAJ",
+      "volumeInfo": {
+        "title": "Quincas Borba - Machado De Assis",
+        "authors": [
+          "Machado De Assis"
+        ],
+        "publishedDate": "2023-05-28",
+        "description": "Publicado pela primeira vez em 1892, Quincas Borba é o segundo livro da trilogia realista de Machado de Assis, escrito inicialmente como folhetim na revista A Estação, entre os anos de 1886 e 1891.Memórias Póstumas de Brás Cubas(1881) é o primeiro da série, concluída em 1899 com Dom Casmurro.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8543229375"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543229379"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Drama"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=wHDCzwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=wHDCzwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=wHDCzwEACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=wHDCzwEACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Quincas_Borba_Machado_De_Assis.html?hl=&id=wHDCzwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wHDCzwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Publicado pela primeira vez em 1892, Quincas Borba é o segundo livro da trilogia realista de Machado de Assis, escrito inicialmente como folhetim na revista A Estação, entre os anos de 1886 e 1891.Memórias Póstumas de Brás Cubas(1881) ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "kPilSQAACAAJ",
+      "etag": "pqCzVnDGbnE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kPilSQAACAAJ",
+      "volumeInfo": {
+        "title": "Obras escolhidas de Machado de Assis",
+        "subtitle": "Quincas Borba",
+        "authors": [
+          "Joaquim Maria Machado de Assis",
+          "Massaud Moisés"
+        ],
+        "publishedDate": "1960",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:177313325"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 255,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=kPilSQAACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=kPilSQAACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_escolhidas_de_Machado_de_Assis.html?hl=&id=kPilSQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kPilSQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "UTGZ0QEACAAJ",
+      "etag": "hSPhKXV4HxY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UTGZ0QEACAAJ",
+      "volumeInfo": {
+        "title": "Quincas Borba",
+        "authors": [
+          "Machado de Assis"
+        ],
+        "publishedDate": "1962",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1179428051"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=UTGZ0QEACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=UTGZ0QEACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Quincas_Borba.html?hl=&id=UTGZ0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UTGZ0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "QJvuzgEACAAJ",
+      "etag": "S7/7Np5pWmo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/QJvuzgEACAAJ",
+      "volumeInfo": {
+        "title": "Quincas Borba",
+        "authors": [
+          "Joaquim Maria Machado de Assis"
+        ],
+        "publisher": "Createspace Independent Publishing Platform",
+        "publishedDate": "2015-05-22",
+        "description": "\"Quincas Borba\" from Machado de Assis. Escritor brasileiro, amplamente considerado como o maior nome da literatura nacional (1839-1908).",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "151233149X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781512331493"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 186,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=QJvuzgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=QJvuzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=QJvuzgEACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=QJvuzgEACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Quincas_Borba.html?hl=&id=QJvuzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=QJvuzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Quincas Borba&quot; from Machado de Assis. Escritor brasileiro, amplamente considerado como o maior nome da literatura nacional (1839-1908)."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "BrDTAAAAMAAJ",
+      "etag": "MonYBDbBD8s",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/BrDTAAAAMAAJ",
+      "volumeInfo": {
+        "title": "The Heritage of Quincas Borba, a Novel",
+        "authors": [
+          "Machado de Assis"
+        ],
+        "publishedDate": "1954",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "PSU:000018967005"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 266,
+        "printType": "BOOK",
+        "categories": [
+          "Brazil"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=BrDTAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=BrDTAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=BrDTAAAAMAAJ&q=intitle:Quincas+Borba+inauthor:Machado+de+Assis&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=BrDTAAAAMAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Heritage_of_Quincas_Borba_a_Novel.html?hl=&id=BrDTAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=BrDTAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FTyCKRUOjCUC",
+      "etag": "IhSAbpyxAY8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FTyCKRUOjCUC",
+      "volumeInfo": {
+        "title": "Quincas Borba",
+        "authors": [
+          "Joaquim Machado de Assis"
+        ],
+        "publisher": "Oxford University Press",
+        "publishedDate": "1999-04-29",
+        "description": "Along with The Posthumous Memoirs of Brás Cubas and Dom Casmurro, Quincas Borba is one of Machado de Assis' major works and indeed one of the major works of nineteenth century fiction. With his uncannily postmodern sensibility, his delicious wit, and his keen insight into the political and social complexities of the Brazilian Empire, Machado opens a fascinating world to English speaking readers. When the mad philosopher Quincas Borba dies, he leaves to his friend Rubião the entirety of his wealth and property, with a single stipulation: Rubião must take care of Quincas Borba's dog, who is also named Quincas Borba, and who may indeed have assumed the soul of the dead philosopher. Flush with his newfound wealth, Rubião heads for Rio de Janeiro and plunges headlong into a world where fantasy and reality become increasingly difficult to keep separate. Brilliantly translated by Gregory Rabassa, Quincas Borba is a masterful satire not only on life in Imperial Brazil but the human condition itself.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780199880393"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0199880395"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 317,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "4.12.8.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=FTyCKRUOjCUC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=FTyCKRUOjCUC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=FTyCKRUOjCUC&printsec=frontcover&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&cd=10&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=FTyCKRUOjCUC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=FTyCKRUOjCUC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 41.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 31.91,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=FTyCKRUOjCUC&rdid=book-FTyCKRUOjCUC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 41990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 31910000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Quincas_Borba-sample-epub.acsm?id=FTyCKRUOjCUC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Quincas_Borba-sample-pdf.acsm?id=FTyCKRUOjCUC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FTyCKRUOjCUC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Along with The Posthumous Memoirs of Br&#39;s Cubas and Dom Casmurro, Quincas Borba is one of Machado de Assis&#39; major works and indeed one of the major works of nineteenth-century fiction."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "E2PQZwEACAAJ",
+      "etag": "Rry12l5C3yw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/E2PQZwEACAAJ",
+      "volumeInfo": {
+        "title": "Quincas Borba ; Dom Casmurro",
+        "authors": [
+          "Machado de Assis"
+        ],
+        "publishedDate": "19??",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:685143092"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 276,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=E2PQZwEACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=E2PQZwEACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Quincas_Borba_Dom_Casmurro.html?hl=&id=E2PQZwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=E2PQZwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "lfdFswEACAAJ",
+      "etag": "vUcV7XWPJF8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lfdFswEACAAJ",
+      "volumeInfo": {
+        "title": "Quincas Borba",
+        "authors": [
+          "Machado de Assis"
+        ],
+        "publishedDate": "2017-07-08",
+        "description": "Seguindo \"Mem�rias P�stumas de Br�s Cubas\" (1881), este livro � considerado pela cr�tica moderna o segundo da trilogia realista de Machado de Assis, em que o autor esteve preocupado em utilizar o pessimismo e a ironia para criticar os costumes e a filosofia de seu tempo, embora n�o subtraia res�duos rom�nticos da trama.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1521788197"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781521788196"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 195,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=lfdFswEACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=lfdFswEACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Quincas_Borba.html?hl=&id=lfdFswEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lfdFswEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Seguindo &quot;Memórias Póstumas de Brás Cubas&quot; (1881), este livro é considerado pela crítica moderna o segundo da trilogia realista de Machado de Assis, em que o autor esteve preocupado em utilizar o pessimismo e a ironia para criticar os ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FSLmZwEACAAJ",
+      "etag": "DZE9Qt0Rqwk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FSLmZwEACAAJ",
+      "volumeInfo": {
+        "title": "Quincas Borba, de Machado de Assis",
+        "subtitle": "romance e estudo crítico",
+        "authors": [
+          "Joaquim Maria Machado de Assis",
+          "Nelly Cecília Paiva Barreto da Rocha"
+        ],
+        "publishedDate": "2008",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8533803605"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788533803602"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 291,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=FSLmZwEACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=FSLmZwEACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Quincas_Borba_de_Machado_de_Assis.html?hl=&id=FSLmZwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FSLmZwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "2RjL0AEACAAJ",
+      "etag": "nzDKSA4/01U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2RjL0AEACAAJ",
+      "volumeInfo": {
+        "title": "Quincas Borba",
+        "subtitle": "apêndice",
+        "authors": [
+          "Machado de Assis"
+        ],
+        "publishedDate": "1977",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:685147457"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=2RjL0AEACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=2RjL0AEACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Quincas_Borba.html?hl=&id=2RjL0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2RjL0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "oS_XEAAAQBAJ",
+      "etag": "QjcXQjZGOws",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/oS_XEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Quincas Borba",
+        "subtitle": "A Novel",
+        "authors": [
+          "Joaquim Maria Machado de Assis"
+        ],
+        "publisher": "Liveright Publishing",
+        "publishedDate": "2024-07-09",
+        "description": "A satirical tale of a young man flush with newfound wealth who promptly gets swindled, Quincas Borba is an inspired critique of nineteenth-century Brazil. Hailed in his lifetime as one of Latin America’s greatest writers, Machado de Assis (1839–1908) was a storyteller known for his wholly innovative narrative techniques and uncanny talent for unraveling the social and political milieu of nineteenth-century Brazil. These signature traits are on full display in Quincas Borba, a novel that sees Machado satirize a rapidly changing Rio de Janeiro. Originally published in 1891, the story begins with the death of its titular character, a mad philosopher infamous for spouting pessimistic theories of “Humanitism.” Borba leaves his fortune—including his dog, also named Quincas Borba—to Rubião, his loyal caretaker and a schoolteacher by trade. Bestowed with opulence beyond his wildest dreams, Rubião is quickly coaxed into the comforts of a rich man’s life—the only stipulation being that he continues to care for the canine Quincas Borba with the same dedication he once did the human. Adrift in the big, bad, bustling world of late-1860s Rio de Janeiro, it isn’t long before Rubião is targeted by the city’s sycophants, who can smell his naïveté from a mile away. Playfully told by an omniscient and possibly unreliable narrator, the novel is at once irreverent and ambitious, brimming with barbed wit and keen philosophical inquiry. Brilliantly translated by Margaret Jull Costa and Robin Patterson—the duo credited with introducing a new generation of readers to Machado through their translations of Dom Casmurro, The Collected Stories, and Posthumous Memoirs of Bras Cubas—Quincas Borba is another strikingly modern tale from a blazing progenitor of twentieth-century fiction.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781324090694"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1324090693"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 373,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=oS_XEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=oS_XEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=oS_XEAAAQBAJ&printsec=frontcover&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&cd=15&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=oS_XEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=oS_XEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 18.04,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=oS_XEAAAQBAJ&rdid=book-oS_XEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 18040000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Quincas_Borba-sample-epub.acsm?id=oS_XEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Quincas_Borba-sample-pdf.acsm?id=oS_XEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=oS_XEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Originally published in 1891, the story begins with the death of its titular character, a mad philosopher infamous for spouting pessimistic theories of “Humanitism.” Borba leaves his fortune—including his dog, also named Quincas ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "d14T2BOxBe0C",
+      "etag": "ciyDCs4A2Jo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/d14T2BOxBe0C",
+      "volumeInfo": {
+        "title": "Philosopher Or Dog?",
+        "authors": [
+          "Machado de Assis"
+        ],
+        "publisher": "Macmillan",
+        "publishedDate": "1992-05",
+        "description": "\"The intellectual invention here, the worldly perception, the ultimate resignation- all give this its special interest for a special market which the earlier book will have indicated.\" - Kirkus Reviews",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780374523282"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0374523282"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 286,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=d14T2BOxBe0C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=d14T2BOxBe0C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=d14T2BOxBe0C&printsec=frontcover&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=d14T2BOxBe0C&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Philosopher_Or_Dog.html?hl=&id=d14T2BOxBe0C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=d14T2BOxBe0C&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;The intellectual invention here, the worldly perception, the ultimate resignation- all give this its special interest for a special market which the earlier book will have indicated.&quot; - Kirkus Reviews"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-Pq0PQAACAAJ",
+      "etag": "jQAg0yni1Xc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-Pq0PQAACAAJ",
+      "volumeInfo": {
+        "title": "The Heritage of Quincas Borba",
+        "authors": [
+          "Joaquim Maria Machado de Assis"
+        ],
+        "publishedDate": "1977-04-01",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "084901946X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780849019463"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=-Pq0PQAACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=-Pq0PQAACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Heritage_of_Quincas_Borba.html?hl=&id=-Pq0PQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-Pq0PQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "l9-FuwEACAAJ",
+      "etag": "co9I5L6PlM8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/l9-FuwEACAAJ",
+      "volumeInfo": {
+        "title": "Quincas Borba",
+        "authors": [
+          "Machado de Machado de Assis"
+        ],
+        "publisher": "Createspace Independent Publishing Platform",
+        "publishedDate": "2018-09-03",
+        "description": "Quincas Borba é um romance escrito por Machado de Assis, desenvolvido em princípio como folhetim na revista A Estação, entre os anos de 1886 e 1891, para ser publicado definitivamente em 1892. No processo de adaptação de folhetim para livro o autor realizou algumas mudanças mínimas, mas significativas. Seguindo Memórias Póstumas de Brás Cubas (1881), este livro é considerado pela crítica moderna o segundo da trilogia realista de Machado de Assis, em que o autor esteve preocupado em utilizar o pessimismo e a ironia para criticar os costumes e a filosofia de seu tempo, embora não subtraia resíduos românticos da trama. Ao contrário do romance anterior, no entanto, Quincas Borba foi escrito em terceira pessoa, a fim de contar a história de Rubião, ingènuo rapaz que torna-se discípulo e herdeiro do filósofo Quincas Borba, personagem do romance anterior, e que, sendo enganado por seu amigo capitalista Cristiano e sua esposa Sofia, paixão de Rubião, vive na pele todo o fundamento teórico do Humanitismo, filosofia fictícia daquele filósofo. Quincas Borba, de fato, foca-se melhor nos temas secundários do romance anterior. Estes incluem uma paródia ao cientificismo e ao evolucionismo da época, bem como ao positivismo de Comte e à lei do mais forte, uma adaptação da seleção natural de Charles Darwin a nível social. O livro tem recebido vários estudos e interpretações ao longo do tempo, sobretudo sociológicos, que o consideram um romance que trata principalmente da transformação do homem em objeto do homem e a sua \"coisificação.\" Quincas Borba, um dos que mais interesse tem despertado em novas edições e traduções para outras línguas, está entre os principais livros da obra machadiana.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1726494071"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781726494076"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 156,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=l9-FuwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=l9-FuwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=l9-FuwEACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=l9-FuwEACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Quincas_Borba.html?hl=&id=l9-FuwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=l9-FuwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Quincas Borba é um romance escrito por Machado de Assis, desenvolvido em princípio como folhetim na revista A Estação, entre os anos de 1886 e 1891, para ser publicado definitivamente em 1892."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ypkB0AEACAAJ",
+      "etag": "wjnKVWEu17o",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ypkB0AEACAAJ",
+      "volumeInfo": {
+        "title": "Quincas Borba",
+        "subtitle": "Com questões comentadas de vestibular",
+        "authors": [
+          "Machado de Assis"
+        ],
+        "publishedDate": "2017",
+        "description": "Obra publicada em 1891, um dos romances mais icônicos da fase Realista de Machado de Assis. O personagem central é um filófoso, Quincas Borbas, que já nos foi apresentado na obra anterior Memórias Póstumas der Brás Cubas de 1881, defendia o Humanitismo, tese criada por si, que ia em contrapartida dos conceitos apresentados no Positivismo e Determinismo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8538077678"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788538077671"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ypkB0AEACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ypkB0AEACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Quincas_Borba.html?hl=&id=ypkB0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ypkB0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Obra publicada em 1891, um dos romances mais icônicos da fase Realista de Machado de Assis."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "SLfd0QEACAAJ",
+      "etag": "FmbvtMohG5k",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/SLfd0QEACAAJ",
+      "volumeInfo": {
+        "title": "Mr. Quincas Borba",
+        "authors": [
+          "Maria Machado de Assis"
+        ],
+        "publisher": "Independently Published",
+        "publishedDate": "2026-02-03",
+        "description": "Mr. Quincas Borba is one of the most celebrated novels of Brazilian literature, written by the master storyteller Maria Machado de Assis, whose works shaped the intellectual and moral landscape of nineteenth-century Brazil. Blending satire, philosophy, and psychological insight, this novel follows Rubião, a humble schoolteacher who unexpectedly inherits a vast fortune from his eccentric friend, Quincas Borba. With wealth comes power, and with power comes illusion. Guided by a strange doctrine known as Humanitism, Rubião enters the refined world of Rio de Janeiro society, where ambition, desire, and manipulation quietly rule human relations. Machado de Assis exposes the contradictions of social progress and the fragility of human reason with sharp irony and subtle compassion. His narrative reveals how pride, love, and madness intertwine beneath the polished surface of civilization. A cornerstone of Brazilian realism, Mr. Quincas Borba stands as a timeless reflection on human vanity and moral blindness, confirming Machado de Assis as one of the greatest voices in Latin American literature.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798246781784"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=SLfd0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=SLfd0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=SLfd0QEACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=SLfd0QEACAAJ&dq=intitle:Quincas+Borba+inauthor:Machado+de+Assis&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Mr_Quincas_Borba.html?hl=&id=SLfd0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=SLfd0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Mr. Quincas Borba is one of the most celebrated novels of Brazilian literature, written by the master storyteller Maria Machado de Assis, whose works shaped the intellectual and moral landscape of nineteenth-century Brazil."
+      }
+    }
+  ]
+}

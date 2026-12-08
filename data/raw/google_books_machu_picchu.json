@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "yASoBAAAQBAJ",
+      "etag": "5VWcZVGfaQM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yASoBAAAQBAJ",
+      "volumeInfo": {
+        "title": "Machu Picchu",
+        "authors": [
+          "Tony Bellotto"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2013-03-14",
+        "description": "O Rio de Janeiro vive o maior congestionamento de sua história. Em meio às filas intermináveis de carros, Zé Roberto e Chica, cada qual num canto da cidade, tentam voltar para casa, onde vão comemorar seus dezoito anos de casamento. É a oportunidade perfeita para ambos repassarem os últimos meses de suas vidas. Para Zé Roberto, isso significa pensar em W19, a garota que conheceu no Facebook e com quem vem praticando sexo virtual há algum tempo. Sem nunca tê-la encontrado pessoalmente, ele nutre uma saudável obsessão pela menina, com quem agora quer se encontrar. Chica não é muito afeita às redes sociais, de modo que seu caso com Helinho, colega de trabalho, se dá entre lençóis e não por uma câmera de computador. Mas ela está confortável: em casa, o marido que ama, a família e a vida que escolheu; no escritório, o amante divertido e bom de cama, que pode ou não estar apaixonado por ela. Junte a isso um filho maconheiro, uma ex-mulher psicótica, uma filha ausente e meio perdida e uma afilhada misteriosa. Essas são as peças de que Tony Bellotto precisa para armar uma comédia de costumes incomum e perfeita para os nossos tempos. Seguindo a trilha de seus últimos romances, Bellotto cria um divertido painel da nova família brasileira, desconjuntada e esquizofrênica como costumam ser as melhores famílias. Com seu tabuleiro montado, o autor transforma o jantar de aniversário de casamento num acerto de contas cômico e frenético, um grande teatro do absurdo, tão surpreendente quanto próximo de todos nós.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580866360"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580866367"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 103,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.13.12.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=yASoBAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=yASoBAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=yASoBAAAQBAJ&dq=intitle:Machu+Picchu+inauthor:Tony+Bellotto&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=yASoBAAAQBAJ&dq=intitle:Machu+Picchu+inauthor:Tony+Bellotto&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Machu_Picchu.html?hl=&id=yASoBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yASoBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Essas são as peças de que Tony Bellotto precisa para armar uma comédia de costumes incomum e perfeita para os nossos tempos."
+      }
+    }
+  ]
+}

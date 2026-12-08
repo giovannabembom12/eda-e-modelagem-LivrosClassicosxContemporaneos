@@ -1,0 +1,202 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "QyDsDwAAQBAJ",
+      "etag": "UvJte6s2MC0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/QyDsDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Espada de Vidro",
+        "authors": [
+          "Victoria Aveyard"
+        ],
+        "publisher": "Chá das Cinco",
+        "publishedDate": "2020-05-01",
+        "description": "O novo e eletrificante capítulo da série Rainha Vermelha intensifica a luta de Mare Barrow contra a escuridão que cresceu na sua alma... O sangue de Mare Barrow é vermelho mas a sua capacidade Prateada, o poder de controlar os relâmpagos, transformou-a numa arma que a corte real tenta controlar. A coroa acusa-a de ser uma farsa, mas quando ela foge do príncipe Maven - o amigo que a traiu -, Mare faz uma descoberta surpreendente: ela não é a única da sua espécie. Perseguida por Maven, Mare parte para descobrir e recrutar outros combatentes Vermelhos e Prateados que se juntem à batalha contra os seus opressores. Mas Mare encontra-se num caminho mortífero, em risco de se tornar exatamente no tipo de monstro que está a tentar derrotar. Será que ela vai ceder sob o peso das vidas exigidas pela rebelião? Ou a traição e a deslealdade tê-la-ão endurecido para sempre?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789897732850"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9897732853"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 481,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=QyDsDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=QyDsDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=QyDsDwAAQBAJ&printsec=frontcover&dq=intitle:Espada+de+vidro+inauthor:Victoria+Aveyard&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=QyDsDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=QyDsDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 15.2,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=QyDsDwAAQBAJ&rdid=book-QyDsDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 15200000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Espada_de_Vidro-sample-epub.acsm?id=QyDsDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Espada_de_Vidro-sample-pdf.acsm?id=QyDsDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=QyDsDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O novo e eletrificante capítulo da série Rainha Vermelha intensifica a luta de Mare Barrow contra a escuridão que cresceu na sua alma."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "QyDsDwAAQBAJ",
+      "etag": "H7LQSEfm3mY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/QyDsDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Espada de Vidro",
+        "authors": [
+          "Victoria Aveyard"
+        ],
+        "publisher": "Chá das Cinco",
+        "publishedDate": "2020-05-01",
+        "description": "O novo e eletrificante capítulo da série Rainha Vermelha intensifica a luta de Mare Barrow contra a escuridão que cresceu na sua alma... O sangue de Mare Barrow é vermelho mas a sua capacidade Prateada, o poder de controlar os relâmpagos, transformou-a numa arma que a corte real tenta controlar. A coroa acusa-a de ser uma farsa, mas quando ela foge do príncipe Maven - o amigo que a traiu -, Mare faz uma descoberta surpreendente: ela não é a única da sua espécie. Perseguida por Maven, Mare parte para descobrir e recrutar outros combatentes Vermelhos e Prateados que se juntem à batalha contra os seus opressores. Mas Mare encontra-se num caminho mortífero, em risco de se tornar exatamente no tipo de monstro que está a tentar derrotar. Será que ela vai ceder sob o peso das vidas exigidas pela rebelião? Ou a traição e a deslealdade tê-la-ão endurecido para sempre?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789897732850"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9897732853"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 481,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=QyDsDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=QyDsDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=QyDsDwAAQBAJ&pg=PT406&dq=intitle:Espada+de+vidro+inauthor:Victoria+Aveyard&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=QyDsDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=QyDsDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 15.2,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=QyDsDwAAQBAJ&rdid=book-QyDsDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 15200000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Espada_de_Vidro-sample-epub.acsm?id=QyDsDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Espada_de_Vidro-sample-pdf.acsm?id=QyDsDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=QyDsDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Victoria \u003cb\u003eAveyard\u003c/b\u003e. pestanas em gotas \u003cb\u003ede\u003c/b\u003e cristal . misericórdia , a vossa misericórdia ... Vossa Alteza , imploro por Penso na rapariguinha nas celas . Os seus olhos estavam raiados \u003cb\u003ede\u003c/b\u003e sangue , e senti - lhe as costelas através da roupa&nbsp;..."
+      }
+    }
+  ]
+}

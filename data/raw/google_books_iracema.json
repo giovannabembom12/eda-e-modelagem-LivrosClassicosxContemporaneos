@@ -1,0 +1,1317 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "eNpqjwEACAAJ",
+      "etag": "Z1A7nzvek6k",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/eNpqjwEACAAJ",
+      "volumeInfo": {
+        "title": "Iracema",
+        "subtitle": "versão livre do romance de José de Alencar",
+        "authors": [
+          "Karlo Kardozo"
+        ],
+        "publishedDate": "2011",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8575294601"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788575294604"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 58,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=eNpqjwEACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=eNpqjwEACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Iracema.html?hl=&id=eNpqjwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=eNpqjwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "RilTAAAAMAAJ",
+      "etag": "rS27Ywa+BiY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/RilTAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Cartas e documentos de José de Alencar",
+        "subtitle": "no centenário do romance Iracema",
+        "authors": [
+          "José Martiniano de Alencar",
+          "Raimundo de Menezes"
+        ],
+        "publishedDate": "1967",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173023784367"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 184,
+        "printType": "BOOK",
+        "categories": [
+          "Authors"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.9.7.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=RilTAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=RilTAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=RilTAAAAMAAJ&q=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=RilTAAAAMAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Cartas_e_documentos_de_Jos%C3%A9_de_Alencar.html?hl=&id=RilTAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=RilTAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "nLNFPgAACAAJ",
+      "etag": "KjHEM78spzo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nLNFPgAACAAJ",
+      "volumeInfo": {
+        "title": "Iracema",
+        "authors": [
+          "José Martiniano de Alencar",
+          "Maria Eliana Delarissa",
+          "Renata Pallottini"
+        ],
+        "publishedDate": "2003",
+        "description": "Iracema, a virgem tabajara consagrada a Tupã, apaixona-se por Martim, guerreiro branco, inimigo de seu povo. Por esse amor abandona a tribo, tornando-se sua esposa. Ao perceber, mais tarde, que Martim sente saudades de sua terra e talvez de alguma mulher, começa a sofrer. Tem o filho, Moacir, enquanto Martim está lutando em outras regiões. Quando ele volta, Iracema está prestes a morrer. A virgem dos lábios de mel tornou-se símbolo do Ceará, e seu filho, Moacir, representa o primeiro cearense, fruto da integração das duas raças.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8526246593"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788526246591"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 64,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=nLNFPgAACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=nLNFPgAACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Iracema.html?hl=&id=nLNFPgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nLNFPgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "5OKCEAAAQBAJ",
+      "etag": "dQgHRUtxxoI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5OKCEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Iracema",
+        "authors": [
+          "José de Alencar"
+        ],
+        "publisher": "Principis",
+        "publishedDate": "2022-09-01",
+        "description": "A pitiguara Iracema, a 'virgem dos lábios de mel', encontra nas florestas da orla cearense o português Martim. Uma espécie de poema em prosa, o conturbado amor proibido mostra o conflito histórico entre tribos indígenas e europeus e revela, com lirismo e aventura, a contradição e o embate entre civilizações.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555527995"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555527994"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 133,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=5OKCEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=5OKCEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=5OKCEAAAQBAJ&printsec=frontcover&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=5OKCEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=5OKCEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=5OKCEAAAQBAJ&rdid=book-5OKCEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Iracema-sample-epub.acsm?id=5OKCEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Iracema-sample-pdf.acsm?id=5OKCEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5OKCEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A pitiguara Iracema, a &#39;virgem dos lábios de mel&#39;, encontra nas florestas da orla cearense o português Martim."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ZkIuQwAACAAJ",
+      "etag": "YMuIpqBwT0M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZkIuQwAACAAJ",
+      "volumeInfo": {
+        "title": "Iracema",
+        "subtitle": "lenda do Ceará, por José de Alencar. Introdução notas e apêndice : Alencar e a língua brasileira, por Gladstone Chaves de Melo",
+        "authors": [
+          "José de Alencar"
+        ],
+        "publishedDate": "1948",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:458404922"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 126,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ZkIuQwAACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ZkIuQwAACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Iracema.html?hl=&id=ZkIuQwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZkIuQwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "HXMo0AEACAAJ",
+      "etag": "eZ9O8TgKa38",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/HXMo0AEACAAJ",
+      "volumeInfo": {
+        "title": "Iracema",
+        "authors": [
+          "José Martiniano de Alencar"
+        ],
+        "publisher": "",
+        "publishedDate": "194?",
+        "description": "Clássico do romantismo brasileiro que consagrou José de Alencar como um dos maiores escritores do país. O livro narra a história da índia Iracema, a virgem dos lábios de mel, que apaixona-se pelo português Martim, inimigo de seu povo. Na trama passada no início do século XVII, o amor proibido de Iracema é uma alegoria do processo de colonização do Brasil pelos europeus. Sem tentar imitar o estilo português ao tratar de temas nacionais, José de Alencar desenvolve sua própria linguagem, extremamente lírica e original.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1394972910"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Architecture"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=HXMo0AEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=HXMo0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=HXMo0AEACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=HXMo0AEACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Iracema.html?hl=&id=HXMo0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=HXMo0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O livro narra a história da índia Iracema, a virgem dos lábios de mel, que apaixona-se pelo português Martim, inimigo de seu povo."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "YXq66mVeOGAC",
+      "etag": "p6zxsQCzRds",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/YXq66mVeOGAC",
+      "volumeInfo": {
+        "title": "Iracema",
+        "subtitle": "lenda do Ceará",
+        "authors": [
+          "José Martiniano de Alencar"
+        ],
+        "publishedDate": "1878",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "KBR:KBR0000065176"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 276,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.0.1.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=YXq66mVeOGAC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=YXq66mVeOGAC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=YXq66mVeOGAC&printsec=frontcover&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&cd=7&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=YXq66mVeOGAC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=YXq66mVeOGAC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=YXq66mVeOGAC&rdid=book-YXq66mVeOGAC&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Iracema.epub?id=YXq66mVeOGAC&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=YXq66mVeOGAC&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "QmltEAAAQBAJ",
+      "etag": "vkjaUnYjnxo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/QmltEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Iracema",
+        "subtitle": "Lenda do Ceará",
+        "authors": [
+          "José de Alencar"
+        ],
+        "publisher": "Editora Unesp",
+        "publishedDate": "2022-04-29",
+        "description": "Perdido durante uma caçada na região serrana do Ceará do século XVII, o colonizador português Martim é alvejado pela flecha da índia Iracema. Inicia-se assim a relação que alegoriza o surgimento de um novo povo e uma nova nação, questão seminal das obras de José de Alencar. Por meio de belas metáforas e texto bem ritmado, o autor se mantém fiel ao projeto romântico de criar uma literatura nacional, tarefa na qual Alencar se destaca entre os escritores de sua época.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557140352"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557140353"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 178,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=QmltEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=QmltEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=QmltEAAAQBAJ&printsec=frontcover&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&cd=8&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=QmltEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=QmltEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=QmltEAAAQBAJ&rdid=book-QmltEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Iracema-sample-epub.acsm?id=QmltEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Iracema-sample-pdf.acsm?id=QmltEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=QmltEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Perdido durante uma caçada na região serrana do Ceará do século XVII, o colonizador português Martim é alvejado pela flecha da índia Iracema."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "QXY8DwAAQBAJ",
+      "etag": "o2czRrnoGaY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/QXY8DwAAQBAJ",
+      "volumeInfo": {
+        "title": "Alencar:iracema Lla P",
+        "subtitle": "",
+        "authors": [
+          "José Martiniano de Alencar"
+        ],
+        "publishedDate": "2000",
+        "description": "Jose de Alencar's prose-poem Iracema, first published in 1865, is a classic of Brazilian literature--perhaps the most widely-known piece of fiction within Brazil, and the most widely-read of Alencar;s many works. Set in the sixteenth century, it is an extremely romantic portrayal of a doomed live between a Portuguese soldier and an Indian maiden. Iracema reflects the gingerly way that mid-nineteenth century Brazil dealt with race mixture and multicultural experience. Precisely because of its nineteenth-century romanticism, Iracema strongly contributed to a Brazilian sense of nationhood--contemporary Brazilian writers and literary critics still cite it as a foundation for their own work.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780195115482"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0195115481"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 177,
+        "printType": "BOOK",
+        "categories": [
+          "Biography & Autobiography"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.3.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=QXY8DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=QXY8DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=QXY8DwAAQBAJ&printsec=frontcover&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=QXY8DwAAQBAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Alencar_iracema_Lla_P.html?hl=&id=QXY8DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Alencar_iracema_Lla_P-sample-pdf.acsm?id=QXY8DwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=QXY8DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Jose de Alencar&#39;s prose-poem Iracema, first published in 1865, is a classic of Brazilian literature--perhaps the most widely-known piece of fiction within Brazil, and the most widely-read of Alencar;s many works."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8y42AAAAIAAJ",
+      "etag": "S6+MvLfAK+U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8y42AAAAIAAJ",
+      "volumeInfo": {
+        "title": "Iracema",
+        "authors": [
+          "José Martiniano de Alencar"
+        ],
+        "publishedDate": "1941",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UCAL:B3600442"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 226,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=8y42AAAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=8y42AAAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=8y42AAAAIAAJ&q=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=8y42AAAAIAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Iracema.html?hl=&id=8y42AAAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8y42AAAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8ALuzgEACAAJ",
+      "etag": "itVZbouj4wM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8ALuzgEACAAJ",
+      "volumeInfo": {
+        "title": "Iracema",
+        "subtitle": "texto integral",
+        "authors": [
+          "José Martiniano de Alencar"
+        ],
+        "publishedDate": "1985",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:634073225"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 127,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=8ALuzgEACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=8ALuzgEACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Iracema.html?hl=&id=8ALuzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8ALuzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xOrjQgAACAAJ",
+      "etag": "RwqH5hY3n5k",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xOrjQgAACAAJ",
+      "volumeInfo": {
+        "title": "Iracema ; Cinco minutos",
+        "subtitle": "texto integral",
+        "authors": [
+          "Jose de Alencar"
+        ],
+        "publishedDate": "1998",
+        "description": "'Iracema' é a expressão máxima do nosso nativismo romântico. Tendo como pano de fundo histórico a fundação do Ceará, o romance conta a história entre o português Martin e a índia Iracema, a 'virgem dos lábios de mel'.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8572322744"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788572322744"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 157,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=xOrjQgAACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=xOrjQgAACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Iracema_Cinco_minutos.html?hl=&id=xOrjQgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xOrjQgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Iracema é mais do que um romance sobre “a virgem dos lábios de mel”, a índia cujo nome é um anagrama que simboliza a própria América. Iracema representa o nascimento lendário do Ceará."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "PWTfAQAACAAJ",
+      "etag": "AMPBaz8hlaE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/PWTfAQAACAAJ",
+      "volumeInfo": {
+        "title": "Iracema",
+        "subtitle": "Edição para Vestibulandos e Universitários",
+        "authors": [
+          "José Alencar"
+        ],
+        "publishedDate": "2017-03-14",
+        "description": "A presente edição de Iracema, fartamente anotada, tem como objetivo principal ser um instrumento auxiliar nos estudos dos vestibulandos e bacharelandos que precisam ler esse romance símbolo do romantismo e da literatura brasileira. Por isso, vem acompanhado de brevíssimas e claras referências ao romantismo brasileiro, além de trazer como apêndice a clássica e esclarecedora crítica de Machado de Assis, além de três poesias indianistas de Gonçalves Dias, pois, dessa forma, o leitor tem a oportunidade de compreender o espírito brasileiro da época em que veio à luz.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1520831439"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781520831435"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 187,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=PWTfAQAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=PWTfAQAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=PWTfAQAACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=PWTfAQAACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Iracema.html?hl=&id=PWTfAQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=PWTfAQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A presente edição de Iracema, fartamente anotada, tem como objetivo principal ser um instrumento auxiliar nos estudos dos vestibulandos e bacharelandos que precisam ler esse romance símbolo do romantismo e da literatura brasileira."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "2c_tMgEACAAJ",
+      "etag": "zcraFDZOBMY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2c_tMgEACAAJ",
+      "volumeInfo": {
+        "title": "Alencar e a terra de Iracema. Conferência literária, com um estudo sôbre a vida e a obra de José de Alencar, pronunciada em São Paulo, em 1939, no auditório do Jornal \"A Gazeta\", em nome da intelectualidade cearense. 3.a edição",
+        "authors": [
+          "Antônio Filgueiras LIMA",
+          "José Martiniano de Alencar"
+        ],
+        "publishedDate": "1965",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:560520177"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 27,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=2c_tMgEACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=2c_tMgEACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Alencar_e_a_terra_de_Iracema_Confer%C3%AAnci.html?hl=&id=2c_tMgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2c_tMgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7G1TDQEACAAJ",
+      "etag": "0jja3PbRRkI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7G1TDQEACAAJ",
+      "volumeInfo": {
+        "title": "Iracema",
+        "subtitle": "(Com Biografia, Resumo E Exercicios)",
+        "authors": [
+          "Jose De Alencar"
+        ],
+        "publisher": "Createspace Independent Publishing Platform",
+        "publishedDate": "2016-07-08",
+        "description": "Publicado em 1865, Iracema, obra de José de Alencar, faz parte da tríade dos romances indianistas (juntamente com O Guarani e Ubirajara), sendo considerado o mais maduro deles, pois admite várias interpretações, com uma excelente estrutura narrativa. É considerado um poema em forma de prosa, com características épicas, em que tanto Martim como Iracema são heróis. Iracema é uma típica heroína que representa o romantismo: espera o amado, se entrega a ele, fica com saudades, e morre por essa saudade",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1535185767"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781535185769"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 214,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=7G1TDQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=7G1TDQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=7G1TDQEACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=7G1TDQEACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Iracema.html?hl=&id=7G1TDQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7G1TDQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Publicado em 1865, Iracema, obra de José de Alencar, faz parte da tríade dos romances indianistas (juntamente com O Guarani e Ubirajara), sendo considerado o mais maduro deles, pois admite várias interpretações, com uma excelente ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xpZvMgAACAAJ",
+      "etag": "Zd6P0mLROTE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xpZvMgAACAAJ",
+      "volumeInfo": {
+        "title": "Iracema, the Honey-Lips",
+        "subtitle": "A Legend of Brazil",
+        "authors": [
+          "José M. de Alencar"
+        ],
+        "publishedDate": "1976-08-01",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "084902076X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780849020766"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 101,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=xpZvMgAACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=xpZvMgAACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Iracema_the_Honey_Lips.html?hl=&id=xpZvMgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xpZvMgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "AIR-EAAAQBAJ",
+      "etag": "spaNjWzz6UQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/AIR-EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Iracema",
+        "authors": [
+          "José Martiniano de Alencar"
+        ],
+        "publisher": "Google Play Public Domain",
+        "publishedDate": "2003",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 127,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=AIR-EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=AIR-EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=AIR-EAAAQBAJ&printsec=frontcover&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&cd=17&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=AIR-EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=AIR-EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=AIR-EAAAQBAJ&rdid=book-AIR-EAAAQBAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Iracema-sample-epub.acsm?id=AIR-EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Iracema-sample-pdf.acsm?id=AIR-EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=AIR-EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "MqUDyAEACAAJ",
+      "etag": "EpZlU7RhXmY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/MqUDyAEACAAJ",
+      "volumeInfo": {
+        "title": "Iracema",
+        "subtitle": "Lenda Do Ceará, 1865-1965",
+        "authors": [
+          "José Martiniano de Alencar"
+        ],
+        "publishedDate": "1969",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1526496"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 131,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=MqUDyAEACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=MqUDyAEACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Iracema.html?hl=&id=MqUDyAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=MqUDyAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "5b_hzgEACAAJ",
+      "etag": "BotTMiFv1F8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5b_hzgEACAAJ",
+      "volumeInfo": {
+        "title": "Iracema. Ubirajara",
+        "authors": [
+          "José Martiniano de Alencar"
+        ],
+        "publishedDate": "1951",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:29075123"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=5b_hzgEACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=5b_hzgEACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Iracema_Ubirajara.html?hl=&id=5b_hzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5b_hzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "yUtvPwAACAAJ",
+      "etag": "DzU+IIPsQsA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yUtvPwAACAAJ",
+      "volumeInfo": {
+        "title": "Iracema",
+        "subtitle": "Lenda Do Ceara, 1865-1965",
+        "authors": [
+          "José Martiniano de Alencar"
+        ],
+        "publishedDate": "1965",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1526496"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 423,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=yUtvPwAACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=yUtvPwAACAAJ&dq=intitle:Iracema+inauthor:Jos%C3%A9+de+Alencar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Iracema.html?hl=&id=yUtvPwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yUtvPwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,1810 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "uDG5zwEACAAJ",
+      "etag": "sX1h8dsgOCQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/uDG5zwEACAAJ",
+      "volumeInfo": {
+        "title": "Arsène Lupin, Ladrão de Casaca",
+        "authors": [
+          "Maurice LeBlanc"
+        ],
+        "publishedDate": "2021-01-21",
+        "description": "Audacioso, gozador, irônico, especialista em disfarces e mestre de jiu-jitsu. Arsène Lupin, é um criminoso elegante, anti-herói irresistível e irreverente. Foi criado em 1905 pelo escritor francês Maurice Leblanc para se contrapor ao detetive inglês Sherlock Holmes. Tornou-se um clássico da literatura policial, adaptado para muitos filmes desde 1923. Agora estoura como série de sucesso na Netflix. O livro Arsène Lupin, o Ladrão de Casaca traz suas primeiras nove histórias incríveis.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6587817114"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786587817118"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=uDG5zwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=uDG5zwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=uDG5zwEACAAJ&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=uDG5zwEACAAJ&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ars%C3%A8ne_Lupin_Ladr%C3%A3o_de_Casaca.html?hl=&id=uDG5zwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=uDG5zwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Arsène Lupin, é um criminoso elegante, anti-herói irresistível e irreverente. Foi criado em 1905 pelo escritor francês Maurice Leblanc para se contrapor ao detetive inglês Sherlock Holmes."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "L8I1EAAAQBAJ",
+      "etag": "S/zmSVlTP3U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/L8I1EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Arsène Lupin: o ladrão de casaca",
+        "authors": [
+          "Maurice Leblanc"
+        ],
+        "publisher": "Editora Novo Século",
+        "publishedDate": "2021-06-29",
+        "description": "Neste primeiro livro de uma série de aventuras, conhecemos Arsène Lupin, o ladrão astuto e elegante que encantou milhares de entusiastas da literatura policial. Desde sua primeira aparição no periódico Je Sais Tout, em 1905, com o conto \"A prisão de Arsène Lupin\", sua personalidade irreverente se firmou, cativando gerações de leitores. Nos primeiros episódios, Leblanc mantém a todos em suspense com histórias autônomas, mas interligadas entre si pela prisão de Lupin, que, com suas notáveis habilidades, não cansa de zombar da polícia e do inspetor Ganimard. Logo em seguida, inesperadas aventuras, que se desenrolam em momentos diversos da vida de Lupin, como o roubo de um lendário colar da rainha e o assalto a um cofre-forte, guardam enigmas cada vez mais complexos, capazes de despertar a todo instante a curiosidade do leitor. Prepare-se para ser trapaceado por Arsène Lupin!",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555612523"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555612525"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 242,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=L8I1EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=L8I1EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=L8I1EAAAQBAJ&printsec=frontcover&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=L8I1EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=L8I1EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=L8I1EAAAQBAJ&rdid=book-L8I1EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ars%C3%A8ne_Lupin_o_ladr%C3%A3o_de_casaca-sample-epub.acsm?id=L8I1EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ars%C3%A8ne_Lupin_o_ladr%C3%A3o_de_casaca-sample-pdf.acsm?id=L8I1EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=L8I1EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Nos primeiros episódios, Leblanc mantém a todos em suspense com histórias autônomas, mas interligadas entre si pela prisão de Lupin, que, com suas notáveis habilidades, não cansa de zombar da polícia e do inspetor Ganimard."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "whT6zwEACAAJ",
+      "etag": "UdEJwpbWm6w",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/whT6zwEACAAJ",
+      "volumeInfo": {
+        "title": "Coleção Arsène Lupin - 02 Livros",
+        "subtitle": "O Ladrão de Casaca + Arsène Lupin, contra Herlock Sholmes",
+        "authors": [
+          "Maurice Leblanc"
+        ],
+        "publishedDate": "2021-04-30",
+        "description": "Arsène Lupin, também conhecido como O Ladrão de casa conseguiu ser mais famoso que seu criador, o autor Maurice Leblanc.O ladrão inteligente, habilidoso, com incrível senso de humor, metido a justiceiro, foi criado sob encomenda do editor da revista Je sais tout (Eu sei tudo) para concorrer com o inglês Sherlock Holmes, de Arthur Conan Doyle.A coleção contém duas das maiores aventuras de Arsène Lupin. O LADRÃO DE CASACA - Audacioso, gozador, irônico, especialista em disfarces e mestre de Jiu-Jitsu. Arsène Lupin, é um criminoso elegante, anti-herói irresistível e irreverente. Foi criado em 1905 pelo escritor francês Maurice Leblanc para se contrapor ao detetive inglês Sherlock Holmes. Tornou-se um clássico da literatura policial, adaptado para muitos filmes desde 1923. Agora estoura como uma série de sucesso na Netflix. O livro Arsène Lupin, o Ladrão de Casaca traz suas primeiras nove histórias incríveis. ARSÈNE LUPIN CONTRA HERLOCK SHOLMES - Para enfrentar Arséne Lupin, o ladrão de casaca, o maior criminoso da literatura mundial, entra em cena Herlock Sholmes, uma paródia do consagrado detetive Sherlock Holmes. Arsène Lupin contra herlock Sholmes traz duas incríveis histórias de mistério, suspense e muito humor: A Mulher Ladra e A lâmpada Judaíca.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6587817254"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786587817255"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Comics & Graphic Novels"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "comicsContent": true,
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=whT6zwEACAAJ&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=whT6zwEACAAJ&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Cole%C3%A7%C3%A3o_Ars%C3%A8ne_Lupin_02_Livros.html?hl=&id=whT6zwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=whT6zwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Arsène Lupin, também conhecido como O Ladrão de casa conseguiu ser mais famoso que seu criador, o autor Maurice Leblanc.O ladrão inteligente, habilidoso, com incrível senso de humor, metido a justiceiro, foi criado sob encomenda do ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "MvkTEAAAQBAJ",
+      "etag": "IXxgd+diLB0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/MvkTEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Arsene Lupin, o ladrão de casaca",
+        "authors": [
+          "Maurice Leblanc"
+        ],
+        "publisher": "Principis",
+        "publishedDate": "2020-01-14",
+        "description": "Arsène Lupin, que conseguiu ser mais famoso que seu criador, nasceu por encomenda do editor Pierre Lafitte ao escritor Maurice Leblanc. Este livro reúne as nove histórias A prisão de Arsène Lupin, Arsène Lupin na prisão, A fuga de Arsène Lupin, O viajante misterioso, O 'Colar da Rainha', O sete de copas, O cofre de Madame Imbert, A pérola negra, Herlock Sholmes chega tarde demais inter-relacionadas, tais como foram publicadas na revista do editor Lafitte, Je sais tout. Quando Arsène Lupin é preso ao descer do navio em Nova Iorque, seu biógrafo já o acompanha, pois Watson sempre acompanhará Sherlock Holmes. A diferença é que aqui é o próprio Maurice Leblanc quem se transforma em personagem para contar as aventuras do protagonista de sua invenção.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555522952"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "655552295X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 199,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=MvkTEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=MvkTEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=MvkTEAAAQBAJ&printsec=frontcover&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=MvkTEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=MvkTEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=MvkTEAAAQBAJ&rdid=book-MvkTEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Arsene_Lupin_o_ladr%C3%A3o_de_casaca-sample-epub.acsm?id=MvkTEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Arsene_Lupin_o_ladr%C3%A3o_de_casaca-sample-pdf.acsm?id=MvkTEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=MvkTEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Arsène Lupin, que conseguiu ser mais famoso que seu criador, nasceu por encomenda do editor Pierre Lafitte ao escritor Maurice Leblanc."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "adAiEAAAQBAJ",
+      "etag": "vKdvr1bKWPg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/adAiEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Arsène Lupin",
+        "subtitle": "O ladrão de Casaca",
+        "authors": [
+          "Maurice Leblac"
+        ],
+        "publisher": "EDITORA PANDORGA",
+        "publishedDate": "2021-03-26",
+        "description": "Arsène Lupin, o ladrão de Casaca é uma coletânea de nove histórias do escritor francês Maurice Leblanc que constituem as primeiras aventuras de Arsène Lupin. O editor da revista francesa Je sais tout encomendou a Maurice uma novela policial, cujo herói fosse para França o que era para a Inglaterra o detetive Sherlock Holmes, de Sir Arthur Conan Doyle. Nasceu assim Arsène Lupin, personagem vivo, audacioso, impertinente, desafiando sem cessar o Inspetor Ganimard, arrastando corações atrás de si, zombando das posições conquistadas e ridicularizando os burgueses, socorrendo os fracos, Arsène Lupin é um Robin Hood da Belle Époque. Nessa edição especial em capa dura, o leitor encontrará a versão integral do texto, traduzido diretamente do francês. Acompanham pôster e marcador exclusivo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555790764"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555790768"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 309,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.7.8.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=adAiEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=adAiEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=adAiEAAAQBAJ&printsec=frontcover&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=adAiEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=adAiEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=adAiEAAAQBAJ&rdid=book-adAiEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ars%C3%A8ne_Lupin-sample-epub.acsm?id=adAiEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ars%C3%A8ne_Lupin-sample-pdf.acsm?id=adAiEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=adAiEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Arsène Lupin, o ladrão de Casaca é uma coletânea de nove histórias do escritor francês Maurice Leblanc que constituem as primeiras aventuras de Arsène Lupin."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "HlfaEQAAQBAJ",
+      "etag": "sqQMhX5O2OU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/HlfaEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Arsène Lupin, gentleman-ladrão",
+        "subtitle": "O livro original de Maurice Leblanc que inspirou a série Lupin da Netflix — Tradução integral para o português brasileiro",
+        "authors": [
+          "Maurice Leblanc"
+        ],
+        "publisher": "Bagas Bantara",
+        "publishedDate": "2026-05-19",
+        "description": "Nove contos magistrais de roubos impossíveis, fugas espetaculares e golpes brilhantes protagonizados por Arsène Lupin, o ladrão mais célebre da literatura francesa. Publicada pela primeira vez em 1907 por Maurice Leblanc — contemporâneo de Arthur Conan Doyle e rival literário de Sherlock Holmes —, esta coletânea fundacional estabeleceu o arquétipo do gentleman-cambrioleur que segue fascinando leitores e espectadores há mais de um século. Esta tradução integral para o português brasileiro, realizada por Bagas Bantara, preserva a elegância do estilo Belle Époque de Leblanc e mantém a tensão narrativa que transforma cada capítulo num tour de force de engenho e suspense. Inclui os nove contos originais: \"A prisão de Arsène Lupin\", \"Arsène Lupin na prisão\", \"A evasão de Arsène Lupin\", \"O misterioso viajante\", \"O colar da Rainha\", \"O sete de copas\", \"O cofre de Madame Imbert\", \"A pérola negra\" e \"Herlock Sholmès chega tarde demais\". Por que ler a obra original? Porque a série Lupin da Netflix (2021–2024), estrelada por Omar Sy, é uma homenagem explícita a esta coletânea. Assane Diop não é Arsène Lupin: inspira-se nele. Ler Leblanc é descobrir a fonte primária, os golpes mestres autênticos, o duelo intelectual com a Sûreté e o primeiro confronto com Herlock Sholmès — a paródia de Sherlock Holmes que desafiou as convenções literárias eduardianas. Ideal para leitores de romance policial clássico, fãs de Sherlock Holmes e Agatha Christie que procuram uma voz francesa diferente, estudantes de literatura comparada, e qualquer espectador da série da Netflix que queira conhecer o Lupin autêntico tal como Maurice Leblanc o concebeu na França da Belle Époque. Também conhecido no Brasil como \"O Ladrão de Casaca\", este é o primeiro livro da série e o ponto de partida essencial para quem quer entender o universo de Arsène Lupin na ordem correta de leitura.",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 245,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=HlfaEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=HlfaEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=HlfaEQAAQBAJ&printsec=frontcover&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=HlfaEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=HlfaEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.13,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.13,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=HlfaEQAAQBAJ&rdid=book-HlfaEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1130000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1130000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ars%C3%A8ne_Lupin_gentleman_ladr%C3%A3o-sample-epub.acsm?id=HlfaEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ars%C3%A8ne_Lupin_gentleman_ladr%C3%A3o-sample-pdf.acsm?id=HlfaEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=HlfaEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Publicada pela primeira vez em 1907 por Maurice Leblanc — contemporâneo de Arthur Conan Doyle e rival literário de Sherlock Holmes —, esta coletânea fundacional estabeleceu o arquétipo do gentleman-cambrioleur que segue fascinando ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "VTP2zwEACAAJ",
+      "etag": "aj1lI/hwBB0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/VTP2zwEACAAJ",
+      "volumeInfo": {
+        "title": "Coleção Arsène Lupin - 4 Livros",
+        "subtitle": "O ladrão de casaca + Arsène Lupin contra Herlock Sholmes + Os 03 crimes de Arsène Lupin + A Vida Dupla de Arsène Lupin",
+        "authors": [
+          "Maurice Leblanc"
+        ],
+        "publishedDate": "2021-04-30",
+        "description": "Arsène Lupin, também conhecido como O Ladrão de casa conseguiu ser mais famoso que seu criador, o autor Maurice Leblanc.O ladrão inteligente, habilidoso, com incrível senso de humor, metido a justiceiro, foi criado sob encomenda do editor da revista Je sais tout (Eu sei tudo) para concorrer com o inglês Sherlock Holmes, de Arthur Conan Doyle.A coleção contém quatro aventuras emocionantes de Arsène Lupin. O LADRÃO DE CASACA - Audacioso, gozador, irônico, especialista em disfarces e mestre de Jiu-Jitsu. Arsène Lupin, é um criminoso elegante, anti-herói irresistível e irreverente. Foi criado em 1905 pelo escritor francês Maurice Leblanc para se contrapor ao detetive inglês Sherlock Holmes. Tornou-se um clássico da literatura policial, adaptado para muitos filmes desde 1923. Agora estoura como uma série de sucesso na Netflix. O livro Arsène Lupin, o Ladrão de Casaca traz suas primeiras nove histórias incríveis. OS TRÊS CRIMES DE ARSÈNE LUPIN - Mais audácia, ousadia, ironia e perspicácia. É o que Arsène Lupin, o ladrão de casaca, apresenta neste livro que gira em torno do mistério da etiqueta marcada com o número 813. Ele corre para desvendar o significado e encontra quem pode revelar. Mesmo na cadeia, Lupin faz manobras incríveis, investiga e dá uma lição em todos que o cercam: policiais, juízes e o público que acompanha todos os lances, até torcendo pelo charmosos criminoso. Muitas reviravoltas e um final surpreendente e mais intrigante. Afinal, quais são os 3 crimes de Arsène Lupin? A VIDA DUPLA DE ARSÈNE LUPIN - Assassinatos a sangue-frio. Arsène Lupin deixou de ser um ladrão de casaca para virar um serial killer sem escrúpulos? A garota que está sob sua proteção poder ser uma filha secreta? Para oferecer uma vida de princesa a ela, Lupin virou um criminoso sem ética? São enigmas da série de acontecimentos de a Dupla Vida de Arsènen Lupin, em volta do mistério em torno de 813, uma etiqueta intrigante que apareceu no cenário dos crimes que desafiam a polícia de Paris. ARSÈNE LUPIN CONTRA HERLOCK SHOLMES - Para enfrentar Arséne Lupin, o ladrão de casaca, o maior criminoso da literatura mundial, entra em cena Herlock Sholmes, uma paródia do consagrado detetive Sherlock Holmes. Arsène Lupin contra herlock Sholmes traz duas incríveis histórias de mistério, suspense e muito humor: A Mulher Ladra e A lâmpada Judaíca.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "658781722X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786587817224"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Comics & Graphic Novels"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "comicsContent": true,
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=VTP2zwEACAAJ&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=VTP2zwEACAAJ&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Cole%C3%A7%C3%A3o_Ars%C3%A8ne_Lupin_4_Livros.html?hl=&id=VTP2zwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=VTP2zwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Arsène Lupin, também conhecido como O Ladrão de casa conseguiu ser mais famoso que seu criador, o autor Maurice Leblanc.O ladrão inteligente, habilidoso, com incrível senso de humor, metido a justiceiro, foi criado sob encomenda do ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "4bUzEAAAQBAJ",
+      "etag": "u687gk/Pj9w",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/4bUzEAAAQBAJ",
+      "volumeInfo": {
+        "title": "AS EXTRAORDINÁRIAS AVENTURAS DE ARSÈNE LUPIN, O LADRÃO DE CASACA",
+        "authors": [
+          "Maurice Leblanc"
+        ],
+        "publisher": "Book One Editora Ltda",
+        "publishedDate": "2021",
+        "description": "O livro que inspirou a série da Netflix! Arsène Lupin é o mestre do crime. Ele se apresenta com diversos nomes, usa centenas de disfarces e emprega as mais audaciosas técnicas para ludibriar e convencer a todos. Dotado de grande carisma, irreverência, refinamento e inteligência superior, utiliza das qualidades para realizar os roubos mais improváveis, se tornando uma lenda do crime e ousando anunciar com antecedência alguns de seus delitos publicamente. Escrito por Maurice Leblanc, As extraordinárias aventuras de Arsène Lupin, o ladrão de casaca traz nove contos com as fantásticas histórias deste verdadeiro anti-herói. Tente resistir ao poder de sedução deste incrível ladrão e veja se consegue não se pegar torcendo por Arsène Lupin ou qualquer outro nome que esteja usando no momento!",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786587435350"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6587435351"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 210,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=4bUzEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=4bUzEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=4bUzEAAAQBAJ&printsec=frontcover&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&cd=8&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=4bUzEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=4bUzEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 2.89,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 2.89,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=4bUzEAAAQBAJ&rdid=book-4bUzEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 2890000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 2890000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/AS_EXTRAORDIN%C3%81RIAS_AVENTURAS_DE_ARS%C3%88NE-sample-epub.acsm?id=4bUzEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/AS_EXTRAORDIN%C3%81RIAS_AVENTURAS_DE_ARS%C3%88NE-sample-pdf.acsm?id=4bUzEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=4bUzEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Escrito por Maurice Leblanc, As extraordinárias aventuras de Arsène Lupin, o ladrão de casaca traz nove contos com as fantásticas histórias deste verdadeiro anti-herói."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "yi75zwEACAAJ",
+      "etag": "FXNYiWBXhMM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yi75zwEACAAJ",
+      "volumeInfo": {
+        "title": "Coleção Arsène Lupin - 5 Livros",
+        "subtitle": "O ladrão de casaca + Arsène Lupin contra Herlock Sholmes + Os 03 crimes de Arsène Lupin + A Vida Dupla de Arsène Lupin + A agulha oca",
+        "authors": [
+          "Maurice Leblanc"
+        ],
+        "publishedDate": "2021-07-20",
+        "description": "Arsène Lupin, também conhecido como O Ladrão de casa conseguiu ser mais famoso que seu criador, o autor Maurice Leblanc.O ladrão inteligente, habilidoso, com incrível senso de humor, metido a justiceiro, foi criado sob encomenda do editor da revista Je sais tout (Eu sei tudo) para concorrer com o inglês Sherlock Holmes, de Arthur Conan Doyle.A coleção contém cinco aventuras emocionantes de Arsène Lupin. O LADRÃO DE CASACA - Audacioso, gozador, irônico, especialista em disfarces e mestre de Jiu-Jitsu. Arsène Lupin, é um criminoso elegante, anti-herói irresistível e irreverente. Foi criado em 1905 pelo escritor francês Maurice Leblanc para se contrapor ao detetive inglês Sherlock Holmes. Tornou-se um clássico da literatura policial, adaptado para muitos filmes desde 1923. Agora estoura como uma série de sucesso na Netflix. O livro Arsène Lupin, o Ladrão de Casaca traz suas primeiras nove histórias incríveis. ARSÈNE LUPIN CONTRA HERLOCK SHOLMES - Para enfrentar Arséne Lupin, o ladrão de casaca, o maior criminoso da literatura mundial, entra em cena Herlock Sholmes, uma paródia do consagrado detetive Sherlock Holmes. Arsène Lupin contra herlock Sholmes traz duas incríveis histórias de mistério, suspense e muito humor: A Mulher Ladra e A lâmpada Judaíca. ARSÈNE LUPIN E A AGULHA OCA - Surpresas e mistérios são o forte de mais esta aventura de Arsène Lupin. Além de Herlock Sholmes e inspetor Ganimard, o ladrão de casaca enfrenta agora um novo adversário: um astuto jovem de 17 anos chamado Isidore Beautrelet. Um labirinto intrigante de crimes que envolvem roubos de obras de arte e intrigantes notas em jornais. Como sempre, Maurice Leblanc reserva o desfecho para as últimas páginas, uma técnica para prender o leitor a cada página em torno do bandido mais charmoso de todos os tempos. OS TRÊS CRIMES DE ARSÈNE LUPIN - Mais audácia, ousadia, ironia e perspicácia. É o que Arsène Lupin, o ladrão de casaca, apresenta neste livro que gira em torno do mistério da etiqueta marcada com o número 813. Ele corre para desvendar o significado e encontra quem pode revelar. Mesmo na cadeia, Lupin faz manobras incríveis, investiga e dá uma lição em todos que o cercam: policiais, juízes e o público que acompanha todos os lances, até torcendo pelo charmosos criminoso. Muitas reviravoltas e um final surpreendente e mais intrigante. Afinal, quais são os 3 crimes de Arsène Lupin? A VIDA DUPLA DE ARSÈNE LUPIN - Assassinatos a sangue-frio. Arsène Lupin deixou de ser um ladrão de casaca para virar um serial killer sem escrúpulos? A garota que está sob sua proteção poder ser uma filha secreta? Para oferecer uma vida de princesa a ela, Lupin virou um criminoso sem ética? São enigmas da série de acontecimentos de a Dupla Vida de Arsènen Lupin, em volta do mistério em torno de 813, uma etiqueta intrigante que apareceu no cenário dos crimes que desafiam a polícia de Paris.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6587817513"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786587817514"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Comics & Graphic Novels"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "comicsContent": true,
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=yi75zwEACAAJ&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=yi75zwEACAAJ&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Cole%C3%A7%C3%A3o_Ars%C3%A8ne_Lupin_5_Livros.html?hl=&id=yi75zwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yi75zwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Como sempre, Maurice Leblanc reserva o desfecho para as últimas páginas, uma técnica para prender o leitor a cada página em torno do bandido mais charmoso de todos os tempos."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "yY42EAAAQBAJ",
+      "etag": "pXz+CjaY2BI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yY42EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Arsène Lupin contra Herlock Sholmes",
+        "authors": [
+          "Maurice Leblanc"
+        ],
+        "publisher": "L&PM Editores",
+        "publishedDate": "2021-07-15",
+        "description": "Arsène Lupin, o ladrão de casaca, sempre leva a melhor sobre os ricaços e aristocratas franceses da Belle Époque. Mestre dos truques e dos disfarces, consegue realizar os mais espetaculares golpes ao mesmo tempo que, como um cavalheiro, obedece a um código de honra todo seu. Mas será ele páreo para Herlock Sholmes, o maior detetive britânico, e seu ajudante, Wilson? Este livro reúne \"A mulher loira\" e \"A lamparina judaica\", duas histórias nas quais o grande Arsène Lupin enfrenta o famoso investigador britânico, numa divertida batalha de gênios.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556661889"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556661880"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 239,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=yY42EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=yY42EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=yY42EAAAQBAJ&printsec=frontcover&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&cd=10&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=yY42EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=yY42EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=yY42EAAAQBAJ&rdid=book-yY42EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ars%C3%A8ne_Lupin_contra_Herlock_Sholmes-sample-epub.acsm?id=yY42EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ars%C3%A8ne_Lupin_contra_Herlock_Sholmes-sample-pdf.acsm?id=yY42EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yY42EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Arsène Lupin, o ladrão de casaca, sempre leva a melhor sobre os ricaços e aristocratas franceses da Belle Époque."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "fL40EAAAQBAJ",
+      "etag": "D+0VvhToa/g",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/fL40EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Box Arsène Lupin Vol. I - 7 Livros",
+        "authors": [
+          "Maurice Leblanc"
+        ],
+        "publisher": "Principis",
+        "publishedDate": "2021-07-06",
+        "description": "Box Arsène Lupin Volume I - Neste box exclusivo estão reunidas as sete primeiras obras lançadas originalmente por Maurice Leblanc sobre um envolvente, perspicaz e talentoso ladrão, Arsène Lupin! Personagem da ficção francesa, Arsène Lupin é conhecido por seu talento em usar disfarces e mudar de identidade para cometer seus crimes. Aventure-se com ele e outros personagens nesta coletânea exclusiva composta por três volumes, lançadas cronologicamente de acordo com as publicações de seu autor Maurice Leblanc. O volume I é composto pelos livros: (1)Arsène Lupin, o ladrão de casaca, (2)Arsène Lupin contra Herlock Sholmes, (3)Arsène Lupin e a agulha oca, (4)Arsène Lupin e a rolha de cristal, (5)As confissões de Arsène Lupin, (6)Arsène Lupin e o estilhaço de obus, (7)Arsène Lupin e o triângulo de ouro e um marcador de página exclusivo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555525687"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555525681"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 1938,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=fL40EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=fL40EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=fL40EAAAQBAJ&printsec=frontcover&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&cd=11&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=fL40EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=fL40EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=fL40EAAAQBAJ&rdid=book-fL40EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Box_Ars%C3%A8ne_Lupin_Vol_I_7_Livros-sample-epub.acsm?id=fL40EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Box_Ars%C3%A8ne_Lupin_Vol_I_7_Livros-sample-pdf.acsm?id=fL40EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=fL40EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Box Arsène Lupin Volume I - Neste box exclusivo estão reunidas as sete primeiras obras lançadas originalmente por Maurice Leblanc sobre um envolvente, perspicaz e talentoso ladrão, Arsène Lupin!"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8CZuEAAAQBAJ",
+      "etag": "OM3nOy3c/yc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8CZuEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Arsène Lupin e a rolha de cristal — Coleção Mistério e Suspense",
+        "authors": [
+          "Maurice Leblanc"
+        ],
+        "publisher": "Nova Fronteira",
+        "publishedDate": "2022-05-03",
+        "description": "Publicado originalmente em 1912, em forma de folhetim, Arsène Lupin e a rolha de cristal é uma das melhores histórias escritas por Maurice Leblanc (1864-1941) e, mais do que isso, um dos clássicos incontestáveis da ficção policial. O ladrão mais charmoso da literatura embarca numa aventura sombria e repleta de suspense quando, após uma malograda tentativa de roubo, dois de seus parceiros são condenados à morte na guilhotina. Numa trama em que bem e mal se confundem e ninguém é o que parece ser, Arsène Lupin enfrenta um adversário tão impiedoso quanto sagaz e vive os momentos mais dramáticos de sua carreira. Embora muitos o chamem de \"Sherlock Holmes francês\", Lupin, o ladrão de casaca, é um personagem original que segue cativando novos públicos, servindo como inspiração para diversas adaptações, como a série homônima da Netflix. Você já conhece a coleção Mistério e Suspense? A melhor experiência de leitura, pelo menor preço! Com projeto gráfico assinado pelo designer Anderson Junqueira, além de lindos, os livros têm uma leitura confortável, com linhas espaçadas e uma letra tranquila para qualquer leitor. Essa experiência é complementada com o papel, que, é claro, é amarelinho e macio ao toque. Os livros são brochura, em formato de bolso e têm orelhas com sinopse e minibio do autor.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556405032"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556405035"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 276,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=8CZuEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=8CZuEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=8CZuEAAAQBAJ&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=8CZuEAAAQBAJ&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ars%C3%A8ne_Lupin_e_a_rolha_de_cristal_Cole.html?hl=&id=8CZuEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8CZuEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Publicado originalmente em 1912, em forma de folhetim, Arsène Lupin e a rolha de cristal é uma das melhores histórias escritas por Maurice Leblanc (1864-1941) e, mais do que isso, um dos clássicos incontestáveis da ficção policial."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "fL40EAAAQBAJ",
+      "etag": "NfMC3EdhG8I",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/fL40EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Box Arsène Lupin Vol. I - 7 Livros",
+        "authors": [
+          "Maurice Leblanc"
+        ],
+        "publisher": "Principis",
+        "publishedDate": "2021-07-06",
+        "description": "Box Arsène Lupin Volume I - Neste box exclusivo estão reunidas as sete primeiras obras lançadas originalmente por Maurice Leblanc sobre um envolvente, perspicaz e talentoso ladrão, Arsène Lupin! Personagem da ficção francesa, Arsène Lupin é conhecido por seu talento em usar disfarces e mudar de identidade para cometer seus crimes. Aventure-se com ele e outros personagens nesta coletânea exclusiva composta por três volumes, lançadas cronologicamente de acordo com as publicações de seu autor Maurice Leblanc. O volume I é composto pelos livros: (1)Arsène Lupin, o ladrão de casaca, (2)Arsène Lupin contra Herlock Sholmes, (3)Arsène Lupin e a agulha oca, (4)Arsène Lupin e a rolha de cristal, (5)As confissões de Arsène Lupin, (6)Arsène Lupin e o estilhaço de obus, (7)Arsène Lupin e o triângulo de ouro e um marcador de página exclusivo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555525687"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555525681"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 1938,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=fL40EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=fL40EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=fL40EAAAQBAJ&pg=PT680&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&cd=13&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=fL40EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=fL40EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=fL40EAAAQBAJ&rdid=book-fL40EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Box_Ars%C3%A8ne_Lupin_Vol_I_7_Livros-sample-epub.acsm?id=fL40EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Box_Ars%C3%A8ne_Lupin_Vol_I_7_Livros-sample-pdf.acsm?id=fL40EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=fL40EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003ede\u003c/b\u003e sangue , toda uma fantasmagoria ígnea e tranquila . \u003cb\u003eO\u003c/b\u003e azul do céu maravilhoso , então as estrelas se acenderam , ainda tímidas . escureceu . Vênus irradiava um brilho E Beautrelet fechou subitamente os olhos e pressionou&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "jirhEAAAQBAJ",
+      "etag": "ZyFl8UzKhuM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/jirhEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Arsène Lupin, A Agulha Oca",
+        "authors": [
+          "Maurice Leblanc"
+        ],
+        "publisher": "Camelot Editora",
+        "publishedDate": "2023-11-03",
+        "description": "Surpresas e mistérios são o forte de mais esta aventura de Arsène Lupin. Além de Herlock Sholmes e inspetor Ganimard, o ladrão de casaca enfrenta agora um novo adversário: um astuto jovem de 17 anos chamado Isidore Beautrelet. Um labirinto intrigante de crimes que envolvem roubos de obras de arte e intrigantes notas em jornais. Como sempre, Maurice Leblanc reserva o desfecho para as últimas páginas, uma técnica para prender o leitor a cada página em torno do bandido mais charmoso de todos os tempos.",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 166,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=jirhEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=jirhEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=jirhEAAAQBAJ&pg=PT123&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&cd=14&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=jirhEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=jirhEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.16,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.16,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=jirhEAAAQBAJ&rdid=book-jirhEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1160000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1160000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ars%C3%A8ne_Lupin_A_Agulha_Oca-sample-epub.acsm?id=jirhEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ars%C3%A8ne_Lupin_A_Agulha_Oca-sample-pdf.acsm?id=jirhEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=jirhEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Maurice \u003cb\u003eLeblanc\u003c/b\u003e. região essa situada em pleno coração da Normandia ? A hipótese se afirma . \u003cb\u003eO\u003c/b\u003e campo se delimita . Rouen , às margens do Sena , a região de ... \u003cb\u003eLadrão de Casaca\u003c/b\u003e ( Arsène \u003cb\u003eLupin\u003c/b\u003e na Prisão ) . 2 Arsène \u003cb\u003eLupin\u003c/b\u003e , \u003cb\u003eo Ladrão de Casaca\u003c/b\u003e&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "q-4fEAAAQBAJ",
+      "etag": "iAbWQKjYOlI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/q-4fEAAAQBAJ",
+      "volumeInfo": {
+        "title": "As confissões de Arsène Lupin",
+        "authors": [
+          "Maurice Leblanc"
+        ],
+        "publisher": "Tricaju",
+        "publishedDate": "2021-03-01",
+        "description": "As confissões de Arsène Lupin é composto de nove contos, cada um com sua própria atmosfera, às vezes sombria e perturbadora, outras mais tingida de humor. No entanto, dá para sentir a personalidade desse camaleão, que, embora à vontade entre as pessoas da alta sociedade, nutre certa empatia pelos mais modestos ou vítimas de injustiças. Arséne Lupin é um personagem intrigante, que conquista com sua personalidade arrebatadora onde quer que esteja. Perfeito para que o leitor nunca se canse.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786589678250"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6589678251"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 241,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.2.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=q-4fEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=q-4fEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=q-4fEAAAQBAJ&pg=PT46&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&cd=15&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=q-4fEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=q-4fEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=q-4fEAAAQBAJ&rdid=book-q-4fEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/As_confiss%C3%B5es_de_Ars%C3%A8ne_Lupin-sample-epub.acsm?id=q-4fEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/As_confiss%C3%B5es_de_Ars%C3%A8ne_Lupin-sample-pdf.acsm?id=q-4fEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=q-4fEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... 9 Luís, ocialmente luís de ouro, foi uma antiga moeda francesa. A mais recente delas valia vinte francos e circulou entre 1800 e 1914. (N.T.) 10 Arsène \u003cb\u003eLupin\u003c/b\u003e, \u003cb\u003eo ladrão de casaca\u003c/b\u003e, de Maurice \u003cb\u003eLeblanc\u003c/b\u003e: “Herlock Sholmes chega tarde demais”. (&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "h3DTDwAAQBAJ",
+      "etag": "5HyHdJhpv18",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/h3DTDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Arsène Lupin contra Herlock Sholmes: edição bolso de luxo",
+        "authors": [
+          "Maurice Leblanc"
+        ],
+        "publisher": "Editora Schwarcz - Companhia das Letras",
+        "publishedDate": "2017-10-26",
+        "description": "O ladrão de casaca enfrenta o maior detetive de todos os tempos. A coleção que inspira a série original da Netflix \"Lupin\". Arsène Lupin é o ladrão de casaca mais famoso e admirado que o mundo já conheceu. Genial e sedutor, ele age de acordo com suas próprias leis, mas sempre obedecendo a um código de honra cavalheiresco. Nesse volume, o segundo da série, Lupin trava um inesquecível duelo com seu arquirrival, o detetive inglês Herlock Sholmes, em duas histórias mirabolantes e muito divertidas: \"A Mulher Loura\" e \"A lâmpada judaica\". Levará a melhor quem for mais rápido - no poder de raciocínio e dedução ou, se necessário, com os punhos. Essa aventura de um dos personagens mais clássicos da literatura policial traz o texto integral em primorosa tradução de André Telles e Rodrigo",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788537817148"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8537817147"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 301,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=h3DTDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=h3DTDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=h3DTDwAAQBAJ&pg=PT285&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&cd=16&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=h3DTDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=h3DTDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 3.03,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=h3DTDwAAQBAJ&rdid=book-h3DTDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 3030000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ars%C3%A8ne_Lupin_contra_Herlock_Sholmes_edi-sample-epub.acsm?id=h3DTDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ars%C3%A8ne_Lupin_contra_Herlock_Sholmes_edi-sample-pdf.acsm?id=h3DTDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=h3DTDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Maurice \u003cb\u003eLeblanc\u003c/b\u003e. veiculadas no ano anterior pela Je Sais Tout. Reedição \u003cb\u003ede\u003c/b\u003e Une femme. 1908 | 10 fev: Publica a coletânea Arsène \u003cb\u003eLupin\u003c/b\u003e contra Herlock Sholmes, com dois contos: “A Mulher Loura” e “A lâmpada judaica”. 1909: Sai em formato \u003cb\u003ede\u003c/b\u003e&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "McI1EAAAQBAJ",
+      "etag": "PGkZ5FTYMuA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/McI1EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Box Arsène Lupin - Artimanhas",
+        "authors": [
+          "Maurice Leblanc"
+        ],
+        "publisher": "Editora Novo Século",
+        "publishedDate": "2021-06-29",
+        "description": "Neste box exclusivo, estão reunidas as mais instigantes aventuras de Arsène Lupin, o ladrão astuto e elegante que protagonizou uma série de histórias policiais publicadas originalmente em periódicos franceses no início do século 20. O fascínio pelo personagem Lupin, que estrela em obras para além de literárias, se deve, principalmente, às suas notáveis habilidades e à sua personalidade ímpar: anti-herói, anarquista, mestre dos disfarces – e em jiu-jítsu – e cavalheiro sedutor. Maurice Leblanc criou narrativas versáteis com enigmas complexos, explorando artifícios do romance policial, o que torna o seu conjunto de obras tão significativo – e atemporal.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555612516"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555612517"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 978,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.8.8.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=McI1EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=McI1EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=McI1EAAAQBAJ&pg=PT947&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&cd=17&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=McI1EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=McI1EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=McI1EAAAQBAJ&rdid=book-McI1EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Box_Ars%C3%A8ne_Lupin_Artimanhas-sample-epub.acsm?id=McI1EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Box_Ars%C3%A8ne_Lupin_Artimanhas-sample-pdf.acsm?id=McI1EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=McI1EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Maurice \u003cb\u003eLeblanc\u003c/b\u003e. \u003cb\u003eO\u003c/b\u003e. francês Marie Émile Maurice \u003cb\u003eLeblanc\u003c/b\u003e (1864-1941) escreveu, sob encomenda, a primeira aventura do charmoso e astuto cavalheiro Arsène \u003cb\u003eLupin\u003c/b\u003e, \u003cb\u003eo ladrão de casaca\u003c/b\u003e, para \u003cb\u003eo\u003c/b\u003e número seis da revista mensal Je Sais Tout, de julho&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "zV04EAAAQBAJ",
+      "etag": "ALvF0RZhH40",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zV04EAAAQBAJ",
+      "volumeInfo": {
+        "title": "As confidências de Arsène Lupin: edição bolso de luxo",
+        "authors": [
+          "Maurice Leblanc"
+        ],
+        "publisher": "Editora Schwarcz - Companhia das Letras",
+        "publishedDate": "2021-09-10",
+        "description": "Novas aventuras do irresistível ladrão de casaca! Da coleção que inspira a série original da Netflix \"Lupin\". Narrados por um amigo a quem Arsène Lupin relata suas memórias, os nove contos deste volume retomam o universo clássico das primeiras histórias de Lupin. Leves, engenhosos e sempre divertidos, trazem situações incontornáveis e enigmas aparentemente impossíveis de serem decifrados, relembrados animadamente por Lupin e seu \"biógrafo\". Com a genialidade e o charme habituais, o ladrão de casaca usa todo o seu arsenal de disfarces e pseudônimos para resolver esses casos — que envolvem diamantes valiosos da época do Terror, uma proposta de casamento, corrida de cavalos e o misterioso roubo das tapeçarias do supostamente brasileiro Coronel Sparmiento. Situados antes das inigualáveis façanhas de A Agulha Oca, estas Confidências vão fazer a alegria dos fãs do ladrão mais genial de todos os tempos.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557823040"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557823043"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 279,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=zV04EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=zV04EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=zV04EAAAQBAJ&pg=PT257&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&cd=18&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=zV04EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=zV04EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.61,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=zV04EAAAQBAJ&rdid=book-zV04EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4610000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/As_confid%C3%AAncias_de_Ars%C3%A8ne_Lupin_edi%C3%A7-sample-epub.acsm?id=zV04EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/As_confid%C3%AAncias_de_Ars%C3%A8ne_Lupin_edi%C3%A7-sample-pdf.acsm?id=zV04EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zV04EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Maurice \u003cb\u003eLeblanc\u003c/b\u003e. traduzidos para diversos idiomas. 1893: Lança \u003cb\u003eo\u003c/b\u003e romance psicológico Une femme [Uma mulher]. 1895: Separa-se \u003cb\u003ede\u003c/b\u003e Marie-Ernestine Lalanne. 1901: Publica \u003cb\u003eo\u003c/b\u003e romance autobiográfico L&#39;Enthousiasme [\u003cb\u003eO\u003c/b\u003e entusiasmo] e integra&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ZL00EAAAQBAJ",
+      "etag": "n48vgpokmZs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZL00EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Novas aventuras de Arsène Lupin",
+        "authors": [
+          "Maurice Leblanc"
+        ],
+        "publisher": "Principis",
+        "publishedDate": "2021-07-13",
+        "description": "Arsène Lupin, que conseguiu ser mais famoso que seu criador, nasceu por encomenda do editor Pierre Lafitte ao escritor Maurice Leblanc. Este kit reúne as aventuras do maior ladrão do mundo com os títulos: 'Arsène Lupin e Victor, da Brigada Anticrime', 'Arsène Lupin e a Agulha Oca', 'Arsène Lupin e as oito badaladas do relógio'.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555525755"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555525754"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 704,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ZL00EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ZL00EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ZL00EAAAQBAJ&pg=PT192&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&cd=19&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=ZL00EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ZL00EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=ZL00EAAAQBAJ&rdid=book-ZL00EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Novas_aventuras_de_Ars%C3%A8ne_Lupin-sample-epub.acsm?id=ZL00EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Novas_aventuras_de_Ars%C3%A8ne_Lupin-sample-pdf.acsm?id=ZL00EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZL00EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... de fumaça subia em espirais lentas no ar calmo do crepúsculo . 5 Arsène \u003cb\u003eLupin\u003c/b\u003e, \u003cb\u003eo ladrão de casaca\u003c/b\u003e (Herlock Sholmes chega. 4 Arsène \u003cb\u003eLupin\u003c/b\u003e , \u003cb\u003eo ladrão de casaca\u003c/b\u003e ( Arsène \u003cb\u003eLupin\u003c/b\u003e na prisão ) . ( N.T. ) As origens de Étretat. No final, \u003cb\u003eo\u003c/b\u003e Padre&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "h3DTDwAAQBAJ",
+      "etag": "DrGvw8C6Pvk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/h3DTDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Arsène Lupin contra Herlock Sholmes: edição bolso de luxo",
+        "authors": [
+          "Maurice Leblanc"
+        ],
+        "publisher": "Editora Schwarcz - Companhia das Letras",
+        "publishedDate": "2017-10-26",
+        "description": "O ladrão de casaca enfrenta o maior detetive de todos os tempos. A coleção que inspira a série original da Netflix \"Lupin\". Arsène Lupin é o ladrão de casaca mais famoso e admirado que o mundo já conheceu. Genial e sedutor, ele age de acordo com suas próprias leis, mas sempre obedecendo a um código de honra cavalheiresco. Nesse volume, o segundo da série, Lupin trava um inesquecível duelo com seu arquirrival, o detetive inglês Herlock Sholmes, em duas histórias mirabolantes e muito divertidas: \"A Mulher Loura\" e \"A lâmpada judaica\". Levará a melhor quem for mais rápido - no poder de raciocínio e dedução ou, se necessário, com os punhos. Essa aventura de um dos personagens mais clássicos da literatura policial traz o texto integral em primorosa tradução de André Telles e Rodrigo",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788537817148"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8537817147"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 301,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=h3DTDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=h3DTDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=h3DTDwAAQBAJ&printsec=frontcover&dq=intitle:Ars%C3%A8ne+Lupin,+o+Ladr%C3%A3o+de+Casaca+inauthor:Maurice+Leblanc&hl=&cd=20&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=h3DTDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=h3DTDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 3.03,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=h3DTDwAAQBAJ&rdid=book-h3DTDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 3030000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ars%C3%A8ne_Lupin_contra_Herlock_Sholmes_edi-sample-epub.acsm?id=h3DTDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ars%C3%A8ne_Lupin_contra_Herlock_Sholmes_edi-sample-pdf.acsm?id=h3DTDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=h3DTDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O ladrão de casaca enfrenta o maior detetive de todos os tempos."
+      }
+    }
+  ]
+}

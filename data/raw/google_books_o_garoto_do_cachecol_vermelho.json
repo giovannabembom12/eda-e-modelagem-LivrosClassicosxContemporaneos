@@ -1,0 +1,156 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "c3XrDAAAQBAJ",
+      "etag": "Qm+1UnHV8fI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/c3XrDAAAQBAJ",
+      "volumeInfo": {
+        "title": "O garoto do cachecol vermelho",
+        "authors": [
+          "Ana Beatriz Brandão"
+        ],
+        "publisher": "Verus Editora",
+        "publishedDate": "2016-08-29",
+        "description": "Uma história comovente, recheada de drama, suspense e romance. Melissa é uma garota linda, rica e mimada, que sempre consegue o que quer e tem todos na palma da mão. Ela acredita que a carreira de bailarina é a única coisa que realmente importa, porém, suas certezas são abaladas quando faz uma aposta com um garoto misterioso, que parece ter como objetivo virar sua vida de cabeça para baixo. De repente, Melissa se vê dividida entre dois caminhos: realizar seu maior sonho, pelo qual batalhou a vida inteira, ou viver um grande amor. Mas, não importa aonde ela vá, todas as direções apontam para o garoto do cachecol vermelho. Com esta história intensa e apaixonante, Ana Beatriz Brandão vai emocionar e surpreender o leitor, provando que é uma jovem autora que tem muito a dizer.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788576865452"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8576865459"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 442,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "3.25.25.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=c3XrDAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=c3XrDAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=c3XrDAAAQBAJ&printsec=frontcover&dq=intitle:O+garoto+do+cachecol+vermelho+inauthor:Ana+Beatriz+Brand%C3%A3o&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=c3XrDAAAQBAJ&dq=intitle:O+garoto+do+cachecol+vermelho+inauthor:Ana+Beatriz+Brand%C3%A3o&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_garoto_do_cachecol_vermelho.html?hl=&id=c3XrDAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_garoto_do_cachecol_vermelho-sample-epub.acsm?id=c3XrDAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_garoto_do_cachecol_vermelho-sample-pdf.acsm?id=c3XrDAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=c3XrDAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "De repente, Melissa se vê dividida entre dois caminhos: realizar seu maior sonho, pelo qual batalhou a vida inteira, ou viver um grande amor. Mas, não importa aonde ela vá, todas as direções apontam para o garoto do cachecol vermelho."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "c3XrDAAAQBAJ",
+      "etag": "XObBmv2hIfc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/c3XrDAAAQBAJ",
+      "volumeInfo": {
+        "title": "O garoto do cachecol vermelho",
+        "authors": [
+          "Ana Beatriz Brandão"
+        ],
+        "publisher": "Verus Editora",
+        "publishedDate": "2016-08-29",
+        "description": "Uma história comovente, recheada de drama, suspense e romance. Melissa é uma garota linda, rica e mimada, que sempre consegue o que quer e tem todos na palma da mão. Ela acredita que a carreira de bailarina é a única coisa que realmente importa, porém, suas certezas são abaladas quando faz uma aposta com um garoto misterioso, que parece ter como objetivo virar sua vida de cabeça para baixo. De repente, Melissa se vê dividida entre dois caminhos: realizar seu maior sonho, pelo qual batalhou a vida inteira, ou viver um grande amor. Mas, não importa aonde ela vá, todas as direções apontam para o garoto do cachecol vermelho. Com esta história intensa e apaixonante, Ana Beatriz Brandão vai emocionar e surpreender o leitor, provando que é uma jovem autora que tem muito a dizer.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788576865452"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8576865459"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 442,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "3.25.25.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=c3XrDAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=c3XrDAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=c3XrDAAAQBAJ&pg=PP1&dq=intitle:O+garoto+do+cachecol+vermelho+inauthor:Ana+Beatriz+Brand%C3%A3o&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=c3XrDAAAQBAJ&dq=intitle:O+garoto+do+cachecol+vermelho+inauthor:Ana+Beatriz+Brand%C3%A3o&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_garoto_do_cachecol_vermelho.html?hl=&id=c3XrDAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_garoto_do_cachecol_vermelho-sample-epub.acsm?id=c3XrDAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_garoto_do_cachecol_vermelho-sample-pdf.acsm?id=c3XrDAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=c3XrDAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Ana \u003cb\u003eBeatriz Brandão\u003c/b\u003e. J ANA \u003cb\u003eBEATRIZ BRANDÃO garoto\u003c/b\u003e do ermelho VERUS EDITORA ANA \u003cb\u003eBEATRIZ BRANDAO garoto\u003c/b\u003e do cachecofa \u003cb\u003evermelho\u003c/b\u003e L VERUS EDITORA. Front Cover."
+      }
+    }
+  ]
+}

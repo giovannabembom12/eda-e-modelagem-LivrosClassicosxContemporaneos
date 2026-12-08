@@ -1,0 +1,1537 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "axlDnwEACAAJ",
+      "etag": "Lq+27P7MU/g",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/axlDnwEACAAJ",
+      "volumeInfo": {
+        "title": "Vidas secas",
+        "authors": [
+          "Graciliano Ramos"
+        ],
+        "publishedDate": "1979",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:6929126"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 155,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=axlDnwEACAAJ&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=axlDnwEACAAJ&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Vidas_secas.html?hl=&id=axlDnwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=axlDnwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vb70EAAAQBAJ",
+      "etag": "YxcAAEMqjOw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vb70EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Vidas Secas - Edição Luxo",
+        "authors": [
+          "Graciliano Ramos "
+        ],
+        "publisher": "Editora Excelsior",
+        "publishedDate": "2024-02-29",
+        "description": "Vidas secas nos transporta para o sertão nordestino, mostrando a dura jornada humana na luta contra a seca e a pobreza, revelando as esperanças e os desafios enfrentados por Fabiano, Sinha Vitória e sua família. Com uma linguagem única, traz reflexões sobre a resiliência desse povo humilde que se depara com a esperança, enquanto busca um mínimo de dignidade em meio às adversidades cruéis da vida, e enfrentando desafios extremos – não só gerados pela seca avassaladora, mas também pela brutalidade da natureza humana. Esta obra-prima da literatura brasileira transcende o seu tempo e certamente fará com que você se emocione ao conhecer a jornada de personagens comoventes e também marcantes que não sairão mais da sua mente.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786585849296"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6585849299"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 121,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=vb70EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=vb70EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=vb70EAAAQBAJ&printsec=frontcover&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=vb70EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=vb70EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3.86,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 3.86,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=vb70EAAAQBAJ&rdid=book-vb70EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3860000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 3860000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Vidas_Secas_Edi%C3%A7%C3%A3o_Luxo-sample-epub.acsm?id=vb70EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Vidas_Secas_Edi%C3%A7%C3%A3o_Luxo-sample-pdf.acsm?id=vb70EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vb70EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Vidas secas nos transporta para o sertão nordestino, mostrando a dura jornada humana na luta contra a seca e a pobreza, revelando as esperanças e os desafios enfrentados por Fabiano, Sinha Vitória e sua família."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "HofLDwAAQBAJ",
+      "etag": "b0Jka7MKbgo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/HofLDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Vidas secas - Edição Oficial",
+        "authors": [
+          "Graciliano Ramos"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2020-01-17",
+        "description": "A única edição autorizada pelo Instituto Graciliano Ramos, onde parte dos direitos autorais são direcionados a ONG Inoccence Brasil. Vidas secas é reconhecidamente o mais importante livro de Graciliano Ramos e um dos maiores clássicos da literatura nacional. Publicado pela primeira vez em 1938, o aclamado livro retrata a vida miserável de uma familia de retirantes em sua peregrinação pelo sertão nordestino. Se tornando uma das obras-símbolo do modernismo literário brasileiro, Vidas secas é um retrato atual, emocionante e cruelmente verdadeiro sobre o Brasil. Graciliano Ramos nasceu em 1892, no interior de Alagoas, e cresceu na fazenda do pai antes de se mudar para a capital do estado e, posteriormente, para o Rio de Janeiro, onde começou a trabalhar na imprensa. Em 1937, foi preso sob vagas acusações de defender ideologias comunistas. Ao deixar a prisão, procurou trabalho como jornalista em um jornal do Rio de Janeiro. O editor então lhe permitiu publicar um texto curto, e Graciliano escreveu um conto chamado \"Baleia\", sobre o sofrimento e a morte da cachorrinha de uma família de retirantes sertanejos. O conto fez sucesso e o jornal encomendou outros no mesmo estilo. Graciliano produziu então um conto para cada membro da família: o pai, a mãe e os dois filhos. Nascia assim Vidas secas, narrado em terceira pessoa, com treze capítulos que, por não terem uma linearidade temporal, podem ser lidos fora de ordem, como contos. Lançado originalmente em 1938, Vidas secas retrata a vida miserável de uma família de retirantes sertanejos obrigada a se deslocar de tempos em tempos para áreas menos castigadas pela seca. O pai, Fabiano, caminha pela paisagem árida da caatinga do Nordeste brasileiro com a sua mulher, Sinha Vitória, e os dois filhos, que não têm nome, sendo chamados apenas de \"filho mais velho\" e \"filho mais novo\". São também acompanhados pela cachorrinha da família, Baleia, cujo nome é irônico, pois a falta de comida a fez muito magra. Vidas secas pertence à segunda fase modernista da literatura brasileira, conhecida como \"regionalista\" ou \"romance de 30\". Denuncia fortemente as mazelas do povo brasileiro, principalmente a situação de miséria do sertão nordestino. É o romance em que Graciliano alcança o máximo da expressão que vinha buscando em sua prosa: o que impulsiona os personagens é a seca, áspera e cruel, e paradoxalmente a ligação telúrica, afetiva, que expõe naqueles seres em retirada, à procura de meios de sobrevivência e um futuro.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501119148"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501119148"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 170,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=HofLDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=HofLDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=HofLDwAAQBAJ&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=HofLDwAAQBAJ&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Vidas_secas_Edi%C3%A7%C3%A3o_Oficial.html?hl=&id=HofLDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=HofLDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Graciliano Ramos nasceu em 1892, no interior de Alagoas, e cresceu na fazenda do pai antes de se mudar para a capital do estado e, posteriormente, para o Rio de Janeiro, onde começou a trabalhar na imprensa."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "PwT90QEACAAJ",
+      "etag": "/pA0VQWhPsI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/PwT90QEACAAJ",
+      "volumeInfo": {
+        "title": "Vidas secas",
+        "authors": [
+          "Graciliano Ramos (romancier).)"
+        ],
+        "publishedDate": "1986",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1247753927"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=PwT90QEACAAJ&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=PwT90QEACAAJ&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Vidas_secas.html?hl=&id=PwT90QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=PwT90QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "gqVjmgEACAAJ",
+      "etag": "Svspeiji/XY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/gqVjmgEACAAJ",
+      "volumeInfo": {
+        "title": "Vidas secas",
+        "authors": [
+          "Graciliano Ramos",
+          "Alvaro Lins",
+          "Aldemir Martins"
+        ],
+        "publishedDate": "1980",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:22585321"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 155,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=gqVjmgEACAAJ&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=gqVjmgEACAAJ&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Vidas_secas.html?hl=&id=gqVjmgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=gqVjmgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_WD5EAAAQBAJ",
+      "etag": "RGqBY3/KYvU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_WD5EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Vidas secas",
+        "subtitle": "Edição Definitiva",
+        "authors": [
+          "Graciliano Ramos"
+        ],
+        "publisher": "Todavia",
+        "publishedDate": "2024-04-08",
+        "description": "Nova edição da obra-prima de um dos mais importantes nomes da literatura brasileira. Vidas secas, publicado em 1938, é o quarto romance de Graciliano Ramos. Concebido inicialmente como contos avulsos, que o autor vendia a conta-gotas para pagar a pensão na qual vivia com a mulher e duas filhas pequenas, este livro se tornou não apenas um dos grandes clássicos da literatura brasileira, mas também o maior sucesso editorial do escritor. Graças à sua vitalidade narrativa, à sua dolorosa atualidade e ao seu retrato expressivo e descarnado da gente do sertão, este livro ocupa um lugar de proeminência entre os clássicos da nossa literatura. Dando continuidade à COLEÇÃO GRACILIANO RAMOS na Todavia, este volume condensa um trabalho editorial minucioso. Diferenciais desta edição: • Organização, apresentação e notas de Thiago Mio Salla; • Doze edições cotejadas para estabelecimento de texto inédito, corrigindo erros e imprecisões editoriais; • Posfácio de Antonio Candido; • Notas de rodapé contendo: - o significado de palavras ou referências não facilmente encontráveis; - a contextualização de referências históricas; - as relações com o conjunto da obra do autor; • Notas de fim com as variantes que revelam os estágios de composição do romance; • Material extra: artigo do professor Adriano da Gama Kury sobre o processo de escrita de Vidas secas.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556925769"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556925764"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 223,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=_WD5EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=_WD5EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=_WD5EAAAQBAJ&printsec=frontcover&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=_WD5EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=_WD5EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=_WD5EAAAQBAJ&rdid=book-_WD5EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Vidas_secas-sample-epub.acsm?id=_WD5EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Vidas_secas-sample-pdf.acsm?id=_WD5EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_WD5EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Nova edição da obra-prima de um dos mais importantes nomes da literatura brasileira. Vidas secas, publicado em 1938, é o quarto romance de Graciliano Ramos."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Pxm7tAEACAAJ",
+      "etag": "7HK7io8kn/M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Pxm7tAEACAAJ",
+      "volumeInfo": {
+        "title": "Vidas secas",
+        "subtitle": "novela",
+        "authors": [
+          "Graciliano Ramos"
+        ],
+        "publishedDate": "1947",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:23134269"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 160,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=Pxm7tAEACAAJ&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Pxm7tAEACAAJ&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Vidas_secas.html?hl=&id=Pxm7tAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Pxm7tAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FzLxEQAAQBAJ",
+      "etag": "ReqFbCTt2Tk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FzLxEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Box Graciliano Ramos",
+        "subtitle": "Vidas secas, S. Bernardo, Angústia e Memórias do cárcere",
+        "authors": [
+          "Graciliano Ramos"
+        ],
+        "publisher": "Penguin-Companhia",
+        "publishedDate": "2026-08-10",
+        "description": "Este box compila três dos mais importantes romances de Graciliano Ramos e sua poderosa não ficção produzida na prisão, todos com estabelecimento de texto profissional e paratextos que se aprofundam nas complexidades dos livros. Graciliano Ramos, considerado um grande artesão da prosa, é autor de uma série de livros que se tornaram clássicos incontornáveis da literatura brasileira. Vidas secas traz a história de uma família que, procurando uma vida melhor, enfrenta a seca do sertão, a fome, o desamparo e a violência das instituições. S. Bernardo trata das memórias de um homem que deseja se apoderar de tudo o que encontra, sem se importar com as consequências. Uma história de ciúmes e loucura, Angústia é o relato pungente de um homem inconformado por não ter consigo a mulher de seus sonhos. Por sua vez, Memórias do cárcere foi escrito uma década depois da experiência da prisão e publicado postumamente, remontando desde os dias anteriores à prisão até as relações e os conflitos durante o encarceramento, Graciliano registra com maestria por meio de suas impressões o período político conturbado que o Brasil enfrentava.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788582852965"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8582852967"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 1426,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=FzLxEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=FzLxEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=FzLxEQAAQBAJ&printsec=frontcover&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&cd=8&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=FzLxEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=FzLxEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 15.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=FzLxEQAAQBAJ&rdid=book-FzLxEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 15990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Box_Graciliano_Ramos-sample-epub.acsm?id=FzLxEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Box_Graciliano_Ramos-sample-pdf.acsm?id=FzLxEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FzLxEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Este box compila três dos mais importantes romances de Graciliano Ramos e sua poderosa não ficção produzida na prisão, todos com estabelecimento de texto profissional e paratextos que se aprofundam nas complexidades dos livros."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "1uxCPgAACAAJ",
+      "etag": "0NsVkonKj4Q",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1uxCPgAACAAJ",
+      "volumeInfo": {
+        "title": "Vidas secas",
+        "authors": [
+          "Graciliano Ramos",
+          "Elkin Obregón",
+          "Iván Hernández"
+        ],
+        "publishedDate": "2001",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9580461511"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789580461517"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 118,
+        "printType": "BOOK",
+        "categories": [
+          "Fabiano (Fictitious character)"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=1uxCPgAACAAJ&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=1uxCPgAACAAJ&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Vidas_secas.html?hl=&id=1uxCPgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1uxCPgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_k30AAAACAAJ",
+      "etag": "X1o0fyeRTgY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_k30AAAACAAJ",
+      "volumeInfo": {
+        "title": "Vidas secas",
+        "authors": [
+          "Graciliano Ramos",
+          "Wander Melo Miranda",
+          "Florencia Garramuño"
+        ],
+        "publishedDate": "2001",
+        "description": "Una familia expulsada de su tierra por la sequía y la miseria - la historia de la familia de Fabiano y su peregrinaje por la supervivencia sugiere un regionalismo sin tierra, dondo las extensas descripciones del paisaje son reemplazadas por el drama humano y sus repercusiones políticas. De un realismo crítico desafiante, 'Vidas Secas' es también una novela que reflexiona sobre el rol del escritor y de la literatura ante las miserias del mundo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9500513749"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789500513746"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 174,
+        "printType": "BOOK",
+        "categories": [
+          "Brazil, Northeast"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=_k30AAAACAAJ&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=_k30AAAACAAJ&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Vidas_secas.html?hl=&id=_k30AAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_k30AAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "N2P6EAAAQBAJ",
+      "etag": "rkpN1i2/MAE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/N2P6EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Vidas secas + S. Bernardo",
+        "authors": [
+          "Graciliano Ramos"
+        ],
+        "publisher": "Grupo Editorial Citadel",
+        "publishedDate": "2024-04-26",
+        "description": "Dois grandes clássicos de um dos maiores escritores do Brasil reunidos em um só volume As obras de Graciliano Ramos, de forma geral, são marcadas por um pessimismo profundo em relação ao homem. Expoente do chamado Segundo Modernismo, ou Modernismo de 30 – cujos autores compreendiam que os problemas sociais brasileiros eram estruturais –, ele cria situações em que as personagens se veem sempre em constantes inquietações quanto às questões da existência humana. Repleta de análises psicológicas e escritas em uma linguagem rigorosa, concisa e sem floreios, a literatura de Graciliano é realista e engajada. Privilegia os problemas do trabalhador rural, a seca nordestina, a miséria e os dilemas enfrentados pelo ser humano em sua relação com o meio hostil, cujas condições sociais não oferecem solução. S. Bernardo é seu segundo romance, publicado em 1934. A obra conta as memórias do anti-herói Paulo Honório, um homem ambicioso que, de guia de um menino cego e vendedor de cocadas, acaba por se transformar num grande fazendeiro do sertão de Alagoas, de posse da fazenda S. Bernardo, onde derramou seu suor durante a juventude. Autoritário, bruto e incapaz de lidar com seus funcionários e com a esposa Madalena, vê-se cada vez mais isolado e amargurado, numa contundente denúncia da condição socioeconômica exploratória sob o capital e o latifúndio. Sua obra-prima Vidas secas, lançado em 1938, tornou-se um clássico por excelência. Há algumas razões para isso. Primeiramente, ao tratar da miséria de uma família que foge exaustiva e periodicamente da seca em busca de terras onde possam sobreviver, o texto trata do sofrimento humano, inerente a cada um de nós. Segundo, o autor estava intimamente familiarizado com o sofrimento daquele povo e com a paisagem local; por fim, pela genialidade e sensibilidade com que a obra foi escrita, inquestionavelmente alçando Graciliano ao patamar dos maiores escritores do Brasil e do mundo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786550474300"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6550474302"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 234,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=N2P6EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=N2P6EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=N2P6EAAAQBAJ&printsec=frontcover&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&cd=11&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=N2P6EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=N2P6EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=N2P6EAAAQBAJ&rdid=book-N2P6EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Vidas_secas_+_S_Bernardo-sample-epub.acsm?id=N2P6EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Vidas_secas_+_S_Bernardo-sample-pdf.acsm?id=N2P6EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=N2P6EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Dois grandes clássicos de um dos maiores escritores do Brasil reunidos em um só volume As obras de Graciliano Ramos, de forma geral, são marcadas por um pessimismo profundo em relação ao homem."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ZREXEQAAQBAJ",
+      "etag": "MBl+9liB0uc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZREXEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Vidas Secas em Cordel",
+        "authors": [
+          "Graciliano Ramos"
+        ],
+        "publisher": "Estrela Cultural",
+        "publishedDate": "2024-08-01",
+        "description": "No romance Vidas Secas, clássico da nossa literatura, Graciliano Ramos acompanha o drama de uma família sertaneja que foge da seca. Fabiano, Sinha Vitória, o \"menino mais velho\" e o \"menino mais novo\" são acompanhados pela inseparável cadela Baleia. Com a chegada das chuvas, a família vive um pequeno período de tranquilidade, vindo Fabiano a se empregar como vaqueiro. Mas não demora para que ele volte a sentir a opressão e a exploração, sendo sub-remunerado e enganado nos acertos de contas, perpetuando uma relação de subserviência e impossibilidade de encontrar caminhos. Nesta inédita adaptação para o cordel, o mestre cearense Stélio Torquato Lima preserva todo o rico conteúdo da obra original, permitindo aos leitores ter contato com a realidade dura vivida pelos sertanejos nordestinos. A linguagem própria da poesia popular e as ilustrações de Jô Oliveira, o premiado ilustrador pernambucano, possibilitam um novo olhar para a belíssima obra de Graciliano.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559581115"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "655958111X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 221,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ZREXEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ZREXEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ZREXEQAAQBAJ&printsec=frontcover&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ZREXEQAAQBAJ&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Vidas_Secas_em_Cordel.html?hl=&id=ZREXEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Vidas_Secas_em_Cordel-sample-epub.acsm?id=ZREXEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Vidas_Secas_em_Cordel-sample-pdf.acsm?id=ZREXEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZREXEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "No romance Vidas Secas, clássico da nossa literatura, Graciliano Ramos acompanha o drama de uma família sertaneja que foge da seca."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "kgT_jgEACAAJ",
+      "etag": "KTzHN6/qFI4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kgT_jgEACAAJ",
+      "volumeInfo": {
+        "title": "Vidas secas",
+        "subtitle": "incluye las crónicas A propósito de la sequía, Norte y Sur",
+        "authors": [
+          "Wander Melo Miranda"
+        ],
+        "publishedDate": "2008",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:915543978"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 174,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=kgT_jgEACAAJ&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=kgT_jgEACAAJ&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Vidas_secas.html?hl=&id=kgT_jgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kgT_jgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "fw9SEQAAQBAJ",
+      "etag": "HQTHQFE9ZLA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/fw9SEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Vidas secas em HQ",
+        "authors": [
+          "Graciliano Ramos"
+        ],
+        "publisher": "Editora do Brasil",
+        "publishedDate": "2025-03-27",
+        "description": "Um dos maiores clássicos da literatura brasileira de todos os tempos ganha uma bela adaptação em HQ. Vidas secas é um livro histórico e contemporâneo, já que a realidade é que existe uma enorme parcela de brasileiros que não tem o que comer, como viver e nem as palavras básicas para se comunicar. Acompanhe quadro a quadro a trajetória de Fabiano, sinhá Vitória, seus filhos e a cachorra Baleia. Quando faltam as palavras, imagens podem nos contar milhares de histórias.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788510103411"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8510103410"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 93,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": true,
+          "containsImageBubbles": true,
+          "epubBubbleVersion": "8c2eaaa01fb0b764_A",
+          "imageBubbleVersion": "8c2eaaa01fb0b764_A"
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=fw9SEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=fw9SEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=fw9SEQAAQBAJ&printsec=frontcover&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&cd=14&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=fw9SEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=fw9SEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=fw9SEQAAQBAJ&rdid=book-fw9SEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Vidas_secas_em_HQ-sample-epub.acsm?id=fw9SEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Vidas_secas_em_HQ-sample-pdf.acsm?id=fw9SEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=fw9SEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Um dos maiores clássicos da literatura brasileira de todos os tempos ganha uma bela adaptação em HQ. Vidas secas é um livro histórico e contemporâneo, já que a realidade é que existe uma enorme parcela de brasileiros que não tem o ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "nCL90QEACAAJ",
+      "etag": "v0CVWWso9Vc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nCL90QEACAAJ",
+      "volumeInfo": {
+        "title": "Vidas secas",
+        "subtitle": "romance",
+        "authors": [
+          "Graciliano Ramos"
+        ],
+        "publishedDate": "1965",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1170149950"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=nCL90QEACAAJ&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=nCL90QEACAAJ&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Vidas_secas.html?hl=&id=nCL90QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nCL90QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "mth0EQAAQBAJ",
+      "etag": "tsRHl3lhrP4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mth0EQAAQBAJ",
+      "volumeInfo": {
+        "title": "Vidas secas em quadrinhos",
+        "authors": [
+          "Graciliano Ramos"
+        ],
+        "publisher": "Editora Peirópolis",
+        "publishedDate": "2025-07-28",
+        "description": "A obra-prima de Graciliano Ramos, Vidas Secas, publicada em 1938, ganha uma nova leitura em quadrinhos pelas mãos de Caeto e Masanori Ninomiya. Os personagens Fabiano, Sinhá Vitória, os dois filhos e a cachorra Baleia são retratados com traços intensos que capturam tanto os desafios externos da vida no sertão quanto os dramas internos de cada personagem. A luta contra a seca, os sonhos e angústias, bem como as relações de poder no sertão, são traduzidos em uma narrativa gráfica que respeita o clássico original, ao mesmo tempo em que oferece uma experiência inovadora e acessível para novos leitores e admiradores da obra. Esta quadrinização, prefaciada por Wander de Melo Miranda, é uma nova forma de vivenciar um dos maiores romances da literatura brasileira.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786559313747"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6559313743"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 192,
+        "printType": "BOOK",
+        "categories": [
+          "Comics & Graphic Novels"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.0.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": true,
+          "containsImageBubbles": true,
+          "epubBubbleVersion": "d188781209c1d7ff_A",
+          "imageBubbleVersion": "d188781209c1d7ff_A"
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=mth0EQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=mth0EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=mth0EQAAQBAJ&printsec=frontcover&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&cd=16&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=mth0EQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=mth0EQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 12.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 12.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=mth0EQAAQBAJ&rdid=book-mth0EQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 12990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 12990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Vidas_secas_em_quadrinhos-sample-epub.acsm?id=mth0EQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Vidas_secas_em_quadrinhos-sample-pdf.acsm?id=mth0EQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mth0EQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A obra-prima de Graciliano Ramos, Vidas Secas, publicada em 1938, ganha uma nova leitura em quadrinhos pelas mãos de Caeto e Masanori Ninomiya."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "hn0_EQAAQBAJ",
+      "etag": "cSZvENfmyME",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hn0_EQAAQBAJ",
+      "volumeInfo": {
+        "title": "Vidas secas: edição bolso de luxo",
+        "authors": [
+          "Graciliano Ramos"
+        ],
+        "publisher": "Editora Schwarcz - Companhia das Letras",
+        "publishedDate": "2025-02-18",
+        "description": "Originalmente publicado em 1938 e nesta edição com apresentação de Itamar Vieira Junior, autor de Torto arado, o romance Vidas secas é um clássico que permanece brutalmente atual num mundo marcado por migrações forçadas de famílias inteiras que sonham com outra vida possível. Através de uma prosa minimalista e afiada, em Vidas secas, um dos maiores clássicos da literatura brasileira, Graciliano Ramos retrata a dura caminhada de uma família que, ao lado de sua cachorra Baleia, segue em busca de sobrevivência numa sociedade brutalmente desigual, onde não passam de cidadãos de segunda classe. Lançado durante um período marcado pelo compromisso de muitos escritores brasileiros em narrar os dramas de um país continental além do concreto e do asfalto da cidade, as personagens de Vidas secas representam milhões de brasileiros que vivem sob relações de poder e formas de violência em que até a natureza parece se tornar opressora e algoz. Caminhando de sol a sol, enfrentando a indiferença e, ao mesmo tempo, a violência do Estado, encarnada na figura do Soldado Amarelo, a obra escancara no plano narrativo, com os silêncios doídos e gritos entalados de sinhá Vitória e Fabiano, o não lugar para o sofrimento dos pobres. Porém, como afirma Itamar Vieira Junior em sua apresentação, o romance desvela a \"descomunal força que se descobre nos sobreviventes capazes de transformar uma história aparentemente banal num épico sobre a condição humana\". Assim, os gestos mais ordinários de cuidado e os desejos aparentemente mais banais traduzem os anseios de quem insiste em ser gente e chegar a um destino em que caibam todos os seus sonhos. \"Vidas secas é uma tragédia grega transplantada para o sertão.\" — Antonio Candido \"Para além de um grande romance, Vidas secas é também poesia e música, um bloco de camadas sobrepostas de sentidos que o tempo tem tratado de realçar.\" — Socorro Acioli",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786584952317"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6584952312"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 147,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=hn0_EQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=hn0_EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=hn0_EQAAQBAJ&printsec=frontcover&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&cd=17&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=hn0_EQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=hn0_EQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 2.51,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=hn0_EQAAQBAJ&rdid=book-hn0_EQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 2510000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Vidas_secas_edi%C3%A7%C3%A3o_bolso_de_luxo-sample-epub.acsm?id=hn0_EQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Vidas_secas_edi%C3%A7%C3%A3o_bolso_de_luxo-sample-pdf.acsm?id=hn0_EQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hn0_EQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Através de uma prosa minimalista e afiada, em Vidas secas, um dos maiores clássicos da literatura brasileira, Graciliano Ramos retrata a dura caminhada de uma família que, ao lado de sua cachorra Baleia, segue em busca de sobrevivência ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "5mhREQAAQBAJ",
+      "etag": "xZRxojS7HW8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5mhREQAAQBAJ",
+      "volumeInfo": {
+        "title": "Vidas Secas - em quadrinhos",
+        "authors": [
+          "Graciliano Ramos",
+          "Fernanda Baukat"
+        ],
+        "publisher": "Nemo Editora",
+        "publishedDate": "2025-04-25",
+        "description": "Vidas secas, a obra mais emblemática de Graciliano Ramos, ganha nova forma nesta impactante adaptação em quadrinhos. Com roteiro de Fernanda Baukat (Debaixo d'água) e ilustrações de José Aguiar (A infância do Brasil), a HQ recria com força visual e sensibilidade a jornada de Fabiano, sinha Vitória, seus filhos e a cadela Baleia pelo sertão árido, enfrentando a seca implacável e a opressão social. Mantendo a essência do romance original, a adaptação utiliza traços expressivos, composições dinâmicas e uma paleta de cores contida para traduzir em imagens o silêncio, a dureza e a resiliência dos personagens. A graphic novel não apenas transpõe a história para os quadrinhos, mas também dialoga com sua estética e atmosfera, oferecendo uma experiência visual intensa e emocionante. Uma leitura essencial para escolas e apaixonados por literatura, que aproxima um dos maiores clássicos brasileiros do universo dos quadrinhos, sem perder a força de sua narrativa e de sua crítica social. \"Passar do verbal para o visual, traduzir palavras por traços e cores a partir do legado literário de Graciliano Ramos, parece uma empreitada quase impossível. Mas o resultado desta HQ é surpreendente. Com imagens expressivas e uma narrativa que ressignifica a estética do romance, a adaptação recria, com força e sensibilidade, a aridez da paisagem e a dureza da existência de seus personagens.\" Do Posfácio, assinado por Wander Melo Miranda, professor emérito da Faculdade de Letras da UFMG, membro da Academia Mineira de Letras",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788582866344"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8582866348"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 161,
+        "printType": "BOOK",
+        "categories": [
+          "Comics & Graphic Novels"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": true,
+          "containsImageBubbles": true,
+          "epubBubbleVersion": "79a4961c4b332976_A",
+          "imageBubbleVersion": "79a4961c4b332976_A"
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=5mhREQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=5mhREQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=5mhREQAAQBAJ&printsec=frontcover&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&cd=18&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=5mhREQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=5mhREQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=5mhREQAAQBAJ&rdid=book-5mhREQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Vidas_Secas_em_quadrinhos-sample-epub.acsm?id=5mhREQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Vidas_Secas_em_quadrinhos-sample-pdf.acsm?id=5mhREQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5mhREQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Vidas secas, a obra mais emblemática de Graciliano Ramos, ganha nova forma nesta impactante adaptação em quadrinhos."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Wx0o0QEACAAJ",
+      "etag": "hJuII152ifs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Wx0o0QEACAAJ",
+      "volumeInfo": {
+        "title": "Vidas secas",
+        "subtitle": "romance",
+        "authors": [
+          "Graciliano Ramos"
+        ],
+        "publishedDate": "1982",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:23544524"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Wx0o0QEACAAJ&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Wx0o0QEACAAJ&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Vidas_secas.html?hl=&id=Wx0o0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Wx0o0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "9BRHean3CqcC",
+      "etag": "wUrzOaGeVkE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9BRHean3CqcC",
+      "volumeInfo": {
+        "title": "Vidas secas",
+        "authors": [
+          "Graciliano Ramos"
+        ],
+        "publisher": "Editorial Norma",
+        "publishedDate": "2003",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789580471448"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9580471444"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 140,
+        "printType": "BOOK",
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.5.4.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=9BRHean3CqcC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=9BRHean3CqcC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=9BRHean3CqcC&pg=PA30&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=9BRHean3CqcC&dq=intitle:Vidas+secas+inauthor:Graciliano+Ramos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Vidas_secas.html?hl=&id=9BRHean3CqcC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Vidas_secas-sample-pdf.acsm?id=9BRHean3CqcC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9BRHean3CqcC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Graciliano \u003cb\u003eRamos\u003c/b\u003e. Y esos tipos , ¿ eran valientes ? Imaginó al soldado amarillo en- frentando a un cangaceiro en la catinga . Gracioso sería . No daría un brinco . Evocó la vieja casa donde vivía , la cocina , la olla que humeaba en el&nbsp;..."
+      }
+    }
+  ]
+}

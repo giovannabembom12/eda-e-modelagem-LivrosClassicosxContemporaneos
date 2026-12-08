@@ -1,0 +1,145 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "owSoBAAAQBAJ",
+      "etag": "3I1bg/UWtog",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/owSoBAAAQBAJ",
+      "volumeInfo": {
+        "title": "Território da emoção",
+        "subtitle": "Crônicas de medicina e saúde",
+        "authors": [
+          "Moacyr Scliar"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2013-03-13",
+        "description": "Organizada e apresentada por Regina Zilberman, esta coletânea de crônicas dá sequência ao projeto da Companhia das Letras de publicar uma amostra significativa das crônicas escritas por Moacyr Scliar ao longo de mais de trinta anos de colaboração com o jornal Zero Hora, de Porto Alegre. A literatura e a medicina são dois eixos constantes na imaginação de Scliar: incansavelmente, o escritor - ele próprio médico sanitarista - voltou aos temas que o apaixonavam. Em sua concepção, ambos estão vinculados pela palavra. Assim, nestas crônicas desfilam médicos escritores (dos primórdios de Galeno e Vesálio até Thomas Mann, Tolstói e Molière); recordações dos anos de estudante na faculdade de medicina em Porto Alegre; histórias da prática médica; escritores doentes e o modo como lidaram com as próprias limitações físicas; escritores que escreveram sobre medicina... E ainda, numa outra vertente, questões políticas e éticas, como a colaboração de alguns médicos com a ditadura, tanto no Brasil como em outros regimes autoritários. O humor de Scliar funciona mais no registro da malícia que no da ironia; é ele o responsável pela leveza encantadora dessas crônicas, que não se furtam à gravidade de muitas das questões que abordam, a começar pela maior delas, âmago tanto da literatura como da medicina. Para o escritor, a medicina opera \"pequenas ressurreições\" diante do \"aguilhão da morte\". \"A última palavra é a da Morte. Mas enquanto ela não chega a medicina tem muito a dizer. \" E a literatura também.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580866346"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580866340"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 230,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.12.12.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=owSoBAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=owSoBAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=owSoBAAAQBAJ&dq=intitle:Territ%C3%B3rio+da+emo%C3%A7%C3%A3o+inauthor:Moacyr+Scliar&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=owSoBAAAQBAJ&dq=intitle:Territ%C3%B3rio+da+emo%C3%A7%C3%A3o+inauthor:Moacyr+Scliar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Territ%C3%B3rio_da_emo%C3%A7%C3%A3o.html?hl=&id=owSoBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=owSoBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Organizada e apresentada por Regina Zilberman, esta coletânea de crônicas dá sequência ao projeto da Companhia das Letras de publicar uma amostra significativa das crônicas escritas por Moacyr Scliar ao longo de mais de trinta anos de ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "jcqkuAAACAAJ",
+      "etag": "Gg76moEBHZg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/jcqkuAAACAAJ",
+      "volumeInfo": {
+        "title": "Rubem Alves & Moacyr Scliar conversam sobre o corpo e a alma",
+        "subtitle": "uma abordagem médico-literária",
+        "authors": [
+          "Rubem A. Alves",
+          "Moacyr Scliar",
+          "Lenir Santos",
+          "Odorico Monteiro de Andrade"
+        ],
+        "publishedDate": "2011-01-01",
+        "description": "Esta obra traz uma conversa entre os autores Rubem Alves e Moacyr Scliar sobre doenças da alma, como melancolia, inveja, culpa; além de abordar o poder mítico do médico, o poder da cura pela palavra e a questão da felicidade.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "856284408X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788562844089"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 121,
+        "printType": "BOOK",
+        "categories": [
+          "Psychologists"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=jcqkuAAACAAJ&dq=intitle:Territ%C3%B3rio+da+emo%C3%A7%C3%A3o+inauthor:Moacyr+Scliar&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=jcqkuAAACAAJ&dq=intitle:Territ%C3%B3rio+da+emo%C3%A7%C3%A3o+inauthor:Moacyr+Scliar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Rubem_Alves_Moacyr_Scliar_conversam_sobr.html?hl=&id=jcqkuAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=jcqkuAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

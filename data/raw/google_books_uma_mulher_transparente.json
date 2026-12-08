@@ -1,0 +1,69 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "nAr-swEACAAJ",
+      "etag": "o9vvl173CzY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nAr-swEACAAJ",
+      "volumeInfo": {
+        "title": "Uma Mulher Transparente",
+        "authors": [
+          "Edgard Telles Ribeiro",
+          "Paula Carvalho"
+        ],
+        "publishedDate": "2018-04-05",
+        "description": "Livro que trata de forma envolvente das cicatrizes políticas e emocionais deixadas pela ditadura.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8593828329"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788593828324"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 128,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=nAr-swEACAAJ&dq=intitle:Uma+mulher+transparente+inauthor:Edgard+Telles+Ribeiro&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=nAr-swEACAAJ&dq=intitle:Uma+mulher+transparente+inauthor:Edgard+Telles+Ribeiro&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Uma_Mulher_Transparente.html?hl=&id=nAr-swEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nAr-swEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

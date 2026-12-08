@@ -1,0 +1,64 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "VTPUcQAACAAJ",
+      "etag": "dac+lrL+xE0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/VTPUcQAACAAJ",
+      "volumeInfo": {
+        "title": "Jacarandás em flor",
+        "authors": [
+          "Maria Christina Lins do Rego Veras"
+        ],
+        "publishedDate": "2010",
+        "description": "Este livro apresenta uma galeria de personagens femininas típicas, individuais ora caricaturais que transitam pelo livro de Maria Christina Lins do Rego Veras. As épocas se sucedem desde a breve lembrança-charme de Lana Turner às barbaridades da ditadura do Estado Novo, nenhuma novidade do que ocorreria, agora por vinte anos, no Brasil mais recente. Com 26 contos, 'Jacarandás em flor' mistura memória e ficção.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8503010801"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788503010801"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 202,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=VTPUcQAACAAJ&dq=intitle:Jacarand%C3%A1s+em+flor+inauthor:Maria+Christina+Lins&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=VTPUcQAACAAJ&dq=intitle:Jacarand%C3%A1s+em+flor+inauthor:Maria+Christina+Lins&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Jacarand%C3%A1s_em_flor.html?hl=&id=VTPUcQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=VTPUcQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "PrHnDQAAQBAJ",
+      "etag": "LUr6jMMQK4c",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/PrHnDQAAQBAJ",
+      "volumeInfo": {
+        "title": "Lady Killers",
+        "subtitle": "Deadly Women Throughout History",
+        "authors": [
+          "Tori Telfer"
+        ],
+        "publisher": "HarperCollins",
+        "publishedDate": "2017-10-10",
+        "description": "In this entertaining compendium, the true crime historian and Jezebel columnist investigates female serial killers through the ages. When it comes to violent crime, women are typically thought of as the victims, not the perpetrators. The bias is so pervasive that in 1998, FBI profiler Roy Hazelwood declared, \"There are no female serial killers.\" But what about Tillie Klimek, Moulay Hassan, Kate Bender, and the other notorious women profiled here? In Lady Killers, Tori Telfer reveals the shocking true stories of fourteen women who—despite being largely forgotten by history—rival their male counterparts in cunning, cruelty, and appetite for destruction. Each chapter explores the crimes and history of a different serial killer, and then unpacks her legacy and portrayal in the media, as well as the stereotypes and sexist clichés that inevitably surround her. The first book to examine female serial killers through a feminist lens with a witty and dryly humorous tone, Lady Killers dismisses tired tropes (she was a femme fatale, a black widow, a witch) and delves into the complex reality of female aggression and predation. Featuring 14 illustrations from Dame Darcy, it is a bloodcurdling, insightful, and irresistible journey into the heart of darkness.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780062433749"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0062433741"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 184,
+        "printType": "BOOK",
+        "categories": [
+          "True Crime"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.11.11.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=PrHnDQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=PrHnDQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=PrHnDQAAQBAJ&printsec=frontcover&dq=intitle:Lady+Killers:+Assassinas+em+S%C3%A9rie+inauthor:Tori+Telfer&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=PrHnDQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=PrHnDQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 23.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 23.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=PrHnDQAAQBAJ&rdid=book-PrHnDQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 23990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 23990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Lady_Killers-sample-epub.acsm?id=PrHnDQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=PrHnDQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "In Lady Killers, Tori Telfer reveals the shocking true stories of fourteen women who—despite being largely forgotten by history—rival their male counterparts in cunning, cruelty, and appetite for destruction."
+      }
+    }
+  ]
+}

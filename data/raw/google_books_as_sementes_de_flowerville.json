@@ -1,0 +1,68 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "nqctAAAAYAAJ",
+      "etag": "S0FXHz1SOqs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nqctAAAAYAAJ",
+      "volumeInfo": {
+        "title": "As sementes de Flowerville",
+        "authors": [
+          "Sérgio Rodrigues"
+        ],
+        "publisher": "Editora Objetiva",
+        "publishedDate": "2006",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173022557687"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 144,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=nqctAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=nqctAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=nqctAAAAYAAJ&q=intitle:As+sementes+de+Flowerville+inauthor:S%C3%A9rgio+Rodrigues&dq=intitle:As+sementes+de+Flowerville+inauthor:S%C3%A9rgio+Rodrigues&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=nqctAAAAYAAJ&dq=intitle:As+sementes+de+Flowerville+inauthor:S%C3%A9rgio+Rodrigues&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/As_sementes_de_Flowerville.html?hl=&id=nqctAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nqctAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

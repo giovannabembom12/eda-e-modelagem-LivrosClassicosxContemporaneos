@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "WBCoBAAAQBAJ",
+      "etag": "QxH6gYxcsWQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WBCoBAAAQBAJ",
+      "volumeInfo": {
+        "title": "Digam a Satã que o recado foi entendido",
+        "authors": [
+          "Daniel Pellizzari"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2013-06-28",
+        "description": "Conspirações, deuses vingativos e uma agência de turismo que inventa lugares mal-assombrados em Dublin na volta de Daniel Pellizzari à ficção. Difícil dizer o motivo que levou Magnus Factor a prolongar sua curta estadia em Dublin, Irlanda, para uma residência fixa e negócio próprio na capital mundial da cerveja escura e da briga de rua. Fácil é precisar o momento embaraçoso em que tudo aquilo havia acontecido. Um milk-shake e duas palavras erradas de uma eslava, às vezes é tudo que basta para o sujeito ficar onde está. Numa encruzilhada de turistas e imigrantes, Magnus abre uma agência de passeios por locais mal-assombrados de Dublin, todos inventados por ele. Seus sócios vêm da Polônia e das ilhas Maurício, e mesmo o único irlandês do grupo, contratado para dar autenticidade à iniciativa, se diz nascido na \"República de Cork\". É o pretexto para Daniel Pellizzari, de volta à ficção após oito anos, criar em torno de Magnus um espiral de loucura e desespero que vai envolver terrorismo poético, cultos obscuros, traficantes gregos, um antigo deus cobra irlandês e um pouco do velho e bom amor itinerante. Em Digam a Satã que o recado foi entendido, Pellizzari dá voz aos profetas e perdedores de Dublin, captando com humor e empatia seus discursos ora atropelados, ora ternos, em meio a sequestros de tesouros nacionais, virgens suicidas, videogames e o eventual assassinato. Narrados numa prosa que lembra Irvine Welsh, Junot Díaz e Roberto Bolaño, os encontros improváveis desses idiotas extraordinários conduzirão o leitor rumo à inevitável conclusão de que, como diz a placa no pub favorito de Magnus, HOJE É O AMANHÃ QUE ONTEM NOS PREOCUPAVA, E TUDO VAI BEM. Isso e um milk-shake. Às vezes é tudo que o cara precisa.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580867312"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580867312"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 153,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.12.12.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=WBCoBAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=WBCoBAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=WBCoBAAAQBAJ&dq=intitle:Digam+a+sat%C3%A3+que+o+recado+foi+entendido+inauthor:Pellizzari:+Daniel&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=WBCoBAAAQBAJ&dq=intitle:Digam+a+sat%C3%A3+que+o+recado+foi+entendido+inauthor:Pellizzari:+Daniel&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Digam_a_Sat%C3%A3_que_o_recado_foi_entendido.html?hl=&id=WBCoBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WBCoBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em Digam a Satã que o recado foi entendido, Pellizzari dá voz aos profetas e perdedores de Dublin, captando com humor e empatia seus discursos ora atropelados, ora ternos, em meio a sequestros de tesouros nacionais, virgens suicidas, ..."
+      }
+    }
+  ]
+}

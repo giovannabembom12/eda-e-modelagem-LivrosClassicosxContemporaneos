@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "UDwqDwAAQBAJ",
+      "etag": "gao9IU/iLnU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UDwqDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Mais comédias para ler na escola",
+        "authors": [
+          "Luis Fernando Verissimo"
+        ],
+        "publisher": "Objetiva",
+        "publishedDate": "2008-04-18",
+        "description": "Mais Comédias para Ler na Escola reúne crônicas de Luis Fernando Verissimo selecionadas por Marisa Lajolo, professora de literatura há quarenta anos. Com textos capazes de despertar nos estudantes o prazer e a paixão pela leitura, a publicação, voltada para o público adolescente, traz uma seleção de crônicas que deixa claro por que Verissimo é um dos autores preferidos dos jovens brasileiros. São textos curtos e fáceis de ler que combinam duas das principais características do escritor gaúcho: a inteligência e o bom humor. Como Marisa observa em seu texto \"O cronista no coração das coisas\", na apresentação da obra: \"Se livro fosse remédio — que tem bula e rótulo —, aqui se leria que estas Mais Comédias para Ler na Escola não têm contra-indicação. Na escola ou em casa, lendo por iniciativa própria ou porque a escola o adotou, este livro só tem indicações a favor. Todo mundo sai ganhando: lendo porque-o-professor-mandou-e-vai-cair-na-prova ou porque se sabe que ler qualquer livro de Luis Fernando Verissimo é uma grande experiência de leitura, estas Mais Comédias para Ler na Escola são garantia de boas risadas e de boa leitura Algumas das crônicas do livro tratam de temas que estão ligados diretamente à juventude, como o martírio do vestibular e a relação entre pais e filhos. Outras, igualmente divertidas, abordam assuntos diversos, indo da importância da primeira linha dos romances a paranóias envolvendo lingüiças calabresas. Em todas elas, uma qualidade que só os grandes cronistas possuem: a capacidade de buscar o inusitado, o engraçado e o lírico no cotidiano. Esta nova seleção reafirma o talento Luis Fernando Verissimo para ajudar os novos leitores a mergulhar de cabeça no universo da literatura. Em Mais Comédias para Ler na Escola, o autor mostra, usando uma linguagem clara e com ótimas tiradas, que o cotidiano é menos normal do que parece — e que o banal muitas vezes pode ser mais interessante (e divertido) do que o extraordinário.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788539001354"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8539001357"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 121,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.2.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=UDwqDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=UDwqDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=UDwqDwAAQBAJ&dq=intitle:Mais+com%C3%A9dias+para+ler+na+escola+inauthor:Luis+Fernando+Verissimo&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=UDwqDwAAQBAJ&dq=intitle:Mais+com%C3%A9dias+para+ler+na+escola+inauthor:Luis+Fernando+Verissimo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Mais_com%C3%A9dias_para_ler_na_escola.html?hl=&id=UDwqDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UDwqDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Mais Comédias para Ler na Escola reúne crônicas de Luis Fernando Verissimo selecionadas por Marisa Lajolo, professora de literatura há quarenta anos."
+      }
+    }
+  ]
+}

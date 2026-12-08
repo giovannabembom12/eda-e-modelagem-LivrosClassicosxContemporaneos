@@ -1,0 +1,216 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "OXWKTTIxQ5EC",
+      "etag": "itoI9Azsb10",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/OXWKTTIxQ5EC",
+      "volumeInfo": {
+        "title": "O manuscrito de Mediavilla",
+        "authors": [
+          "Isaias Pessotti"
+        ],
+        "publisher": "Editora 34",
+        "publishedDate": "1995",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8573260068"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788573260069"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 368,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.4.6.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=OXWKTTIxQ5EC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=OXWKTTIxQ5EC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=OXWKTTIxQ5EC&pg=PT9&dq=intitle:O+manuscrito+de+Mediavilla+inauthor:Isaias+Pessotti&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=OXWKTTIxQ5EC&dq=intitle:O+manuscrito+de+Mediavilla+inauthor:Isaias+Pessotti&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_manuscrito_de_Mediavilla.html?hl=&id=OXWKTTIxQ5EC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_manuscrito_de_Mediavilla-sample-pdf.acsm?id=OXWKTTIxQ5EC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=OXWKTTIxQ5EC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Isaias \u003cb\u003ePessotti\u003c/b\u003e. Depois do sucesso \u003cb\u003ede\u003c/b\u003e seu primeiro livro , Aqueles cães mal- ditos \u003cb\u003ede\u003c/b\u003e Arquelau ( Prêmios Jabuti e Livro do Ano da Câmara Brasileira do Livro ) , Isaias \u003cb\u003ePessotti\u003c/b\u003e brinda o leitor com mais um grande romance . Em O \u003cb\u003emanuscrito de\u003c/b\u003e&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "OXWKTTIxQ5EC",
+      "etag": "GyN02AE6qV4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/OXWKTTIxQ5EC",
+      "volumeInfo": {
+        "title": "O manuscrito de Mediavilla",
+        "authors": [
+          "Isaias Pessotti"
+        ],
+        "publisher": "Editora 34",
+        "publishedDate": "1995",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8573260068"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788573260069"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 368,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.4.6.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=OXWKTTIxQ5EC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=OXWKTTIxQ5EC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=OXWKTTIxQ5EC&printsec=frontcover&dq=intitle:O+manuscrito+de+Mediavilla+inauthor:Isaias+Pessotti&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=OXWKTTIxQ5EC&dq=intitle:O+manuscrito+de+Mediavilla+inauthor:Isaias+Pessotti&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_manuscrito_de_Mediavilla.html?hl=&id=OXWKTTIxQ5EC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_manuscrito_de_Mediavilla-sample-pdf.acsm?id=OXWKTTIxQ5EC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=OXWKTTIxQ5EC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8uPsYKPVfi4C",
+      "etag": "7gDbbCr3Se8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8uPsYKPVfi4C",
+      "volumeInfo": {
+        "title": "O século dos manicômios",
+        "authors": [
+          "Isaias Pessotti"
+        ],
+        "publisher": "Editora 34",
+        "publishedDate": "1996",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8573260394"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788573260397"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 312,
+        "printType": "BOOK",
+        "categories": [
+          "Mental illness"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.4.5.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=8uPsYKPVfi4C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=8uPsYKPVfi4C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=8uPsYKPVfi4C&pg=PT3&dq=intitle:O+manuscrito+de+Mediavilla+inauthor:Isaias+Pessotti&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=8uPsYKPVfi4C&dq=intitle:O+manuscrito+de+Mediavilla+inauthor:Isaias+Pessotti&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_s%C3%A9culo_dos_manic%C3%B4mios.html?hl=&id=8uPsYKPVfi4C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_s%C3%A9culo_dos_manic%C3%B4mios-sample-pdf.acsm?id=8uPsYKPVfi4C&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8uPsYKPVfi4C&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Isaias \u003cb\u003ePessotti\u003c/b\u003e. mento operante ( Ed . Il Mulino , Bolonha ) e L&#39;apprendimento ani- male ( Ed . Aldo Martello , Milão ) . Nos anos 80 , dedicou - se a estudos \u003cb\u003ede\u003c/b\u003e ... \u003cb\u003emanuscrito de Mediavilla\u003c/b\u003e , pré - selecionado ao Prêmio Jabuti 1996&nbsp;..."
+      }
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 10,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "bCYRkgAACAAJ",
+      "etag": "OWQDimzuPXU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/bCYRkgAACAAJ",
+      "volumeInfo": {
+        "title": "Seminário dos ratos",
+        "subtitle": "contos",
+        "authors": [
+          "Lygia Fagundes Telles",
+          "José Castello"
+        ],
+        "publishedDate": "1977",
+        "description": "Em 'Seminário dos Ratos', Lygia Fagundes Telles procura explorar regiões recônditas da psique e do comportamento humanos. Em várias das suas catorze histórias, a autora se aventura pelo fantástico como modo privilegiado de acesso ao real.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8535915478"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535915471"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 183,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=bCYRkgAACAAJ&dq=intitle:Semin%C3%A1rio+dos+ratos+inauthor:Lygia+Fagundes&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=bCYRkgAACAAJ&dq=intitle:Semin%C3%A1rio+dos+ratos+inauthor:Lygia+Fagundes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Semin%C3%A1rio_dos_ratos.html?hl=&id=bCYRkgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=bCYRkgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "KC08kWJcJtQC",
+      "etag": "CS603YI0IkU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/KC08kWJcJtQC",
+      "volumeInfo": {
+        "title": "Seminário dos ratos",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2009-10-20",
+        "description": "Publicado originalmente em 1977, este volume reúne alguns dos contos mais sutis e complexos de Lygia Fagundes Telles, que palmilha o terreno do fantástico e lança mão de todos os seus recursos literários para tratar de temas como o amor, a loucura, a velhice, o poder e a morte. Em Seminário dos Ratos, publicado pela primeira vez em 1977, Lygia Fagundes Telles lança mão de toda a sua maestria narrativa para explorar regiões recônditas da psique e do comportamento humanos. Em várias das suas catorze histórias a autora se aventura pelo fantástico como modo privilegiado de acesso ao real. Mas o fantástico de Lygia recusa as facilidades do chamado realismo mágico, apresentando-se a cada vez de maneira diversa e surpreendente. Alternando tempos narrativos, passando com desenvoltura da primeira à terceira pessoa, usando com destreza o discurso indireto livre, Lygia Fagundes Telles atinge neste livro a proeza de conciliar uma construção literária altamente complexa com uma capacidade ímpar de comunicação com o leitor. * Leitura obrigatória dos vestibulares da UNICENTRO e UNIOESTE.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580860245"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580860245"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 132,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.15.16.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=KC08kWJcJtQC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=KC08kWJcJtQC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=KC08kWJcJtQC&dq=intitle:Semin%C3%A1rio+dos+ratos+inauthor:Lygia+Fagundes&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=KC08kWJcJtQC&dq=intitle:Semin%C3%A1rio+dos+ratos+inauthor:Lygia+Fagundes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Semin%C3%A1rio_dos_ratos.html?hl=&id=KC08kWJcJtQC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=KC08kWJcJtQC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em Seminário dos Ratos, publicado pela primeira vez em 1977, Lygia Fagundes Telles lança mão de toda a sua maestria narrativa para explorar regiões recônditas da psique e do comportamento humanos."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "qIctAAAAYAAJ",
+      "etag": "I3pGybMqXNQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qIctAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Seminário dos ratos",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1977",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059172013582437"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 144,
+        "printType": "BOOK",
+        "categories": [
+          "Brazilian literature"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.4.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=qIctAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=qIctAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=qIctAAAAYAAJ&q=intitle:Semin%C3%A1rio+dos+ratos+inauthor:Lygia+Fagundes&dq=intitle:Semin%C3%A1rio+dos+ratos+inauthor:Lygia+Fagundes&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=qIctAAAAYAAJ&dq=intitle:Semin%C3%A1rio+dos+ratos+inauthor:Lygia+Fagundes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Semin%C3%A1rio_dos_ratos.html?hl=&id=qIctAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qIctAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Lygia \u003cb\u003eFagundes\u003c/b\u003e Telles. tomou o Cozinheiro - Chefe pelo braço , arrastou - o a um canto : Controle - se , mas o que foi ? Sem gritar , não quero histerismo , vamos , calma , o que foi ? As lagostas , as galinhas , as batatas , eles&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "B10w0AEACAAJ",
+      "etag": "xJ2UJrAN3kc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/B10w0AEACAAJ",
+      "volumeInfo": {
+        "title": "Lygia Fagundes Telles",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1997",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1035887578"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=B10w0AEACAAJ&dq=intitle:Semin%C3%A1rio+dos+ratos+inauthor:Lygia+Fagundes&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=B10w0AEACAAJ&dq=intitle:Semin%C3%A1rio+dos+ratos+inauthor:Lygia+Fagundes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Lygia_Fagundes_Telles.html?hl=&id=B10w0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=B10w0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "tRcm0QEACAAJ",
+      "etag": "liXi4/H2AY8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/tRcm0QEACAAJ",
+      "volumeInfo": {
+        "title": "Lygia Fagundes Telles",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1980",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:816812208"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=tRcm0QEACAAJ&dq=intitle:Semin%C3%A1rio+dos+ratos+inauthor:Lygia+Fagundes&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=tRcm0QEACAAJ&dq=intitle:Semin%C3%A1rio+dos+ratos+inauthor:Lygia+Fagundes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Lygia_Fagundes_Telles.html?hl=&id=tRcm0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=tRcm0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "GJp1pwAACAAJ",
+      "etag": "Cua0sWR1ygg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/GJp1pwAACAAJ",
+      "volumeInfo": {
+        "title": "Lygia Fagundes Telles",
+        "authors": [
+          "Lygia Fagundes Telles",
+          "Eduardo Portella"
+        ],
+        "publishedDate": "1985",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:721355426"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 183,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=GJp1pwAACAAJ&dq=intitle:Semin%C3%A1rio+dos+ratos+inauthor:Lygia+Fagundes&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=GJp1pwAACAAJ&dq=intitle:Semin%C3%A1rio+dos+ratos+inauthor:Lygia+Fagundes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Lygia_Fagundes_Telles.html?hl=&id=GJp1pwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=GJp1pwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7DRsmgEACAAJ",
+      "etag": "wIfsSTn1YM0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7DRsmgEACAAJ",
+      "volumeInfo": {
+        "title": "Antes do baile verde",
+        "subtitle": "contos de Lygia Fagundes Telles",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1970",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:15111389"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 141,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=7DRsmgEACAAJ&dq=intitle:Semin%C3%A1rio+dos+ratos+inauthor:Lygia+Fagundes&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=7DRsmgEACAAJ&dq=intitle:Semin%C3%A1rio+dos+ratos+inauthor:Lygia+Fagundes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Antes_do_baile_verde.html?hl=&id=7DRsmgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7DRsmgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "0jdbQwAACAAJ",
+      "etag": "aA8HFI0rwR8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0jdbQwAACAAJ",
+      "volumeInfo": {
+        "title": "Lygia Fagundes Telles. O Jardim selvagem",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1965",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:460486241"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 189,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=0jdbQwAACAAJ&dq=intitle:Semin%C3%A1rio+dos+ratos+inauthor:Lygia+Fagundes&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=0jdbQwAACAAJ&dq=intitle:Semin%C3%A1rio+dos+ratos+inauthor:Lygia+Fagundes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Lygia_Fagundes_Telles_O_Jardim_selvagem.html?hl=&id=0jdbQwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0jdbQwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "W9SywgEACAAJ",
+      "etag": "IwnejrHskkc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/W9SywgEACAAJ",
+      "volumeInfo": {
+        "title": "A caçada",
+        "subtitle": "e outros contos de Lygia Fagundes Telles",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "2016",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "LCCN:2018344607"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 162,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=W9SywgEACAAJ&dq=intitle:Semin%C3%A1rio+dos+ratos+inauthor:Lygia+Fagundes&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=W9SywgEACAAJ&dq=intitle:Semin%C3%A1rio+dos+ratos+inauthor:Lygia+Fagundes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_ca%C3%A7ada.html?hl=&id=W9SywgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=W9SywgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "r4ugzwEACAAJ",
+      "etag": "Suz3IIcCDIM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/r4ugzwEACAAJ",
+      "volumeInfo": {
+        "title": "Discurso de posse de Lygia Fagundes Telles cadeira no 16, 12 de maio de 1987",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1988",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1367340493"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=r4ugzwEACAAJ&dq=intitle:Semin%C3%A1rio+dos+ratos+inauthor:Lygia+Fagundes&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=r4ugzwEACAAJ&dq=intitle:Semin%C3%A1rio+dos+ratos+inauthor:Lygia+Fagundes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Discurso_de_posse_de_Lygia_Fagundes_Tell.html?hl=&id=r4ugzwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=r4ugzwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

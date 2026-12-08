@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "SVtwRezNhpIC",
+      "etag": "BYRhGTOUzCw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/SVtwRezNhpIC",
+      "volumeInfo": {
+        "title": "Sagrada família",
+        "authors": [
+          "Zuenir Ventura"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2012-07-05",
+        "description": "Em seu novo livro, Sagrada família, Zuenir Ventura entrelaça memória e ficção para compor uma narrativa lírica e cativante sobre os amores que resistem ao tempo e a perda da inocência. Com nostalgia e bom humor, o narrador faz uma viagem ao passado, à ficcional cidade de Florida, para recontar o que viveu em meio a uma numerosa família fluminense. A começar por sua tia, a bela Nonoca, 37 anos de idade e dois de viuvez, e suas visitas regulares à farmácia, onde recebia do farmacêutico atenções muito mais especiais do que uma simples cliente. E suas duas filhas, Cotinha e Leninha, 15 e 14 anos, ansiosas para conhecer o verdadeiro amor. Sagrada família é uma história cativante sobre a vida interiorana, com as matinês de domingo, o footing na praça nos finais de semana, os flertes. E o cotidiano de dona Edith e suas meninas de Vila Alegre, a melhor casa da zona do meretrício. Tudo isso à sombra de um período crucial na História do Brasil às vésperas de entrar na Segunda Guerra, com suas intrigas políticas e passionais, compondo o emocionante retrato de uma época.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788579621420"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8579621429"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 184,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.22.29.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=SVtwRezNhpIC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=SVtwRezNhpIC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=SVtwRezNhpIC&dq=intitle:Sagrada+fam%C3%ADlia+inauthor:Zuenir+Ventura&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=SVtwRezNhpIC&dq=intitle:Sagrada+fam%C3%ADlia+inauthor:Zuenir+Ventura&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sagrada_fam%C3%ADlia.html?hl=&id=SVtwRezNhpIC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=SVtwRezNhpIC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em seu novo livro, Sagrada família, Zuenir Ventura entrelaça memória e ficção para compor uma narrativa lírica e cativante sobre os amores que resistem ao tempo e a perda da inocência."
+      }
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 7,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "wyX4zwEACAAJ",
+      "etag": "SFq1KLW4tXE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wyX4zwEACAAJ",
+      "volumeInfo": {
+        "title": "O albatroz azul - Clássico Para Todos",
+        "authors": [
+          "João Ubaldo Ribeiro"
+        ],
+        "publishedDate": "2022-09-20",
+        "description": "O albatroz azul, de João Ubaldo Ribeiro, apresenta a história de um velho que, apesar de detentor da sabedoria trazida por todos os seus anos de existência, ainda busca apreender algum sentido na vida. Tertuliano sabe que sua morte está próxima e a encara com a mesma serenidade com que vê qualquer outro acontecimento natural. Chega mesmo a ansiar por ela, como um momento de justiça, recompensa pelos males sofridos e, de certa forma, renascimento. O que lhe acontece só é revelado no final, mas não dissipa os mistérios da narrativa: nem a vida nem a morte têm explicação ou, se têm, jamais estará a nosso alcance conhecê-la.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6556405817"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556405810"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=wyX4zwEACAAJ&dq=intitle:O+albatroz+azul+inauthor:Jo%C3%A3o+Ubaldo+Ribeiro&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=wyX4zwEACAAJ&dq=intitle:O+albatroz+azul+inauthor:Jo%C3%A3o+Ubaldo+Ribeiro&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_albatroz_azul_Cl%C3%A1ssico_Para_Todos.html?hl=&id=wyX4zwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wyX4zwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O albatroz azul , de João Ubaldo Ribeiro, apresenta a história de um velho que, apesar de detentor da sabedoria trazida por todos os seus anos de existência, ainda busca apreender algum sentido na vida."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vA4XQgAACAAJ",
+      "etag": "8Awt9019RJg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vA4XQgAACAAJ",
+      "volumeInfo": {
+        "title": "O albatroz azul",
+        "authors": [
+          "João Ubaldo Ribeiro"
+        ],
+        "publisher": "Editora Nova Fronteira",
+        "publishedDate": "2009-01-01",
+        "description": "Vida, morte e renovação são os temas que se apresentam como o eixo em torno do qual se desenrola a trama deste romance. 'O albatroz azul' traz a história de um homem muito velho que, apesar de detentor da sabedoria trazida por todos os seus anos de existência, ainda busca apreender algum sentido na vida.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8520923860"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788520923863"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 236,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=vA4XQgAACAAJ&dq=intitle:O+albatroz+azul+inauthor:Jo%C3%A3o+Ubaldo+Ribeiro&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=vA4XQgAACAAJ&dq=intitle:O+albatroz+azul+inauthor:Jo%C3%A3o+Ubaldo+Ribeiro&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_albatroz_azul.html?hl=&id=vA4XQgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vA4XQgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "92lfAAAAMAAJ",
+      "etag": "9Ke1Wk8qbWA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/92lfAAAAMAAJ",
+      "volumeInfo": {
+        "title": "João Ubaldo Ribeiro",
+        "authors": [
+          "João Ubaldo Ribeiro"
+        ],
+        "publishedDate": "2004",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015061153147"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 198,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=92lfAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=92lfAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=92lfAAAAMAAJ&q=intitle:O+albatroz+azul+inauthor:Jo%C3%A3o+Ubaldo+Ribeiro&dq=intitle:O+albatroz+azul+inauthor:Jo%C3%A3o+Ubaldo+Ribeiro&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=92lfAAAAMAAJ&dq=intitle:O+albatroz+azul+inauthor:Jo%C3%A3o+Ubaldo+Ribeiro&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Jo%C3%A3o_Ubaldo_Ribeiro.html?hl=&id=92lfAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=92lfAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "yJjUMQAACAAJ",
+      "etag": "gaBk1s0qJl8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yJjUMQAACAAJ",
+      "volumeInfo": {
+        "title": "O sorriso do lagarto . romance 7 João Ubaldo Ribeiro",
+        "authors": [
+          "João Ubaldo Ribeiro"
+        ],
+        "publishedDate": "1991",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:174423166"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 362,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=yJjUMQAACAAJ&dq=intitle:O+albatroz+azul+inauthor:Jo%C3%A3o+Ubaldo+Ribeiro&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=yJjUMQAACAAJ&dq=intitle:O+albatroz+azul+inauthor:Jo%C3%A3o+Ubaldo+Ribeiro&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_sorriso_do_lagarto_romance_7_Jo%C3%A3o_Uba.html?hl=&id=yJjUMQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yJjUMQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "fjzOEAAAQBAJ",
+      "etag": "1imw5x79xNs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/fjzOEAAAQBAJ",
+      "volumeInfo": {
+        "title": "O conselheiro come",
+        "authors": [
+          "João Ubaldo Ribeiro"
+        ],
+        "publisher": "Nova Fronteira",
+        "publishedDate": "2023-08-29",
+        "description": "Como que a desmitificar a imagem do artista erudito, O conselheiro come traz também relatos do dia a dia do escritor. Com a mesma habilidade em combinar leveza e erudição, crítica e humor, e mantendo sempre sua qualidade literária característica, João Ubaldo Ribeiro deixa registradas aqui impressões de amanheceres vistos de seu terraço, caminhadas pelo calçadão da praia do Leblon em busca de uma vida saudável, andanças pelas ruas do bairro, aventuras e desventuras com computadores e conversas bem-humoradas nos botecos sobre as agruras da meia-idade. Esta edição traz textos do cineasta Cacá Diegues e do professor e poeta Cláudio Neves.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556402253"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556402257"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 169,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=fjzOEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=fjzOEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=fjzOEAAAQBAJ&printsec=frontcover&dq=intitle:O+albatroz+azul+inauthor:Jo%C3%A3o+Ubaldo+Ribeiro&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=fjzOEAAAQBAJ&dq=intitle:O+albatroz+azul+inauthor:Jo%C3%A3o+Ubaldo+Ribeiro&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_conselheiro_come.html?hl=&id=fjzOEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_conselheiro_come-sample-epub.acsm?id=fjzOEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_conselheiro_come-sample-pdf.acsm?id=fjzOEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=fjzOEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Como que a desmitificar a imagem do artista erudito, O conselheiro come traz também relatos do dia a dia do escritor."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "swOGAQAACAAJ",
+      "etag": "PBLM4bQlJfc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/swOGAQAACAAJ",
+      "volumeInfo": {
+        "title": "Sargento Getúlio",
+        "subtitle": "o maior épico da moderna literatura Brasileira : romance",
+        "authors": [
+          "João Ubaldo Ribeiro"
+        ],
+        "publishedDate": "1978",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:967398741"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 115,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=swOGAQAACAAJ&dq=intitle:O+albatroz+azul+inauthor:Jo%C3%A3o+Ubaldo+Ribeiro&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=swOGAQAACAAJ&dq=intitle:O+albatroz+azul+inauthor:Jo%C3%A3o+Ubaldo+Ribeiro&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sargento_Get%C3%BAlio.html?hl=&id=swOGAQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=swOGAQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "6b8BnwEACAAJ",
+      "etag": "zhfSv3qzgU8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6b8BnwEACAAJ",
+      "volumeInfo": {
+        "title": "Sargento Getúlio",
+        "subtitle": "romance : o maior épico da moderna literatura brasileira",
+        "authors": [
+          "João Ubaldo Ribeiro"
+        ],
+        "publishedDate": "1978",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:496271271"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 115,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=6b8BnwEACAAJ&dq=intitle:O+albatroz+azul+inauthor:Jo%C3%A3o+Ubaldo+Ribeiro&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=6b8BnwEACAAJ&dq=intitle:O+albatroz+azul+inauthor:Jo%C3%A3o+Ubaldo+Ribeiro&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sargento_Get%C3%BAlio.html?hl=&id=6b8BnwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6b8BnwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

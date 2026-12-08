@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "suX7EQAAQBAJ",
+      "etag": "Dt30HtDXn5w",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/suX7EQAAQBAJ",
+      "volumeInfo": {
+        "title": "O século dos imbecis",
+        "authors": [
+          "Valter Hugo Mãe"
+        ],
+        "publisher": "Biblioteca Azul",
+        "publishedDate": "2026-07-30",
+        "description": "Uma alegoria de Valter Hugo Mãe sobre os vícios, as virtudes e as contradições humanas Em O século dos imbecis , o premiado escritor português Valter Hugo Mãe constrói uma fábula tão divertida quanto inquietante sobre o mundo em que vivemos. Entre o riso e a reflexão, o autor investiga as contradições humanas e questiona quais valores ainda podem nos salvar em tempos de excessos, intolerância e desorientação. No alto das montanhas ergue-se a Malandrinha, palacete que domina a paisagem de um pequeno vilarejo. Ali vive Agilulfo, o excêntrico Marquês da Malandrinha, conhecido por uma característica tão insólita quanto reveladora: quanto mais desce em direção ao nível do mar, mais emburrece; quanto mais sobe a montanha, mais lúcido e brilhante se torna. Figura de fascínio para toda a comunidade, Agilulfo desperta paixões, ambições e ressentimentos, enquanto ao seu redor se desenrola uma trama marcada por luxúria, inveja, vergonha, desejo, ganância, empatia, solidariedade e estupidez. Ao mesmo tempo, as mulheres do vilarejo, com sua força silenciosa e sua capacidade de desafiar convenções, tornam-se peças fundamentais na transformação dos destinos individuais e coletivos. Misturando realismo mágico, humor afiado e reflexão filosófica, O século dos imbecis observa com ironia e ternura aquilo que há de mais contraditório na experiência humana. Com a prosa lírica e singular que o tornou um dos escritores mais admirados da atualidade, Valter Hugo Mãe transforma o absurdo em beleza e faz desta história uma reflexão sarcástica, divertida e profundamente humana sobre quem somos.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786558302438"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6558302438"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 234,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=suX7EQAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=suX7EQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=suX7EQAAQBAJ&dq=intitle:O+s%C3%A9culo+dos+imbecis+inauthor:M%C3%A3e+Valter+Hugo&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=suX7EQAAQBAJ&dq=intitle:O+s%C3%A9culo+dos+imbecis+inauthor:M%C3%A3e+Valter+Hugo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_s%C3%A9culo_dos_imbecis.html?hl=&id=suX7EQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=suX7EQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Uma alegoria de Valter Hugo Mãe sobre os vícios, as virtudes e as contradições humanas Em O século dos imbecis , o premiado escritor português Valter Hugo Mãe constrói uma fábula tão divertida quanto inquietante sobre o mundo em ..."
+      }
+    }
+  ]
+}

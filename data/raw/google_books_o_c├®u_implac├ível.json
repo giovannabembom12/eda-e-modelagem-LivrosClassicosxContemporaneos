@@ -1,0 +1,202 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "IT6-EAAAQBAJ",
+      "etag": "DpUFmWSGcdc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/IT6-EAAAQBAJ",
+      "volumeInfo": {
+        "title": "O céu implacável",
+        "authors": [
+          "João Anzanello Carrascoza"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2023-07-06",
+        "description": "Um homem chega aos sessenta anos, confinado em casa e distante das pessoas que ama. Pai tardio, sente que não será capaz de acompanhar as conquistas dos filhos, e pela primeira vez encara a solidão na velhice. O resultado é um livro tocante sobre a experiência do viver. O autor é vencedor dos prêmios Jabuti, Fundação Biblioteca Nacional, APCA e Candango. Com uma prosa que transita entre momentos de leveza e de perda, de amor e de aflição, Carrascoza retorna aos personagens de Inventário do azul para tratar da história de distanciamento e solidão de um homem que, ao completar sessenta anos, se vê diante da possibilidade do fim. Se, no livro anterior, o narrador acompanhava os filhos crescerem e lidava com o passado, em O céu implacável a situação se alterou de forma radical. Confinado em casa por conta da pandemia, ele encontra os filhos somente pelas conversas online. Sozinho, ao se deparar com os pequenos objetos que eles deixaram para trás — um chinelo, uma escova de dentes, uma toalha com estampa da Cinderela — uma nova angústia ganha contornos reais: ele está envelhecendo, e o tempo de convivência com os dois se encurta a cada dia. Lidos separadamente, os livros têm seus próprios arcos narrativos, acompanhando o amadurecimento de uma família dispersa, ainda que intimamente unida. Juntos, os romances mimetizam a própria imprevisibilidade da vida, com suas expectativas que mudam a cada instante.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788556522016"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8556522017"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 391,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=IT6-EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=IT6-EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=IT6-EAAAQBAJ&printsec=frontcover&dq=intitle:O+c%C3%A9u+implac%C3%A1vel+inauthor:Jo%C3%A3o+Anzanello+Carrascoza&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=IT6-EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=IT6-EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.15,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=IT6-EAAAQBAJ&rdid=book-IT6-EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6150000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_c%C3%A9u_implac%C3%A1vel-sample-epub.acsm?id=IT6-EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_c%C3%A9u_implac%C3%A1vel-sample-pdf.acsm?id=IT6-EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=IT6-EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Se, no livro anterior, o narrador acompanhava os filhos crescerem e lidava com o passado, em O céu implacável a situação se alterou de forma radical."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "IT6-EAAAQBAJ",
+      "etag": "74UvKWhUPEg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/IT6-EAAAQBAJ",
+      "volumeInfo": {
+        "title": "O céu implacável",
+        "authors": [
+          "João Anzanello Carrascoza"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2023-07-06",
+        "description": "Um homem chega aos sessenta anos, confinado em casa e distante das pessoas que ama. Pai tardio, sente que não será capaz de acompanhar as conquistas dos filhos, e pela primeira vez encara a solidão na velhice. O resultado é um livro tocante sobre a experiência do viver. O autor é vencedor dos prêmios Jabuti, Fundação Biblioteca Nacional, APCA e Candango. Com uma prosa que transita entre momentos de leveza e de perda, de amor e de aflição, Carrascoza retorna aos personagens de Inventário do azul para tratar da história de distanciamento e solidão de um homem que, ao completar sessenta anos, se vê diante da possibilidade do fim. Se, no livro anterior, o narrador acompanhava os filhos crescerem e lidava com o passado, em O céu implacável a situação se alterou de forma radical. Confinado em casa por conta da pandemia, ele encontra os filhos somente pelas conversas online. Sozinho, ao se deparar com os pequenos objetos que eles deixaram para trás — um chinelo, uma escova de dentes, uma toalha com estampa da Cinderela — uma nova angústia ganha contornos reais: ele está envelhecendo, e o tempo de convivência com os dois se encurta a cada dia. Lidos separadamente, os livros têm seus próprios arcos narrativos, acompanhando o amadurecimento de uma família dispersa, ainda que intimamente unida. Juntos, os romances mimetizam a própria imprevisibilidade da vida, com suas expectativas que mudam a cada instante.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788556522016"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8556522017"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 391,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=IT6-EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=IT6-EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=IT6-EAAAQBAJ&pg=PP1&dq=intitle:O+c%C3%A9u+implac%C3%A1vel+inauthor:Jo%C3%A3o+Anzanello+Carrascoza&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=IT6-EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=IT6-EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.15,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=IT6-EAAAQBAJ&rdid=book-IT6-EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6150000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_c%C3%A9u_implac%C3%A1vel-sample-epub.acsm?id=IT6-EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_c%C3%A9u_implac%C3%A1vel-sample-pdf.acsm?id=IT6-EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=IT6-EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "João \u003cb\u003eAnzanello Carrascoza\u003c/b\u003e. João \u003cb\u003eAnzanello Carrascoza\u003c/b\u003e O \u003cb\u003eCÉU IMPLACÁVEL\u003c/b\u003e ALFAGUARA JOÃO \u003cb\u003eANZANELLO CARRASCOZA\u003c/b\u003e O \u003cb\u003ecéu implacável\u003c/b\u003e Romance ALFAGUARA. Front Cover."
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "WDgqDwAAQBAJ",
+      "etag": "r0bMUreMojs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WDgqDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Os últimos quartetos de Beethoven e outros contos",
+        "authors": [
+          "Luis Fernando Verissimo"
+        ],
+        "publisher": "Objetiva",
+        "publishedDate": "2013-09-03",
+        "description": "Uma espanhola misteriosa e sensual, um ex-preso político atormentado por uma mancha no carpete, um expert em vinho que não bebe, um homem que precisa decidir até onde ir para ganhar uma promoção, uma violoncelista que exerce um estranho domínio sobre cinco amigos. Sem contar a empregada doméstica que resolve todos – eu disse todos – os problemas da casa. Quem mais além de Cremilda seria capaz de se livrar do agiota que inferniza a família e ainda por cima fazer um manjar branco igual ao da mãe do patrão? O autor vai do drama à comédia, com incursões aqui e ali na tragicomédia. Como no caso do homem que, durante um enfarte, tenta se lembrar de onde botou o remédio e o que vêm à mente são as ruas de Copacabana, o Gordo e o Magro, as capitanias hereditárias, a linha média do Flamengo tricampeão dos anos 1940 e Gisela. Ah, a Gisela! Amor, sexo, relacionamentos, obsessões, violência, morte, tem de tudo em \"Os últimos quartetos de Beethoven e outros contos\": de histórias ligeiras, como a do passageiro com fobia por avião, a mais densas, como a do ex-militante assombrado por lembranças do passado. Vícios e virtudes do ser humano temperados pelo humor incomparável de Luis Fernando Verissimo, um mestre da narrativa curta.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788539005208"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8539005204"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 133,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.2.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=WDgqDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=WDgqDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=WDgqDwAAQBAJ&dq=intitle:Os+%C3%BAltimos+quartetos+de+Beethoven+inauthor:Luis+Fernando+Verissimo&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=WDgqDwAAQBAJ&dq=intitle:Os+%C3%BAltimos+quartetos+de+Beethoven+inauthor:Luis+Fernando+Verissimo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Os_%C3%BAltimos_quartetos_de_Beethoven_e_out.html?hl=&id=WDgqDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WDgqDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Amor, sexo, relacionamentos, obsessões, violência, morte, tem de tudo em &quot;Os últimos quartetos de Beethoven e outros contos&quot;: de histórias ligeiras, como a do passageiro com fobia por avião, a mais densas, como a do ex-militante ..."
+      }
+    }
+  ]
+}

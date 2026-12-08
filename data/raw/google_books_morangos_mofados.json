@@ -1,0 +1,137 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "BwyvDwAAQBAJ",
+      "etag": "x+mnXFtFngg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/BwyvDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Morangos mofados",
+        "authors": [
+          "Caio Fernando Abreu"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2019-10-11",
+        "description": "O mais célebre livro de Caio Fernando Abreu. Inclui posfácio inédito de José Castello. Em sua obra mais célebre, publicada em 1982, quando tinha trinta e quatro anos, Caio Fernando Abreu faz transbordar de cada página a angústia, o desassossego e o estilo confessional que o consolidaram como uma das vozes mais combativas e radicais de sua época. A prosa visceral dos dezoito contos de Morangos mofados — potencializada pela hesitação coletiva de um país que vislumbrava a redemocratização ante a falência incipiente do regime militar — traduziu as inconstâncias humanas mais profundas e continua, ainda hoje, arrebatando leitores de todas as gerações. Para José Castello, que assina o posfácio desta edição, embora seja um livro de narrativas curtas, \"a obra mantém uma férrea unidade, em torno da coragem de se despir, da fidelidade aos sentimentos mais íntimos e mesmo os mais terríveis, e ainda à dificuldade de ser\". * Leitura obrigatória do vestibular da UNICAMP.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788554515669"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8554515668"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 169,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.5.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=BwyvDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=BwyvDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=BwyvDwAAQBAJ&dq=intitle:Morangos+mofados+inauthor:Caio+Fernando+Abreu&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=BwyvDwAAQBAJ&dq=intitle:Morangos+mofados+inauthor:Caio+Fernando+Abreu&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Morangos_mofados.html?hl=&id=BwyvDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=BwyvDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O mais célebre livro de Caio Fernando Abreu."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "bZRN0AEACAAJ",
+      "etag": "2BtChurDzaw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/bZRN0AEACAAJ",
+      "volumeInfo": {
+        "title": "Morangos mofados",
+        "subtitle": "contos",
+        "authors": [
+          "Caio Fernando Abreu"
+        ],
+        "publishedDate": "1995",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1405075226"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=bZRN0AEACAAJ&dq=intitle:Morangos+mofados+inauthor:Caio+Fernando+Abreu&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=bZRN0AEACAAJ&dq=intitle:Morangos+mofados+inauthor:Caio+Fernando+Abreu&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Morangos_mofados.html?hl=&id=bZRN0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=bZRN0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

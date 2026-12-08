@@ -1,0 +1,81 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "vLpwDwAAQBAJ",
+      "etag": "hbwyhUdG6xY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vLpwDwAAQBAJ",
+      "volumeInfo": {
+        "title": "As mil partes do meu coração",
+        "authors": [
+          "Colleen Hoover"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2018-10-29",
+        "description": "Autora best-seller do New York Times aborda relacionamentos e transtornos mentais em uma narrativa que discute os limites do que é normal. Para Merit Voss, a cerca branca ao redor da sua casa é a única coisa normal quando o assunto é sua família, peculiar e cheia de segredos. Eles moram em uma antiga igreja, batizada de Dólar Voss. A mãe, curada de um câncer, mora no porão, e o pai e o restante da família, no andar de cima. Isso inclui sua nova esposa, a ex-enfermeira da ex-mulher, o pequeno Moby, fruto desse relacionamento, o irmão mais velho, Utah, e a gêmea idêntica de Merit, Honor. E, como se a casa não tivesse cheia o bastante, ainda chegam o excêntrico Luck e o misterioso Sagan. Mas Merit sente que é o oposto de todos ali. Além de colecionar troféus que não ganhou, Merit também coleciona segredos que sua família insiste em manter. E começa a acreditar que não seria uma grande perda se um dia ela desaparecesse. Mas, antes disso, a garota decide que é hora de revelar todas as verdades e obrigá-los a enfim encarar o que aconteceu. Mas seu plano não sai como o esperado e ela deve decidir se pode dar uma segunda chance não apenas à sua família, mas também a si mesma. As mil partes do meu coração mostra que nunca é tarde para perdoar e que não existe família perfeita, por mais branca que seja a cerca.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501116116"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501116114"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 268,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.9.10.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=vLpwDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=vLpwDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=vLpwDwAAQBAJ&dq=intitle:As+mil+partes+do+meu+cora%C3%A7%C3%A3o+inauthor:Colleen+Hoover&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=vLpwDwAAQBAJ&dq=intitle:As+mil+partes+do+meu+cora%C3%A7%C3%A3o+inauthor:Colleen+Hoover&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/As_mil_partes_do_meu_cora%C3%A7%C3%A3o.html?hl=&id=vLpwDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vLpwDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "As mil partes do meu coração mostra que nunca é tarde para perdoar e que não existe família perfeita, por mais branca que seja a cerca."
+      }
+    }
+  ]
+}

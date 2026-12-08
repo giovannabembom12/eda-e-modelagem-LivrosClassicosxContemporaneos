@@ -1,0 +1,63 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "dY7yzwEACAAJ",
+      "etag": "z4acShEvy1E",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/dY7yzwEACAAJ",
+      "volumeInfo": {
+        "title": "Depois da escuridão",
+        "authors": [
+          "Sidney Sheldon"
+        ],
+        "publishedDate": "2011",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1357629522"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=dY7yzwEACAAJ&dq=intitle:Depois+da+escurid%C3%A3o+inauthor:Sheldon+Sidney/+Bagshawe+Tilly&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=dY7yzwEACAAJ&dq=intitle:Depois+da+escurid%C3%A3o+inauthor:Sheldon+Sidney/+Bagshawe+Tilly&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Depois_da_escurid%C3%A3o.html?hl=&id=dY7yzwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=dY7yzwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

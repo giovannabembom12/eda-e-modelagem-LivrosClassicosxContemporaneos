@@ -1,0 +1,202 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "PiNJEAAAQBAJ",
+      "etag": "fWoo5PHL5vs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/PiNJEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Como poeira ao vento",
+        "authors": [
+          "Leonardo Padura"
+        ],
+        "publisher": "Boitempo Editorial",
+        "publishedDate": "2021-11-18",
+        "description": "O dia começa mal para Adela, jovem nova-iorquina de ascendência cubana, quando ela recebe uma ligação de sua mãe, que não está contente com as escolhas que a filha, que fez de se mudar para Miami e viver com Marcos, um jovem cubano recém-chegado aos Estados Unidos. Marcos conta a Adela histórias de sua infância na ilha, em meio ao Clã de amigos de seus pais, e lhe mostra uma foto da última refeição que o grupo teve 25 anos antes, quando ele era criança. Surpreendentemente, Adela descobre alguém familiar entre os rostos. E perde o chão. Como poeira ao vento é a história desse Clã que sobreviveu ao exílio e à dispersão. O que aconteceu aos que partiram e aos que decidiram ficar? Como o tempo os transformou? O magnetismo do sentimento de pertencer e a força do afeto os aproximará novamente? Ou a vida deles agora é apenas poeira ao vento? Num enredo cheio de suspense, encontros, desencontros e reencontros, Padura acompanha a trajetória de seus personagens, todos e cada um buscando soluções para as difíceis circunstâncias que se abateram sobre o povo cubano no fim do século XX e no início do século XXI. É a história de uma Cuba e de muitos destinos. O livro já foi lançado na Espanha e na França, onde tem sido muito bem recebido. Na França, foi um dos indicados ao Prix Médicis Étranger, conceituado prêmio de romances estrangeiros. Uma leitura deslumbrante, um retrato humano comovente, outra obra-prima de Leonardo Padura.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557171011"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557171011"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 641,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=PiNJEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=PiNJEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=PiNJEAAAQBAJ&printsec=frontcover&dq=intitle:Como+poeira+ao+vento+inauthor:Leonardo+Padura&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=PiNJEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=PiNJEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=PiNJEAAAQBAJ&rdid=book-PiNJEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Como_poeira_ao_vento-sample-epub.acsm?id=PiNJEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Como_poeira_ao_vento-sample-pdf.acsm?id=PiNJEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=PiNJEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Surpreendentemente, Adela descobre alguém familiar entre os rostos. E perde o chão. Como poeira ao vento é a história desse Clã que sobreviveu ao exílio e à dispersão. O que aconteceu aos que partiram e aos que decidiram ficar?"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "PiNJEAAAQBAJ",
+      "etag": "dzKXCTdIIcM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/PiNJEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Como poeira ao vento",
+        "authors": [
+          "Leonardo Padura"
+        ],
+        "publisher": "Boitempo Editorial",
+        "publishedDate": "2021-11-18",
+        "description": "O dia começa mal para Adela, jovem nova-iorquina de ascendência cubana, quando ela recebe uma ligação de sua mãe, que não está contente com as escolhas que a filha, que fez de se mudar para Miami e viver com Marcos, um jovem cubano recém-chegado aos Estados Unidos. Marcos conta a Adela histórias de sua infância na ilha, em meio ao Clã de amigos de seus pais, e lhe mostra uma foto da última refeição que o grupo teve 25 anos antes, quando ele era criança. Surpreendentemente, Adela descobre alguém familiar entre os rostos. E perde o chão. Como poeira ao vento é a história desse Clã que sobreviveu ao exílio e à dispersão. O que aconteceu aos que partiram e aos que decidiram ficar? Como o tempo os transformou? O magnetismo do sentimento de pertencer e a força do afeto os aproximará novamente? Ou a vida deles agora é apenas poeira ao vento? Num enredo cheio de suspense, encontros, desencontros e reencontros, Padura acompanha a trajetória de seus personagens, todos e cada um buscando soluções para as difíceis circunstâncias que se abateram sobre o povo cubano no fim do século XX e no início do século XXI. É a história de uma Cuba e de muitos destinos. O livro já foi lançado na Espanha e na França, onde tem sido muito bem recebido. Na França, foi um dos indicados ao Prix Médicis Étranger, conceituado prêmio de romances estrangeiros. Uma leitura deslumbrante, um retrato humano comovente, outra obra-prima de Leonardo Padura.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557171011"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557171011"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 641,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=PiNJEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=PiNJEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=PiNJEAAAQBAJ&pg=PT468&dq=intitle:Como+poeira+ao+vento+inauthor:Leonardo+Padura&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=PiNJEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=PiNJEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=PiNJEAAAQBAJ&rdid=book-PiNJEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Como_poeira_ao_vento-sample-epub.acsm?id=PiNJEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Como_poeira_ao_vento-sample-pdf.acsm?id=PiNJEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=PiNJEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Leonardo \u003cb\u003ePadura\u003c/b\u003e. Transformar - se em catalão . Viver e pensar como catalão . Falar catalão . Sofrer ou se deleitar com cada jogo do Barça ( “ Més que un club ” [ b ] ) , comer pa amb tomàquet no café da manhã , apreciar o fuet e as&nbsp;..."
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "RZAtDwAAQBAJ",
+      "etag": "/bP8D/d4c3o",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/RZAtDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Neve negra",
+        "authors": [
+          "Santiago Nazarian"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2017-07-28",
+        "description": "O novo romance de uma das vozes mais originais da ficção brasileira contemporânea. Na noite mais fria do ano, na cidade mais fria do Brasil, um pai de família volta para casa. Pintor de sucesso, passa boa parte de seu tempo em feiras e exposições no exterior. E na sua cidade natal, na Serra Catarinense, se depara com o inesperado. Enquanto a neve cai lá fora, sua família dorme. Mas quando seu filho de sete anos desperta é que começa um pesadelo que acabará com o aconchego do lar. Neste habilidoso misto de terror psicológico e drama familiar, o leitor se depara com paranoias e dúvidas ancestrais da paternidade. É também um raro registro da neve no Brasil, num romance no qual questões existenciais se mesclam com o humor negro de que só Nazarian é capaz.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543810171"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8543810175"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 185,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=RZAtDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=RZAtDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=RZAtDwAAQBAJ&dq=intitle:Neve+negra+inauthor:Santiago+Nazarian&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=RZAtDwAAQBAJ&dq=intitle:Neve+negra+inauthor:Santiago+Nazarian&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Neve_negra.html?hl=&id=RZAtDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=RZAtDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Neste habilidoso misto de terror psicológico e drama familiar, o leitor se depara com paranoias e dúvidas ancestrais da paternidade. É também um raro registro da neve no Brasil, num romance no qual questões existenciais se mesclam com ..."
+      }
+    }
+  ]
+}

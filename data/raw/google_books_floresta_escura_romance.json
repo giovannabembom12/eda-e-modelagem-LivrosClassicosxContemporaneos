@@ -1,0 +1,80 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "FiNHDwAAQBAJ",
+      "etag": "IsVytSPSknI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FiNHDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Floresta escura",
+        "subtitle": "Romance",
+        "authors": [
+          "Nicole Krauss"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2018-02-19",
+        "description": "Um romance belo e original sobre transformação pessoal que entrelaça as histórias de dois indivíduos — uma escritora e um advogado — que não aparentam ter muito em comum. Jules Epstein desapareceu, não deixando nada além de um apartamento simplório e uma pasta com seu monograma abandonada no deserto de Israel. Sua família perplexa sabe apenas que ele foi aos poucos de desvencilhando dos laços, da advocacia e dos bens que levara toda uma vida para conquistar. Com o pouco que restou de seu patrimônio e um plano nebuloso, ele parte para o hotel Hilton de Tel Aviv. Enquanto isso, Nicole, uma romancista nova-iorquina como Epstein, deixa o marido e os filhos no Brooklyn e faz check-in no mesmo hotel, esperando que a vista da piscina em que ela costumava nadar na infância cure seu bloqueio criativo. Mas quando um suposto professor aposentado de literatura a recruta para um projeto sobre Kafka, ela se vê envolta num mistério que irá transformá-la de modo nunca antes imaginado. Pleno de vida e humor, este é um romance profundo sobre metamorfose e realização pessoal — sobre dois personagens que procuram seu eu verdadeiro a uma distância enorme de suas vidas comuns. \"Um romance brilhante. Tem toda a minha admiração.\" — Philip Roth",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788554510664"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8554510666"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 244,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.5.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=FiNHDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=FiNHDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=FiNHDwAAQBAJ&dq=intitle:Floresta+escura+%E2%80%94+Romance+inauthor:Nicole+Krauss%3B+Sara+Grunhagen&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=FiNHDwAAQBAJ&dq=intitle:Floresta+escura+%E2%80%94+Romance+inauthor:Nicole+Krauss%3B+Sara+Grunhagen&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Floresta_escura.html?hl=&id=FiNHDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FiNHDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Enquanto isso, Nicole, uma romancista nova-iorquina como Epstein, deixa o marido e os filhos no Brooklyn e faz check-in no mesmo hotel, esperando que a vista da piscina em que ela costumava nadar na infância cure seu bloqueio criativo."
+      }
+    }
+  ]
+}

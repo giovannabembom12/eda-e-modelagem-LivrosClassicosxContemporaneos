@@ -1,0 +1,68 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "BSUIywAACAAJ",
+      "etag": "TxTsrG8pmRg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/BSUIywAACAAJ",
+      "volumeInfo": {
+        "title": "Redemptoris",
+        "subtitle": "A Saga Do Cristo Desaparecido",
+        "authors": [
+          "Carlos Eduardo Novaes"
+        ],
+        "publishedDate": "2011-01-01",
+        "description": "Uma notícia bombástica pega de surpresa a população do Rio de Janeiro - o Cristo Redentor, uma das novas sete maravilhas do mundo, desapareceu do alto do Corcovado. A notícia rapidamente se espalha, e a mente criativa do carioca logo cria inúmeras versões diferentes para o acontecimento, de milagre até extraterrestres.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8501096164"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501096166"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 351,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=BSUIywAACAAJ&dq=intitle:Redemptoris:+A+saga+da+Cristo+desaparecido+inauthor:Carlos+Eduardo&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=BSUIywAACAAJ&dq=intitle:Redemptoris:+A+saga+da+Cristo+desaparecido+inauthor:Carlos+Eduardo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Redemptoris.html?hl=&id=BSUIywAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=BSUIywAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em Redemptoris, ele estréia no romance, mas sem perder a veia irônica que o consagrou nos escritos curtos.Neste ambicioso romance — misto de crônica social e novela policial —, ele cria uma divertida trama sobre uma situação tão ..."
+      }
+    }
+  ]
+}

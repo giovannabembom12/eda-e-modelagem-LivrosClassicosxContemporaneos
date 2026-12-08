@@ -1,0 +1,819 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 12,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "iJUvMwEACAAJ",
+      "etag": "/J3Qx8o1hhA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/iJUvMwEACAAJ",
+      "volumeInfo": {
+        "title": "Minha Vida de Menina. The Diary of Helena Morley. Translated ... by Elizabeth Bishop",
+        "authors": [
+          "Helena MORLEY (pseud. [i.e. Alice Brant.])",
+          "Elizabeth Bishop"
+        ],
+        "publishedDate": "1958",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:562304439"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 281,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=iJUvMwEACAAJ&dq=intitle:Minha+vida+de+menina+inauthor:Helena+Morley&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=iJUvMwEACAAJ&dq=intitle:Minha+vida+de+menina+inauthor:Helena+Morley&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Minha_Vida_de_Menina_The_Diary_of_Helena.html?hl=&id=iJUvMwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=iJUvMwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "R1KY0QEACAAJ",
+      "etag": "XgnkWIo9opE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/R1KY0QEACAAJ",
+      "volumeInfo": {
+        "title": "Minha vida de menina",
+        "subtitle": "Helena Morley [d.i. Alice Brant] ; Cadernos de uma menina provinciana nos fins du séc. 19",
+        "authors": [
+          "Helena Morley"
+        ],
+        "publishedDate": "1958",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1532554811"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=R1KY0QEACAAJ&dq=intitle:Minha+vida+de+menina+inauthor:Helena+Morley&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=R1KY0QEACAAJ&dq=intitle:Minha+vida+de+menina+inauthor:Helena+Morley&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Minha_vida_de_menina.html?hl=&id=R1KY0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=R1KY0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ucb8MgEACAAJ",
+      "etag": "0obemv3kIjo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ucb8MgEACAAJ",
+      "volumeInfo": {
+        "title": "Minha vida de menina ... Diário de Helena Morley. (12.a edição.).",
+        "authors": [
+          "Helena MORLEY (pseud. [i.e. Alice Brant.])"
+        ],
+        "publishedDate": "1973",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:562304425"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 271,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=ucb8MgEACAAJ&dq=intitle:Minha+vida+de+menina+inauthor:Helena+Morley&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ucb8MgEACAAJ&dq=intitle:Minha+vida+de+menina+inauthor:Helena+Morley&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Minha_vida_de_menina_Di%C3%A1rio_de_Helena_M.html?hl=&id=ucb8MgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ucb8MgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_o6eDAAAQBAJ",
+      "etag": "JUEjYi77q+8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_o6eDAAAQBAJ",
+      "volumeInfo": {
+        "title": "Minha vida de menina",
+        "authors": [
+          "Helena Morley"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2016-06-08",
+        "description": "O diário de uma menina esperta descortina um painel sobre as transformações que aconteceram no Brasil na passagem para o século XX. Uma prosa deliciosa e cativante. Leitura obrigatória do vestibular da Fuvest. Aclamado por escritores como Carlos Drummond de Andrade e João Guimarães Rosa, \"Minha vida de menina\" é o diário de uma garota de província do final do século XIX. Publicado pela primeira vez em 1942, antecipa a voga das histórias do cotidiano e dos relatos confessionais de adolescentes ao traçar um retrato vivo e bem-humorado da vida em Diamantina entre 1893 e 1895. A pequena Helena Morley (pseudônimo de Alice Dayrell Caldeira Brant) compõe um painel multicolorido, desabusado e quase sempre inconformista do Brasil. De lambuja, o leitor é apresentado às inquietações típicas de uma adolescente espevitada e esperta às vésperas de um novo século.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543806303"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8543806305"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 248,
+        "printType": "BOOK",
+        "categories": [
+          "Biography & Autobiography"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.3.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=_o6eDAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=_o6eDAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=_o6eDAAAQBAJ&printsec=frontcover&dq=intitle:Minha+vida+de+menina+inauthor:Helena+Morley&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=_o6eDAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=_o6eDAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.61,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=_o6eDAAAQBAJ&rdid=book-_o6eDAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4610000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Minha_vida_de_menina-sample-epub.acsm?id=_o6eDAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Minha_vida_de_menina-sample-pdf.acsm?id=_o6eDAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_o6eDAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A pequena Helena Morley (pseudônimo de Alice Dayrell Caldeira Brant) compõe um painel multicolorido, desabusado e quase sempre inconformista do Brasil."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_o6eDAAAQBAJ",
+      "etag": "XZ4jVjAH8ks",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_o6eDAAAQBAJ",
+      "volumeInfo": {
+        "title": "Minha vida de menina",
+        "authors": [
+          "Helena Morley"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2016-06-08",
+        "description": "O diário de uma menina esperta descortina um painel sobre as transformações que aconteceram no Brasil na passagem para o século XX. Uma prosa deliciosa e cativante. Leitura obrigatória do vestibular da Fuvest. Aclamado por escritores como Carlos Drummond de Andrade e João Guimarães Rosa, \"Minha vida de menina\" é o diário de uma garota de província do final do século XIX. Publicado pela primeira vez em 1942, antecipa a voga das histórias do cotidiano e dos relatos confessionais de adolescentes ao traçar um retrato vivo e bem-humorado da vida em Diamantina entre 1893 e 1895. A pequena Helena Morley (pseudônimo de Alice Dayrell Caldeira Brant) compõe um painel multicolorido, desabusado e quase sempre inconformista do Brasil. De lambuja, o leitor é apresentado às inquietações típicas de uma adolescente espevitada e esperta às vésperas de um novo século.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788543806303"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8543806305"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 248,
+        "printType": "BOOK",
+        "categories": [
+          "Biography & Autobiography"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.3.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=_o6eDAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=_o6eDAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=_o6eDAAAQBAJ&pg=PT2&dq=intitle:Minha+vida+de+menina+inauthor:Helena+Morley&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=_o6eDAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=_o6eDAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.61,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=_o6eDAAAQBAJ&rdid=book-_o6eDAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4610000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Minha_vida_de_menina-sample-epub.acsm?id=_o6eDAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Minha_vida_de_menina-sample-pdf.acsm?id=_o6eDAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_o6eDAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Helena \u003cb\u003eMorley\u003c/b\u003e. SUMARIO INTRODUÇÃO “ Livro que nasceu clássico &quot; — Alexandre Eulálio NOTA À 1a EDIÇÃO MINHA \u003cb\u003eVIDA DE MENINA\u003c/b\u003e — Diário de Helena \u003cb\u003eMorley\u003c/b\u003e 1893 1894 1895 Sobre a autora LIVRO QUE NASCEU CLASSICO Alexandre Eulálio Minha \u003cb\u003evida de\u003c/b\u003e&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "VuGREQAAQBAJ",
+      "etag": "v7WIVH4E3Jc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/VuGREQAAQBAJ",
+      "volumeInfo": {
+        "title": "The Diary of \"Helena Morley\"",
+        "authors": [
+          "Helena Morley"
+        ],
+        "publisher": "Hauraki Publishing",
+        "publishedDate": "2016-10-27",
+        "description": "Originally published in 1942 under the title Minha Vida de Menina—Portuguese meaning \"My Life as a Little Girl or \"Young Girl\"—this book is a diary that was kept by the author, Helena Morley (pseudonym of Alice Dayrell Caldeira Brant), when she was between the ages of twelve and fifteen (1893-1895), and living in Diamantina, a small diamond mining town in southeastern Brazil. The little girl describes her homework, her love of parades and dresses, her father who could scarcely make a living in the mines, and her most beloved grandmother. The diary was admired by French Novelist Georges Bernanos, and in 1957, award-winning American poet and writer Elizabeth Bishop, then resident in Brazil, translated it into English as The Diary of Helena Morley. \"The more I read the book [Minha Vida de Menina ]the better I liked it. The scenes and events it described were odd, remote, and long ago, and yet fresh, sad, funny, and eternally true. The longer I stayed on in Brazil the more Brazilian the book seemed, yet much of it could have happened in any small provincial town or village, and at almost any period of history—at least before the arrival of the automobile and the moving-picture theatre.\"—Elizabeth Bishop",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781787202351"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1787202356"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 462,
+        "printType": "BOOK",
+        "categories": [
+          "Travel"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=VuGREQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=VuGREQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=VuGREQAAQBAJ&printsec=frontcover&dq=intitle:Minha+vida+de+menina+inauthor:Helena+Morley&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=VuGREQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=VuGREQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=VuGREQAAQBAJ&rdid=book-VuGREQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/The_Diary_of_Helena_Morley-sample-epub.acsm?id=VuGREQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/The_Diary_of_Helena_Morley-sample-pdf.acsm?id=VuGREQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=VuGREQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;The more I read the book [Minha Vida de Menina ]the better I liked it. The scenes and events it described were odd, remote, and long ago, and yet fresh, sad, funny, and eternally true."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "9lhxQwAACAAJ",
+      "etag": "tAAqOGIoOw0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9lhxQwAACAAJ",
+      "volumeInfo": {
+        "title": "Minha vida de menina",
+        "authors": [
+          "Helena Morley (pseud.)"
+        ],
+        "publishedDate": "1959",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:460503275"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 367,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=9lhxQwAACAAJ&dq=intitle:Minha+vida+de+menina+inauthor:Helena+Morley&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=9lhxQwAACAAJ&dq=intitle:Minha+vida+de+menina+inauthor:Helena+Morley&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Minha_vida_de_menina.html?hl=&id=9lhxQwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9lhxQwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "uAuKngEACAAJ",
+      "etag": "kXEaxNDbujs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/uAuKngEACAAJ",
+      "volumeInfo": {
+        "title": "Minha vida de menina",
+        "subtitle": "cadernos de uma menina provinciana nos fins do século XIX.",
+        "authors": [
+          "Helena Morley"
+        ],
+        "publishedDate": "1969",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:2848323"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 271,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=uAuKngEACAAJ&dq=intitle:Minha+vida+de+menina+inauthor:Helena+Morley&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=uAuKngEACAAJ&dq=intitle:Minha+vida+de+menina+inauthor:Helena+Morley&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Minha_vida_de_menina.html?hl=&id=uAuKngEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=uAuKngEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "VhYTAQAAIAAJ",
+      "etag": "heKghQ5yl3M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/VhYTAQAAIAAJ",
+      "volumeInfo": {
+        "title": "The Diary of \"Helena Morley\"",
+        "authors": [
+          "Helena Morley"
+        ],
+        "publisher": "Viking Press",
+        "publishedDate": "1977",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105001990899"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 324,
+        "printType": "BOOK",
+        "categories": [
+          "Biography & Autobiography"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=VhYTAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=VhYTAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=VhYTAQAAIAAJ&q=intitle:Minha+vida+de+menina+inauthor:Helena+Morley&dq=intitle:Minha+vida+de+menina+inauthor:Helena+Morley&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=VhYTAQAAIAAJ&dq=intitle:Minha+vida+de+menina+inauthor:Helena+Morley&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Diary_of_Helena_Morley.html?hl=&id=VhYTAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=VhYTAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "AJ4LAAAAYAAJ",
+      "etag": "yxycrJV8jX0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/AJ4LAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Minha vida de menina",
+        "subtitle": "cadernos de uma menina provinciana nos fins do século XIX; diário",
+        "authors": [
+          "Helena Morley"
+        ],
+        "publishedDate": "1973",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173028050054"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 304,
+        "printType": "BOOK",
+        "categories": [
+          "Diamantina (Minas Gerais, Brazil)"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.9.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=AJ4LAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=AJ4LAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=AJ4LAAAAYAAJ&q=intitle:Minha+vida+de+menina+inauthor:Helena+Morley&dq=intitle:Minha+vida+de+menina+inauthor:Helena+Morley&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=AJ4LAAAAYAAJ&dq=intitle:Minha+vida+de+menina+inauthor:Helena+Morley&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Minha_vida_de_menina.html?hl=&id=AJ4LAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=AJ4LAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "MQwAmgEACAAJ",
+      "etag": "LiirgpF2ZQw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/MQwAmgEACAAJ",
+      "volumeInfo": {
+        "title": "Minha Vida de Menina",
+        "subtitle": "Cadernos de Uma Menina Provinciana Nos Fins Do Seculo XIX, Diario",
+        "authors": [
+          "Helena Morley"
+        ],
+        "publishedDate": "1977",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:220161053"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 271,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=MQwAmgEACAAJ&dq=intitle:Minha+vida+de+menina+inauthor:Helena+Morley&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=MQwAmgEACAAJ&dq=intitle:Minha+vida+de+menina+inauthor:Helena+Morley&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Minha_Vida_de_Menina.html?hl=&id=MQwAmgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=MQwAmgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "EuE3SAAACAAJ",
+      "etag": "iBp6MYcdDEk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/EuE3SAAACAAJ",
+      "volumeInfo": {
+        "title": "Minha vida de menina",
+        "subtitle": "cadernos de uma menina provinciana nos fins do século XIX",
+        "authors": [
+          "Helena Morley"
+        ],
+        "publishedDate": "1994",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8503002876"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788503002875"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 271,
+        "printType": "BOOK",
+        "categories": [
+          "Diamantina (Minas Gerais, Brazil)"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=EuE3SAAACAAJ&dq=intitle:Minha+vida+de+menina+inauthor:Helena+Morley&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=EuE3SAAACAAJ&dq=intitle:Minha+vida+de+menina+inauthor:Helena+Morley&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Minha_vida_de_menina.html?hl=&id=EuE3SAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=EuE3SAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

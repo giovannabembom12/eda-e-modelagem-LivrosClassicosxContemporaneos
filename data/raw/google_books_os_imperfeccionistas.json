@@ -1,0 +1,68 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "BytQuAAACAAJ",
+      "etag": "dFnRPRA74pM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/BytQuAAACAAJ",
+      "volumeInfo": {
+        "title": "Os imperfeccionistas",
+        "authors": [
+          "Tom Rachman",
+          "Flávia Carneiro Anderson"
+        ],
+        "publishedDate": "2011",
+        "description": "'Os imperfeccionistas' narra a cada capítulo a história de um personagem envolvido com um jornal internacional sediado em Roma, o fator que une todas essas pessoas. E, ao final de cada história, é mostrada uma parte da trajetória do próprio jornal, já em decadência.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8501090379"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501090379"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 380,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=BytQuAAACAAJ&dq=intitle:Os+imperfeccionistas+inauthor:Tom+Rachman&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=BytQuAAACAAJ&dq=intitle:Os+imperfeccionistas+inauthor:Tom+Rachman&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Os_imperfeccionistas.html?hl=&id=BytQuAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=BytQuAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "One of most acclaimed books of the year, Tom Rachman&#39;s debut novel follows the topsy-turvy private lives of the reporters and editors of an English-language newspaper in Rome."
+      }
+    }
+  ]
+}

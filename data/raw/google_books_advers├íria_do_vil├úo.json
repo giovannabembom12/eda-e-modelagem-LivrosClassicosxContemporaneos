@@ -1,0 +1,324 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 5,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "_xVp0QEACAAJ",
+      "etag": "MWK0D57F02s",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_xVp0QEACAAJ",
+      "volumeInfo": {
+        "title": "Apprentice to the Villain",
+        "authors": [
+          "Hannah Nicole Maehrer"
+        ],
+        "publisher": "Calix",
+        "publishedDate": "2025-06-04",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "2080441531"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9782080441539"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=_xVp0QEACAAJ&dq=intitle:Advers%C3%A1ria+do+Vil%C3%A3o+inauthor:Maehrer+Hannah+Nicole&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=_xVp0QEACAAJ&dq=intitle:Advers%C3%A1ria+do+Vil%C3%A3o+inauthor:Maehrer+Hannah+Nicole&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Apprentice_to_the_Villain.html?hl=&id=_xVp0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_xVp0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "boEQ0QEACAAJ",
+      "etag": "hT4bWI2xo5Y",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/boEQ0QEACAAJ",
+      "volumeInfo": {
+        "title": "Assistant to the Villain",
+        "authors": [
+          "Hannah Nicole Maehrer"
+        ],
+        "publishedDate": "2024-01-20",
+        "description": "The Bookish Box Exclusive Luxe Edition of Assistant to the Villain by Hannah Nicole Maehrer Exclusive Luxe Edition details: Signed by the Author Hard Case Artwork by @doomandbloomstudios Exclusive Slip Case Artwork by @doomandbloomstudios Edges Artwork by @doomandbloomstudios Character Illustrative Endpapers Artwork by @ramifonverg Bonus Scene Exclusive to the Bookish Box Edition",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798897120253"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=boEQ0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=boEQ0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=boEQ0QEACAAJ&dq=intitle:Advers%C3%A1ria+do+Vil%C3%A3o+inauthor:Maehrer+Hannah+Nicole&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=boEQ0QEACAAJ&dq=intitle:Advers%C3%A1ria+do+Vil%C3%A3o+inauthor:Maehrer+Hannah+Nicole&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Assistant_to_the_Villain.html?hl=&id=boEQ0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=boEQ0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The Bookish Box Exclusive Luxe Edition of Assistant to the Villain by Hannah Nicole Maehrer Exclusive Luxe Edition details: Signed by the Author Hard Case Artwork by @doomandbloomstudios Exclusive Slip Case Artwork by @doomandbloomstudios ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Twj_0QEACAAJ",
+      "etag": "R2xuyuzoBw0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Twj_0QEACAAJ",
+      "volumeInfo": {
+        "title": "Accomplice to the Villain",
+        "authors": [
+          "Hannah Nicole Maehrer"
+        ],
+        "publisher": "Calix",
+        "publishedDate": "2026-04-22",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "2080146548"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9782080146540"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=Twj_0QEACAAJ&dq=intitle:Advers%C3%A1ria+do+Vil%C3%A3o+inauthor:Maehrer+Hannah+Nicole&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Twj_0QEACAAJ&dq=intitle:Advers%C3%A1ria+do+Vil%C3%A3o+inauthor:Maehrer+Hannah+Nicole&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Accomplice_to_the_Villain.html?hl=&id=Twj_0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Twj_0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "SCHl0AEACAAJ",
+      "etag": "B8kuZzyZr5s",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/SCHl0AEACAAJ",
+      "volumeInfo": {
+        "title": "Assistant To The Villain Tome 1 . Edition collector",
+        "authors": [
+          "Hannah Nicole Maehrer"
+        ],
+        "publisher": "Calix",
+        "publishedDate": "2024-09-18",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "2080440012"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9782080440013"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=SCHl0AEACAAJ&dq=intitle:Advers%C3%A1ria+do+Vil%C3%A3o+inauthor:Maehrer+Hannah+Nicole&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=SCHl0AEACAAJ&dq=intitle:Advers%C3%A1ria+do+Vil%C3%A3o+inauthor:Maehrer+Hannah+Nicole&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Assistant_To_The_Villain_Tome_1_Edition.html?hl=&id=SCHl0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=SCHl0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "2Krm0AEACAAJ",
+      "etag": "jMfRpJdtLB4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2Krm0AEACAAJ",
+      "volumeInfo": {
+        "title": "Assistant and the Villain Series Collection Books, Set of 2 Books. Assistant to the Villain, Apprentice to the Villain",
+        "authors": [
+          "Hannah Nicole Maehrer"
+        ],
+        "publishedDate": "2024-08-06",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1637994990"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781637994993"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=2Krm0AEACAAJ&dq=intitle:Advers%C3%A1ria+do+Vil%C3%A3o+inauthor:Maehrer+Hannah+Nicole&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=2Krm0AEACAAJ&dq=intitle:Advers%C3%A1ria+do+Vil%C3%A3o+inauthor:Maehrer+Hannah+Nicole&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Assistant_and_the_Villain_Series_Collect.html?hl=&id=2Krm0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2Krm0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

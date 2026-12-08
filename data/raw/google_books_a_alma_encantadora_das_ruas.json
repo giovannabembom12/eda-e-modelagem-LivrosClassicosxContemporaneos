@@ -1,0 +1,1401 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "CyUsQwAACAAJ",
+      "etag": "wGkqIQ5uulY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/CyUsQwAACAAJ",
+      "volumeInfo": {
+        "title": "João do Rio. A Alma encantadora das ruas. Nova edição",
+        "authors": [
+          "João do Rio"
+        ],
+        "publishedDate": "1910",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:457962427"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 320,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=CyUsQwAACAAJ&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=CyUsQwAACAAJ&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Jo%C3%A3o_do_Rio_A_Alma_encantadora_das_ruas.html?hl=&id=CyUsQwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=CyUsQwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "re8IEQAAQBAJ",
+      "etag": "Wc3F06USgRQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/re8IEQAAQBAJ",
+      "volumeInfo": {
+        "title": "A ALMA ENCANTADORA",
+        "subtitle": "Explorações Urbanas e Sociais nas Ruas do Rio de Janeiro",
+        "authors": [
+          "Joao do Rio"
+        ],
+        "publisher": "BoD - Books on Demand",
+        "publishedDate": "2024-05-17",
+        "description": "\"A Alma Encantadora das Ruas\" é uma obra seminal de João do Rio que mergulha nas complexidades e nuances da vida urbana no Rio de Janeiro do início do século XX. Publicado originalmente em 1908, o livro é uma coleção de crônicas que exploram a vida cotidiana das ruas, revelando a diversidade social e cultural da cidade. João do Rio, com seu olhar aguçado e sensibilidade literária, captura a essência das ruas através de uma série de ensaios que abordam desde as pequenas profissões e os músicos ambulantes até os aspectos mais sombrios da miséria urbana, como a fome e a criminalidade. A obra é dividida em seções que tratam de diferentes aspectos da vida urbana: \"A Rua\", \"Três Aspectos da Miséria\", \"Onde Às Vezes Termina a Rua\" e \"A Musa das Ruas\". Cada seção oferece uma visão única sobre a interação humana e a dinâmica social que definem a vida nas ruas. João do Rio não apenas documenta, mas também interpreta e critica a sociedade carioca, oferecendo uma reflexão profunda sobre as desigualdades e as esperanças que permeiam a cidade. Através de sua escrita, ele transforma as ruas em um palco vibrante onde a vida se desenrola em toda a sua complexidade e beleza.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9791041946846"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 148,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.1.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=re8IEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=re8IEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=re8IEQAAQBAJ&printsec=frontcover&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=re8IEQAAQBAJ&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_ALMA_ENCANTADORA.html?hl=&id=re8IEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_ALMA_ENCANTADORA-sample-pdf.acsm?id=re8IEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=re8IEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;A Alma Encantadora das Ruas&quot; é uma obra seminal de João do Rio que mergulha nas complexidades e nuances da vida urbana no Rio de Janeiro do início do século XX. Publicado originalmente em 1908, o livro é uma coleção de crônicas que ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7o5cAAAAQBAJ",
+      "etag": "6UQioLIZnwE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7o5cAAAAQBAJ",
+      "volumeInfo": {
+        "title": "A Alma Encantadora das Ruas",
+        "authors": [
+          "João do Rio"
+        ],
+        "publisher": "Google, Inc.",
+        "publishedDate": "2013-07-28",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 289,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.full.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=7o5cAAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=7o5cAAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=7o5cAAAAQBAJ&printsec=frontcover&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=7o5cAAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=7o5cAAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=7o5cAAAAQBAJ&rdid=book-7o5cAAAAQBAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "downloadLink": "http://books.google.com/books/download/A_Alma_Encantadora_das_Ruas.epub?id=7o5cAAAAQBAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "downloadLink": "http://books.google.com/books/download/A_Alma_Encantadora_das_Ruas.pdf?id=7o5cAAAAQBAJ&hl=&output=pdf&sig=ACfU3U1-kdBOLfRIoUJoSfbHp_KbiXYXqA&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7o5cAAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "LwLw0AEACAAJ",
+      "etag": "TyXlq0DpMSo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/LwLw0AEACAAJ",
+      "volumeInfo": {
+        "title": "A alma encantadora das ruas",
+        "authors": [
+          "João do Rio"
+        ],
+        "publishedDate": "2024-10-11",
+        "description": "Um dos maiores e mais espontâneos observadores da crônica do cotidiano, João do Rio, autor homenageado da Flip 2024, é publicado pela primeira vez na Antofágica pela Nano, nossa coleção de livros de bolso. Na passagem do século XIX ao XX, o Rio de Janeiro era palco de importantes mudanças: à época capital federal, a cidade vivia uma efervescência econômica, urbana e cultural que não passava batida aos olhos de João do Rio. Em A alma encantadora das ruas, sua obra-prima, o autor mergulha no cotidiano da cidade e compõe com maestria um verdadeiro mosaico de um espaço marcado por alegrias e contradições. Reunião de crônicas publicadas entre 1904 e 1907, A alma encantadora das ruas é mais que o resultado da observação atenta de um jornalista: transformada em registro histórico, é uma celebração à cidade e aos seus personagens em sua forma mais autêntica. Com encanto e honestidade, João do Rio transforma as ruas em palco onde se encontram o moderno e a tradição, todas as contradições que compõem as grandes cidades e a grande literatura. Em formato de bolso, com estabelecimento de texto coordenado pela pesquisadora Lucía González (UERJ/FAPERJ) e capa de Giovanna Cianelli, a Antofágica publica sua edição de um dos maiores clássicos da crônica brasileira. Ao fazer a leitura do QR Code nas páginas finais o leitor ganha acesso aos textos extras da edição. Na apresentação, a escritora e crítica literária Mateus Baldi faz uma leitura sobre a contemporaneidade de João do Rio. Nos posfácios, a escritora e jornalista Gaía Passarelli (Tá todo mundo tentando: histórias para ler na cidade, 2024) escreve um ensaio sobre a relação entre blog, newsletter e crônica. Henrique Rodrigues, escritor, curador literário e doutor em Letras, escreve uma análise sobre a presença do humor nas crônicas.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6580210680"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786580210688"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=LwLw0AEACAAJ&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=LwLw0AEACAAJ&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_alma_encantadora_das_ruas.html?hl=&id=LwLw0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=LwLw0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em A alma encantadora das ruas, sua obra-prima, o autor mergulha no cotidiano da cidade e compõe com maestria um verdadeiro mosaico de um espaço marcado por alegrias e contradições."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "p4MoEQAAQBAJ",
+      "etag": "z5ejXz3DQUo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/p4MoEQAAQBAJ",
+      "volumeInfo": {
+        "title": "A alma encantadora das ruas",
+        "subtitle": "coleção de bolso",
+        "authors": [
+          "João do Rio"
+        ],
+        "publisher": "Antofágica",
+        "publishedDate": "2024-10-09",
+        "description": "Um dos maiores e mais espontâneos observadores da crônica do cotidiano, João do Rio, autor homenageado da Flip 2024, é publicado pela primeira vez na Antofágica pela Nano, nossa coleção de livros de bolso. Na passagem do século XIX ao XX, o Rio de Janeiro era palco de importantes mudanças: à época capital federal, a cidade vivia uma efervescência econômica, urbana e cultural que não passava batida aos olhos de João do Rio. Em A alma encantadora das ruas, sua obra-prima, o autor mergulha no cotidiano da cidade e compõe com maestria um verdadeiro mosaico de um espaço marcado por alegrias e contradições. Reunião de crônicas publicadas entre 1904 e 1907, A alma encantadora das ruas é mais que o resultado da observação atenta de um jornalista: transformada em registro histórico, é uma celebração à cidade e aos seus personagens em sua forma mais autêntica. Com encanto e honestidade, João do Rio transforma as ruas em palco onde se encontram o moderno e a tradição, todas as contradições que compõem as grandes cidades e a grande literatura. Em formato de bolso, com estabelecimento de texto coordenado pela pesquisadora Lucía González (UERJ/FAPERJ) e capa de Giovanna Cianelli, a Antofágica publica sua edição de um dos maiores clássicos da crônica brasileira. Ao fazer a leitura do QR Code nas páginas finais o leitor ganha acesso aos textos extras da edição. Na apresentação, a escritora e crítica literária Mateus Baldi faz uma leitura sobre a contemporaneidade de João do Rio. Nos posfácios, a escritora e jornalista Gaía Passarelli (Tá todo mundo tentando: histórias para ler na cidade, 2024) escreve um ensaio sobre a relação entre blog, newsletter e crônica. Henrique Rodrigues, escritor, curador literário e doutor em Letras, escreve uma análise sobre a presença do humor nas crônicas.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786580210695"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6580210699"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 299,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=p4MoEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=p4MoEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=p4MoEQAAQBAJ&printsec=frontcover&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=p4MoEQAAQBAJ&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_alma_encantadora_das_ruas.html?hl=&id=p4MoEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_alma_encantadora_das_ruas-sample-epub.acsm?id=p4MoEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_alma_encantadora_das_ruas-sample-pdf.acsm?id=p4MoEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=p4MoEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em A alma encantadora das ruas, sua obra-prima, o autor mergulha no cotidiano da cidade e compõe com maestria um verdadeiro mosaico de um espaço marcado por alegrias e contradições."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vGsPEQAAQBAJ",
+      "etag": "zJGOxh4oKX8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vGsPEQAAQBAJ",
+      "volumeInfo": {
+        "title": "A alma encantadora das ruas",
+        "subtitle": "Crônicas",
+        "authors": [
+          "João do Rio"
+        ],
+        "publisher": "Companhia de Bolso",
+        "publishedDate": "2024-06-19",
+        "description": "O \"irmão\" carioca de Baudelaire flana pelas ruas do Rio e mostra cenas da Belle Époque à brasileira: o contraste entre o glamour dos salões da sociedade e a brutal marginalização da \"plebe ignara\". João do Rio (1881-1921, pseudônimo de Paulo Barreto) fez da crônica jornalística uma janela através da qual contemplava as glórias e as misérias do Brasil republicano. Em A alma encantadora das ruas, reunião de textos publicados na imprensa carioca entre 1904 e 1907, ele percorre as ruas do Rio de Janeiro para reter a \"cosmópolis num caleidoscópio\". A cidade vivia um processo de transformação acelerada, passando de corte modorrenta a ambiciosa capital federal. Ela será o palco das perambulações de João do Rio, o dândi para quem o hábito de flanar definia um modo de ser e um estilo de vida. João do Rio saturava seus textos de reminiscências decadentistas, mas o olhar que fixava no presente era o de um observador que se abria para os tempos modernos. * Leitura obrigatória do vestibular da UFSC.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786554250221"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6554250220"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 260,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=vGsPEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=vGsPEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=vGsPEQAAQBAJ&printsec=frontcover&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=vGsPEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=vGsPEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.61,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=vGsPEQAAQBAJ&rdid=book-vGsPEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4610000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_alma_encantadora_das_ruas-sample-epub.acsm?id=vGsPEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_alma_encantadora_das_ruas-sample-pdf.acsm?id=vGsPEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vGsPEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em A alma encantadora das ruas, reunião de textos publicados na imprensa carioca entre 1904 e 1907, ele percorre as ruas do Rio de Janeiro para reter a &quot;cosmópolis num caleidoscópio&quot;."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "0ROTGwAACAAJ",
+      "etag": "dqfnoJIychk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0ROTGwAACAAJ",
+      "volumeInfo": {
+        "title": "A alma encantadora da rua",
+        "authors": [
+          "João do Rio"
+        ],
+        "publishedDate": "1951",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "LCCN:88195217"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 244,
+        "printType": "BOOK",
+        "categories": [
+          "Rio de Janeiro (Brazil)"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=0ROTGwAACAAJ&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=0ROTGwAACAAJ&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_alma_encantadora_da_rua.html?hl=&id=0ROTGwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0ROTGwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "galIAQAAQBAJ",
+      "etag": "bflehndUMzw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/galIAQAAQBAJ",
+      "volumeInfo": {
+        "title": "A Alma Encantadora das Ruas",
+        "subtitle": "Clássicos Hiperliteratura Livro 12",
+        "authors": [
+          "João do Rio"
+        ],
+        "publisher": "Obliq ",
+        "publishedDate": "2013-10-10",
+        "description": "A Alma Encantadora das Ruas, assim intitulado devido à paixão de João do Rio pela Cidade Maravilhosa, é o terceiro e um dos mais conhecidos livros do autor. Publicado em 1908, tornou-se rapidamente um sucesso de vendas.",
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 263,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=galIAQAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=galIAQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=galIAQAAQBAJ&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=galIAQAAQBAJ&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_Alma_Encantadora_das_Ruas.html?hl=&id=galIAQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=galIAQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A Alma Encantadora das Ruas, assim intitulado devido à paixão de João do Rio pela Cidade Maravilhosa, é o terceiro e um dos mais conhecidos livros do autor. Publicado em 1908, tornou-se rapidamente um sucesso de vendas."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vGsPEQAAQBAJ",
+      "etag": "nDlsL1N02go",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vGsPEQAAQBAJ",
+      "volumeInfo": {
+        "title": "A alma encantadora das ruas",
+        "subtitle": "Crônicas",
+        "authors": [
+          "João do Rio"
+        ],
+        "publisher": "Companhia de Bolso",
+        "publishedDate": "2024-06-19",
+        "description": "O \"irmão\" carioca de Baudelaire flana pelas ruas do Rio e mostra cenas da Belle Époque à brasileira: o contraste entre o glamour dos salões da sociedade e a brutal marginalização da \"plebe ignara\". João do Rio (1881-1921, pseudônimo de Paulo Barreto) fez da crônica jornalística uma janela através da qual contemplava as glórias e as misérias do Brasil republicano. Em A alma encantadora das ruas, reunião de textos publicados na imprensa carioca entre 1904 e 1907, ele percorre as ruas do Rio de Janeiro para reter a \"cosmópolis num caleidoscópio\". A cidade vivia um processo de transformação acelerada, passando de corte modorrenta a ambiciosa capital federal. Ela será o palco das perambulações de João do Rio, o dândi para quem o hábito de flanar definia um modo de ser e um estilo de vida. João do Rio saturava seus textos de reminiscências decadentistas, mas o olhar que fixava no presente era o de um observador que se abria para os tempos modernos. * Leitura obrigatória do vestibular da UFSC.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786554250221"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6554250220"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 260,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=vGsPEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=vGsPEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=vGsPEQAAQBAJ&pg=PA18&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&cd=9&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=vGsPEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=vGsPEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.61,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=vGsPEQAAQBAJ&rdid=book-vGsPEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4610000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_alma_encantadora_das_ruas-sample-epub.acsm?id=vGsPEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_alma_encantadora_das_ruas-sample-pdf.acsm?id=vGsPEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vGsPEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eRio\u003c/b\u003e , pe- riódico de José do Patrocínio , sobre , entre outros assuntos , o naturalismo , Thérèse Raquin de Zola , Dumas Filho e A balada do enforcado de Wilde , na versão de Elysio de Carvalho . &quot; Impo- tência &quot; , o primeiro conto&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Yy8mEQAAQBAJ",
+      "etag": "+B/M1qYDBLQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Yy8mEQAAQBAJ",
+      "volumeInfo": {
+        "title": "A alma encantadora das ruas",
+        "subtitle": "Edição comentada por Luiz Antonio Simas",
+        "authors": [
+          "João do Rio",
+          "Luiz Antonio Simas"
+        ],
+        "publisher": "José Olympio",
+        "publishedDate": "2024-10-28",
+        "description": "Luiz Antonio Simas, convidado da programação oficial da Flip, comenta A alma encantadora das ruas, a obra-prima de João do Rio. João do Rio foi um cronista habilidoso, que entendeu como poucos que sua escrita, mais do que o lustre da boa lira, precisava das pessoas. Essa necessidade, um tanto voraz e viciante, o transformou em ouvinte profissional e nos legou as andanças de um tradutor das ruas. O Rio de Janeiro, a partir de seus textos, deixou de ser a capital de uma República incipiente, que se esforçava em se afrancesar, para se tornar \"a cidade de João do Rio\". É nesta cidade que nasceu Luiz Antonio Simas, escritor que sempre teve João do Rio como tutor de sua curiosidade randômica. Esse ensinamento, de viés radicalmente democrático, deu vida a uma crônica do \"corpo encantado\": de mãos dadas com João do Rio, Simas aprofundou seu interesse pelas gentes do Rio de Janeiro e percebeu que a verdadeira história da cidade está guardada na boca de cada um de seus moradores. Essa lição, que faz doer as letras das enciclopédias, ressurge nesta sina teimosa, que ainda hoje se mostra desejante por novos ouvidos. Aqui temos, portanto, a rara oportunidade de revisitar A alma encantadora das ruas tendo como par as anotações de Luiz Antonio Simas. Uma viagem pelo Rio de Janeiro de ontem, que, em qualquer tempo, persiste em guardar seu fascínio por cada esquina. Essa é definitivamente uma cidade feita para se perder.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786558471844"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6558471841"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 274,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Yy8mEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Yy8mEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Yy8mEQAAQBAJ&printsec=frontcover&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Yy8mEQAAQBAJ&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_alma_encantadora_das_ruas.html?hl=&id=Yy8mEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_alma_encantadora_das_ruas-sample-epub.acsm?id=Yy8mEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_alma_encantadora_das_ruas-sample-pdf.acsm?id=Yy8mEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Yy8mEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Luiz Antonio Simas, convidado da programação oficial da Flip, comenta A alma encantadora das ruas, a obra-prima de João do Rio."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "MUvj0QEACAAJ",
+      "etag": "aFzfauSl9hs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/MUvj0QEACAAJ",
+      "volumeInfo": {
+        "title": "A alma encantadora das ruas",
+        "authors": [
+          "do Rio João"
+        ],
+        "publishedDate": "2024",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6558471833"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786558471837"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=MUvj0QEACAAJ&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=MUvj0QEACAAJ&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_alma_encantadora_das_ruas.html?hl=&id=MUvj0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=MUvj0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "nBgeAQAAIAAJ",
+      "etag": "sZAhT8Ml5s8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nBgeAQAAIAAJ",
+      "volumeInfo": {
+        "title": "A lábia encantadora de João do Rio",
+        "authors": [
+          "João do Rio"
+        ],
+        "publishedDate": "2003",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105121907112"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 124,
+        "printType": "BOOK",
+        "categories": [
+          "Street life"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "3.11.10.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=nBgeAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=nBgeAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=nBgeAQAAIAAJ&q=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=nBgeAQAAIAAJ&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_l%C3%A1bia_encantadora_de_Jo%C3%A3o_do_Rio.html?hl=&id=nBgeAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nBgeAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... sangue ... 21 Em Benarès ou em Amsterdam , em Londres ou em. 21 A \u003cb\u003ealma encantadora das ruas\u003c/b\u003e , H. Garnier , Livreiro - Editor , pp.10 , 11.Paris/\u003cb\u003eRio\u003c/b\u003e de Janeiro , 1908 . 22 AE , pp4 e 5 . XIX 21 A \u003cb\u003ealma encantadora das ruas\u003c/b\u003e, H. Garnier, ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "rv4BmgEACAAJ",
+      "etag": "/iWNEajsl0s",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/rv4BmgEACAAJ",
+      "volumeInfo": {
+        "title": "A Alma encantadora das ruas ... Nova edição. [With a portrait.].",
+        "authors": [
+          "João do Rio"
+        ],
+        "publishedDate": "1951",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:753052280"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 244,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "de",
+        "previewLink": "http://books.google.com/books?id=rv4BmgEACAAJ&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=rv4BmgEACAAJ&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_Alma_encantadora_das_ruas_Nova_edi%C3%A7%C3%A3.html?hl=&id=rv4BmgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=rv4BmgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "r5gSAkQyEHAC",
+      "etag": "HA5ihXtdPtk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/r5gSAkQyEHAC",
+      "volumeInfo": {
+        "title": "Cartas de João do Rio a João de Barros e Carlos Malheiro Dias",
+        "authors": [
+          "João do Rio",
+          "Zuenir Ventura"
+        ],
+        "publishedDate": "2013",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "VAND:30081044825697"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 416,
+        "printType": "BOOK",
+        "categories": [
+          "Authors, Brazilian"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=r5gSAkQyEHAC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=r5gSAkQyEHAC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=r5gSAkQyEHAC&q=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=r5gSAkQyEHAC&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Cartas_de_Jo%C3%A3o_do_Rio_a_Jo%C3%A3o_de_Barros.html?hl=&id=r5gSAkQyEHAC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=r5gSAkQyEHAC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... “ Eu sofro de não amar ninguém e de ser um pobre infeliz d&#39;\u003cb\u003ealma\u003c/b\u003e ” ) . Emerge dessa correspondência um João do \u003cb\u003eRio\u003c/b\u003e inédi- to sob vários aspectos , mas também o mesmo observador atento aos costumes e à \u003cb\u003ealma encantadora das ruas\u003c/b\u003e ."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "rohcAAAAQBAJ",
+      "etag": "DWFGSAdUBnI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/rohcAAAAQBAJ",
+      "volumeInfo": {
+        "title": "A Bela Madame Vargas",
+        "authors": [
+          "João do Rio"
+        ],
+        "publisher": "Google, Inc.",
+        "publishedDate": "2013-07-24",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 88,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.full.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=rohcAAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=rohcAAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=rohcAAAAQBAJ&pg=PT87&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&cd=15&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=rohcAAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=rohcAAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=rohcAAAAQBAJ&rdid=book-rohcAAAAQBAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "downloadLink": "http://books.google.com/books/download/A_Bela_Madame_Vargas.epub?id=rohcAAAAQBAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "downloadLink": "http://books.google.com/books/download/A_Bela_Madame_Vargas.pdf?id=rohcAAAAQBAJ&hl=&output=pdf&sig=ACfU3U2ZeGsrDp5At1O8KX8yhMVOi-Axxg&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=rohcAAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "João do \u003cb\u003eRio\u003c/b\u003e. Entre suas obras estão: As religiões do \u003cb\u003eRio\u003c/b\u003e, reportagens (1905); Chic-chic, teatro (1906); A última noite, teatro (1907); O momento literário, inquérito (1907); A \u003cb\u003ealma encantadora das ruas\u003c/b\u003e, crônicas (1908); Cinematógrafo&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "EYlcAAAAQBAJ",
+      "etag": "w466/lmgGrg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/EYlcAAAAQBAJ",
+      "volumeInfo": {
+        "title": "A Profissão de Jacques Pedreira",
+        "authors": [
+          "João do Rio"
+        ],
+        "publisher": "Google, Inc.",
+        "publishedDate": "2013-07-24",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 190,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.full.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=EYlcAAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=EYlcAAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=EYlcAAAAQBAJ&pg=PT189&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&cd=16&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=EYlcAAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=EYlcAAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=EYlcAAAAQBAJ&rdid=book-EYlcAAAAQBAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "downloadLink": "http://books.google.com/books/download/A_Profiss%C3%A3o_de_Jacques_Pedreira.epub?id=EYlcAAAAQBAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "downloadLink": "http://books.google.com/books/download/A_Profiss%C3%A3o_de_Jacques_Pedreira.pdf?id=EYlcAAAAQBAJ&hl=&output=pdf&sig=ACfU3U1OsmUQ9xkWZB3gQZeED02_p5hzvw&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=EYlcAAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "João do \u003cb\u003eRio\u003c/b\u003e. Entre suas obras estão: As religiões do \u003cb\u003eRio\u003c/b\u003e, reportagens (1905); Chic-chic, teatro (1906); A última noite, teatro (1907); O momento literário, inquérito (1907); A \u003cb\u003ealma encantadora das ruas\u003c/b\u003e, crônicas (1908); Cinematógrafo&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "k4gVAQAAMAAJ",
+      "etag": "/B0iDtxiSWQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/k4gVAQAAMAAJ",
+      "volumeInfo": {
+        "title": "A bella Madame Vargas",
+        "subtitle": "peça em 3 actos",
+        "authors": [
+          "João do Rio",
+          "Paulo Barreto"
+        ],
+        "publishedDate": "1922",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "WISC:89080073489"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 198,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.6.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=k4gVAQAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=k4gVAQAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=k4gVAQAAMAAJ&q=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=k4gVAQAAMAAJ&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_bella_Madame_Vargas.html?hl=&id=k4gVAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=k4gVAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "peça em 3 actos João do \u003cb\u003eRio\u003c/b\u003e, Paulo Barreto. A BELLA MADAME VARGAS PEÇA EM 3 ACTOS RELIGIÕES NO \u003cb\u003eRIO\u003c/b\u003e . Chronica Social \u003cb\u003eALMA ENCANTADORA DAS RUAS\u003c/b\u003e."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "txbaEQAAQBAJ",
+      "etag": "r9R8u84TCv8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/txbaEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Como se ouve a missa do galo",
+        "authors": [
+          "João do Rio"
+        ],
+        "publisher": "Axolote Editorial",
+        "publishedDate": "2023-07-04",
+        "description": "Pérola extraída do livro \"A alma encantadora das ruas\", a crônica \"Como se ouve a missa do galo\", de João do Rio, coloca sob os holofotes a religiosidade dos cidadãos do Rio de Janeiro daquele tempo, seu comportamento nas cerimônias, preocupados que viviam sobretudo com os entornos festeiros dos eventos, paqueras e conquistas, muito mais do que com os aspectos religiosos propriamente ditos.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786560211162"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6560211169"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 26,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=txbaEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=txbaEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=txbaEQAAQBAJ&printsec=frontcover&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&cd=18&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=txbaEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=txbaEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=txbaEQAAQBAJ&rdid=book-txbaEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Como_se_ouve_a_missa_do_galo-sample-epub.acsm?id=txbaEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Como_se_ouve_a_missa_do_galo-sample-pdf.acsm?id=txbaEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=txbaEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Pérola extraída do livro &quot;A alma encantadora das ruas&quot;, a crônica &quot;Como se ouve a missa do galo&quot;, de João do Rio, coloca sob os holofotes a religiosidade dos cidadãos do Rio de Janeiro daquele tempo, seu comportamento nas cerimônias, ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "nUotAAAAYAAJ",
+      "etag": "4Kag8J9XjDY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nUotAAAAYAAJ",
+      "volumeInfo": {
+        "title": "A dança das cadeiras",
+        "subtitle": "literatura e política na Academia Brasileira de Letras (1896-1913)",
+        "authors": [
+          "João Paulo Coelho de Souza Rodrigues"
+        ],
+        "publishedDate": "2003",
+        "description": "O livro analisa os primeiros anos da Academia Brasileira de Letras, seus embates políticos e literários. Como, quando e por que a imagem da Academia passou a contradizer o que ocorria na sua vida cotidiana? A história aqui contada ajuda a compreender como se forjaram as relações dos literatos brasileiros da Belle Époque com os governos da Primeira República e suas concepções sobre o sentido da literatura nacional. O título faz parte da coleção Várias Histórias, cujo objetivo é apresentar dados e análises para desvelar fatos históricos acerca da cultura do Brasil. João Paulo Coelho de Souza Rodrigues, autor da obra, fez mestrado e doutorado em História na Unicamp e é docente de História da América do Instituto de História da UFRJ. Veja mais: Blog da Editora da Unicamp: A Coleção Várias Histórias completa 20 anos!",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173031065457"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 260,
+        "printType": "BOOK",
+        "categories": [
+          "History"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=nUotAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=nUotAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=nUotAAAAYAAJ&q=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=nUotAAAAYAAJ&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_dan%C3%A7a_das_cadeiras.html?hl=&id=nUotAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nUotAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eRio\u003c/b\u003e Branco ( AABL , cadeira no 38 , sem classificação ) . Carta de Oliveira Lima a Rodrigo Otávio , de 16/10/1904 ... \u003cb\u003erua\u003c/b\u003e etc. Autor dos famosos O momento literário ( 1905 ) , As religiões do \u003cb\u003eRio\u003c/b\u003e ( 1906 ) e A \u003cb\u003ealma encantadora das ruas\u003c/b\u003e&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "VTwtAAAAYAAJ",
+      "etag": "X/1Hrnb3JXc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/VTwtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "A fonte redescoberta",
+        "authors": [
+          "João Guilherme Aragão"
+        ],
+        "publishedDate": "1983",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173018303084"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 216,
+        "printType": "BOOK",
+        "categories": [
+          "Authors, Brazilian"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.6.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=VTwtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=VTwtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=VTwtAAAAYAAJ&q=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=VTwtAAAAYAAJ&dq=intitle:A+alma+encantadora+das+ruas+inauthor:Jo%C3%A3o+do+Rio&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_fonte_redescoberta.html?hl=&id=VTwtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=VTwtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eRio\u003c/b\u003e , traduziu como “ \u003cb\u003ealma encantadora das ruas\u003c/b\u003e &quot; - portugueses do Brasil não iriam ter nenhum acanhamento de entrar em coro com os da terra nos hipocorísticos políticos de &quot; Dudu &quot; , &quot; Tio Pita &quot; , &quot; Seu Mé ” , “ Gegê ” , conferidos&nbsp;..."
+      }
+    }
+  ]
+}

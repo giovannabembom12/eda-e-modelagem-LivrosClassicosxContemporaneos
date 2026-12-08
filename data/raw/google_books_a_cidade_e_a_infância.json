@@ -1,0 +1,760 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 11,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "RQvXNAAACAAJ",
+      "etag": "HT8gbumfRuE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/RQvXNAAACAAJ",
+      "volumeInfo": {
+        "title": "A cidade e a infância",
+        "authors": [
+          "José Luandino Vieira"
+        ],
+        "publishedDate": "1997",
+        "description": "O primeiro livro de José Luandino Vieira traz dez contos onde se conjugam, em alto grau, um sentir poético eivado de ternura e o vigor realista que caracteriza um retrato social cheio de intenções críticas.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9724409562"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789724409566"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 129,
+        "printType": "BOOK",
+        "categories": [
+          "Angolan literature (Portuguese)"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=RQvXNAAACAAJ&dq=intitle:A+cidade+e+a+inf%C3%A2ncia+inauthor:Jos%C3%A9+Luandino+Vieira&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=RQvXNAAACAAJ&dq=intitle:A+cidade+e+a+inf%C3%A2ncia+inauthor:Jos%C3%A9+Luandino+Vieira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_cidade_e_a_inf%C3%A2ncia.html?hl=&id=RQvXNAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=RQvXNAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "VnayAAAAIAAJ",
+      "etag": "9uoVJ/b2d8Y",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/VnayAAAAIAAJ",
+      "volumeInfo": {
+        "title": "A cidade e a infância",
+        "subtitle": "estórias",
+        "authors": [
+          "José Luandino Vieira"
+        ],
+        "publishedDate": "1978",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105130793982"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 184,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.6.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=VnayAAAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=VnayAAAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=VnayAAAAIAAJ&q=intitle:A+cidade+e+a+inf%C3%A2ncia+inauthor:Jos%C3%A9+Luandino+Vieira&dq=intitle:A+cidade+e+a+inf%C3%A2ncia+inauthor:Jos%C3%A9+Luandino+Vieira&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=VnayAAAAIAAJ&dq=intitle:A+cidade+e+a+inf%C3%A2ncia+inauthor:Jos%C3%A9+Luandino+Vieira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_cidade_e_a_inf%C3%A2ncia.html?hl=&id=VnayAAAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=VnayAAAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "estórias José \u003cb\u003eLuandino Vieira\u003c/b\u003e. anos , reencontrou a sua indentidade . ( 1 ) \u003cb\u003eLuan- dino Vieira\u003c/b\u003e foi um dos que integraram a sua capacidade criadora nessa luta maior que era a de libertar o seu país . Apetecia - nos hoje pôr - lhe aqui esta&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "IHNpNQAACAAJ",
+      "etag": "lp9kYZbXCdc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/IHNpNQAACAAJ",
+      "volumeInfo": {
+        "title": "A cidade e a infância",
+        "subtitle": "estórias",
+        "authors": [
+          "José Luandino Vieira"
+        ],
+        "publishedDate": "1985",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:20099527"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 163,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=IHNpNQAACAAJ&dq=intitle:A+cidade+e+a+inf%C3%A2ncia+inauthor:Jos%C3%A9+Luandino+Vieira&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=IHNpNQAACAAJ&dq=intitle:A+cidade+e+a+inf%C3%A2ncia+inauthor:Jos%C3%A9+Luandino+Vieira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_cidade_e_a_inf%C3%A2ncia.html?hl=&id=IHNpNQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=IHNpNQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "troIEAAAQBAJ",
+      "etag": "P1a26vaTfOI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/troIEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Decolonialidade a partir do Brasil - Volume I",
+        "authors": [
+          "Paulo Henrique Borges da Rocha",
+          "José Luiz Quadros de Magalhães",
+          "Patrícia Miranda Pereira de Oliveira"
+        ],
+        "publisher": "Editora Dialética",
+        "publishedDate": "2020-11-12",
+        "description": "Vivemos em uma era de transformações que ocorrem cada vez mais rápidas e que faz surgir reflexões acerca do que queremos para o nosso futuro. Para embasar esta análise iremos apresentar um pensar a partir da crise da modernidade e suas consequências, e assim buscaremos as soluções aos desafios de nossos tempos. Este livro faz parte da coleção de livros decoloniais criada pelo Coletivo Decolonial Brasil com o objetivo de unir pensadores e atores decoloniais brasileiros. O volume 1 abre os estudos apresentado o que é a modernidade e suas consequências. São 16 capítulos inéditos que irão abordar mecanismos de dominação, racionalidade moderna, impactos da modernidade na arte e literatura, memórias e sistemas sociais.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786558770022"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6558770024"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 363,
+        "printType": "BOOK",
+        "categories": [
+          "History"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=troIEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=troIEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=troIEAAAQBAJ&pg=PT277&dq=intitle:A+cidade+e+a+inf%C3%A2ncia+inauthor:Jos%C3%A9+Luandino+Vieira&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=troIEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=troIEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 15.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 15.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=troIEAAAQBAJ&rdid=book-troIEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 15990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 15990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Decolonialidade_a_partir_do_Brasil_Volum-sample-epub.acsm?id=troIEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Decolonialidade_a_partir_do_Brasil_Volum-sample-pdf.acsm?id=troIEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=troIEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eCidade e a Infância\u003c/b\u003e &quot; ( \u003cb\u003eLuandino Vieira\u003c/b\u003e ) , &quot; Poemas &quot; ( Viriato da Cruz ) , “ Poemas de Circunstância ” ( António Cardoso ) , &quot; Terra de Acácias Rubras &quot; ( Costa Andrade ) , &quot; Kissanje ” ( Manuel dos Santos Lima ) , &quot; Poemas&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "wrcMEQAAQBAJ",
+      "etag": "7iIUZ0b2cO0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wrcMEQAAQBAJ",
+      "volumeInfo": {
+        "title": "A vida verdadeira de Domingos Xavier",
+        "authors": [
+          "José Luandino Vieira"
+        ],
+        "publisher": "Kapulana",
+        "publishedDate": "2024-06-19",
+        "description": "Em A VIDA VERDADEIRA DE DOMINGOS XAVIER, José Luandino Vieira nos mostra o absurdo da opressão de agentes do regime autoritário colonial português sobre um cidadão angolano, Domingos Xavier. A luta pela independência de Angola e a violência colonial são apresentadas de forma, ao mesmo tempo, crua e emocionante. A busca ingênua de Maria pelo marido Domingos Xavier contrasta com a brutalidade das forças do regime opressor que havia sequestrado e torturado Domingos Xavier. Maria, separada do marido, sofre como ele a dor da ansiedade, do desespero e da tortura psicológica a que é submetida. Dor esta que representa a dor de todo um povo que foi oprimido e brutalizado pelo poder do colonialismo. A VIDA VERDADEIRA DE DOMINGOS XAVIER deu origem ao filme Sambizanga, realizado pela cineasta francesa Sarah Moldoror, falecida recentemente em 13 de abril de 2020.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786587231327"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6587231322"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 98,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=wrcMEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=wrcMEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=wrcMEQAAQBAJ&pg=PT86&dq=intitle:A+cidade+e+a+inf%C3%A2ncia+inauthor:Jos%C3%A9+Luandino+Vieira&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=wrcMEQAAQBAJ&dq=intitle:A+cidade+e+a+inf%C3%A2ncia+inauthor:Jos%C3%A9+Luandino+Vieira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_vida_verdadeira_de_Domingos_Xavier.html?hl=&id=wrcMEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_vida_verdadeira_de_Domingos_Xavier-sample-epub.acsm?id=wrcMEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_vida_verdadeira_de_Domingos_Xavier-sample-pdf.acsm?id=wrcMEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wrcMEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "José \u003cb\u003eLuandino Vieira\u003c/b\u003e. A. OBRA. 1957: A \u003cb\u003ecidade e a infância\u003c/b\u003e. 1961: A vida verdadeira de Domingos Xavier. Kapulana 2024. 1961: Duas histórias de pequenos burgueses. 1963: Luuanda. 1968: Vidas novas. 1974: Velhas histórias. 1974: Duas&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "KpcqAQAAIAAJ",
+      "etag": "jEKtBcwOnJg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/KpcqAQAAIAAJ",
+      "volumeInfo": {
+        "title": "A cidade e a infância",
+        "subtitle": "contos",
+        "authors": [
+          "José Luandino Vieira"
+        ],
+        "publishedDate": "2007",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105132920773"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 148,
+        "printType": "BOOK",
+        "categories": [
+          "Angola"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.4.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=KpcqAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=KpcqAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=KpcqAQAAIAAJ&q=intitle:A+cidade+e+a+inf%C3%A2ncia+inauthor:Jos%C3%A9+Luandino+Vieira&dq=intitle:A+cidade+e+a+inf%C3%A2ncia+inauthor:Jos%C3%A9+Luandino+Vieira&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=KpcqAQAAIAAJ&dq=intitle:A+cidade+e+a+inf%C3%A2ncia+inauthor:Jos%C3%A9+Luandino+Vieira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_cidade_e_a_inf%C3%A2ncia.html?hl=&id=KpcqAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=KpcqAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "jz_cDwAAQBAJ",
+      "etag": "wdDI9FZbLnI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/jz_cDwAAQBAJ",
+      "volumeInfo": {
+        "title": "A Lei 11.645/ 2008: Uma Década de Avanços, Impasses, Limites e Possibilidades",
+        "authors": [
+          "Giovani José da Silva",
+          "Marinelma Costa Meireles"
+        ],
+        "publisher": "Editora Appris",
+        "publishedDate": "2020-04-09",
+        "description": "Os textos reunidos neste livro são absolutamente pertinentes para uma reflexão educacional do país. Ao se dedicarem à trajetória de uma proposta curricular aparentemente simples, a obrigatoriedade do ensino das histórias e culturas dos povos africanos, afro-brasileiros e indígenas no Brasil, autores de diferentes lugares acadêmicos abordam as implicações derivadas da Lei no 11. 645, de 2008, ao completar dez anos de vigência. O tema desta obra tem, como ponto de partida, o currículo proposto por uma lei que se apresenta aos educadores com uma redação objetiva e simples, porém se insere em um percurso complexo. Essa lei constituiu-se de forma conturbada nos espaços legislativos após a promulgação da Lei Federal no 10.639 de 2003 e, a partir desse ano até 2008, entre idas e vindas de relatores da Câmara dos Deputados e do Senado Federal, conseguiu tornar-se conteúdo escolar obrigatório nas escolas brasileiras.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788547327170"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8547327177"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 243,
+        "printType": "BOOK",
+        "categories": [
+          "Social Science"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=jz_cDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=jz_cDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=jz_cDwAAQBAJ&pg=PT149&dq=intitle:A+cidade+e+a+inf%C3%A2ncia+inauthor:Jos%C3%A9+Luandino+Vieira&hl=&cd=7&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=jz_cDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=jz_cDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=jz_cDwAAQBAJ&rdid=book-jz_cDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Lei_11_645_2008_Uma_D%C3%A9cada_de_Avan%C3%A7o-sample-epub.acsm?id=jz_cDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Lei_11_645_2008_Uma_D%C3%A9cada_de_Avan%C3%A7o-sample-pdf.acsm?id=jz_cDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=jz_cDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003ecidade\u003c/b\u003e de Beira, em 1955, tem uma trajetória profissional conjugada às funções de jornalista, biólogo, poeta ... \u003cb\u003eLuandino Vieira\u003c/b\u003e, nascido em Portugal, em 1935, cresceu no bairro Musseque do Braga, em Luanda. Foi nessa \u003cb\u003ecidade\u003c/b\u003e que&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "g_xmAAAAMAAJ",
+      "etag": "U43A3nS9rHM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/g_xmAAAAMAAJ",
+      "volumeInfo": {
+        "title": "A dominação colonial",
+        "subtitle": "protagonismos e heranças",
+        "authors": [
+          "José Carlos Venâncio"
+        ],
+        "publishedDate": "2005",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015073943212"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 208,
+        "printType": "BOOK",
+        "categories": [
+          "African literature (Portuguese)"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=g_xmAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=g_xmAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=g_xmAAAAMAAJ&q=intitle:A+cidade+e+a+inf%C3%A2ncia+inauthor:Jos%C3%A9+Luandino+Vieira&dq=intitle:A+cidade+e+a+inf%C3%A2ncia+inauthor:Jos%C3%A9+Luandino+Vieira&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=g_xmAAAAMAAJ&dq=intitle:A+cidade+e+a+inf%C3%A2ncia+inauthor:Jos%C3%A9+Luandino+Vieira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_domina%C3%A7%C3%A3o_colonial.html?hl=&id=g_xmAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=g_xmAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003einfância\u003c/b\u003e . Lamen- taram - no não tanto porque se haviam tornado adultos \u003cb\u003ee\u003c/b\u003e ... \u003cb\u003ecidade\u003c/b\u003e asfaltada , consequência do aumento significativo do ... \u003cb\u003eLuandino Vieira\u003c/b\u003e . 35 Corresponde esta nomenclatura a uma visão cíclica do colonialismo 34."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "GU5nygAACAAJ",
+      "etag": "6Pfp8p2BDX4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/GU5nygAACAAJ",
+      "volumeInfo": {
+        "title": "A Cidade e as serres...",
+        "authors": [
+          "José Maria Eça de Queirós"
+        ],
+        "publishedDate": "19??",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:493693394"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 252,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=GU5nygAACAAJ&dq=intitle:A+cidade+e+a+inf%C3%A2ncia+inauthor:Jos%C3%A9+Luandino+Vieira&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=GU5nygAACAAJ&dq=intitle:A+cidade+e+a+inf%C3%A2ncia+inauthor:Jos%C3%A9+Luandino+Vieira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_Cidade_e_as_serres.html?hl=&id=GU5nygAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=GU5nygAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "N-Ff0QEACAAJ",
+      "etag": "hq8z2mgfx0g",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/N-Ff0QEACAAJ",
+      "volumeInfo": {
+        "title": "A cidade e as serras",
+        "authors": [
+          "José Maria Eça De Queiroz"
+        ],
+        "publishedDate": "1980",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1353113196"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=N-Ff0QEACAAJ&dq=intitle:A+cidade+e+a+inf%C3%A2ncia+inauthor:Jos%C3%A9+Luandino+Vieira&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=N-Ff0QEACAAJ&dq=intitle:A+cidade+e+a+inf%C3%A2ncia+inauthor:Jos%C3%A9+Luandino+Vieira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_cidade_e_as_serras.html?hl=&id=N-Ff0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=N-Ff0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FNlE0QEACAAJ",
+      "etag": "gqvNOrkdDyI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FNlE0QEACAAJ",
+      "volumeInfo": {
+        "title": "A cidade e as serras",
+        "authors": [
+          "José María Eça de Queiroz"
+        ],
+        "publishedDate": "1950",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:628794371"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=FNlE0QEACAAJ&dq=intitle:A+cidade+e+a+inf%C3%A2ncia+inauthor:Jos%C3%A9+Luandino+Vieira&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=FNlE0QEACAAJ&dq=intitle:A+cidade+e+a+inf%C3%A2ncia+inauthor:Jos%C3%A9+Luandino+Vieira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_cidade_e_as_serras.html?hl=&id=FNlE0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FNlE0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

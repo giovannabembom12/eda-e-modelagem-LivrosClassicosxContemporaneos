@@ -1,0 +1,202 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "ITufDAAAQBAJ",
+      "etag": "kAfGkKMhwV4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ITufDAAAQBAJ",
+      "volumeInfo": {
+        "title": "Quando finalmente voltará a ser como nunca foi",
+        "authors": [
+          "Joachim Meyerhoff"
+        ],
+        "publisher": "Editora Valentina",
+        "publishedDate": "2016-07-05",
+        "description": "A loucura está do lado de dentro ou de fora? Isso é normal? Crescer entre centenas de pessoas com deficiência física e mental, sendo o filho mais novo do diretor de um hospital psiquiátrico para crianças e jovens? Nosso pequeno herói não conhece outra realidade – e até gosta muito da que conhece. O pai dirige uma instituição com mais de 1.200 pacientes, ausenta-se dentro da própria casa quando se senta em sua poltrona para ler. A mãe organiza o dia a dia, mas se queixa de seu papel. Os irmãos se dedicam com afinco a seus hobbies, mas para ele só reservam maldades. E ele próprio tem dificuldade com as letras e sempre é tomado por uma grande ira. Sente-se feliz quando cavalga pelo terreno da instituição sobre os ombros de um interno gigantesco, tocador de sinos. Joachim Meyerhoff narra com afeto e graça a vida de uma família extraordinária em um lugar igualmente extraordinário. E a de um pai que, na teoria, é brilhante, mas falha na prática. Afinal, quem mais conseguiria, depois de se propor a intensificar a prática de exercícios físicos ao completar 40 anos, distender um ligamento e nunca mais tornar a calçar o caro par de tênis? Ou então, em meio à calmaria, ver-se em perigo no mar e ainda por cima derrubar o filho na água? O núcleo incandescente do romance é composto pela morte, pela perda do que já não pode ser recuperado, pela saudade que fica – e pela lembrança que, por sorte, produz histórias inconcebivelmente plenas, vivas e engraçadas.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788565859981"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8565859983"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 306,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ITufDAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ITufDAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ITufDAAAQBAJ&printsec=frontcover&dq=intitle:Quando+finalmente+voltar%C3%A1+a+ser+como+nunca+foi+inauthor:Joachim+Meyerhoff&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=ITufDAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ITufDAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=ITufDAAAQBAJ&rdid=book-ITufDAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Quando_finalmente_voltar%C3%A1_a_ser_como_nu-sample-epub.acsm?id=ITufDAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Quando_finalmente_voltar%C3%A1_a_ser_como_nu-sample-pdf.acsm?id=ITufDAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ITufDAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Joachim Meyerhoff narra com afeto e graça a vida de uma família extraordinária em um lugar igualmente extraordinário. E a de um pai que, na teoria, é brilhante, mas falha na prática."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ITufDAAAQBAJ",
+      "etag": "flAx1XM9Zwo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ITufDAAAQBAJ",
+      "volumeInfo": {
+        "title": "Quando finalmente voltará a ser como nunca foi",
+        "authors": [
+          "Joachim Meyerhoff"
+        ],
+        "publisher": "Editora Valentina",
+        "publishedDate": "2016-07-05",
+        "description": "A loucura está do lado de dentro ou de fora? Isso é normal? Crescer entre centenas de pessoas com deficiência física e mental, sendo o filho mais novo do diretor de um hospital psiquiátrico para crianças e jovens? Nosso pequeno herói não conhece outra realidade – e até gosta muito da que conhece. O pai dirige uma instituição com mais de 1.200 pacientes, ausenta-se dentro da própria casa quando se senta em sua poltrona para ler. A mãe organiza o dia a dia, mas se queixa de seu papel. Os irmãos se dedicam com afinco a seus hobbies, mas para ele só reservam maldades. E ele próprio tem dificuldade com as letras e sempre é tomado por uma grande ira. Sente-se feliz quando cavalga pelo terreno da instituição sobre os ombros de um interno gigantesco, tocador de sinos. Joachim Meyerhoff narra com afeto e graça a vida de uma família extraordinária em um lugar igualmente extraordinário. E a de um pai que, na teoria, é brilhante, mas falha na prática. Afinal, quem mais conseguiria, depois de se propor a intensificar a prática de exercícios físicos ao completar 40 anos, distender um ligamento e nunca mais tornar a calçar o caro par de tênis? Ou então, em meio à calmaria, ver-se em perigo no mar e ainda por cima derrubar o filho na água? O núcleo incandescente do romance é composto pela morte, pela perda do que já não pode ser recuperado, pela saudade que fica – e pela lembrança que, por sorte, produz histórias inconcebivelmente plenas, vivas e engraçadas.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788565859981"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8565859983"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 306,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ITufDAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ITufDAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ITufDAAAQBAJ&pg=PT10&dq=intitle:Quando+finalmente+voltar%C3%A1+a+ser+como+nunca+foi+inauthor:Joachim+Meyerhoff&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=ITufDAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ITufDAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=ITufDAAAQBAJ&rdid=book-ITufDAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Quando_finalmente_voltar%C3%A1_a_ser_como_nu-sample-epub.acsm?id=ITufDAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Quando_finalmente_voltar%C3%A1_a_ser_como_nu-sample-pdf.acsm?id=ITufDAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ITufDAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Joachim \u003cb\u003eMeyerhoff\u003c/b\u003e. surdos ?, pensei , erguendo os braços e cerrando os punhos em sinal de vitória , para gritar ainda mais alto do que antes : EEEU ENCOOON TREI UM MOOORTO !!!!! O que é que deu em você para entrar aqui desse jeito&nbsp;..."
+      }
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "82xy-MBXAiQC",
+      "etag": "+iOu8fx3HlI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/82xy-MBXAiQC",
+      "volumeInfo": {
+        "title": "Uma manhã gloriosa",
+        "authors": [
+          "Diana Peterfreund"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2011-06-15",
+        "description": "Becky Fuller trabalha como produtora de um programa de televisão numa emissora local de Nova Jersey. Ela é demitida, mas vê seu sonho de trabalhar em Nova York se tornar realidade quando aceita um emprego no Daybreak, programa com péssimos índices de audiência, equipamentos ultrapassados e uma equipe excêntrica. Agora ela deverá salvar sua carreira, sua vida amorosa e, não nos esqueçamos, o Daybreak. Filme estréia no Brasil em 01/04, com Harrison Ford, Diane Keaton e Rachel McAdams no elenco, do diretor de Um lugar chamado Notting Hill e do roteirista de O diabo veste Prada. Diana Peterfreund é autora da série Sociedade Secreta, publicada pela Galera",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501094759"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501094757"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 207,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.13.12.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=82xy-MBXAiQC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=82xy-MBXAiQC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=82xy-MBXAiQC&printsec=frontcover&dq=intitle:Uma+manh%C3%A3+gloriosa+inauthor:Diana+Peterfreund&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=82xy-MBXAiQC&dq=intitle:Uma+manh%C3%A3+gloriosa+inauthor:Diana+Peterfreund&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Uma_manh%C3%A3_gloriosa.html?hl=&id=82xy-MBXAiQC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Uma_manh%C3%A3_gloriosa-sample-epub.acsm?id=82xy-MBXAiQC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Uma_manh%C3%A3_gloriosa-sample-pdf.acsm?id=82xy-MBXAiQC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=82xy-MBXAiQC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Diana Peterfreund é autora da série Sociedade Secreta, publicada pela Galera"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "82xy-MBXAiQC",
+      "etag": "x+fqG5+QfJs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/82xy-MBXAiQC",
+      "volumeInfo": {
+        "title": "Uma manhã gloriosa",
+        "authors": [
+          "Diana Peterfreund"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2011-06-15",
+        "description": "Becky Fuller trabalha como produtora de um programa de televisão numa emissora local de Nova Jersey. Ela é demitida, mas vê seu sonho de trabalhar em Nova York se tornar realidade quando aceita um emprego no Daybreak, programa com péssimos índices de audiência, equipamentos ultrapassados e uma equipe excêntrica. Agora ela deverá salvar sua carreira, sua vida amorosa e, não nos esqueçamos, o Daybreak. Filme estréia no Brasil em 01/04, com Harrison Ford, Diane Keaton e Rachel McAdams no elenco, do diretor de Um lugar chamado Notting Hill e do roteirista de O diabo veste Prada. Diana Peterfreund é autora da série Sociedade Secreta, publicada pela Galera",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501094759"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501094757"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 207,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.13.12.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=82xy-MBXAiQC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=82xy-MBXAiQC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=82xy-MBXAiQC&pg=PP1&dq=intitle:Uma+manh%C3%A3+gloriosa+inauthor:Diana+Peterfreund&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=82xy-MBXAiQC&dq=intitle:Uma+manh%C3%A3+gloriosa+inauthor:Diana+Peterfreund&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Uma_manh%C3%A3_gloriosa.html?hl=&id=82xy-MBXAiQC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Uma_manh%C3%A3_gloriosa-sample-epub.acsm?id=82xy-MBXAiQC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Uma_manh%C3%A3_gloriosa-sample-pdf.acsm?id=82xy-MBXAiQC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=82xy-MBXAiQC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... DE DIANA \u003cb\u003ePETERFREUND\u003c/b\u003e BASEADO NO ROTEIRO DE ALINE BROSH MCKENNA ACORDE . ARRUME UM TRABALHO . ACHE UM AMOR . MANHA OCUPADA . UMA \u003cb\u003eMANHÃ GLORIOSA\u003c/b\u003e RECORD DIANA \u003cb\u003ePETERFREUND\u003c/b\u003e UMA \u003cb\u003eMANHÃ GLORIOSA\u003c/b\u003e Tradução Ryta Vinagre EDITORA RECORD. Front Cover."
+      }
+    }
+  ]
+}

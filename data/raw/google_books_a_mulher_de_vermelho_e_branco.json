@@ -1,0 +1,141 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "fg6muAAACAAJ",
+      "etag": "zNFElrHSdZA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/fg6muAAACAAJ",
+      "volumeInfo": {
+        "title": "A mulher de vermelho e branco",
+        "subtitle": "una história de Carlo Antonini",
+        "authors": [
+          "Contardo Calligaris"
+        ],
+        "publishedDate": "2011",
+        "description": "Carlo Antonini recebe uma nova paciente em seu consultório, em Nova York. O que parece uma consulta trivial, pouco antes de uma viagem que o terapeuta fará a São Paulo para uma palestra e alguns dias de férias, desencadeia uma trama envolvendo um casamento conturbado, uma organização suspeita de terrorismo, um assassinato e uma história familiar de vingança. O livro traça o paralelo aparentemente improvável entre o que Antonini desconfia se esconder sob as palavras de sua paciente - a descrição de uma festa com seus dois filhos na qual tudo será 'vermelho e branco' - e o encontro fortuito, num restaurante do bairro da Liberdade, com uma namorada vietnamita dos tempos em que morou em Paris.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8535918434"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535918434"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 205,
+        "printType": "BOOK",
+        "categories": [
+          "Mystery fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=fg6muAAACAAJ&dq=intitle:A+mulher+de+vermelho+e+branco+inauthor:Contardo+Calligaris&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=fg6muAAACAAJ&dq=intitle:A+mulher+de+vermelho+e+branco+inauthor:Contardo+Calligaris&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_mulher_de_vermelho_e_branco.html?hl=&id=fg6muAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=fg6muAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "0GWuM5kubtAC",
+      "etag": "9fI7TGwDkZw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0GWuM5kubtAC",
+      "volumeInfo": {
+        "title": "A mulher de vermelho e branco",
+        "authors": [
+          "Contardo Calligaris"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2011-04-27",
+        "description": "Carlo Antonini recebe uma nova paciente em seu consultório, em Nova York. O que parece uma consulta trivial, pouco antes de uma viagem que o terapeuta fará a São Paulo para uma palestra e alguns dias de férias, desencadeia uma trama envolvendo um casamento conturbado, uma organização suspeita de terrorismo, um assassinato e uma história familiar de vingança. Para escrever a nova aventura do protagonista de O conto do amor, seu aclamado romance de estreia, Contardo Calligaris usou elementos autobiográficos recriados num enredo que une investigação psicanalítica e policial. \"Minha memória é uma espécie de comédia dell'arte\", diz o autor, \"na qual as lembranças ganham vida própria e vão, aos poucos, compondo uma história.\" O livro traça o paralelo aparentemente improvável entre o que Antonini desconfia se esconder sob as palavras de sua paciente - a descrição de uma festa com seus dois filhos na qual tudo será \"vermelho e branco\" - e o encontro fortuito, num restaurante do bairro da Liberdade, com uma namorada vietnamita dos tempos em que morou em Paris. \"A tentativa de me enlouquecer, maquinada por duas mulheres perigosíssimas?\", ele pergunta a certa altura. A resposta talvez esteja em outra fala sua: \"Policiais e psicanalistas temos isto em comum: não acreditamos em coincidências, não é mesmo?\". Nesse mergulho num mistério que une passado e presente, há momentos dignos de um thriller, como o cerco a um suspeito num drive-in da zona leste paulistana, ou as conversas entre o narrador e um célebre consultor americano especializado em segurança pública. Ao mesmo tempo, emerge das ações externas uma reflexão delicada sobre identidades individuais - de ordem étnica, religiosa, ideológica, sexual - no mundo contemporâneo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580860757"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "858086075X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 165,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.16.16.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=0GWuM5kubtAC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=0GWuM5kubtAC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=0GWuM5kubtAC&dq=intitle:A+mulher+de+vermelho+e+branco+inauthor:Contardo+Calligaris&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=0GWuM5kubtAC&dq=intitle:A+mulher+de+vermelho+e+branco+inauthor:Contardo+Calligaris&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_mulher_de_vermelho_e_branco.html?hl=&id=0GWuM5kubtAC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0GWuM5kubtAC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Para escrever a nova aventura do protagonista de O conto do amor, seu aclamado romance de estreia, Contardo Calligaris usou elementos autobiográficos recriados num enredo que une investigação psicanalítica e policial."
+      }
+    }
+  ]
+}

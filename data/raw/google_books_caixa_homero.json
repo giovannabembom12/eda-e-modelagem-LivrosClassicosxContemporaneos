@@ -1,0 +1,1199 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "FYdnxgEACAAJ",
+      "etag": "WIYcdiPj6gI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FYdnxgEACAAJ",
+      "volumeInfo": {
+        "title": "Homero escolar",
+        "authors": [
+          "Homero"
+        ],
+        "publishedDate": "1950",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:431951756"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 180,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=FYdnxgEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=FYdnxgEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Homero_escolar.html?hl=&id=FYdnxgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FYdnxgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "lgvzoAEACAAJ",
+      "etag": "T/MayW/vZB0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lgvzoAEACAAJ",
+      "volumeInfo": {
+        "title": "Obras de Homero",
+        "subtitle": "La odisea",
+        "authors": [
+          "Homero"
+        ],
+        "publishedDate": "1939",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:879811251"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=lgvzoAEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=lgvzoAEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_de_Homero.html?hl=&id=lgvzoAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lgvzoAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "pCeSAAAACAAJ",
+      "etag": "hYYlQBCohYU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/pCeSAAAACAAJ",
+      "volumeInfo": {
+        "title": "Homero",
+        "subtitle": "La ilíada",
+        "authors": [
+          "Homero"
+        ],
+        "publishedDate": "1991",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9684165536"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789684165533"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 78,
+        "printType": "BOOK",
+        "categories": [
+          "Trojan War"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=pCeSAAAACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=pCeSAAAACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Homero.html?hl=&id=pCeSAAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=pCeSAAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ItG5ZwEACAAJ",
+      "etag": "ZiA0L6AxA4c",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ItG5ZwEACAAJ",
+      "volumeInfo": {
+        "title": "Pensamientos de Homero",
+        "authors": [
+          "Homero",
+          "Antonio Cunillera"
+        ],
+        "publishedDate": "1958",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:431954531"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 63,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=ItG5ZwEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ItG5ZwEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Pensamientos_de_Homero.html?hl=&id=ItG5ZwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ItG5ZwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "RuXCjwEACAAJ",
+      "etag": "HaS2Bd9eNEw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/RuXCjwEACAAJ",
+      "volumeInfo": {
+        "title": "NEWSPAPERS-HISTORY",
+        "publishedDate": "1989",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:704526041"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "categories": [
+          "Newspapers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=RuXCjwEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=RuXCjwEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/NEWSPAPERS_HISTORY.html?hl=&id=RuXCjwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=RuXCjwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7aQjEAAAQBAJ",
+      "etag": "4ssvveibI1o",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7aQjEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Homero",
+        "authors": [
+          "Homero"
+        ],
+        "publisher": "Principis",
+        "publishedDate": "2021-03-29",
+        "description": "Ilíada e A Odisseia são as mais importantes epopeias da humanidade. Homero consagrou a literatura épica com os poemas que tinham como pano de fundo a Guerra de Tróia, definindo a mitologia grega.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555524109"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555524103"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 876,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=7aQjEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=7aQjEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=7aQjEAAAQBAJ&printsec=frontcover&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=7aQjEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=7aQjEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=7aQjEAAAQBAJ&rdid=book-7aQjEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Homero-sample-epub.acsm?id=7aQjEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Homero-sample-pdf.acsm?id=7aQjEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7aQjEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Ilíada e A Odisseia são as mais importantes epopeias da humanidade. Homero consagrou a literatura épica com os poemas que tinham como pano de fundo a Guerra de Tróia, definindo a mitologia grega."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "kjSqYgEACAAJ",
+      "etag": "y1wKf8wERSs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kjSqYgEACAAJ",
+      "volumeInfo": {
+        "title": "Obras selectas de Homero",
+        "authors": [
+          "Homero",
+          "Charles Marie René Leconte de Lisle"
+        ],
+        "publishedDate": "1976",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:651372777"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=kjSqYgEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=kjSqYgEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_selectas_de_Homero.html?hl=&id=kjSqYgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kjSqYgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "o6hCzgEACAAJ",
+      "etag": "2dnUi8VZJzc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/o6hCzgEACAAJ",
+      "volumeInfo": {
+        "title": "De la Vlyxea de Homero",
+        "subtitle": "XIII libros",
+        "authors": [
+          "Homero"
+        ],
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8418268077"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788418268076"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=o6hCzgEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=o6hCzgEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/De_la_Vlyxea_de_Homero.html?hl=&id=o6hCzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=o6hCzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Lk7wxAEACAAJ",
+      "etag": "9Qow435DOYs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Lk7wxAEACAAJ",
+      "volumeInfo": {
+        "title": "La Ilíada",
+        "authors": [
+          "Homero"
+        ],
+        "publishedDate": "1982",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:651569966"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 443,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=Lk7wxAEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Lk7wxAEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/La_Il%C3%ADada.html?hl=&id=Lk7wxAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Lk7wxAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8ySuzQEACAAJ",
+      "etag": "DhK8JM0z9QU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8ySuzQEACAAJ",
+      "volumeInfo": {
+        "title": "Carta de Homero Seris a José Luis L. Aranguren",
+        "authors": [
+          "Homero Seris"
+        ],
+        "publishedDate": "1967",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1154120532"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=8ySuzQEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=8ySuzQEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Carta_de_Homero_Seris_a_Jos%C3%A9_Luis_L_Ara.html?hl=&id=8ySuzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8ySuzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "pWcKogEACAAJ",
+      "etag": "GGJYdlYOa/4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/pWcKogEACAAJ",
+      "volumeInfo": {
+        "title": "La odisea",
+        "subtitle": "versión directa y literal del griego por Luis Segala y Estalella",
+        "authors": [
+          "Homero",
+          "Luis Segala y Estalella"
+        ],
+        "publishedDate": "2005*",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9686769528"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789686769524"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 92,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=pWcKogEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=pWcKogEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/La_odisea.html?hl=&id=pWcKogEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=pWcKogEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "La Odisea se llama así por las fantásticas e increíbles desventuras de Odiseo ocurridas entre su partida de los campos troyanos y su arribo en Itaca 33 años después."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "XO3EngEACAAJ",
+      "etag": "MLXG6JKPFIk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/XO3EngEACAAJ",
+      "volumeInfo": {
+        "title": "Ilíada",
+        "subtitle": "Cantos X-XVII. Vol. III",
+        "authors": [
+          "Homero"
+        ],
+        "publishedDate": "2009",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8498765390"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788498765397"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 302,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=XO3EngEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=XO3EngEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Il%C3%ADada.html?hl=&id=XO3EngEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=XO3EngEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Ilíada.- v.1"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ydC8xAEACAAJ",
+      "etag": "weWsG91v6ek",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ydC8xAEACAAJ",
+      "volumeInfo": {
+        "title": "Ilíada",
+        "subtitle": "Odisea",
+        "authors": [
+          "Homero"
+        ],
+        "publishedDate": "1962",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:431952208"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 704,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=ydC8xAEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ydC8xAEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Il%C3%ADada.html?hl=&id=ydC8xAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ydC8xAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-pUA0QEACAAJ",
+      "etag": "kNIZsjwS+y8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-pUA0QEACAAJ",
+      "volumeInfo": {
+        "title": "La Odisea /Homero; versión cómic de Federico Villalobos; ilustraciones Jorge González",
+        "authors": [
+          "Homero"
+        ],
+        "publishedDate": "2011",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1456558685"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=-pUA0QEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=-pUA0QEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/La_Odisea_Homero_versi%C3%B3n_c%C3%B3mic_de_Fede.html?hl=&id=-pUA0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-pUA0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "4fb-ZwEACAAJ",
+      "etag": "aIynIbg41+c",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/4fb-ZwEACAAJ",
+      "volumeInfo": {
+        "title": "La Odisea de Homero[",
+        "authors": [
+          "Homer"
+        ],
+        "publishedDate": "2003",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9561317648"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789561317642"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 285,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=4fb-ZwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=4fb-ZwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=4fb-ZwEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=4fb-ZwEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/La_Odisea_de_Homero.html?hl=&id=4fb-ZwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=4fb-ZwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "06Q-0QEACAAJ",
+      "etag": "fTjQsKnBH44",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/06Q-0QEACAAJ",
+      "volumeInfo": {
+        "title": "Heroes y epopeyas/",
+        "subtitle": "Homero Hernandez",
+        "authors": [
+          "Homero Hernandez"
+        ],
+        "publishedDate": "2012",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9876830694"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789876830690"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=06Q-0QEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=06Q-0QEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Heroes_y_epopeyas.html?hl=&id=06Q-0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=06Q-0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7SccAAAACAAJ",
+      "etag": "vVShjbNELT4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7SccAAAACAAJ",
+      "volumeInfo": {
+        "title": "Homero, Iliada",
+        "authors": [
+          "Alessandro Baricco"
+        ],
+        "publishedDate": "2005",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9587093410"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789587093414"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=7SccAAAACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=7SccAAAACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Homero_Iliada.html?hl=&id=7SccAAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7SccAAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "bPHRSAAACAAJ",
+      "etag": "COLIoyxPOeI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/bPHRSAAACAAJ",
+      "volumeInfo": {
+        "title": "Homero Aridjis",
+        "authors": [
+          "Homero Ardijis"
+        ],
+        "publishedDate": "1995",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9683643108"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789683643100"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 50,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=bPHRSAAACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=bPHRSAAACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Homero_Aridjis.html?hl=&id=bPHRSAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=bPHRSAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "P5ET0AEACAAJ",
+      "etag": "rwSugm31Uco",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/P5ET0AEACAAJ",
+      "volumeInfo": {
+        "title": "Obras selectas de Homero",
+        "authors": [
+          "Homero"
+        ],
+        "publishedDate": "2022",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8412188861"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788412188868"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=P5ET0AEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=P5ET0AEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_selectas_de_Homero.html?hl=&id=P5ET0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=P5ET0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "4HP9ewEACAAJ",
+      "etag": "XKJzdo72iz0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/4HP9ewEACAAJ",
+      "volumeInfo": {
+        "title": "La Ulyxea de Homero",
+        "authors": [
+          "Homero"
+        ],
+        "publishedDate": "1767",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:636108126"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=4HP9ewEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=4HP9ewEACAAJ&dq=intitle:Caixa+Homero+inauthor:Homero&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/La_Ulyxea_de_Homero.html?hl=&id=4HP9ewEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=4HP9ewEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

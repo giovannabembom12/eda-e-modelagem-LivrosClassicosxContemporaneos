@@ -1,0 +1,81 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "lUxSBBHKS10C",
+      "etag": "vT/qL/fXCHE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lUxSBBHKS10C",
+      "volumeInfo": {
+        "title": "Em algum lugar do paraíso",
+        "authors": [
+          "Luis Fernando Verissimo"
+        ],
+        "publisher": "Objetiva",
+        "publishedDate": "2011-11-07",
+        "description": "Com humor refinado e elegância narrativa, Luis Fernando Verissimo aborda nesta seleção de crônicas, temas que sempre cercaram a vida do ser humano: o começo e o fim do amor, o desgaste gerado pelo tempo, o acaso que pode fazer tudo ruir ou acontecer de forma surpreendente. Mestre no gênero, Verissimo faz o leitor pensar sobre escolhas, decisões precipitadas e oportunidades perdidas, mas sempre com um olhar bem-humorado e cúmplice dessas limitações tão humanas.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788539003044"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "853900304X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 147,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.20.22.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=lUxSBBHKS10C&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=lUxSBBHKS10C&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=lUxSBBHKS10C&dq=intitle:Em+algum+lugar+do+para%C3%ADso+inauthor:Luis+Fernando+Verissimo&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=lUxSBBHKS10C&dq=intitle:Em+algum+lugar+do+para%C3%ADso+inauthor:Luis+Fernando+Verissimo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Em_algum_lugar_do_para%C3%ADso.html?hl=&id=lUxSBBHKS10C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lUxSBBHKS10C&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Com humor refinado e elegância narrativa, Luis Fernando Verissimo aborda nesta seleção de crônicas, temas que sempre cercaram a vida do ser humano: o começo e o fim do amor, o desgaste gerado pelo tempo, o acaso que pode fazer tudo ..."
+      }
+    }
+  ]
+}

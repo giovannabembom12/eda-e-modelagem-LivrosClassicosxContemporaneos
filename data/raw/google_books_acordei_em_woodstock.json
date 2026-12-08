@@ -1,0 +1,68 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "9g3SygAACAAJ",
+      "etag": "2F1Dy8fLJRo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9g3SygAACAAJ",
+      "volumeInfo": {
+        "title": "Acordei em Woodstock",
+        "subtitle": "viagem, memórias, perplexidades",
+        "authors": [
+          "Ignácio de Loyola Brandão"
+        ],
+        "publishedDate": "2011",
+        "description": "Em 2000, exatamente no último ano do século XX, o autor partiu com a mulher e um casal de primos para uma viagem à Nova Inglaterra. Além de desejarem conhecer aquele pedaço dos Estados Unidos considerado o maior reduto de escritores de sucesso por quilômetro quadrado, os forasteiros, sobretudo Loyola, que conta sua trajetória nesta obra, foram em busca de Woodstock. Mais do que a referência geográfica, o relato procura revelar como todos tinham em mente a imagem mítica do histórico festival em que rolou, sob a bandeira da paz e do amor, muito sexo, muitas drogas e muito rock and roll.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8526016024"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788526016026"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 286,
+        "printType": "BOOK",
+        "categories": [
+          "New England"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=9g3SygAACAAJ&dq=intitle:Acordei+em+Woodstock+inauthor:Ign%C3%A1cio+de+Loyola+Brand%C3%A3o&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=9g3SygAACAAJ&dq=intitle:Acordei+em+Woodstock+inauthor:Ign%C3%A1cio+de+Loyola+Brand%C3%A3o&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Acordei_em_Woodstock.html?hl=&id=9g3SygAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9g3SygAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

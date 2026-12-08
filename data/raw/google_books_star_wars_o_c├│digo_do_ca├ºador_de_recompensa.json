@@ -1,0 +1,588 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 7,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "W3jQCgAAQBAJ",
+      "etag": "V/Pg/y0lTnI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/W3jQCgAAQBAJ",
+      "volumeInfo": {
+        "title": "Star Wars e a Filosofia",
+        "authors": [
+          "Jason Eberl",
+          "Kevin S. Decker"
+        ],
+        "publisher": "Universo dos Livros Editora",
+        "publishedDate": "2015-11-30",
+        "description": "Atenção: Você deve esquecer tudo o que aprendeu até agora. Abra sua mente para uma nova galáxia. E que a força esteja com você. Star Wars e a Filosofia é um livro escrito por algumas das mentes mais brilhantes da galáxia, explorando o lado mais profundo de Star Wars e de seu universo expandido. Há um novo olhar sobre temas familiares, como a natureza da Força — é preciso existir um lado negro? — e uma reflexão acerca da representação das mulheres. Examinamos a importância filosófica por trás do impacto de Star Wars no mundo real como um artefato importante da cultura pop, o legado de Joseph Campbell sobre o alicerce mítico da saga, e oferecemos uma estrutura para a compreensão de todo o universo de Star Wars. Com o livro que você tem em mãos, o círculo está agora completo, e aqueles que um dia já foram alunos podem iniciar o caminho para se tornarem mestres jedis.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788579309441"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8579309441"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 455,
+        "printType": "BOOK",
+        "categories": [
+          "Philosophy"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=W3jQCgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=W3jQCgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=W3jQCgAAQBAJ&pg=PT14&dq=intitle:Star+Wars:+O+C%C3%B3digo+do+Ca%C3%A7ador+de+Recompensa+inauthor:Jason.&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=W3jQCgAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=W3jQCgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 4.82,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 3.69,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=W3jQCgAAQBAJ&rdid=book-W3jQCgAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 4820000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 3690000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Star_Wars_e_a_Filosofia-sample-epub.acsm?id=W3jQCgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Star_Wars_e_a_Filosofia-sample-pdf.acsm?id=W3jQCgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=W3jQCgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003ecaçador de recompensas\u003c/b\u003e favorito , e seu \u003cb\u003ecódigo\u003c/b\u003e moral ( ou falta dele ) . Laços de família e amizade são importantes na galáxia de Star \u003cb\u003eWars\u003c/b\u003e , por isso vários filósofos examinam a psicologia moral por trás das relações entre os&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "XYHrnwEACAAJ",
+      "etag": "FFWgBeEeQTA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/XYHrnwEACAAJ",
+      "volumeInfo": {
+        "title": "Charley's War",
+        "authors": [
+          "Pat Mills"
+        ],
+        "publishedDate": "2014",
+        "description": "As the winter of 1916 approaches, Charley is caught in a desperate fight for survival against the 'Judgment Troopers'. Injured in battle, he returns home to convalesce - only to discover that the Germans have brought the war to the streets of London.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1783290749"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781783290741"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 160,
+        "printType": "BOOK",
+        "categories": [
+          "Bourne, Charley (Fictitious character)"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=XYHrnwEACAAJ&dq=intitle:Star+Wars:+O+C%C3%B3digo+do+Ca%C3%A7ador+de+Recompensa+inauthor:Jason.&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=XYHrnwEACAAJ&dq=intitle:Star+Wars:+O+C%C3%B3digo+do+Ca%C3%A7ador+de+Recompensa+inauthor:Jason.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Charley_s_War.html?hl=&id=XYHrnwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=XYHrnwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "As the winter of 1916 approaches, Charley is caught in a desperate fight for survival against the &#39;Judgment Troopers&#39;."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "cw94DwAAQBAJ",
+      "etag": "MJu2N0hzc0w",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/cw94DwAAQBAJ",
+      "volumeInfo": {
+        "title": "Star Wars Darth Vader - Vader Down",
+        "authors": [
+          "Jason Aaron",
+          "Kieron Gillen"
+        ],
+        "publisher": "Panini",
+        "publishedDate": "2017-03-28",
+        "description": "Darth Vader hat Luke Skywalker bis zum Planeten Vrogas Vas verfolgt. Nachdem Vader einige Rebellengeschwader besiegt hat, wird er von Luke zu einer Bruchladung gezwungen, bei der auch Luke selbst abstürzt. Als Leia davon erfährt, will sie diese einmalige Gelegenheit nutzen und schickt sämtliche Rebellenstreitkräfte dorthin, um den Dunklen Lord zu vernichten.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9783736729155"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "3736729154"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 142,
+        "printType": "BOOK",
+        "categories": [
+          "Comics & Graphic Novels"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.1.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "comicsContent": true,
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=cw94DwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=cw94DwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "de",
+        "previewLink": "http://books.google.com/books?id=cw94DwAAQBAJ&dq=intitle:Star+Wars:+O+C%C3%B3digo+do+Ca%C3%A7ador+de+Recompensa+inauthor:Jason.&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=cw94DwAAQBAJ&dq=intitle:Star+Wars:+O+C%C3%B3digo+do+Ca%C3%A7ador+de+Recompensa+inauthor:Jason.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Star_Wars_Darth_Vader_Vader_Down.html?hl=&id=cw94DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=cw94DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Darth Vader hat Luke Skywalker bis zum Planeten Vrogas Vas verfolgt."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "RYR_CwAAQBAJ",
+      "etag": "tLi6GqUh3Ho",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/RYR_CwAAQBAJ",
+      "volumeInfo": {
+        "title": "Star Wars",
+        "subtitle": "Vader Down",
+        "authors": [
+          "Jason Aaron",
+          "Kieron Gillen"
+        ],
+        "publisher": "Marvel Entertainment",
+        "publishedDate": "2016-04-20",
+        "description": "Two of the biggest titles in comics collide in the first crossover of the new Marvel age of Star Wars! When Darth Vader accidentally finds himself facing off against the Rebel Fleet on his own, he is sent crashing onto a nearby planet. Will the Rebels seize this opportunity to put an end to one of their greatest enemies - or will they be made to feel the full power of the Dark Side? The Sith Lord may be down, he isn't out! All your favorites are here, old and new, good and evil: Luke! Vader! Leia! Aphra! Han! Threepio, Artoo, Triple-Zero and BT-1! And, in a hair-raising battle of the Wookiees, Chewbacca versus Black Krrsantan! Roooarrgh ur roo! COLLECTING: STAR WARS: VADER DOWN #1, STAR WARS #13-14, DARTH VADER #13-15.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781302485726"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1302485725"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 149,
+        "printType": "BOOK",
+        "categories": [
+          "Comics & Graphic Novels"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.4.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": true,
+          "imageBubbleVersion": "0c725db71e9cff20"
+        },
+        "comicsContent": true,
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=RYR_CwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=RYR_CwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=RYR_CwAAQBAJ&printsec=frontcover&dq=intitle:Star+Wars:+O+C%C3%B3digo+do+Ca%C3%A7ador+de+Recompensa+inauthor:Jason.&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=RYR_CwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=RYR_CwAAQBAJ",
+        "seriesInfo": {
+          "kind": "books#volume_series_info",
+          "shortSeriesBookTitle": "Vader Down",
+          "bookDisplayNumber": "5",
+          "volumeSeries": [
+            {
+              "seriesId": "Q1_YFwAAABCaSM",
+              "seriesBookType": "COLLECTED_EDITION",
+              "orderNumber": 5,
+              "issue": [
+                {
+                  "issueDisplayNumber": "13"
+                },
+                {
+                  "issueDisplayNumber": "14"
+                },
+                {
+                  "issueDisplayNumber": "15"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 19.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 19.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=RYR_CwAAQBAJ&rdid=book-RYR_CwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 19990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 19990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Star_Wars-sample-pdf.acsm?id=RYR_CwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=RYR_CwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Vader! Leia! Aphra! Han! Threepio, Artoo, Triple-Zero and BT-1! And, in a hair-raising battle of the Wookiees, Chewbacca versus Black Krrsantan! Roooarrgh ur roo! COLLECTING: STAR WARS: VADER DOWN #1, STAR WARS #13-14, DARTH VADER #13-15."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "v9Q10QEACAAJ",
+      "etag": "VOANTZtOeks",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/v9Q10QEACAAJ",
+      "volumeInfo": {
+        "title": "Star Wars: Darth Vader Modern Era Epic Collection: Vader Down",
+        "authors": [
+          "Kieron Gillen",
+          "Jason Aaron"
+        ],
+        "publisher": "Licensed Publishing",
+        "publishedDate": "2025-01-07",
+        "description": "The thrilling conclusion of Marvel's intial Darth Vader run, collected along with the first blockbuster crossover event in modern Star Wars comics! When Darth Vader accidentally finds himself facing off against the rebel fleet on his own, he is sent crashing onto a nearby planet. Will the rebels seize this opportunity to put an end to one of their greatest enemies? Or will they be made to feel the full power of the dark side? Then the natives of Shu-Torun are in revolt, and there's no way the Empire will stand for that. When Darth Vader is tasked with leading a military assault against the planet, could it be that his rise to glory has begun? As rivals vie for Vader's seat at the Emperor's side, Inspector Thanoth closes in on the truth, the killer droids Triple Zero and Beetee embark on a crucial mission and Doctor Aphra makes her move. All the players are in place, but it's time for the games to end. The galaxy is about to feel the power of Darth Vader! COLLECTING: Darth Vader (2015) 13-25, Star Wars: Vader Down (2015) 1, Star Wars (2015) 13-14",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1302966030"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781302966034"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Comics & Graphic Novels"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "comicsContent": true,
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=v9Q10QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=v9Q10QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=v9Q10QEACAAJ&dq=intitle:Star+Wars:+O+C%C3%B3digo+do+Ca%C3%A7ador+de+Recompensa+inauthor:Jason.&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=v9Q10QEACAAJ&dq=intitle:Star+Wars:+O+C%C3%B3digo+do+Ca%C3%A7ador+de+Recompensa+inauthor:Jason.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Star_Wars_Darth_Vader_Modern_Era_Epic_Co.html?hl=&id=v9Q10QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=v9Q10QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Fresh from a stinging defeat at the hands of the Rebel Alliance, Darth Vader must rise again to reassert the Empire&#39;s iron grip on the galaxy."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "HtsK0QEACAAJ",
+      "etag": "A4QobQbCwmk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/HtsK0QEACAAJ",
+      "volumeInfo": {
+        "title": "Star Wars, Showdown on Smuggler's Moon",
+        "subtitle": "Volume 5",
+        "authors": [
+          "Jason Aaron"
+        ],
+        "publishedDate": "2017",
+        "description": "\"Luke enters the Arena of Death while his friends rush to find him. Chewbacca and C-3PO are attacked by a mysterious bounty hunter. Aligned to Common Core Standards and correlated to state standards.\"--Amazon.com.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1614795584"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781614795582"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Comic books, strips, etc"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=HtsK0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=HtsK0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=HtsK0QEACAAJ&dq=intitle:Star+Wars:+O+C%C3%B3digo+do+Ca%C3%A7ador+de+Recompensa+inauthor:Jason.&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=HtsK0QEACAAJ&dq=intitle:Star+Wars:+O+C%C3%B3digo+do+Ca%C3%A7ador+de+Recompensa+inauthor:Jason.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Star_Wars_Showdown_on_Smuggler_s_Moon.html?hl=&id=HtsK0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=HtsK0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Luke enters the Arena of Death while his friends rush to find him. Chewbacca and C-3PO are attacked by a mysterious bounty hunter. Aligned to Common Core Standards and correlated to state standards.&quot;--Amazon.com."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "th4HQgAACAAJ",
+      "etag": "+xpOHtPvha0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/th4HQgAACAAJ",
+      "volumeInfo": {
+        "title": "Bounty Hunter, Boba Fett",
+        "authors": [
+          "Jason Fry"
+        ],
+        "publishedDate": "2010",
+        "description": "Boba Fett takes his first steps towards becoming a bounty hunter.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0448454130"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780448454139"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fett, Boba (Fictitious character)"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=th4HQgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=th4HQgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=th4HQgAACAAJ&dq=intitle:Star+Wars:+O+C%C3%B3digo+do+Ca%C3%A7ador+de+Recompensa+inauthor:Jason.&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=th4HQgAACAAJ&dq=intitle:Star+Wars:+O+C%C3%B3digo+do+Ca%C3%A7ador+de+Recompensa+inauthor:Jason.&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Bounty_Hunter_Boba_Fett.html?hl=&id=th4HQgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=th4HQgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Boba Fett takes his first steps towards becoming a bounty hunter."
+      }
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "6QRrDwAAQBAJ",
+      "etag": "5LlQY8pVX5w",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6QRrDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Kafkianas",
+        "authors": [
+          "Elvira Vigna"
+        ],
+        "publisher": "Editora Todavia S.A",
+        "publishedDate": "2018-09-17",
+        "description": "\"Kafka é assim mesmo, completamente kafkiano, você sabe. Não vou nem explicar.\" É dessa forma que Elvira Vigna, ao recontar a célebre história Um médico do interior, justifica a aparição dos cavalos do médico em um chiqueiro. E é nessa voz direta, cômica e cortante que ela vai passear por vinte contos de Franz Kafka, entre eles clássicos como O urubu e Visitantes na mina. Recontadas por Elvira, as histórias de Kafka ganham uma dicção nova, uma agilidade e uma graça que servem de ponte improvável entre a República Tcheca e o Brasil. Uma das grandes escritoras brasileiras contemporâneas, Elvira deixa nesse Kafkianas um irresistível presente a seus leitores de todas as idades.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788588808201"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "858880820X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 97,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=6QRrDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=6QRrDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=6QRrDwAAQBAJ&printsec=frontcover&dq=intitle:Kafkianas+inauthor:Vigna+Elvira&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=6QRrDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=6QRrDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=6QRrDwAAQBAJ&rdid=book-6QRrDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Kafkianas-sample-epub.acsm?id=6QRrDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Kafkianas-sample-pdf.acsm?id=6QRrDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6QRrDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Uma das grandes escritoras brasileiras contemporâneas, Elvira deixa nesse Kafkianas um irresistível presente a seus leitores de todas as idades."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "3h7zugEACAAJ",
+      "etag": "EtVIe5ZeJ5s",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3h7zugEACAAJ",
+      "volumeInfo": {
+        "title": "Kafkianas",
+        "authors": [
+          "Elvira Vigna"
+        ],
+        "publishedDate": "2018-09-17",
+        "description": "Com uma voz direta, cômica e cortante, Elvira Vigna passeia por vinte contos de Franz Kafka, que, recontados pela autora, ganham uma dicção nova, uma agilidade e uma graça que servem de ponte improvável entre a República Tcheca e o Brasil. Uma das grandes escritoras brasileiras contemporâneas, Elvira deixa neste Kafkianas um irresistível presente a seus leitores de todas as idades.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8588808196"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788588808195"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 128,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=3h7zugEACAAJ&dq=intitle:Kafkianas+inauthor:Vigna+Elvira&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=3h7zugEACAAJ&dq=intitle:Kafkianas+inauthor:Vigna+Elvira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Kafkianas.html?hl=&id=3h7zugEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3h7zugEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Uma das grandes escritoras brasileiras contemporâneas, Elvira deixa nesse Kafkianas um irresistível presente a seus leitores de todas as idades.&quot;--Publisher&#39;s information."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "6QRrDwAAQBAJ",
+      "etag": "qGqzvFdniOg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6QRrDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Kafkianas",
+        "authors": [
+          "Elvira Vigna"
+        ],
+        "publisher": "Editora Todavia S.A",
+        "publishedDate": "2018-09-17",
+        "description": "\"Kafka é assim mesmo, completamente kafkiano, você sabe. Não vou nem explicar.\" É dessa forma que Elvira Vigna, ao recontar a célebre história Um médico do interior, justifica a aparição dos cavalos do médico em um chiqueiro. E é nessa voz direta, cômica e cortante que ela vai passear por vinte contos de Franz Kafka, entre eles clássicos como O urubu e Visitantes na mina. Recontadas por Elvira, as histórias de Kafka ganham uma dicção nova, uma agilidade e uma graça que servem de ponte improvável entre a República Tcheca e o Brasil. Uma das grandes escritoras brasileiras contemporâneas, Elvira deixa nesse Kafkianas um irresistível presente a seus leitores de todas as idades.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788588808201"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "858880820X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 97,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=6QRrDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=6QRrDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=6QRrDwAAQBAJ&pg=PP3&dq=intitle:Kafkianas+inauthor:Vigna+Elvira&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=6QRrDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=6QRrDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=6QRrDwAAQBAJ&rdid=book-6QRrDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Kafkianas-sample-epub.acsm?id=6QRrDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Kafkianas-sample-pdf.acsm?id=6QRrDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6QRrDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "\u003cb\u003eElvira\u003c/b\u003e Vigna. \u003cb\u003eElvira\u003c/b\u003e Vigna Kafkianas todavia ( Nem ) tudo sobre minha mãe Carolina Vigna Prado."
+      }
+    }
+  ]
+}

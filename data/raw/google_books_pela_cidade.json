@@ -1,0 +1,68 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "gozFAAAACAAJ",
+      "etag": "Hzy/9ZJnWbo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/gozFAAAACAAJ",
+      "volumeInfo": {
+        "title": "Pela cidade",
+        "subtitle": "seguido de, Meu roteiro sentimental da cidade de S. Paulo",
+        "authors": [
+          "Guilherme de Almeida"
+        ],
+        "publishedDate": "2004",
+        "description": "Em 'Pela cidade', segundo lançamento da coleção Contistas e Cronistas do Brasil , é possível conferir as bem humoradas crônicas escritas diariamente por Guilherme de Almeida publicadas por mais de um ano no jornal Diário Nacional. Tais crônicas surpreenderam aqueles que conheciam Guilherme de Almeida, na época já conhecido nas letras nacionais, já que eram publicadas na seção Pela cidade, destinada a queixas e reclamações dos leitores sobre uma São Paulo que já estava se tornando uma metrópole. Sob o pseudônimo de Urbano, Guilherme de Almeida surpreendeu sua legião de admiradores e inimigos ao transformar a seção Pela cidade a mais lida e admirada pelos leitores do Diário Nacional. A edição foi preparada por Frederico Ozanam Pessoa de Barros, pesquisador da trabalhos inéditos de Guilherme de Almeida.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8533620314"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788533620315"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 551,
+        "printType": "BOOK",
+        "categories": [
+          "São Paulo (Brazil)"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=gozFAAAACAAJ&dq=intitle:Pela+cidade+inauthor:Guilherme+de+Almeida&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=gozFAAAACAAJ&dq=intitle:Pela+cidade+inauthor:Guilherme+de+Almeida&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Pela_cidade.html?hl=&id=gozFAAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=gozFAAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

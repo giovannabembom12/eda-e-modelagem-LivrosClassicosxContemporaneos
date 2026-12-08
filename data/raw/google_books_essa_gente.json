@@ -1,0 +1,1253 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "tTbDDwAAQBAJ",
+      "etag": "+j0pvCiBWR0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/tTbDDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Essa gente",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publisher": "COMPANHIA DAS LETRAS",
+        "publishedDate": "2019-12-12",
+        "description": "Primeiro romance do autor depois de ganhar o Prémio Camões. Um escritor decadente enfrenta uma crise financeira e emocional enquanto o Rio de Janeiro colapsa à sua volta. Tragicomédia urgente, o novo romance de Chico Buarque, o primeiro depois da atribuição do Prémio Camões, encara de frente o Brasil do agora. Recomendado pelo Plano Nacional de Leitura Plano Nacional de Leitura Literatura - 15-18 anos - Maiores de 18 anos Autor de um romance histórico que fez furor nos anos 1990, o escritor Manuel Duarte passa por um deserto criativo e sentimental. Dividido entre várias ex-mulheres, espartilhado por pesadas dívidas, surpreendido por um filho de quem vai aprendendo a ser pai, Manuel Duarte bate perna nas ruas do Leblon no intervalo das horas em frente ao teclado, desesperando por um novo livro. O pano de fundo é um Rio de Janeiro que sangra e estrebucha sob o flagelo de feridas sociais a cada dia mais ostensivas; cenário maior onde se desenrolam as feridas inpiduais das personagens, que juntas compõem um diário em que se procura fazer sentido do tumulto do presente. Ao seu melhor estilo, Chico Buarque esfuma as fronteiras entre vida, imaginação, sonho e delírio, e constrói uma narrativa engenhosa, tão pertida quanto trágica, em cujas entrelinhas se descortinam as contradições de um país ameaçando despedaçar-se, assim como as deliciosas incoerências e ilusões da gente como nós.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789896659738"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9896659737"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 115,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=tTbDDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=tTbDDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=tTbDDwAAQBAJ&printsec=frontcover&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=tTbDDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=tTbDDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=tTbDDwAAQBAJ&rdid=book-tTbDDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Essa_gente-sample-epub.acsm?id=tTbDDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Essa_gente-sample-pdf.acsm?id=tTbDDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=tTbDDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Ao seu melhor estilo, Chico Buarque esfuma as fronteiras entre vida, imaginação, sonho e delírio, e constrói uma narrativa engenhosa, tão pertida quanto trágica, em cujas entrelinhas se descortinam as contradições de um país ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "tTbDDwAAQBAJ",
+      "etag": "MlqwHxTYwh8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/tTbDDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Essa gente",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publisher": "COMPANHIA DAS LETRAS",
+        "publishedDate": "2019-12-12",
+        "description": "Primeiro romance do autor depois de ganhar o Prémio Camões. Um escritor decadente enfrenta uma crise financeira e emocional enquanto o Rio de Janeiro colapsa à sua volta. Tragicomédia urgente, o novo romance de Chico Buarque, o primeiro depois da atribuição do Prémio Camões, encara de frente o Brasil do agora. Recomendado pelo Plano Nacional de Leitura Plano Nacional de Leitura Literatura - 15-18 anos - Maiores de 18 anos Autor de um romance histórico que fez furor nos anos 1990, o escritor Manuel Duarte passa por um deserto criativo e sentimental. Dividido entre várias ex-mulheres, espartilhado por pesadas dívidas, surpreendido por um filho de quem vai aprendendo a ser pai, Manuel Duarte bate perna nas ruas do Leblon no intervalo das horas em frente ao teclado, desesperando por um novo livro. O pano de fundo é um Rio de Janeiro que sangra e estrebucha sob o flagelo de feridas sociais a cada dia mais ostensivas; cenário maior onde se desenrolam as feridas inpiduais das personagens, que juntas compõem um diário em que se procura fazer sentido do tumulto do presente. Ao seu melhor estilo, Chico Buarque esfuma as fronteiras entre vida, imaginação, sonho e delírio, e constrói uma narrativa engenhosa, tão pertida quanto trágica, em cujas entrelinhas se descortinam as contradições de um país ameaçando despedaçar-se, assim como as deliciosas incoerências e ilusões da gente como nós.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789896659738"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9896659737"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 115,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=tTbDDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=tTbDDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=tTbDDwAAQBAJ&pg=PT35&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=tTbDDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=tTbDDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=tTbDDwAAQBAJ&rdid=book-tTbDDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Essa_gente-sample-epub.acsm?id=tTbDDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Essa_gente-sample-pdf.acsm?id=tTbDDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=tTbDDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Chico \u003cb\u003eBuarque\u003c/b\u003e. preciso admitir que a imitação era mais perniciosa, por se aproximar da perfeição. Ezequiel alcançava aqueles agudos extraordinários do rival, com fôlego para sustentar notas a fio com igual afinação, embora não exatamente&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8UMtAAAAYAAJ",
+      "etag": "AyekaPI2NoU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8UMtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Chico Buarque de Hollanda",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publishedDate": "1980",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059172119296096"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 116,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=8UMtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=8UMtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=8UMtAAAAYAAJ&q=intitle:Essa+gente+inauthor:Chico+Buarque&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=8UMtAAAAYAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Chico_Buarque_de_Hollanda.html?hl=&id=8UMtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8UMtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "qPu1xwEACAAJ",
+      "etag": "qx7N57kTnjk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qPu1xwEACAAJ",
+      "volumeInfo": {
+        "title": "Chico Buarque",
+        "subtitle": "letra e musica 1",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publishedDate": "1990",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:940044525"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 296,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=qPu1xwEACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=qPu1xwEACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Chico_Buarque.html?hl=&id=qPu1xwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qPu1xwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8YB-tQEACAAJ",
+      "etag": "ldc1pFAr70I",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8YB-tQEACAAJ",
+      "volumeInfo": {
+        "title": "Chico Buarque",
+        "subtitle": "songbook",
+        "authors": [
+          "Francisco Buarque de Buarque de Hollanda"
+        ],
+        "publishedDate": "2000",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1029262558"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 219,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=8YB-tQEACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=8YB-tQEACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Chico_Buarque.html?hl=&id=8YB-tQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8YB-tQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "dq5tzgEACAAJ",
+      "etag": "AZyqNcES4Xg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/dq5tzgEACAAJ",
+      "volumeInfo": {
+        "title": "Chico Buarque",
+        "subtitle": "anotações com arte 2005",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publishedDate": "2005",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1244874512"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 174,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=dq5tzgEACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=dq5tzgEACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Chico_Buarque.html?hl=&id=dq5tzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=dq5tzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "mg5QtwAACAAJ",
+      "etag": "E4CSH8NgAhE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mg5QtwAACAAJ",
+      "volumeInfo": {
+        "title": "A arte maior de Chico Buarque",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publishedDate": "1983",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:757204673"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=mg5QtwAACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=mg5QtwAACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_arte_maior_de_Chico_Buarque.html?hl=&id=mg5QtwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mg5QtwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "P_x-nQEACAAJ",
+      "etag": "UznzbaYbAAA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/P_x-nQEACAAJ",
+      "volumeInfo": {
+        "title": "A banda",
+        "subtitle": "manuscritos de Chico Buarque de Hollanda",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publishedDate": "1966",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:65744739"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=P_x-nQEACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=P_x-nQEACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_banda.html?hl=&id=P_x-nQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=P_x-nQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "f15aAAAAMAAJ",
+      "etag": "232XbfyvE8M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/f15aAAAAMAAJ",
+      "volumeInfo": {
+        "title": "A imagem do som de Chico Buarque",
+        "subtitle": "80 composições de Chico Buarque interpretadas por 80 artistas contemporâneos",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publishedDate": "1999",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173007405683"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 192,
+        "printType": "BOOK",
+        "categories": [
+          "Art and music"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.9.7.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=f15aAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=f15aAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=f15aAAAAMAAJ&q=intitle:Essa+gente+inauthor:Chico+Buarque&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=f15aAAAAMAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_imagem_do_som_de_Chico_Buarque.html?hl=&id=f15aAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=f15aAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Lud6oAEACAAJ",
+      "etag": "AN3piBzfYKE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Lud6oAEACAAJ",
+      "volumeInfo": {
+        "title": "Gora d'água",
+        "subtitle": "de Chico Buarque e Paulo Pontes",
+        "authors": [
+          "Chico Buarque",
+          "Paulo Pontes"
+        ],
+        "publishedDate": "1978",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:873316311"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Lud6oAEACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Lud6oAEACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Gora_d_%C3%A1gua.html?hl=&id=Lud6oAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Lud6oAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "hQ0aPwAACAAJ",
+      "etag": "iKg4lJUW7/k",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hQ0aPwAACAAJ",
+      "volumeInfo": {
+        "title": "Chico Buarque",
+        "subtitle": "letra e música ; incluindo, Carta ao Chico de Tom Jobim e Gol de Letras de Humberto Werneck",
+        "authors": [
+          "Chico Buarque",
+          "Humberto Werneck",
+          "Tom Jobim"
+        ],
+        "publishedDate": "1997",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:46758815"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=hQ0aPwAACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=hQ0aPwAACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Chico_Buarque.html?hl=&id=hQ0aPwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hQ0aPwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "5lqMzgEACAAJ",
+      "etag": "TS6JxAfFsew",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5lqMzgEACAAJ",
+      "volumeInfo": {
+        "title": "Chico Buarque, letra e música",
+        "subtitle": "incluindo Gol de letras de Humberto Werneck e Carta ao Chico de Tom Jobim",
+        "authors": [
+          "Chico Buarque de Hollanda (Schriftsteller, Musiker)"
+        ],
+        "publishedDate": "1989",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8571640807"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788571640801"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=5lqMzgEACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=5lqMzgEACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Chico_Buarque_letra_e_m%C3%BAsica.html?hl=&id=5lqMzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5lqMzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7Rf9cQAACAAJ",
+      "etag": "VbzxSOMPIXM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7Rf9cQAACAAJ",
+      "volumeInfo": {
+        "title": "Calabar",
+        "subtitle": "O elogio da traição. Letras de Chico Buarque e Ruy Guerra. Música de Chico Buarque",
+        "authors": [
+          "Chico Buarque de Hollanda",
+          "Ruy Guerra"
+        ],
+        "publishedDate": "1980",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:633490641"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 120,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=7Rf9cQAACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=7Rf9cQAACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Calabar.html?hl=&id=7Rf9cQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7Rf9cQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "2eEgOQAACAAJ",
+      "etag": "ewAnWv84vXg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2eEgOQAACAAJ",
+      "volumeInfo": {
+        "title": "Gota d'água de Chico Buarque, Paulo Pontes",
+        "authors": [
+          "Chico Buarque",
+          "Paulo Pontes"
+        ],
+        "publishedDate": "1976",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:252819215"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 168,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=2eEgOQAACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=2eEgOQAACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Gota_d_%C3%A1gua_de_Chico_Buarque_Paulo_Pont.html?hl=&id=2eEgOQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2eEgOQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "AXUgnQEACAAJ",
+      "etag": "CII7hHtDrsI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/AXUgnQEACAAJ",
+      "volumeInfo": {
+        "title": "Calabar",
+        "subtitle": "o elogio da Traição : letras de Chico Buarque e Ruy Guerra",
+        "authors": [
+          "Chico Buarque",
+          "Ruy Guerre"
+        ],
+        "publishedDate": "1973",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:480751964"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 120,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=AXUgnQEACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=AXUgnQEACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Calabar.html?hl=&id=AXUgnQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=AXUgnQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "HxxyDwAAQBAJ",
+      "etag": "kHEkDu6x7Mg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/HxxyDwAAQBAJ",
+      "volumeInfo": {
+        "title": "João E Maria",
+        "authors": [
+          "Música De Chico Buarque De Holanda. Arranjo De Gesy Willian De Freitas"
+        ],
+        "publisher": "Clube de Autores",
+        "publishedDate": "2016-11-26",
+        "description": "A melodia da canção foi composta por Sivuca. Segundo Chico, Sivuca enviou a ele uma fita com uma música que ele compôs na década de 1940, época na qual Buarque havia nascido. Decorridos quase trinta anos, em 1976, Chico Buarque ouviu a valsinha e compôs uma letra para ela - segundo ele, baseado em um diálogo de crianças. Quando eu fui fazer, a letra me remeteu obrigatoriamente pra um tema infantil. [1] Ainda de acordo com Chico, a letra saiu com cara de música infantil porque, simplesmente, na fitinha ele dizia: Fiz essa música em 1947. Aí pensei: Mas eu criança… e me levou pra aquilo. [1] Quando fez a letra de João e Maria , o próprio Chico não entendeu o que ele tinha querido dizer com o verso e o meu cavalo só falava inglês . Ele levou o enigma a Francis Hime, que arriscou: Eu acho que é um cavalo muito educado. [2] João e Maria foi gravada pela cantora Nara Leão, lançada no álbum Os Meus Amigos São Um Barato, de 1977, que contou com a participação de Chico e Sivuca - o primeiro no dueto, o segundo tocando sanfona.[nota 1] A canção acabou popularizada pela telenovela Dancin Days , da Rede Globo. No auge do sucesso de João e Maria , que muita gente pensava ser apenas de Chico, Sivuca aproveitou uma série de shows que realizava no Rio para corrigir o equívoco: a letra era do Chico, mas a música era dele há muito tempo",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "PKEY:CLDEAU30331"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 31,
+        "printType": "BOOK",
+        "categories": [
+          "Art"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.12.0.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=HxxyDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=HxxyDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=HxxyDwAAQBAJ&printsec=frontcover&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=HxxyDwAAQBAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Jo%C3%A3o_E_Maria.html?hl=&id=HxxyDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Jo%C3%A3o_E_Maria-sample-pdf.acsm?id=HxxyDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=HxxyDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "No auge do sucesso de João e Maria , que muita gente pensava ser apenas de Chico, Sivuca aproveitou uma série de shows que realizava no Rio para corrigir o equívoco: a letra era do Chico, mas a música era dele há muito tempo"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_WKyAAAAIAAJ",
+      "etag": "Gm2rPAJapIM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_WKyAAAAIAAJ",
+      "volumeInfo": {
+        "title": "O rei de Ramos",
+        "subtitle": "comédia musical",
+        "authors": [
+          "Dias Gomes"
+        ],
+        "publishedDate": "1979",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105130782159"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 156,
+        "printType": "BOOK",
+        "categories": [
+          "Musicals"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=_WKyAAAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=_WKyAAAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=_WKyAAAAIAAJ&q=intitle:Essa+gente+inauthor:Chico+Buarque&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=_WKyAAAAIAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_rei_de_Ramos.html?hl=&id=_WKyAAAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_WKyAAAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "GQP9zQEACAAJ",
+      "etag": "f1XeYsR6AeM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/GQP9zQEACAAJ",
+      "volumeInfo": {
+        "title": "Budapeste",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publishedDate": "2009",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:817107963"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=GQP9zQEACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=GQP9zQEACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Budapeste.html?hl=&id=GQP9zQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=GQP9zQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "kaae0AEACAAJ",
+      "etag": "KZVCrI6UcMk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kaae0AEACAAJ",
+      "volumeInfo": {
+        "title": "Calabar, o elogio da traiçao; letras de Chico Buarque e Ruy Guerra",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publishedDate": "1978",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1422778837"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Operas"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=kaae0AEACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=kaae0AEACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Calabar_o_elogio_da_trai%C3%A7ao_letras_de_C.html?hl=&id=kaae0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kaae0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "lG91PQAACAAJ",
+      "etag": "od0XXWYYq1U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lG91PQAACAAJ",
+      "volumeInfo": {
+        "title": "Fazenda modelo",
+        "subtitle": "novela peciaria",
+        "authors": [
+          "Chico Buarque"
+        ],
+        "publishedDate": "1982",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:11366386"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 140,
+        "printType": "BOOK",
+        "categories": [
+          "Brazilian fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=lG91PQAACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=lG91PQAACAAJ&dq=intitle:Essa+gente+inauthor:Chico+Buarque&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fazenda_modelo.html?hl=&id=lG91PQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lG91PQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

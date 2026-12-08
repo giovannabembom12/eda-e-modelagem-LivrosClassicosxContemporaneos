@@ -1,0 +1,202 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "C2G3BAAAQBAJ",
+      "etag": "k9c68qEGxWk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/C2G3BAAAQBAJ",
+      "volumeInfo": {
+        "title": "Um pouco além do resto",
+        "authors": [
+          "Clarissa Corrêa"
+        ],
+        "publisher": "Gutemberg",
+        "publishedDate": "2014-08-25",
+        "description": "Um pouco além do resto é um livro de crônicas que falam de amizade, relacionamentos, dúvidas, escolhas, sentimentos e dos conflitos internos pelos quais todos passamos na vida. Expressam, no texto bem-humorado, fluído e por vezes ácido de Clarissa Corrêa, o que vivemos diariamente para buscar ser felizes. Clarissa consegue exprimir com palavras simples, e até engraçadas, o quanto complicamos a felicidade, e o como poderia ser mais simples viver bem. Ela põe em palavras o que sentimos, expressando brilhantemente muito do que não conseguimos - ou não temos coragem de - dizer.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788582351017"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8582351011"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 203,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Nonfiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.6.7.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=C2G3BAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=C2G3BAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=C2G3BAAAQBAJ&printsec=frontcover&dq=intitle:Um+pouco+al%C3%A9m+do+resto+inauthor:Clarissa+Corr%C3%AAa&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=C2G3BAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=C2G3BAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=C2G3BAAAQBAJ&rdid=book-C2G3BAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_pouco_al%C3%A9m_do_resto-sample-epub.acsm?id=C2G3BAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_pouco_al%C3%A9m_do_resto-sample-pdf.acsm?id=C2G3BAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=C2G3BAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Um pouco além do resto é um livro de crônicas que falam de amizade, relacionamentos, dúvidas, escolhas, sentimentos e dos conflitos internos pelos quais todos passamos na vida."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "C2G3BAAAQBAJ",
+      "etag": "eQK5bTugCCM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/C2G3BAAAQBAJ",
+      "volumeInfo": {
+        "title": "Um pouco além do resto",
+        "authors": [
+          "Clarissa Corrêa"
+        ],
+        "publisher": "Gutemberg",
+        "publishedDate": "2014-08-25",
+        "description": "Um pouco além do resto é um livro de crônicas que falam de amizade, relacionamentos, dúvidas, escolhas, sentimentos e dos conflitos internos pelos quais todos passamos na vida. Expressam, no texto bem-humorado, fluído e por vezes ácido de Clarissa Corrêa, o que vivemos diariamente para buscar ser felizes. Clarissa consegue exprimir com palavras simples, e até engraçadas, o quanto complicamos a felicidade, e o como poderia ser mais simples viver bem. Ela põe em palavras o que sentimos, expressando brilhantemente muito do que não conseguimos - ou não temos coragem de - dizer.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788582351017"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8582351011"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 203,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Nonfiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.6.7.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=C2G3BAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=C2G3BAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=C2G3BAAAQBAJ&pg=PT1&dq=intitle:Um+pouco+al%C3%A9m+do+resto+inauthor:Clarissa+Corr%C3%AAa&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=C2G3BAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=C2G3BAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=C2G3BAAAQBAJ&rdid=book-C2G3BAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_pouco_al%C3%A9m_do_resto-sample-epub.acsm?id=C2G3BAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_pouco_al%C3%A9m_do_resto-sample-pdf.acsm?id=C2G3BAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=C2G3BAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Clarissa \u003cb\u003eCorrêa\u003c/b\u003e. Clarissa \u003cb\u003eCorrêa\u003c/b\u003e Um \u003cb\u003epouco além do resto\u003c/b\u003e G GUTENBERG Copyright © 2013 Clarissa \u003cb\u003eCorrêa\u003c/b\u003e Copyright © 2013 Editora Gutenberg."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1214 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "CpQfAAAAMAAJ",
+      "etag": "nK/nLyusHtE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/CpQfAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Memorias do sobrinho de meu tio",
+        "subtitle": "(continuação da Carteira de meu tio)",
+        "authors": [
+          "Joaquim Manuel de Macedo"
+        ],
+        "publishedDate": "1904",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015027626095"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 366,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.11.13.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=CpQfAAAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=CpQfAAAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=CpQfAAAAMAAJ&printsec=frontcover&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=CpQfAAAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=CpQfAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=CpQfAAAAMAAJ&rdid=book-CpQfAAAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Memorias_do_sobrinho_de_meu_tio.epub?id=CpQfAAAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "downloadLink": "http://books.google.com/books/download/Memorias_do_sobrinho_de_meu_tio.pdf?id=CpQfAAAAMAAJ&hl=&output=pdf&sig=ACfU3U0qXrUi02VNe_EuCehaToLj3fVY6A&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=CpQfAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "lIzutgAACAAJ",
+      "etag": "HALlk3Yaxbg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lIzutgAACAAJ",
+      "volumeInfo": {
+        "title": "Memorias do sobrinho de meu tio (continuação da \"Carteira de meu tio\"), por Joaquim Manoel de Macedo. Nova edição",
+        "authors": [
+          "Dr. Joaquim Manoel de Macedo"
+        ],
+        "publishedDate": "1904",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:457794161"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 350,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=lIzutgAACAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=lIzutgAACAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Memorias_do_sobrinho_de_meu_tio_continua.html?hl=&id=lIzutgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lIzutgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "hZ6oKQEACAAJ",
+      "etag": "eL4k4Ece5MM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hZ6oKQEACAAJ",
+      "volumeInfo": {
+        "title": "Memórias do sobrinho de meu pai",
+        "authors": [
+          "Joaquim Manoel de Macedo"
+        ],
+        "publishedDate": "2011",
+        "description": "Nesta crônica ambientada no Brasil imperial, um herdeiro esperto e sua ambiciosa esposa fazem o que for preciso por dinheiro e poder. O Sr. F., narrador destas memórias, herda uma pequena fortuna, logo acrescida pelos outros tantos contos de réis de sua prima Chiquinha, com quem se casa. Juntos, os dois empreendem uma busca voraz por mais dinheiro e poder, este último representado pela eleição de F. a presidente de província.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8563560212"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788563560216"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 371,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=hZ6oKQEACAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=hZ6oKQEACAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Mem%C3%B3rias_do_sobrinho_de_meu_pai.html?hl=&id=hZ6oKQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hZ6oKQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "PYpcAAAAQBAJ",
+      "etag": "u2owjoIsWpE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/PYpcAAAAQBAJ",
+      "volumeInfo": {
+        "title": "Memórias da Rua do Ouvidor",
+        "authors": [
+          "Joaquim Manuel de Macedo"
+        ],
+        "publisher": "Google, Inc.",
+        "publishedDate": "2013-07-22",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 214,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.4.0.full.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=PYpcAAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=PYpcAAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=PYpcAAAAQBAJ&pg=PT235&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=PYpcAAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=PYpcAAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=PYpcAAAAQBAJ&rdid=book-PYpcAAAAQBAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "downloadLink": "http://books.google.com/books/download/Mem%C3%B3rias_da_Rua_do_Ouvidor.epub?id=PYpcAAAAQBAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "downloadLink": "http://books.google.com/books/download/Mem%C3%B3rias_da_Rua_do_Ouvidor.pdf?id=PYpcAAAAQBAJ&hl=&output=pdf&sig=ACfU3U2fIuf5GmURE-kPvm0ZEaTilIlH6A&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=PYpcAAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003emeu tio\u003c/b\u003e (1855) e Memórias do \u003cb\u003esobrinho\u003c/b\u003e do \u003cb\u003emeu tio\u003c/b\u003e (1867-68); O fantasma branco, ópera (1856); A nebulosa (1857); O primo da Califórnia (1858); Amor e pátria (1859); O sacrifício de Isaac (1859); Luxo e vaidade (1860); Lições de história&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "YczpPAAACAAJ",
+      "etag": "mX9Zhua3UXY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/YczpPAAACAAJ",
+      "volumeInfo": {
+        "title": "Memorias do sobrinho de meu tio",
+        "subtitle": "(continuação da Carteira de meu tio)",
+        "authors": [
+          "Joaquim Manuel de Macedo"
+        ],
+        "publishedDate": "1867",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "LCCN:33036005"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=YczpPAAACAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=YczpPAAACAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Memorias_do_sobrinho_de_meu_tio.html?hl=&id=YczpPAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=YczpPAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ocVIAQAAQBAJ",
+      "etag": "DuAioB3GoxM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ocVIAQAAQBAJ",
+      "volumeInfo": {
+        "title": "Memórias da Rua do Ouvidor",
+        "subtitle": "Clássicos Hiperliteratura Livro 153",
+        "authors": [
+          "Joaquim Manuel de Macedo"
+        ],
+        "publisher": "Obliq ",
+        "publishedDate": "2013-10-10",
+        "description": "Na obra \"Memórias da rua do Ouvidor\", publicada em 1878, Joaquim Manuel de Macedo se mostra um grande historiador ao contar detalhadamente fatos históricos (documentados) da talvez mais famosa rua da segunda metade do século XIX. A narrativa se inicia com a criação da rua (um desvio, na verdade), passa pelo tempo de D. João VI e finalmente chega à rua do Ouvidor de seu século.",
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 194,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ocVIAQAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ocVIAQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ocVIAQAAQBAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ocVIAQAAQBAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Mem%C3%B3rias_da_Rua_do_Ouvidor.html?hl=&id=ocVIAQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ocVIAQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Na obra &quot;Memórias da rua do Ouvidor&quot;, publicada em 1878, Joaquim Manuel de Macedo se mostra um grande historiador ao contar detalhadamente fatos históricos (documentados) da talvez mais famosa rua da segunda metade do século XIX."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "uNx9zgEACAAJ",
+      "etag": "6guNvdwmw8c",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/uNx9zgEACAAJ",
+      "volumeInfo": {
+        "title": "Memorias do sobrinho de meu tio",
+        "subtitle": "(continuação da carteira demeu tio).",
+        "authors": [
+          "Joaquim Manuel de Macedo"
+        ],
+        "publishedDate": "1904",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:978040691"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 351,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=uNx9zgEACAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=uNx9zgEACAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Memorias_do_sobrinho_de_meu_tio.html?hl=&id=uNx9zgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=uNx9zgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "h-ZKzQEACAAJ",
+      "etag": "CELvWEnqQKA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/h-ZKzQEACAAJ",
+      "volumeInfo": {
+        "title": "Memorias do sobrinho de meu Tio",
+        "authors": [
+          "Joaquim Manuel de Macedo"
+        ],
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1131154417"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 350,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=h-ZKzQEACAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=h-ZKzQEACAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Memorias_do_sobrinho_de_meu_Tio.html?hl=&id=h-ZKzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=h-ZKzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_kuKPwAACAAJ",
+      "etag": "GFywTCIVpfM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_kuKPwAACAAJ",
+      "volumeInfo": {
+        "title": "A carteira de meu tio",
+        "authors": [
+          "Joaquim Manuel de Macedo"
+        ],
+        "publishedDate": "2001",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8571750785"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788571750784"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 126,
+        "printType": "BOOK",
+        "categories": [
+          "Brazil"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=_kuKPwAACAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=_kuKPwAACAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_carteira_de_meu_tio.html?hl=&id=_kuKPwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_kuKPwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "fWMtAAAAYAAJ",
+      "etag": "jEFO+juAr+o",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/fWMtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Joaquim Manuel de Macedo",
+        "authors": [
+          "Joaquim Manuel de Macedo"
+        ],
+        "publishedDate": "1981",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173022160322"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 120,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.6.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=fWMtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=fWMtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=fWMtAAAAYAAJ&q=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=fWMtAAAAYAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Joaquim_Manuel_de_Macedo.html?hl=&id=fWMtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=fWMtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "H703AAAAYAAJ",
+      "etag": "QmZjQL1cLVA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/H703AAAAYAAJ",
+      "volumeInfo": {
+        "title": "A carteira de meu tio",
+        "authors": [
+          "Joaquim Manuel de Macedo"
+        ],
+        "publishedDate": "1855",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "PRNC:32101067180875"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 286,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.6.6.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=H703AAAAYAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=H703AAAAYAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=H703AAAAYAAJ&printsec=frontcover&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&cd=11&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=H703AAAAYAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=H703AAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=H703AAAAYAAJ&rdid=book-H703AAAAYAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/A_carteira_de_meu_tio.epub?id=H703AAAAYAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "downloadLink": "http://books.google.com/books/download/A_carteira_de_meu_tio.pdf?id=H703AAAAYAAJ&hl=&output=pdf&sig=ACfU3U0fVsa4PUjQ4bKa3HY4KrZHFk9ykw&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=H703AAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "h422swEACAAJ",
+      "etag": "StdPlEMXSLQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/h422swEACAAJ",
+      "volumeInfo": {
+        "title": "A carteira de meu tio",
+        "subtitle": "Folh. 1",
+        "authors": [
+          "Joaquim Manuel de Macedo"
+        ],
+        "publishedDate": "1867",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:985603883"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=h422swEACAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=h422swEACAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_carteira_de_meu_tio.html?hl=&id=h422swEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=h422swEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8p4qYC9JZhcC",
+      "etag": "6TajyLEe8Gc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8p4qYC9JZhcC",
+      "volumeInfo": {
+        "title": "A Carteira de meu Tio ... Terceira edição. vol. I.",
+        "authors": [
+          "Joaquim Manoel de MACEDO"
+        ],
+        "publishedDate": "1867",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "BL:A0023385125"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 316,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.7.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=8p4qYC9JZhcC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=8p4qYC9JZhcC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=8p4qYC9JZhcC&printsec=frontcover&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&cd=13&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=8p4qYC9JZhcC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=8p4qYC9JZhcC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=8p4qYC9JZhcC&rdid=book-8p4qYC9JZhcC&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/A_Carteira_de_meu_Tio_Terceira_edi%C3%A7%C3%A3o.epub?id=8p4qYC9JZhcC&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8p4qYC9JZhcC&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "04xeswEACAAJ",
+      "etag": "iKmnJekPhjA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/04xeswEACAAJ",
+      "volumeInfo": {
+        "title": "A carteira de meu tio",
+        "subtitle": "Folh. 2",
+        "authors": [
+          "Joaquim Manuel de Macedo"
+        ],
+        "publishedDate": "1867",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:985603763"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=04xeswEACAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=04xeswEACAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_carteira_de_meu_tio.html?hl=&id=04xeswEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=04xeswEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "d1lTswEACAAJ",
+      "etag": "KPeLgiMiJdE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/d1lTswEACAAJ",
+      "volumeInfo": {
+        "title": "Memórias Da Rua Do Ouvidor (Ilustrado)",
+        "authors": [
+          "Joaquim Manuel de Macedo"
+        ],
+        "publishedDate": "2017-07-23",
+        "description": "\"Como a atual Rua do Ouvidor, t�o soberba e vaidosa que �, teve a sua origem em um desvio, chamando-se primitivamente Desvio do Mar, e come�ando ent�o (de 1568 a 1572) do ponto em que fazia �ngulo com a Rua Direita,..\"*Com �ndice Ativo*Texto adaptado ao novo acordo ortogr�fico da l�ngua portuguesa",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1521918627"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781521918623"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 214,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=d1lTswEACAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=d1lTswEACAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Mem%C3%B3rias_Da_Rua_Do_Ouvidor_Ilustrado.html?hl=&id=d1lTswEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=d1lTswEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Como a atual Rua do Ouvidor, tão soberba e vaidosa que é, teve a sua origem em um desvio, chamando-se primitivamente Desvio do Mar, e começando então (de 1568 a 1572) do ponto em que fazia ângulo com a Rua Direita,..&quot;*Com Índice ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "V0kPtAEACAAJ",
+      "etag": "o1ejOKZVwB4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/V0kPtAEACAAJ",
+      "volumeInfo": {
+        "title": "Joaquim Manuel de Macedo",
+        "subtitle": "seleção de textos, notas, estudos biográf., histór. e crit. e exercicios",
+        "authors": [
+          "Joaquim Manuel de Macedo"
+        ],
+        "publishedDate": "1981",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:630871192"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 108,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=V0kPtAEACAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=V0kPtAEACAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Joaquim_Manuel_de_Macedo.html?hl=&id=V0kPtAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=V0kPtAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ArwQAAAAIAAJ",
+      "etag": "vWWyxs2lKKc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ArwQAAAAIAAJ",
+      "volumeInfo": {
+        "title": "Theatro do doutor Joaquim Manoel de Macedo ...: Lusbela. O phantasma branco. O novo Othelo",
+        "authors": [
+          "Joaquim Manuel de Macedo"
+        ],
+        "publishedDate": "1863",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "NYPL:33433074380431"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 366,
+        "printType": "BOOK",
+        "categories": [
+          "Brazilian drama"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.9.8.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ArwQAAAAIAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ArwQAAAAIAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ArwQAAAAIAAJ&printsec=frontcover&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&cd=17&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=ArwQAAAAIAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ArwQAAAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=ArwQAAAAIAAJ&rdid=book-ArwQAAAAIAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Theatro_do_doutor_Joaquim_Manoel_de_Mace.epub?id=ArwQAAAAIAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ArwQAAAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "R-btzgEACAAJ",
+      "etag": "6Vp1p5mpc3Q",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/R-btzgEACAAJ",
+      "volumeInfo": {
+        "title": "As Mulheres de Mantilha",
+        "authors": [
+          "Joaquim Manuel de Macedo"
+        ],
+        "publishedDate": "2012-09-12",
+        "description": "Nesse livro, Joaquim Manuel de Macedo descreve uma vívida imagem do Rio de Janeiro em meados do século XIX. As convenções sociais são representadas por personagens que representam a famílias e suas relações sociais, incluindo, por exemplo, a figura de Jerônimo Lírio.~~~Os quatro anos que correram de 1763 a 1767 não foram por certo dos mais suaves e agradáveis para os habitantes da cidade de São Sebastião do Rio de Janeiro, embora muito ufanos e orgulhosos devessem eles estar em conseqüência da definitiva mudança da capital do Brasil que passara da primogênita de Cabral para a bela filha de Mem de Sá, assumindo com caráter de permanência o chefe da grande colônia portuguesa da América a graduação e hierarquia de vice-rei.Mas o primeiro vice-rei que d. José ou por ele o marquês de Pombal despachou para o Rio de Janeiro, e que governou o Brasil desde 16 de outubro de 1763 até 21 de novembro de 1767, foi d. Antônio Álvares da Cunha, conde do mesmo título, homem talvez animado de boas intenções, porém tão facilmente irritável como violento e déspota.Não é da nossa conta o que fez o conde da Cunha em Mazagão e Angola que também governara; no Rio de Janeiro porém deixou ingrata e turva memória pelos desabrimentos e escandalosos abusos da sua administração.É verdade que lhe podem dar como circunstância atenuante da aspereza e despotismo do seu governo as prevenções bem ou mal fundadas que trouxera contra o corpo do comércio e talvez contra toda a população da nova capital do Brasil.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "147928727X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781479287277"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 252,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=R-btzgEACAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=R-btzgEACAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/As_Mulheres_de_Mantilha.html?hl=&id=R-btzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=R-btzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Nesse livro, Joaquim Manuel de Macedo descreve uma vívida imagem do Rio de Janeiro em meados do século XIX."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "kTlTAAAAMAAJ",
+      "etag": "f1bsi92DCmE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kTlTAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Vicentina",
+        "authors": [
+          "Joaquim Manuel de Macedo"
+        ],
+        "publishedDate": "1944",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173023409222"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 296,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.10.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=kTlTAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=kTlTAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=kTlTAAAAMAAJ&q=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=kTlTAAAAMAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Vicentina.html?hl=&id=kTlTAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kTlTAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "As3f0QEACAAJ",
+      "etag": "R9VhkQFXh98",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/As3f0QEACAAJ",
+      "volumeInfo": {
+        "title": "Brazilian Biographical Annual",
+        "subtitle": "Vol. I",
+        "authors": [
+          "Joaquim Manuel De Macedo"
+        ],
+        "publishedDate": "2024-05-31",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "3385488419"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9783385488410"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=As3f0QEACAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=As3f0QEACAAJ&dq=intitle:Mem%C3%B3rias+do+sobrinho+de+meu+tio+inauthor:Joaquim+Manuel+de+Macedo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Brazilian_Biographical_Annual.html?hl=&id=As3f0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=As3f0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

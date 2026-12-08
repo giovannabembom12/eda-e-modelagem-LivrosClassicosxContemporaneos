@@ -1,0 +1,201 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "trDYEAAAQBAJ",
+      "etag": "uZ52/3vvijs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/trDYEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Oração para Desaparecer",
+        "authors": [
+          "Socorro Acioli"
+        ],
+        "publisher": "Companhia das Letras",
+        "publishedDate": "2023-11-10",
+        "description": "Primeiro romance de Socorro Acioli após A cabeça do santo, Oração para Desaparecer conta a história de uma mulher que, sem lembrança nenhuma de seu passado, precisa reconstruir a vida em um lugar completamente desconhecido, apenas com a língua portuguesa como porto seguro. * Leitura obrigatória do vestibular da UFGD. Cida, uma mulher sem identidade nem memória, reconstrói pouco a pouco uma nova vida em um lugar completamente desconhecido. Jorge encontra nessa misteriosa estrangeira uma paixão inesperada, que recria o que não parece provável. Do outro lado do Atlântico, Joana é o fantasma de um amor há muitos anos perdido por Miguel. Quando os quatro personagens se entrecruzam no tempo em busca de respostas para as próprias angústias, se deparam também com uma trama fantástica sobre magia, ancestralidade e pertencimento. Oração para Desaparecer é uma das histórias possíveis sobre o amor e seu poder de dissolver as barreiras do imponderável. \" Oração para Desaparecer é um romance de viagem. [...] Escrito com vigor e dedicação, Socorro contribui para ampliar uma literatura com memória, em que a imaginação ativa é capaz de construir diversas realidades, apresentadas com verossimilhança e beleza. É um romance que prende e convence até os leitores incrédulos. Não se pode pedir mais, resta apenas agradecer.\" — Pilar del Río \"Socorro Acioli regressa à ficção e ao universo mágico tão bem trabalhados em A cabeça do santo, com um enredo extremamente bem-sucedido, misturando lendas indígenas do nordeste brasileiro com tradições portuguesas. Oração para Desaparecer é uma belíssima história de amor, que une Portugal e o Brasil, resgatando a grande arte da pura fabulação.\" — Mia Couto",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535936469"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8535936467"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 205,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=trDYEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=trDYEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=trDYEAAAQBAJ&printsec=frontcover&dq=intitle:Ora%C3%A7%C3%A3o+para+Desaparecer+inauthor:Socorro+Acioli&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=trDYEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=trDYEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.61,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=trDYEAAAQBAJ&rdid=book-trDYEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4610000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ora%C3%A7%C3%A3o_para_Desaparecer-sample-epub.acsm?id=trDYEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=trDYEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Primeiro romance de Socorro Acioli após A cabeça do santo, Oração para Desaparecer conta a história de uma mulher que, sem lembrança nenhuma de seu passado, precisa reconstruir a vida em um lugar completamente desconhecido, apenas com ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "mc4zEQAAQBAJ",
+      "etag": "rs/287vWI3c",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mc4zEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Oração Para Desaparecer",
+        "authors": [
+          "Socorro Acioli"
+        ],
+        "publisher": "Infinito Particular",
+        "publishedDate": "2024-05-16",
+        "description": "Na fronteira entre Portugal e Espanha, ela é desenterrada vida. Tem sotaque brasileiro e um colar de búzios. Só o tempo e o amor explicarão quem ela é. Uma mulher é puxada da terra, viva, num jardim da localidade de Almofala, na fronteira entre Portugal e Espanha. Os únicos traços da sua origem são o sotaque brasileiro e um colar de búzios, mas quem a recebe parece aguardar-lhe há muito a chegada. Essa mulher sem identidade ou memória irá reconstruir a vida num lugar desconhecido, e Jorge será o homem que vai encontrar nela uma inesperada paixão. Do outro lado do Atlântico, está Joana, o fantasma de um amor há muitos anos perdido por Miguel. Quando estas quatro personagens se entrecruzam no tempo em busca de respostas às próprias angústias, revela-se uma trama fantástica de magia, ancestralidade e pertença.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789895771004"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9895771002"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 185,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=mc4zEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=mc4zEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=mc4zEQAAQBAJ&pg=PT182&dq=intitle:Ora%C3%A7%C3%A3o+para+Desaparecer+inauthor:Socorro+Acioli&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=mc4zEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=mc4zEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=mc4zEQAAQBAJ&rdid=book-mc4zEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ora%C3%A7%C3%A3o_Para_Desaparecer-sample-epub.acsm?id=mc4zEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ora%C3%A7%C3%A3o_Para_Desaparecer-sample-pdf.acsm?id=mc4zEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mc4zEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Socorro \u003cb\u003eAcioli\u003c/b\u003e. NOTAS SOBRE ELA Zack Magiezi cultura Zack Magiezi mergulha no universo e na aura femininos e revela suas nuances , facetas e matizes . Dos picos de solidão noite adentro às alegrias ensolaradas à beira - mar ; dos cheiros&nbsp;..."
+      }
+    }
+  ]
+}

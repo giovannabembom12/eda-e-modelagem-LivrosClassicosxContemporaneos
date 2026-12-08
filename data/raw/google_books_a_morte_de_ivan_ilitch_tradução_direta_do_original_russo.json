@@ -1,0 +1,106 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "6dVqDlrJPHcC",
+      "etag": "dHoArr/PMJY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6dVqDlrJPHcC",
+      "volumeInfo": {
+        "title": "A Morte de Ivan Ilitch",
+        "authors": [
+          "Leon Tolstói"
+        ],
+        "publisher": "L&PM Editores",
+        "publishedDate": "2007-01-01",
+        "description": "\"Muitos críticos consideram 'A morte de Ivan Ilitch' como a novela mais perfeita da literatura mundial; a agonia de um burocrata insignificante serve de pretexto ao autor para nos contar uma história que diz respeito ao destino de cada um de nós e que é impossível ler sem um fręmito de angústia e de purificaçăo\" Paulo Rónai",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525406934"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525406937"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 87,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.35.35.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=6dVqDlrJPHcC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=6dVqDlrJPHcC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=6dVqDlrJPHcC&printsec=frontcover&dq=intitle:A+morte+de+Ivan+Ilitch+(tradu%C3%A7%C3%A3o+direta+do+original+russo)+inauthor:Leon+Tolstoi&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=6dVqDlrJPHcC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=6dVqDlrJPHcC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=6dVqDlrJPHcC&rdid=book-6dVqDlrJPHcC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Morte_de_Ivan_Ilitch-sample-epub.acsm?id=6dVqDlrJPHcC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Morte_de_Ivan_Ilitch-sample-pdf.acsm?id=6dVqDlrJPHcC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6dVqDlrJPHcC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Muitos críticos consideram &#39;A morte de Ivan Ilitch&#39; como a novela mais perfeita da literatura mundial; a agonia de um burocrata insignificante serve de pretexto ao autor para nos contar uma história que diz respeito ao destino de cada um ..."
+      }
+    }
+  ]
+}

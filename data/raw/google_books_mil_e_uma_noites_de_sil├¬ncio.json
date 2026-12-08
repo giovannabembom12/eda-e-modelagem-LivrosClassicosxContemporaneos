@@ -1,0 +1,144 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "QxN0PgAACAAJ",
+      "etag": "9EwLUmpQSpQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/QxN0PgAACAAJ",
+      "volumeInfo": {
+        "title": "Mil e uma noites de silêncio",
+        "authors": [
+          "Mayra Dias Gomes"
+        ],
+        "publishedDate": "2009",
+        "description": "Clara é uma garota sem rumo. Vive uma existência suspensa, na qual os dias se arrastam sem motivação e o cotidiano é um ritual sem sentido. Depois de uma decepção amorosa, ela parte para Bongônia em busca de uma antiga amiga. Lá, além de Camille, Clara encontra um mundo tresloucado de prostituição, assassinato, drogas e glam rock, reencontrando também sua própria juventude perdida.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8501086274"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501086273"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 303,
+        "printType": "BOOK",
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=QxN0PgAACAAJ&dq=intitle:Mil+e+uma+noites+de+sil%C3%AAncio+inauthor:Mayra+Dias+Gomes&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=QxN0PgAACAAJ&dq=intitle:Mil+e+uma+noites+de+sil%C3%AAncio+inauthor:Mayra+Dias+Gomes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Mil_e_uma_noites_de_sil%C3%AAncio.html?hl=&id=QxN0PgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=QxN0PgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Mil e uma noites de silêncio é o diário de uma garota que não existe. Uma narrativa onde todos são dúbios e a realidade se desenrola como um pesadelo."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "hYXQzsIemisC",
+      "etag": "Pma7hdqz7uY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hYXQzsIemisC",
+      "volumeInfo": {
+        "title": "Mil e uma noites de silêncio",
+        "authors": [
+          "Mayra Dias Gomes"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2012-05-25",
+        "description": "Depois de sua arrebatadora estreia na literatura, aos 17 anos, com Fugalaça – misto de ficção e autobiografia narrado por Satine, espécie de alter ego da autora que deságua na combinação sexo, drogas e rock\"n\"roll –, Mayra Dias Gomes mergulha na ficção em seu segundo livro para narrar a história de Clara, uma moça solitária em busca de um laço humano. Abandonada pelos pais biológicos, largada pelo noivo no altar e órfã da mãe adotiva, Clara é uma garota em negativo. Vive uma existência suspensa, na qual os dias se arrastam sem motivação e o cotidiano é um ritual sem sentido. Marcada pelos abandonos que sofreu, é incapaz de se integrar na sociedade e coleciona noites insones. Quando enfrenta uma nova decepção amorosa, ela decide tomar as rédeas de sua vida e parte para a inóspita e sombria Bangônia, em busca de uma antiga e idealista amiga. Lá, além de Camille, Clara se depara com um mundo tresloucado de prostituição, tráfico e glam rock, reencontrando também sua própria juventude perdida e rompendo seus tabus.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501400277"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501400270"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 245,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.30.30.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=hYXQzsIemisC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=hYXQzsIemisC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=hYXQzsIemisC&pg=PT50&dq=intitle:Mil+e+uma+noites+de+sil%C3%AAncio+inauthor:Mayra+Dias+Gomes&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=hYXQzsIemisC&dq=intitle:Mil+e+uma+noites+de+sil%C3%AAncio+inauthor:Mayra+Dias+Gomes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Mil_e_uma_noites_de_sil%C3%AAncio.html?hl=&id=hYXQzsIemisC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Mil_e_uma_noites_de_sil%C3%AAncio-sample-epub.acsm?id=hYXQzsIemisC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Mil_e_uma_noites_de_sil%C3%AAncio-sample-pdf.acsm?id=hYXQzsIemisC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hYXQzsIemisC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Mayra \u003cb\u003eDias Gomes\u003c/b\u003e. Voltei à minha casa pela primeira vez depois do que acontecera. Entrei acelerada, pois estava contente por estar no meu cantinho novamente. Não quis demorar no corredor, que estava completamente diferente do que era&nbsp;..."
+      }
+    }
+  ]
+}

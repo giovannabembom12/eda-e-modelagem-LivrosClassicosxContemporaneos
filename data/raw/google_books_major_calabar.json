@@ -1,0 +1,131 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "q9UoAQAAIAAJ",
+      "etag": "/gLq5iffBX0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/q9UoAQAAIAAJ",
+      "volumeInfo": {
+        "title": "Major Calabar",
+        "authors": [
+          "João Felício dos Santos"
+        ],
+        "publishedDate": "2006",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105132870606"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 266,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.10.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=q9UoAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=q9UoAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=q9UoAQAAIAAJ&q=intitle:Major+Calabar+inauthor:santos,+joao+felicio+dos&dq=intitle:Major+Calabar+inauthor:santos,+joao+felicio+dos&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=q9UoAQAAIAAJ&dq=intitle:Major+Calabar+inauthor:santos,+joao+felicio+dos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Major_Calabar.html?hl=&id=q9UoAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=q9UoAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "q9UoAQAAIAAJ",
+      "etag": "1ui9r+dFimc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/q9UoAQAAIAAJ",
+      "volumeInfo": {
+        "title": "Major Calabar",
+        "authors": [
+          "João Felício dos Santos"
+        ],
+        "publishedDate": "2006",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105132870606"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 266,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.10.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=q9UoAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=q9UoAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=q9UoAQAAIAAJ&q=intitle:Major+Calabar+inauthor:santos,+joao+felicio+dos&dq=intitle:Major+Calabar+inauthor:santos,+joao+felicio+dos&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=q9UoAQAAIAAJ&dq=intitle:Major+Calabar+inauthor:santos,+joao+felicio+dos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Major_Calabar.html?hl=&id=q9UoAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=q9UoAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "\u003cb\u003eJoão Felício dos\u003c/b\u003e Santos. SOBRE O AUTOR \u003cb\u003eJoão Felício dos\u003c/b\u003e Santos nasceu em Mendes ( RJ ) , em 1911 . Começou a escrever em 1938 e exerceu a profissão de jornalista por mais de quarenta anos . - Sobrinho do ilustre historiador Joaquim \u003cb\u003eFelício\u003c/b\u003e&nbsp;..."
+      }
+    }
+  ]
+}

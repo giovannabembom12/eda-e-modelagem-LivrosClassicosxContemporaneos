@@ -1,0 +1,263 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "b8lgCwAAQBAJ",
+      "etag": "TtP8GbP2c1E",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/b8lgCwAAQBAJ",
+      "volumeInfo": {
+        "title": "O Fantasma Sai de Cena",
+        "authors": [
+          "Philip Roth"
+        ],
+        "publisher": "D. QUIXOTE",
+        "publishedDate": "2015-11-24",
+        "description": "\"Mais um testemunho do incomparavel estilo e qualidade de Philip Roth. Como Rip Van Winkle, que regressa a sua cidade natal e encontra tudo mudado, Nathan Zuckerman volta a Nova Iorque, a cidade que abandonou ha onze anos. Sozinho na sua montanha da Nova Inglaterra, Nathan Zuckerman foi exclusivamente escritor: sem vozes, sem jornais nem televis?o sem ameacas terroristas, sem mulheres, sem noticias, sem outras ocupac?es que n?o fossem trabalhar e enfrentar a velhice. Percorrendo as ruas como uma alma penada, depressa estabelece tres relac?es que fazem explodir a sua solid?o t?o cuidadosamente protegida. Uma e com um jovem casal com o qual, num momento irreflectido, se prop?e fazer uma permuta de casas. Eles trocar?o a Manhattan do pos 11 de Setembro pelo seu refugio no interior e ele regressara a vida urbana. Mas a partir do momento em que os conhece, Zuckerman quer tambem trocar a sua solid?o pelo desafio erotico da jovem mulher, Jamie, que o atrai a ponto de o fazer voltar a tudo quanto pensava ter deixado para tras: a intimidade, o jogo vibrante do corac?o e do corpo. A segunda relac?o e com uma figura da juventude de Zuckerman, Amy Bellette, companheira e musa do primeiro heroi literario de Zuckerman, E.I. Lonoff. Outrora irresistivel, Amy e agora uma velha minada pela doenca, guardi? da memoria desse escritor americano de nobre austeridade que apontou a Nathan o caminho solitario para uma vocac?o de escritor. A terceira relac?o e com o aspirante a biografo de Lonoff, um jovem mastim literario, pronto a fazer e dizer praticamente tudo o que for preciso para chegar ao \"\"grande segredo\"\" de Lonoff. Subitamente envolvido, como nunca desejou ou tencionou voltar a estar, com o amor, a dor, o desejo e o ressentimento, Zuckerman representa um drama interior de possibilidades estimulantes e irresistiveis.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789722059244"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9722059246"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 231,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=b8lgCwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=b8lgCwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=b8lgCwAAQBAJ&printsec=frontcover&dq=intitle:Fantasma+sai+de+cena+inauthor:Philip+Roth&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=b8lgCwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=b8lgCwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 14.09,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=b8lgCwAAQBAJ&rdid=book-b8lgCwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 14090000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_Fantasma_Sai_de_Cena-sample-epub.acsm?id=b8lgCwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_Fantasma_Sai_de_Cena-sample-pdf.acsm?id=b8lgCwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=b8lgCwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Mais um testemunho do incomparavel estilo e qualidade de Philip Roth."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "b8lgCwAAQBAJ",
+      "etag": "5MrVRCpknh4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/b8lgCwAAQBAJ",
+      "volumeInfo": {
+        "title": "O Fantasma Sai de Cena",
+        "authors": [
+          "Philip Roth"
+        ],
+        "publisher": "D. QUIXOTE",
+        "publishedDate": "2015-11-24",
+        "description": "\"Mais um testemunho do incomparavel estilo e qualidade de Philip Roth. Como Rip Van Winkle, que regressa a sua cidade natal e encontra tudo mudado, Nathan Zuckerman volta a Nova Iorque, a cidade que abandonou ha onze anos. Sozinho na sua montanha da Nova Inglaterra, Nathan Zuckerman foi exclusivamente escritor: sem vozes, sem jornais nem televis?o sem ameacas terroristas, sem mulheres, sem noticias, sem outras ocupac?es que n?o fossem trabalhar e enfrentar a velhice. Percorrendo as ruas como uma alma penada, depressa estabelece tres relac?es que fazem explodir a sua solid?o t?o cuidadosamente protegida. Uma e com um jovem casal com o qual, num momento irreflectido, se prop?e fazer uma permuta de casas. Eles trocar?o a Manhattan do pos 11 de Setembro pelo seu refugio no interior e ele regressara a vida urbana. Mas a partir do momento em que os conhece, Zuckerman quer tambem trocar a sua solid?o pelo desafio erotico da jovem mulher, Jamie, que o atrai a ponto de o fazer voltar a tudo quanto pensava ter deixado para tras: a intimidade, o jogo vibrante do corac?o e do corpo. A segunda relac?o e com uma figura da juventude de Zuckerman, Amy Bellette, companheira e musa do primeiro heroi literario de Zuckerman, E.I. Lonoff. Outrora irresistivel, Amy e agora uma velha minada pela doenca, guardi? da memoria desse escritor americano de nobre austeridade que apontou a Nathan o caminho solitario para uma vocac?o de escritor. A terceira relac?o e com o aspirante a biografo de Lonoff, um jovem mastim literario, pronto a fazer e dizer praticamente tudo o que for preciso para chegar ao \"\"grande segredo\"\" de Lonoff. Subitamente envolvido, como nunca desejou ou tencionou voltar a estar, com o amor, a dor, o desejo e o ressentimento, Zuckerman representa um drama interior de possibilidades estimulantes e irresistiveis.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789722059244"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9722059246"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 231,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=b8lgCwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=b8lgCwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=b8lgCwAAQBAJ&pg=PT3&dq=intitle:Fantasma+sai+de+cena+inauthor:Philip+Roth&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=b8lgCwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=b8lgCwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 14.09,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=b8lgCwAAQBAJ&rdid=book-b8lgCwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 14090000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_Fantasma_Sai_de_Cena-sample-epub.acsm?id=b8lgCwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_Fantasma_Sai_de_Cena-sample-pdf.acsm?id=b8lgCwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=b8lgCwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Philip \u003cb\u003eRoth\u003c/b\u003e. EXIT Philip \u003cb\u003eRoth\u003c/b\u003e O FANTASMA \u003cb\u003eSAI DE CENA\u003c/b\u003e Tradução \u003cb\u003ede\u003c/b\u003e Francisco Agarez Para B. T.."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "mPafzwEACAAJ",
+      "etag": "dpLXV4Mv+Ak",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mPafzwEACAAJ",
+      "volumeInfo": {
+        "title": "Fantasma sai de cena",
+        "authors": [
+          "Philip Roth"
+        ],
+        "publishedDate": "2008",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8535912487"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535912487"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=mPafzwEACAAJ&dq=intitle:Fantasma+sai+de+cena+inauthor:Philip+Roth&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=mPafzwEACAAJ&dq=intitle:Fantasma+sai+de+cena+inauthor:Philip+Roth&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fantasma_sai_de_cena.html?hl=&id=mPafzwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mPafzwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

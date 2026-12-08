@@ -1,0 +1,65 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "M29MYgEACAAJ",
+      "etag": "/42n7SDCQiM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/M29MYgEACAAJ",
+      "volumeInfo": {
+        "title": "Traduzindo Hannah",
+        "authors": [
+          "Ronaldo Wrobel"
+        ],
+        "publisher": "Record Books (NJ)",
+        "publishedDate": "2010-01-01",
+        "description": "O sapateiro judeu Max Kutner é convocado para trabalhar na censura postal do regime Vargas, traduzindo cartas do iídiche para o português em busca de subversivos. Enquanto lida com o peso na consciência, Max se apaixona por uma desconhecida através de suas cartas e, determinado a encontrá-la, descobre mais do que pretendia - inclusive sobre si mesmo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8501091146"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501091147"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 270,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=M29MYgEACAAJ&dq=intitle:Traduzindo+Hannah+inauthor:Ronaldo+Wrobel&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=M29MYgEACAAJ&dq=intitle:Traduzindo+Hannah+inauthor:Ronaldo+Wrobel&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Traduzindo_Hannah.html?hl=&id=M29MYgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=M29MYgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

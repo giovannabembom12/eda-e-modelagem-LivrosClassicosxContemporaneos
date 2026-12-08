@@ -1,0 +1,456 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 6,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "OmkFEQAAQBAJ",
+      "etag": "lKhdX6Z5nyw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/OmkFEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Kit A garota no trem & Grandes thrillers",
+        "authors": [
+          "Paula Hawkins"
+        ],
+        "publisher": "Record",
+        "publishedDate": "2024-06-17",
+        "description": "Conheça os thrillers de Paula Hawkins, autora best-seller do New York Times, reunidos pela primeira vez em um kit. Com reviravoltas e tramas arrepiantes Hawkins prende o leitor até a última página. A garota no trem Todas as manhãs Rachel pega o trem das 8h04 de Ashbury para Londres. O percurso, que ela conhece de cor. Em determinado trecho Rachel observa diariamente a casa de número 15. Obcecada com seus belos habitantes - a quem chama de Jess e Jason -, Rachel é capaz de descrever o que imagina ser a vida perfeita do jovem casal. Até testemunhar uma cena chocante. Poucos dias depois, ela descobre que Jess - na verdade Megan - está desaparecida. Sem conseguir se manter alheia à situação, ela vai à polícia e conta o que viu. E acaba não só participando diretamente do desenrolar dos acontecimentos, mas também da vida de todos os envolvidos. Em águas sombrias Nos dias que antecederam sua morte, Nel ligou para a irmã. Jules não atendeu o telefone e simplesmente ignorou seu apelo por ajuda. Agora Nel está morta. Dizem que ela se suicidou. E Jules foi obrigada a voltar ao único lugar do qual achou que havia escapado para sempre para cuidar da filha adolescente que a irmã deixou para trás. Mas Jules está com medo. Com um medo visceral. De seu passado há muito enterrado, da velha Casa do Moinho, de saber que Nel jamais teria se jogado para a morte. E, acima de tudo, ela está com medo do rio, e do trecho que todos chamam de Poço dos Afogamentos... Em fogo lento O jovem Daniel Sutherland era um artista que levava uma vida relativamente tranquila morando em seu barco num canal de Londres. Até que um dia Daniel foi encontrado morto no chão do barco. Em meio às pessoas que o rodeavam – familiares, vizinhos e interesses amorosos –, algumas carregavam marcas e traumas que poderiam levá-las a uma atitude insana como essa num momento de loucura. E, aparentemente, todas teriam algum motivo para querer Daniel fora de seu caminho.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501922250"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501922250"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 1165,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=OmkFEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=OmkFEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=OmkFEQAAQBAJ&printsec=frontcover&dq=intitle:A+garota+no+trem+inauthor:Paula+Hawkins%3B+Simone+Campos&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=OmkFEQAAQBAJ&dq=intitle:A+garota+no+trem+inauthor:Paula+Hawkins%3B+Simone+Campos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Kit_A_garota_no_trem_Grandes_thrillers.html?hl=&id=OmkFEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Kit_A_garota_no_trem_Grandes_thrillers-sample-epub.acsm?id=OmkFEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Kit_A_garota_no_trem_Grandes_thrillers-sample-pdf.acsm?id=OmkFEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=OmkFEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Conheça os thrillers de Paula Hawkins, autora best-seller do New York Times, reunidos pela primeira vez em um kit. Com reviravoltas e tramas arrepiantes Hawkins prende o leitor até a última página."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "rt1ECgAAQBAJ",
+      "etag": "DmWH3vYoAJs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/rt1ECgAAQBAJ",
+      "volumeInfo": {
+        "title": "A garota no trem",
+        "authors": [
+          "Paula Hawkins"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2015-07-24",
+        "description": "Um thriller psicológico que vai mudar para sempre a maneira como você observa a vida das pessoas ao seu redor . Todas as manhãs Rachel pega o trem das 8h04 de Ashbury para Londres. O arrastar trepidante pelos trilhos faz parte de sua rotina. O percurso, que ela conhece de cor, é um hipnotizante passeio entre galpões, caixas d'água, pontes e aconchegantes casas. Em determinado trecho, o trem para no sinal vermelho. E é de lá que Rachel observa diariamente a casa de número 15. Obcecada por seus belos habitantes – a quem chama de Jess e Jason –, Rachel é capaz de descrever o que imagina ser a vida perfeita do jovem casal. Até testemunhar uma cena chocante, segundos antes de o trem seguir viagem. Poucos dias depois, ela descobre que Jess – na verdade Megan – está desaparecida. Sem conseguir se manter alheia à situação, ela vai à polícia e conta o que viu. E acaba não só participando diretamente do desenrolar dos acontecimentos, mas também da vida de todos os envolvidos. Uma narrativa extremamente inteligente e repleta de reviravoltas, A garota no trem é um thriller digno de Hitchcock a ser compulsivamente devorado.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501105417"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501105414"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 478,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 4,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.38.36.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=rt1ECgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=rt1ECgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=rt1ECgAAQBAJ&pg=PT2&dq=intitle:A+garota+no+trem+inauthor:Paula+Hawkins%3B+Simone+Campos&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=rt1ECgAAQBAJ&dq=intitle:A+garota+no+trem+inauthor:Paula+Hawkins%3B+Simone+Campos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_garota_no_trem.html?hl=&id=rt1ECgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_garota_no_trem-sample-epub.acsm?id=rt1ECgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_garota_no_trem-sample-pdf.acsm?id=rt1ECgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=rt1ECgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Paula \u003cb\u003eHawkins\u003c/b\u003e. CIP - BRASIL . CATALOGAÇÃO NA FONTE SINDICATO NACIONAL DOS EDITORES DE LIVROS , RJ \u003cb\u003eHawkins\u003c/b\u003e , Paula H325g A \u003cb\u003egarota no trem\u003c/b\u003e recurso eletrônico ] / Paula \u003cb\u003eHawkins\u003c/b\u003e ; tradução \u003cb\u003eSimone Campos\u003c/b\u003e . - 1. ed . - Rio de Janeiro : Record&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "OmkFEQAAQBAJ",
+      "etag": "QOYyetp0w+I",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/OmkFEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Kit A garota no trem & Grandes thrillers",
+        "authors": [
+          "Paula Hawkins"
+        ],
+        "publisher": "Record",
+        "publishedDate": "2024-06-17",
+        "description": "Conheça os thrillers de Paula Hawkins, autora best-seller do New York Times, reunidos pela primeira vez em um kit. Com reviravoltas e tramas arrepiantes Hawkins prende o leitor até a última página. A garota no trem Todas as manhãs Rachel pega o trem das 8h04 de Ashbury para Londres. O percurso, que ela conhece de cor. Em determinado trecho Rachel observa diariamente a casa de número 15. Obcecada com seus belos habitantes - a quem chama de Jess e Jason -, Rachel é capaz de descrever o que imagina ser a vida perfeita do jovem casal. Até testemunhar uma cena chocante. Poucos dias depois, ela descobre que Jess - na verdade Megan - está desaparecida. Sem conseguir se manter alheia à situação, ela vai à polícia e conta o que viu. E acaba não só participando diretamente do desenrolar dos acontecimentos, mas também da vida de todos os envolvidos. Em águas sombrias Nos dias que antecederam sua morte, Nel ligou para a irmã. Jules não atendeu o telefone e simplesmente ignorou seu apelo por ajuda. Agora Nel está morta. Dizem que ela se suicidou. E Jules foi obrigada a voltar ao único lugar do qual achou que havia escapado para sempre para cuidar da filha adolescente que a irmã deixou para trás. Mas Jules está com medo. Com um medo visceral. De seu passado há muito enterrado, da velha Casa do Moinho, de saber que Nel jamais teria se jogado para a morte. E, acima de tudo, ela está com medo do rio, e do trecho que todos chamam de Poço dos Afogamentos... Em fogo lento O jovem Daniel Sutherland era um artista que levava uma vida relativamente tranquila morando em seu barco num canal de Londres. Até que um dia Daniel foi encontrado morto no chão do barco. Em meio às pessoas que o rodeavam – familiares, vizinhos e interesses amorosos –, algumas carregavam marcas e traumas que poderiam levá-las a uma atitude insana como essa num momento de loucura. E, aparentemente, todas teriam algum motivo para querer Daniel fora de seu caminho.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501922250"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501922250"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 1165,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=OmkFEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=OmkFEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=OmkFEQAAQBAJ&pg=PT10&dq=intitle:A+garota+no+trem+inauthor:Paula+Hawkins%3B+Simone+Campos&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=OmkFEQAAQBAJ&dq=intitle:A+garota+no+trem+inauthor:Paula+Hawkins%3B+Simone+Campos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Kit_A_garota_no_trem_Grandes_thrillers.html?hl=&id=OmkFEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Kit_A_garota_no_trem_Grandes_thrillers-sample-epub.acsm?id=OmkFEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Kit_A_garota_no_trem_Grandes_thrillers-sample-pdf.acsm?id=OmkFEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=OmkFEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Paula \u003cb\u003eHawkins\u003c/b\u003e. CIP - BRASIL . CATALOGAÇÃO NA FONTE SINDICATO NACIONAL DOS EDITORES DE LIVROS , RJ \u003cb\u003eHawkins\u003c/b\u003e , Paula H325g A \u003cb\u003egarota no trem\u003c/b\u003e recurso eletrônico ] / Paula \u003cb\u003eHawkins\u003c/b\u003e ; tradução \u003cb\u003eSimone Campos\u003c/b\u003e . - 1. ed . - Rio de Janeiro : Record&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "JizujwEACAAJ",
+      "etag": "MsdrBzrjFWI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/JizujwEACAAJ",
+      "volumeInfo": {
+        "title": "Laboratorieøvelser for radiomekanikere",
+        "publishedDate": "1958",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:468249927"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 39,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=JizujwEACAAJ&dq=intitle:A+garota+no+trem+inauthor:Paula+Hawkins%3B+Simone+Campos&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=JizujwEACAAJ&dq=intitle:A+garota+no+trem+inauthor:Paula+Hawkins%3B+Simone+Campos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Laboratorie%C3%B8velser_for_radiomekanikere.html?hl=&id=JizujwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=JizujwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Rachel takes the same commuter train every morning, flashing past a stretch of cozy suburban homes, and stopping at the signal that allows her to daily watch the same couple breakfasting on their deck."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xNwPEQAAQBAJ",
+      "etag": "LKd7PZM2cM8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xNwPEQAAQBAJ",
+      "volumeInfo": {
+        "title": "A hora azul - o novo thriller da best-seller Paula Hawkins, autora de \"A garota no trem\"",
+        "authors": [
+          "Paula Hawkins"
+        ],
+        "publisher": "HARLEQUIN",
+        "publishedDate": "2024-11-15",
+        "description": "O novo thriller da best-seller Paula Hawkins, autora de \"A garota no trem\" Uma ilha escocesa isolada, acessível ao continente apenas doze horas por dia. Uma artista infame cujo marido, notoriamente infiel, desapareceu depois de visitá-la há vinte anos. Uma descoberta recente que conecta de forma íntima três pessoas e ameaça um segredo cuidadosamente escondido. Neste romance magistral que combina enredos sombrios e personagens complexos e imperfeitos, Paula Hawkins homenageia Shirley Jackson ( A Maldição de Hill House) e Patricia Highsmith ( Carol), brincando com nossas expectativas e percepções de maneira sutil e chocante, enquanto faz questões contundentes sobre ambição, poder, gênero e fama. Envolvente e repleto de um humor perspicaz, A Hora Azul é um clássico em sua gênese, e consolida Hawkins como uma das mais poderosas contadoras de história do nosso tempo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555115895"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555115890"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 308,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xNwPEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xNwPEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=xNwPEQAAQBAJ&printsec=frontcover&dq=intitle:A+garota+no+trem+inauthor:Paula+Hawkins%3B+Simone+Campos&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=xNwPEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=xNwPEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 2.51,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=xNwPEQAAQBAJ&rdid=book-xNwPEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 2510000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_hora_azul_o_novo_thriller_da_best_sell-sample-epub.acsm?id=xNwPEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xNwPEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O novo thriller da best-seller Paula Hawkins, autora de &quot;A garota no trem&quot; Uma ilha escocesa isolada, acessível ao continente apenas doze horas por dia."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "1PuoDgAAQBAJ",
+      "etag": "9DpZ+4oZA3c",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1PuoDgAAQBAJ",
+      "volumeInfo": {
+        "title": "Em águas sombrias",
+        "authors": [
+          "Paula Hawkins"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2017-04-13",
+        "description": "Novo livro da autora do best-seller internacional A garota no trem. Com a mesma escrita frenética e a mesma noção precisa dos instintos humanos que cativaram milhões de leitores ao redor do mundo, Paula Hawkins nos presenteia com uma leitura vigorosa e que supera quaisquer expectativas, partindo das histórias que contamos sobre nosso passado e do poder que elas têm de destruir a vida que levamos no presente. Nos dias que antecederam sua morte, Nel ligou para a irmã, Jules, que não atendeu o telefone e simplesmente ignorou seu apelo por ajuda. Agora Nel está morta. Dizem que ela se suicidou. E Jules foi obrigada a voltar ao único lugar do qual achou que havia escapado para sempre. Mas ela está com medo. De seu passado há muito enterrado e por saber que Nel jamais teria se jogado para a morte. E, acima de tudo, ela está com medo do rio, e do trecho que todos chamam de Poço dos Afogamentos...",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501110626"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501110620"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 482,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.27.26.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=1PuoDgAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=1PuoDgAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=1PuoDgAAQBAJ&dq=intitle:A+garota+no+trem+inauthor:Paula+Hawkins%3B+Simone+Campos&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=1PuoDgAAQBAJ&dq=intitle:A+garota+no+trem+inauthor:Paula+Hawkins%3B+Simone+Campos&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Em_%C3%A1guas_sombrias.html?hl=&id=1PuoDgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1PuoDgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Com a mesma escrita frenética e a mesma noção precisa dos instintos humanos que cativaram milhões de leitores ao redor do mundo, Paula Hawkins nos presenteia com uma leitura vigorosa e que supera quaisquer expectativas, partindo das ..."
+      }
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 6,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "5a3XQwAACAAJ",
+      "etag": "AyBlHiKL5Oo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5a3XQwAACAAJ",
+      "volumeInfo": {
+        "title": "Olhai os lírios do campo",
+        "authors": [
+          "Erico Veríssimo"
+        ],
+        "publishedDate": "1987",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8525005916"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525005915"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 290,
+        "printType": "BOOK",
+        "categories": [
+          "Brazil"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=5a3XQwAACAAJ&dq=intitle:Olhai+os+l%C3%ADrios+do+campo+inauthor:VERISSIMO,+ERICO+,+VERISSIMO,+ERICO&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=5a3XQwAACAAJ&dq=intitle:Olhai+os+l%C3%ADrios+do+campo+inauthor:VERISSIMO,+ERICO+,+VERISSIMO,+ERICO&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Olhai_os_l%C3%ADrios_do_campo.html?hl=&id=5a3XQwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5a3XQwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "wtKyzQEACAAJ",
+      "etag": "P/bg7vUpPI8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wtKyzQEACAAJ",
+      "volumeInfo": {
+        "title": "Obra completa",
+        "subtitle": "Olhai os lírios do campo",
+        "authors": [
+          "Erico Verissimo"
+        ],
+        "publishedDate": "1986",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:830760974"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=wtKyzQEACAAJ&dq=intitle:Olhai+os+l%C3%ADrios+do+campo+inauthor:VERISSIMO,+ERICO+,+VERISSIMO,+ERICO&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=wtKyzQEACAAJ&dq=intitle:Olhai+os+l%C3%ADrios+do+campo+inauthor:VERISSIMO,+ERICO+,+VERISSIMO,+ERICO&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obra_completa.html?hl=&id=wtKyzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wtKyzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "JhikoAEACAAJ",
+      "etag": "Wa1qW785xdA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/JhikoAEACAAJ",
+      "volumeInfo": {
+        "title": "Olhai os lirios do campo",
+        "subtitle": "romance",
+        "authors": [
+          "Erico Verissimo"
+        ],
+        "publishedDate": "1900",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:860600993"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 284,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=JhikoAEACAAJ&dq=intitle:Olhai+os+l%C3%ADrios+do+campo+inauthor:VERISSIMO,+ERICO+,+VERISSIMO,+ERICO&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=JhikoAEACAAJ&dq=intitle:Olhai+os+l%C3%ADrios+do+campo+inauthor:VERISSIMO,+ERICO+,+VERISSIMO,+ERICO&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Olhai_os_lirios_do_campo.html?hl=&id=JhikoAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=JhikoAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "cWoCwQEACAAJ",
+      "etag": "siL+nBNuJ8I",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/cWoCwQEACAAJ",
+      "volumeInfo": {
+        "title": "Olhai os lirios do campo",
+        "authors": [
+          "Erico Verissimo"
+        ],
+        "publishedDate": "1984",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:816756892"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 290,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=cWoCwQEACAAJ&dq=intitle:Olhai+os+l%C3%ADrios+do+campo+inauthor:VERISSIMO,+ERICO+,+VERISSIMO,+ERICO&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=cWoCwQEACAAJ&dq=intitle:Olhai+os+l%C3%ADrios+do+campo+inauthor:VERISSIMO,+ERICO+,+VERISSIMO,+ERICO&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Olhai_os_lirios_do_campo.html?hl=&id=cWoCwQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=cWoCwQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "NjiHwgEACAAJ",
+      "etag": "vxNLbIadK2k",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/NjiHwgEACAAJ",
+      "volumeInfo": {
+        "title": "Olhai os lírios do campo",
+        "authors": [
+          "Erico Lopes Verissimo"
+        ],
+        "publishedDate": "1971",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:318201647"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 290,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=NjiHwgEACAAJ&dq=intitle:Olhai+os+l%C3%ADrios+do+campo+inauthor:VERISSIMO,+ERICO+,+VERISSIMO,+ERICO&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=NjiHwgEACAAJ&dq=intitle:Olhai+os+l%C3%ADrios+do+campo+inauthor:VERISSIMO,+ERICO+,+VERISSIMO,+ERICO&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Olhai_os_l%C3%ADrios_do_campo.html?hl=&id=NjiHwgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=NjiHwgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "dXCENQAACAAJ",
+      "etag": "xGcAcRt/S+s",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/dXCENQAACAAJ",
+      "volumeInfo": {
+        "title": "Mirad los lirios del campo",
+        "authors": [
+          "Erico Verissimo"
+        ],
+        "publishedDate": "1949",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:40834055"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 276,
+        "printType": "BOOK",
+        "categories": [
+          "Brazil"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=dXCENQAACAAJ&dq=intitle:Olhai+os+l%C3%ADrios+do+campo+inauthor:VERISSIMO,+ERICO+,+VERISSIMO,+ERICO&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=dXCENQAACAAJ&dq=intitle:Olhai+os+l%C3%ADrios+do+campo+inauthor:VERISSIMO,+ERICO+,+VERISSIMO,+ERICO&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Mirad_los_lirios_del_campo.html?hl=&id=dXCENQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=dXCENQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

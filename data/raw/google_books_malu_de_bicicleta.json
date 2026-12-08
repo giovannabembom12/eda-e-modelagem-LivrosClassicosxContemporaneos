@@ -1,0 +1,71 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "3jotAAAAYAAJ",
+      "etag": "4KcROF849pI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3jotAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Malu de bicicleta",
+        "authors": [
+          "Marcelo Rubens Paiva"
+        ],
+        "publisher": "Editora Objetiva",
+        "publishedDate": "2003",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173013652246"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 236,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=3jotAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=3jotAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=3jotAAAAYAAJ&q=intitle:Malu+de+bicicleta+inauthor:Marcelo+Rubens+Paiva&dq=intitle:Malu+de+bicicleta+inauthor:Marcelo+Rubens+Paiva&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=3jotAAAAYAAJ&dq=intitle:Malu+de+bicicleta+inauthor:Marcelo+Rubens+Paiva&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Malu_de_bicicleta.html?hl=&id=3jotAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3jotAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

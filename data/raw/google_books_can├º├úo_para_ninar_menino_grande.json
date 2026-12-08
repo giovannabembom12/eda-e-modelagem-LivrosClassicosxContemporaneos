@@ -1,0 +1,160 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "wxYWyAEACAAJ",
+      "etag": "1hjyLLcdK20",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wxYWyAEACAAJ",
+      "volumeInfo": {
+        "title": "Canção para ninar menino grande",
+        "authors": [
+          "Conceição Evaristo"
+        ],
+        "publishedDate": "2018",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1109952687"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=wxYWyAEACAAJ&dq=intitle:Can%C3%A7%C3%A3o+para+ninar+menino+grande+inauthor:Evaristo+Concei%C3%A7%C3%A3o&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=wxYWyAEACAAJ&dq=intitle:Can%C3%A7%C3%A3o+para+ninar+menino+grande+inauthor:Evaristo+Concei%C3%A7%C3%A3o&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Can%C3%A7%C3%A3o_para_ninar_menino_grande.html?hl=&id=wxYWyAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wxYWyAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "cI6cEAAAQBAJ",
+      "etag": "tfNjJjiaME8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/cI6cEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Canção para ninar menino grande",
+        "authors": [
+          "Conceição Evaristo"
+        ],
+        "publisher": "Pallas Editora",
+        "publishedDate": "2022-11-16",
+        "description": "Trata-se de um mosaico afetuoso de experiências negras, um canto amoroso e dolorido. Na figura do personagem Fio Jasmim, Conceição discute com maestria as contradições e complexidades em torno da masculinidade de homens negros e os efeitos nas relações com as mulheres negras. O livro é um mergulho na poética da escrevivência e ao mesmo tempo um tributo ao amor sob uma ótica poucas vezes vista na literatura brasileira.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556020891"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556020893"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 120,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.4.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=cI6cEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=cI6cEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=cI6cEAAAQBAJ&pg=PT12&dq=intitle:Can%C3%A7%C3%A3o+para+ninar+menino+grande+inauthor:Evaristo+Concei%C3%A7%C3%A3o&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=cI6cEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=cI6cEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=cI6cEAAAQBAJ&rdid=book-cI6cEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Can%C3%A7%C3%A3o_para_ninar_menino_grande-sample-epub.acsm?id=cI6cEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Can%C3%A7%C3%A3o_para_ninar_menino_grande-sample-pdf.acsm?id=cI6cEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=cI6cEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "\u003cb\u003eConceição\u003c/b\u003e Evaristo. FIO JASMIM estava com quarenta e quatro anos e, desde os vinte, elegera Pérola Maria como sua esposa em cerimônia religiosa e civil. Viviam bem, segundo as palavras dele. A fala de Pérola, nem eu, nem Tina alcançamos&nbsp;..."
+      }
+    }
+  ]
+}

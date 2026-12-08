@@ -1,0 +1,1407 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "WVofz29Hx9UC",
+      "etag": "N+DAJYZUXQs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WVofz29Hx9UC",
+      "volumeInfo": {
+        "title": "Ulysses",
+        "authors": [
+          "James Joyce"
+        ],
+        "publishedDate": "1998",
+        "description": "Ulysses has been the subject of controversy since copies of the first English edition were burned by the New York Post Office authorities. Today critical interest centres on the authority of the text, and this edition, complete with an invaluable Introduction, notes, and appendices, republishes for the first time, without interference, the original 1922 text.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0192834649"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780192834645"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 1060,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 8,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.6.7.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=WVofz29Hx9UC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=WVofz29Hx9UC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=WVofz29Hx9UC&printsec=frontcover&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=WVofz29Hx9UC&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ulysses.html?hl=&id=WVofz29Hx9UC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ulysses-sample-pdf.acsm?id=WVofz29Hx9UC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WVofz29Hx9UC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Today critical interest centres on the authority of the text, and this edition, complete with an invaluable Introduction, notes, and appendices, republishes for the first time, without interference, the original 1922 text."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "X6o3vgAACAAJ",
+      "etag": "VQF5weKSUOs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/X6o3vgAACAAJ",
+      "volumeInfo": {
+        "title": "Ulysses",
+        "subtitle": "James Joyce",
+        "authors": [
+          "James Joyce"
+        ],
+        "publishedDate": "2016-10-02",
+        "description": "UlyssesbyJames JoyceUlysses is a modernist novel by Irish writer James Joyce.Ulysses chronicles the peripatetic appointments and encounters of Leopold Bloom in Dublin in the course of an ordinary day, 16 June 1904. Ulysses is the Latinised name of Odysseus, the hero of Homer's epic poem Odyssey, and the novel establishes a series of parallels between the poem and the novel, with structural correspondences between the characters and experiences of Leopold Bloom and Odysseus, Molly Bloom and Penelope, and Stephen Dedalus and Telemachus, in addition to events and themes of the early twentieth century context of modernism, Dublin, and Ireland's relationship to Britain. The novel imitates registers of centuries of English literature and is highly allusive.Ulysses is approximately 265,000 words in length and is divided into eighteen episodes. Since publication, the book has attracted controversy and scrutiny, ranging from early obscenity trials to protracted textual \"Joyce Wars\". Ulysses' stream-of-consciousness technique, careful structuring, and experimental prose - full of puns, parodies, and allusions - as well as its rich characterisation and broad humour, made the book a highly regarded novel in the modernist pantheon. Joyce fans worldwide now celebrate 16 June as Bloomsday.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1539303217"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781539303213"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 440,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=X6o3vgAACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=X6o3vgAACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ulysses.html?hl=&id=X6o3vgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=X6o3vgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The novel imitates registers of centuries of English literature and is highly allusive.Ulysses is approximately 265,000 words in length and is divided into eighteen episodes."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "AANAQwAACAAJ",
+      "etag": "atZC9335/TA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/AANAQwAACAAJ",
+      "volumeInfo": {
+        "title": "Ulysses",
+        "subtitle": "Premium Edition",
+        "authors": [
+          "James Joyce"
+        ],
+        "publisher": "CreateSpace",
+        "publishedDate": "2010-01-09",
+        "description": "Ulysses is a novel by James Joyce, first serialized in parts in the American journal The Little Review from March 1918 to December 1920, then published in its entirety by Sylvia Beach on February 2, 1922, in Paris. One of the most important works of Modernist literature, it has been called \"a demonstration and summation of the entire movement.\" Ulysses chronicles the passage of Leopold Bloom through Dublin during an ordinary day, June 16, 1904. The title parallels and alludes to Odysseus (Latinised into Ulysses), the hero of Homer's Odyssey (e.g., the correspondences between Leopold Bloom and Odysseus, Molly Bloom and Penelope, and Stephen Dedalus and Telemachus). Joyce fans worldwide now celebrate June 16 as Bloomsday.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1449560253"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781449560256"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 450,
+        "printType": "BOOK",
+        "categories": [
+          "Humor"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=AANAQwAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=AANAQwAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=AANAQwAACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=AANAQwAACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ulysses.html?hl=&id=AANAQwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=AANAQwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Ulysses is a novel by James Joyce, first serialized in parts in the American journal The Little Review from March 1918 to December 1920, then published in its entirety by Sylvia Beach on February 2, 1922, in Paris."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "cSI5tAEACAAJ",
+      "etag": "70vk5YWj9Jc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/cSI5tAEACAAJ",
+      "volumeInfo": {
+        "title": "Ulysses",
+        "subtitle": "Ulysses : James Joyce",
+        "authors": [
+          "James Joyce"
+        ],
+        "publishedDate": "2017-07-31",
+        "description": "Ulysses is a modernist novel by Irish writer James Joyce. It was first serialised in parts in the American journal The Little Review from March 1918 to December 1920, and then published in its entirety by Sylvia Beach in February 1922, in Paris. It is considered to be one of the most important works of modernist literature, and has been called \"a demonstration and summation of the entire movement\". According to Declan Kiberd, \"Before Joyce, no writer of fiction had so foregrounded the process of thinking.\" However, even proponents of Ulysses such as Anthony Burgess have described the book as \"inimitable, and also possibly mad\". Ulysses chronicles the peripatetic appointments and encounters of Leopold Bloom in Dublin in the course of an ordinary day, 16 June 1904. Ulysses is the Latinised name of Odysseus, the hero of Homer's epic poem Odyssey, and the novel establishes a series of parallels between its characters and events and those of the poem.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1974081567"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781974081561"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 814,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=cSI5tAEACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=cSI5tAEACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ulysses.html?hl=&id=cSI5tAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=cSI5tAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Ulysses is the Latinised name of Odysseus, the hero of Homer&#39;s epic poem Odyssey, and the novel establishes a series of parallels between its characters and events and those of the poem."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Pw6ItAEACAAJ",
+      "etag": "5Y1/TWHaQig",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Pw6ItAEACAAJ",
+      "volumeInfo": {
+        "title": "Ulysses by James Joyce",
+        "authors": [
+          "James Joyce"
+        ],
+        "publishedDate": "2017-09-21",
+        "description": "Ulysses is a modernist novel by Irish writer James Joyce. It was first serialised in parts in the American journal The Little Review from March 1918 to December 1920 and then published in its entirety in Paris by Sylvia Beach on 2 February 1922, Joyce's 40th birthday. It is considered to be one of the most important works of modernist literature and has been called \"a demonstration and summation of the entire movement\". According to Declan Kiberd, \"Before Joyce, no writer of fiction had so foregrounded the process of thinking.\"Ulysses chronicles the peripatetic appointments and encounters of Leopold Bloom in Dublin in the course of an ordinary day, 16 June 1904. Ulysses is the Latinised name of Odysseus, the hero of Homer's epic poem Odyssey, and the novel establishes a series of parallels between the poem and the novel, with structural correspondences between the characters and experiences of Leopold Bloom and Odysseus, Molly Bloom and Penelope, and Stephen Dedalus and Telemachus, in addition to events and themes of the early 20th century context of modernism, Dublin, and Ireland's relationship to Britain. The novel imitates registers of centuries of English literature and is highly allusive.Ulysses is approximately 265,000 words in length[6] and is divided into eighteen episodes. Since publication, the book has attracted controversy and scrutiny, ranging from early obscenity trials to protracted textual \"Joyce Wars\". Ulysses' stream-of-consciousness technique, careful structuring, and experimental prose-full of puns, parodies, and allusions-as well as its rich characterisation and broad humour, have led it to be regarded as one of the greatest literary works ever written. Joyce fans worldwide now celebrate 16 June as Bloomsday.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1976590426"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781976590429"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 282,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=Pw6ItAEACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Pw6ItAEACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ulysses_by_James_Joyce.html?hl=&id=Pw6ItAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Pw6ItAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Since publication, the book has attracted controversy and scrutiny, ranging from early obscenity trials to protracted textual &quot;Joyce Wars&quot;."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "AjoeAQAAIAAJ",
+      "etag": "1QiDYX1JHHo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/AjoeAQAAIAAJ",
+      "volumeInfo": {
+        "title": "Ulysses",
+        "subtitle": "The Corrected Text",
+        "authors": [
+          "James Joyce"
+        ],
+        "publisher": "Random House (NY)",
+        "publishedDate": "1986",
+        "description": "Corrects and restores many missing portions of Joyce's controversial and influential novel about love and marriage. It is a disillusioned study of estrangement, paralysis and the disintegration of society.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105034291141"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 670,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.7.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=AjoeAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=AjoeAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=AjoeAQAAIAAJ&q=intitle:Ulysses+inauthor:James+Joyce&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=AjoeAQAAIAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ulysses.html?hl=&id=AjoeAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=AjoeAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Corrects and restores many missing portions of Joyce&#39;s controversial and influential novel about love and marriage. It is a disillusioned study of estrangement, paralysis and the disintegration of society."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "jKmOEAAAQBAJ",
+      "etag": "eWjFE4OBrcU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/jKmOEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Ulysses",
+        "subtitle": "Introduction by Craig Raine",
+        "authors": [
+          "James Joyce"
+        ],
+        "publisher": "National Geographic Books",
+        "publishedDate": "1997-10-28",
+        "description": "The most famous day in literature is June 16, 1904, when a certain Mr. Leopold Bloom of Dublin eats a kidney for breakfast, attends a funeral, admires a girl on the beach, contemplates his wife’s imminent adultery, and, late at night, befriends a drunken young poet in the city’s red-light district. An earthy story, a virtuoso technical display, and a literary revolution all rolled into one, James Joyce’s Ulysses is a touchstone of our modernity and one of the towering achievements of the human mind.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780679455134"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0679455132"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=jKmOEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=jKmOEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=jKmOEAAAQBAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=jKmOEAAAQBAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ulysses.html?hl=&id=jKmOEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=jKmOEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "An earthy story, a virtuoso technical display, and a literary revolution all rolled into one, James Joyce’s Ulysses is a touchstone of our modernity and one of the towering achievements of the human mind."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "M0qFDwAAQBAJ",
+      "etag": "u9iIGDebfnU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/M0qFDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Ulysses (Squashed Edition)",
+        "authors": [
+          "James Joyce"
+        ],
+        "publisher": "Lulu.com",
+        "publishedDate": "2019-01-09",
+        "description": "The Squashed edition of Ulysses by James Joyce. Abridged from the original text to read in an hour or so, with extensive notes. Squashed editions are precise abridgements - the original ideas, in their own words, the full beam of the book, the quotable quotes and all the famous lines, but neatly honed down to the length of a readable short story. \"\"Like reading the bible without all the begats\"\" - Prof. Jim Curtis",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780244448967"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0244448965"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 54,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=M0qFDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=M0qFDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=M0qFDwAAQBAJ&printsec=frontcover&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=M0qFDwAAQBAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ulysses_Squashed_Edition.html?hl=&id=M0qFDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ulysses_Squashed_Edition-sample-pdf.acsm?id=M0qFDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=M0qFDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The Squashed edition of Ulysses by James Joyce. Abridged from the original text to read in an hour or so, with extensive notes."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "murOjwEACAAJ",
+      "etag": "0H1xFCOG47M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/murOjwEACAAJ",
+      "volumeInfo": {
+        "title": "Ulysses (Original World's Classics)",
+        "authors": [
+          "James Joyce"
+        ],
+        "publisher": "Createspace Independent Publishing Platform",
+        "publishedDate": "2016-05-30",
+        "description": "Ulysses is a modernist novel by Irish writer James Joyce. It was first serialised in parts in the American journal The Little Review from March 1918 to December 1920, and then published in its entirety by Sylvia Beach in February 1922, in Paris. It is considered to be one of the most important works of modernist literature, and has been called \"a demonstration and summation of the entire movement\". According to Declan Kiberd, \"Before Joyce, no writer of fiction had so foregrounded the process of thinking.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1533436932"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781533436931"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 434,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=murOjwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=murOjwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=murOjwEACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=murOjwEACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ulysses_Original_World_s_Classics.html?hl=&id=murOjwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=murOjwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "It was first serialised in parts in the American journal The Little Review from March 1918 to December 1920, and then published in its entirety by Sylvia Beach in February 1922, in Paris."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "snUyMQAACAAJ",
+      "etag": "CGmZqO12XxM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/snUyMQAACAAJ",
+      "volumeInfo": {
+        "title": "Ulysses",
+        "subtitle": "By James Joyce : Illustrated",
+        "authors": [
+          "James James Joyce"
+        ],
+        "publishedDate": "2017-01-04",
+        "description": "Why buy our paperbacks? Printed in USA on High Quality Paper Standard Font size of 10 for all books Fulfilled by Amazon Expedited shipping 30 Days Money Back Guarantee Unabridged (100% Original content) BEWARE OF LOW-QUALITY SELLERS Don't buy cheap paperbacks just to save a few dollars. Most of them use low-quality papers & binding. Their pages fall off easily. Some of them even use very small font size of 6 or less to increase their profit margin. It makes their books completely unreadable. About Ulysses By James Joyce Ulysses is a modernist novel by Irish writer James Joyce. It was first serialised in parts in the American journal The Little Review from March 1918 to December 1920, and then published in its entirety by Sylvia Beach in February 1922, in Paris. It is considered to be one of the most important works of modernist literature, and has been called \"a demonstration and summation of the entire movement\". According to Declan Kiberd, \"Before Joyce, no writer of fiction had so foregrounded the process of thinking.\" However, even such a proponent of Ulysses as Anthony Burgess described the book as \"inimitable, and also possibly mad\". Ulysses chronicles the peripatetic appointments and encounters of Leopold Bloom in Dublin in the course of an ordinary day, 16 June 1904. Ulysses is the Latinised name of Odysseus, the hero of Homer's epic poem Odyssey, and the novel establishes a series of parallels between its characters and events and those of the poem (e.g., the correspondence of Leopold Bloom to Odysseus, Molly Bloom to Penelope, and Stephen Dedalus to Telemachus). Ulysses is approximately 265,000 words in length, uses a lexicon of 30,030 words (including proper names, plurals and various verb tenses), and is divided into eighteen episodes. Since publication, the book has attracted controversy and scrutiny, ranging from early obscenity trials to protracted textual \"Joyce Wars\". Ulysses' stream-of-consciousness technique, careful structuring, and experimental prose - full of puns, parodies, and allusions - as well as its rich characterisation and broad humour, made the book a highly regarded novel in the modernist pantheon. Joyce fans worldwide now celebrate 16 June as Bloomsday. In 1998, the American publishing firm Modern Library ranked Ulysses first on its list of the 100 best English-language novels of the 20th century.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1541398831"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781541398832"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 688,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=snUyMQAACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=snUyMQAACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ulysses.html?hl=&id=snUyMQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=snUyMQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Ulysses is the Latinised name of Odysseus, the hero of Homer&#39;s epic poem Odyssey, and the novel establishes a series of parallels between its characters and events and those of the poem (e.g., the correspondence of Leopold Bloom to Odysseus ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xdZgCgAAQBAJ",
+      "etag": "Lx4Q4wuwa1M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xdZgCgAAQBAJ",
+      "volumeInfo": {
+        "title": "Ulysses (Diversion Classics)",
+        "authors": [
+          "James Joyce"
+        ],
+        "publisher": "Diversion Books",
+        "publishedDate": "2015-08-18",
+        "description": "Featuring an appendix of discussion questions, the Diversion Classics edition is ideal for use in book groups and classrooms. A classic work that defies genre and turns form on its head, James Joyce's masterpiece is a defining force behind the modernist movement. The rambling tale of a single day in Dublin across the lives of many characters, it is at first glance chaotic but in fact meticulously structured. Although often contested for its challenging subject matter, ULYSSES nevertheless remains a staple of twentieth-century literature.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781682300329"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1682300323"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 957,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xdZgCgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xdZgCgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=xdZgCgAAQBAJ&printsec=frontcover&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&cd=11&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=xdZgCgAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=xdZgCgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 18.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 18.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=xdZgCgAAQBAJ&rdid=book-xdZgCgAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 18990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 18990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ulysses_Diversion_Classics-sample-epub.acsm?id=xdZgCgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ulysses_Diversion_Classics-sample-pdf.acsm?id=xdZgCgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xdZgCgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The rambling tale of a single day in Dublin across the lives of many characters, it is at first glance chaotic but in fact meticulously structured."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "w5fWzQEACAAJ",
+      "etag": "0RZVA5SgtSA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/w5fWzQEACAAJ",
+      "volumeInfo": {
+        "title": "Ulysses",
+        "subtitle": "By James Joyce Book Paperback",
+        "authors": [
+          "James Joyce"
+        ],
+        "publishedDate": "2020-08-27",
+        "description": "Ulysses is a modernist novel by Irish writer James Joyce. It was first serialized in parts in the American journal The Little Review from March 1918 to December 1920 and then published in its entirety in Paris by Sylvia Beach on 2 February 1922, Joyce's 40th birthday. It is considered one of the most important works of modernist literature and has been called \"a demonstration and summation of the entire movement.\" According to Declan Kiberd, \"Before Joyce, no writer of fiction had so foregrounded the process of thinking\". Ulysses chronicles the peripatetic appointments and encounters of Leopold Bloom in Dublin in the course of an ordinary day, 16 June 1904.Ulysses is the Latinised name of Odysseus, the hero of Homer's epic poem the Odyssey, and the novel establishes a series of parallels between the poem and the novel, with structural correspondences between the characters and experiences of Bloom and Odysseus, Molly Bloom and Penelope, and Stephen Dedalus and Telemachus, in addition to events and themes of the early 20th-century context of modernism, Dublin, and Ireland's relationship to Britain. The novel is highly allusive and also imitates the styles of different periods of English literature.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "2382261471"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9782382261477"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 914,
+        "printType": "BOOK",
+        "categories": [
+          "History"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=w5fWzQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=w5fWzQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=w5fWzQEACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=w5fWzQEACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ulysses.html?hl=&id=w5fWzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=w5fWzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The novel is highly allusive and also imitates the styles of different periods of English literature."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ymuPrgEACAAJ",
+      "etag": "phYBJN/xDvY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ymuPrgEACAAJ",
+      "volumeInfo": {
+        "title": "Ulysses",
+        "authors": [
+          "James Joyce"
+        ],
+        "publisher": "CreateSpace",
+        "publishedDate": "2015-04-23",
+        "description": "Ulysses is a modernist novel by Irish writer James Joyce. It was first serialised in parts in the American journal The Little Review from March 1918 to December 1920, and then published in its entirety by Sylvia Beach in February 1922, in Paris. It is considered to be one of the most important works of modernist literature, and has been called \"a demonstration and summation of the entire movement.\"According to Declan Kiberd, \"Before Joyce, no writer of fiction had so foregrounded the process of thinking.\" However, even proponents of Ulysses such as Anthony Burgess have described the book as \"inimitable, and also possibly mad.\" Ulysses chronicles the peripatetic appointments and encounters of Leopold Bloom in Dublin in the course of an ordinary day, 16 June 1904.Ulysses is the Latinised name of Odysseus, the hero of Homer's epic poem Odyssey, and the novel establishes a series of parallels between its characters and events and those of the poem (e.g., the correspondence of Leopold Bloom to Odysseus, Molly Bloom to Penelope, and Stephen Dedalus to Telemachus). Ulysses is approximately 265,000 words in length, uses a lexicon of 30,030 words (including proper names, plurals and various verb tenses), and is divided into eighteen episodes. Since publication, the book has attracted controversy and scrutiny, ranging from early obscenity trials to protracted textual \"Joyce Wars.\" Ulysses' stream-of-consciousness technique, careful structuring, and experimental prose-full of puns, parodies, and allusions, as well as its rich characterisations and broad humour, made the book a highly regarded novel in the Modernist pantheon. In 1998, the Modern Library ranked Ulysses first on its list of the 100 best English-language novels of the 20th century. Joyce fans worldwide now celebrate 16 June as Bloomsday.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1511871733"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781511871730"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 396,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ymuPrgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ymuPrgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=ymuPrgEACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ymuPrgEACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ulysses.html?hl=&id=ymuPrgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ymuPrgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot; However, even proponents of Ulysses such as Anthony Burgess have described the book as &quot;inimitable, and also possibly mad&quot;."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vSSfAQAACAAJ",
+      "etag": "2PO1QeluOag",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vSSfAQAACAAJ",
+      "volumeInfo": {
+        "title": "Ulysses",
+        "authors": [
+          "James Joyce"
+        ],
+        "publishedDate": "1946",
+        "description": "Joyce's controversial epic account of a single day in the life of Dublin.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0140181059"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780140181050"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 767,
+        "printType": "BOOK",
+        "categories": [
+          "Alienation (Social psychology)"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=vSSfAQAACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=vSSfAQAACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ulysses.html?hl=&id=vSSfAQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vSSfAQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Joyce&#39;s controversial epic account of a single day in the life of Dublin."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Iw0KzgEACAAJ",
+      "etag": "HhFy7wZPUnI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Iw0KzgEACAAJ",
+      "volumeInfo": {
+        "title": "Ulysses by James Joyce [World Literature Classics Collection]",
+        "authors": [
+          "James Joyce"
+        ],
+        "publishedDate": "2020-11-04",
+        "description": "The original text. Loosely based on the Odyssey, this landmark of modern literature follows ordinary Dubliners in 1904. Capturing a single day in the life of Dubliner Leopold Bloom, his friends Buck Mulligan and Stephen Dedalus, his wife Molly, and a scintillating cast of supporting characters, Joyce pushes Celtic lyricism and vulgarity to splendid extremes. Captivating experimental techniques range from interior monologues to exuberant wordplay and earthy humor. A major achievement in 20th century literature. Unabridged: Yes / Annotated: No",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798558964295"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 538,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Iw0KzgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Iw0KzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=Iw0KzgEACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Iw0KzgEACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ulysses_by_James_Joyce_World_Literature.html?hl=&id=Iw0KzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Iw0KzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The original text."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "TxlEyAEACAAJ",
+      "etag": "bB15Ja5k8TY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/TxlEyAEACAAJ",
+      "volumeInfo": {
+        "title": "Ulysses",
+        "subtitle": "[Annotated]",
+        "authors": [
+          "James Joyce"
+        ],
+        "publishedDate": "2019-07-31",
+        "description": "*ulysses james joyce*This book includes study guide, summary, character list, themes etc., for better reading experience.*We hope you enjoy and love reading this book.Ulysses is a modernist novel by Irish writer James Joyce. It was first serialised in parts in the American journal The Little Review from March 1918 to December 1920 and then published in its entirety in Paris by Sylvia Beach on 2 February 1922, Joyce's 40th birthday. It is considered to be one of the most important works of modernist literature and has been called \"a demonstration and summation of the entire movement.\"According to Declan Kiberd, \"Before Joyce, no writer of fiction had so foregrounded the process of thinking\".Ulysses chronicles the peripatetic appointments and encounters of Leopold Bloom in Dublin in the course of an ordinary day, 16 June 1904.Ulysses is the Latinised name of Odysseus, the hero of Homer's epic poem the Odyssey, and the novel establishes a series of parallels between the poem and the novel, with structural correspondences between the characters and experiences of Leopold Bloom and Odysseus, Molly Bloom and Penelope, and Stephen Dedalus and Telemachus, in addition to events and themes of the early 20th-century context of modernism, Dublin, and Ireland's relationship to Britain. The novel is highly allusive and also imitates the styles of different periods of English literatu",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1086501950"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781086501957"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 692,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=TxlEyAEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=TxlEyAEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=TxlEyAEACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=TxlEyAEACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ulysses.html?hl=&id=TxlEyAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=TxlEyAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "*ulysses james joyce*This book includes study guide, summary, character list, themes etc., for better reading experience.*We hope you enjoy and love reading this book.Ulysses is a modernist novel by Irish writer James Joyce."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Xg4NzgEACAAJ",
+      "etag": "G6koiHIymAo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Xg4NzgEACAAJ",
+      "volumeInfo": {
+        "title": "Ulysses by James Joyce (Minimalist Classics)",
+        "authors": [
+          "James Joyce"
+        ],
+        "publishedDate": "2020-11-17",
+        "description": "One of the greatest books ever written. A splendid masterpiece. Loosely based on the Odyssey, this landmark of modern literature follows ordinary Dubliners in 1904. Capturing a single day in the life of Dubliner Leopold Bloom, his friends Buck Mulligan and Stephen Dedalus, his wife Molly, and a scintillating cast of supporting characters, Joyce pushes Celtic lyricism and vulgarity to splendid extremes. Captivating experimental techniques range from interior monologues to exuberant wordplay and earthy humor. A major achievement in 20th century literature. James Joyce, Irish novelist, noted for his experimental use of language in such works as Ulysses (1922) and Finnegans Wake (1939). Joyce's technical innovations in the art of the novel include an extensive use of interior monologue; he used a complex network of symbolic parallels drawn from the mythology, history, and literature, and created a unique language of invented words, puns, and allusions.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798566215129"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 524,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Xg4NzgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Xg4NzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=Xg4NzgEACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Xg4NzgEACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ulysses_by_James_Joyce_Minimalist_Classi.html?hl=&id=Xg4NzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Xg4NzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "One of the greatest books ever written."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "F7cMzgEACAAJ",
+      "etag": "mH5y0oiLBZY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/F7cMzgEACAAJ",
+      "volumeInfo": {
+        "title": "Ulysses by James Joyce (Editors' Picks)",
+        "authors": [
+          "James Joyce"
+        ],
+        "publishedDate": "2020-11-17",
+        "description": "One of the greatest books ever written. A splendid masterpiece. Loosely based on the Odyssey, this landmark of modern literature follows ordinary Dubliners in 1904. Capturing a single day in the life of Dubliner Leopold Bloom, his friends Buck Mulligan and Stephen Dedalus, his wife Molly, and a scintillating cast of supporting characters, Joyce pushes Celtic lyricism and vulgarity to splendid extremes. Captivating experimental techniques range from interior monologues to exuberant wordplay and earthy humor. A major achievement in 20th century literature. James Joyce, Irish novelist, noted for his experimental use of language in such works as Ulysses (1922) and Finnegans Wake (1939). Joyce's technical innovations in the art of the novel include an extensive use of interior monologue; he used a complex network of symbolic parallels drawn from the mythology, history, and literature, and created a unique language of invented words, puns, and allusions.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798566215327"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 524,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=F7cMzgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=F7cMzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=F7cMzgEACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=F7cMzgEACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ulysses_by_James_Joyce_Editors_Picks.html?hl=&id=F7cMzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=F7cMzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "One of the greatest books ever written."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "F17EzQEACAAJ",
+      "etag": "6LGpBGJXuRU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/F17EzQEACAAJ",
+      "volumeInfo": {
+        "title": "Ulysses: by James Joyce Hardcover Book",
+        "authors": [
+          "James Joyce"
+        ],
+        "publishedDate": "2020-08-27",
+        "description": "Ulysses is a modernist novel by Irish writer James Joyce. It was first serialized in parts in the American journal The Little Review from March 1918 to December 1920 and then published in its entirety in Paris by Sylvia Beach on 2 February 1922, Joyce's 40th birthday. It is considered one of the most important works of modernist literature[1] and has been called \"a demonstration and summation of the entire movement.\"According to Declan Kiberd, \"Before Joyce, no writer of fiction had so foregrounded the process of thinking\". Ulysses chronicles the peripatetic appointments and encounters of Leopold Bloom in Dublin in the course of an ordinary day, 16 June 1904.Ulysses is the Latinised name of Odysseus, the hero of Homer's epic poem the Odyssey, and the novel establishes a series of parallels between the poem and the novel, with structural correspondences between the characters and experiences of Bloom and Odysseus, Molly Bloom and Penelope, and Stephen Dedalus and Telemachus, in addition to events and themes of the early 20th-century context of modernism, Dublin, and Ireland's relationship to Britain. The novel is highly allusive and also imitates the styles of different periods of English literature.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "2382261501"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9782382261507"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 914,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=F17EzQEACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=F17EzQEACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ulysses_by_James_Joyce_Hardcover_Book.html?hl=&id=F17EzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=F17EzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The novel is highly allusive and also imitates the styles of different periods of English literature."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_eUNzgEACAAJ",
+      "etag": "OYRlAfkHcAw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_eUNzgEACAAJ",
+      "volumeInfo": {
+        "title": "Ulysses by James Joyce (The Greatest Books of All Time)",
+        "authors": [
+          "James Joyce"
+        ],
+        "publishedDate": "2020-11-17",
+        "description": "One of the greatest books ever written. A splendid masterpiece. Loosely based on the Odyssey, this landmark of modern literature follows ordinary Dubliners in 1904. Capturing a single day in the life of Dubliner Leopold Bloom, his friends Buck Mulligan and Stephen Dedalus, his wife Molly, and a scintillating cast of supporting characters, Joyce pushes Celtic lyricism and vulgarity to splendid extremes. Captivating experimental techniques range from interior monologues to exuberant wordplay and earthy humor. A major achievement in 20th century literature. James Joyce, Irish novelist, noted for his experimental use of language in such works as Ulysses (1922) and Finnegans Wake (1939). Joyce's technical innovations in the art of the novel include an extensive use of interior monologue; he used a complex network of symbolic parallels drawn from the mythology, history, and literature, and created a unique language of invented words, puns, and allusions.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798566215549"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 524,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=_eUNzgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=_eUNzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=_eUNzgEACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=_eUNzgEACAAJ&dq=intitle:Ulysses+inauthor:James+Joyce&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ulysses_by_James_Joyce_The_Greatest_Book.html?hl=&id=_eUNzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_eUNzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "One of the greatest books ever written."
+      }
+    }
+  ]
+}

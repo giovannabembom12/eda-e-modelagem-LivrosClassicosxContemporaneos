@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "ZGb9DwAAQBAJ",
+      "etag": "y7eAI6j61vc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZGb9DwAAQBAJ",
+      "volumeInfo": {
+        "title": "Hereges",
+        "authors": [
+          "Leonardo Padura"
+        ],
+        "publisher": "Boitempo Editorial",
+        "publishedDate": "2015-10-26",
+        "description": "Em seu novo livro, o escritor cubano Leonardo Padura repete a façanha do best-seller premiado O homem que amava os cachorros ao criar uma mistura de romance histórico e noir, resultado de anos de investigação sobre a perseguição aos judeus. O ponto de partida é um episódio real: a chegada ao porto de Havana do navio S.S. Saint Louis, em 1939, onde se escondiam 900 refugiados vindos da Alemanha. A embarcação passou vários dias à espera de uma autorização para o desembarque. No romance, o garoto Daniel Kaminsky e seu tio, aguardavam nas docas, trazendo um pequeno quadro de Rembrandt que pertencia à família desde o século XVII e que esperavam utilizar como moeda de troca para garantir o desembarque da família que estava no navio. No entanto, o plano fracassa, a autorização não é concedida, e o navio retorna à Alemanha, levando também a esperança do reencontro. Quase setenta anos depois, em 2007, o filho de Daniel, Elías, viaja dos Estados Unidos a Havana para esclarecer o que aconteceu com o quadro e sua família.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788575594711"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8575594710"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 608,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ZGb9DwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ZGb9DwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ZGb9DwAAQBAJ&dq=intitle:Hereges+inauthor:Leonardo+Padura+Fuentes&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ZGb9DwAAQBAJ&dq=intitle:Hereges+inauthor:Leonardo+Padura+Fuentes&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Hereges.html?hl=&id=ZGb9DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZGb9DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em seu novo livro, o escritor cubano Leonardo Padura repete a façanha do best-seller premiado O homem que amava os cachorros ao criar uma mistura de romance histórico e noir, resultado de anos de investigação sobre a perseguição aos ..."
+      }
+    }
+  ]
+}

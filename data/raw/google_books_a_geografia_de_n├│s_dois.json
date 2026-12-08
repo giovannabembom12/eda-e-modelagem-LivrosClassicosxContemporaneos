@@ -1,0 +1,81 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "9pSlDAAAQBAJ",
+      "etag": "ShwAeSV7uXg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9pSlDAAAQBAJ",
+      "volumeInfo": {
+        "title": "A geografia de nós dois",
+        "authors": [
+          "Jennifer E. Smith"
+        ],
+        "publisher": "Galera",
+        "publishedDate": "2016-07-08",
+        "description": "Depois do sucesso de A probabilidade estatística do amor à primeira vista, que em breve ganhará as telas do cinema, Jennifer E. Smith retorna com uma história sobre amor e desencontros. Lucy mora no vigésimo quarto andar; Owen, no subsolo. E é no meio do caminho que os dois se encontram — presos em um elevador, entre dois pisos de um prédio de luxo em Nova York. A cidade está às escuras graças a um blecaute. E entre sorvetes derretidos, caos no trânsito, estrelas e confissões, eles descobrem muitas coisas em comum. Mas logo a geografia os separa. E somos convidados a refletir... Onde mora o amor? E pode esse sentimento resistir à distância? Em A geografia de nós dois, Jennifer E. Smith cria tramas cheias de experiências, filosofia e verdade.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501091772"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501091774"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 320,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.29.28.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=9pSlDAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=9pSlDAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=9pSlDAAAQBAJ&pg=PT3&dq=intitle:A+geografia+de+n%C3%B3s+dois+inauthor:Jennifer+E.+Smith%3B+Glenda+D+Oliveira&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=9pSlDAAAQBAJ&dq=intitle:A+geografia+de+n%C3%B3s+dois+inauthor:Jennifer+E.+Smith%3B+Glenda+D+Oliveira&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_geografia_de_n%C3%B3s_dois.html?hl=&id=9pSlDAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_geografia_de_n%C3%B3s_dois-sample-epub.acsm?id=9pSlDAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_geografia_de_n%C3%B3s_dois-sample-pdf.acsm?id=9pSlDAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9pSlDAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Jennifer E. \u003cb\u003eSmith\u003c/b\u003e. CIP-BRASIL. CATALOGAÇÃO NA PUBLICAÇÃO SINDICATO NACIONAL DOS EDITORES DE LIVROS, RJ S646g \u003cb\u003eSmith\u003c/b\u003e, Jennifer E. A \u003cb\u003egeografia de nós dois\u003c/b\u003e [recurso eletrônico] / Jennifer E. \u003cb\u003eSmith\u003c/b\u003e ; tradução \u003cb\u003eGlenda D\u003c/b\u003e&#39; \u003cb\u003eOliveira\u003c/b\u003e. - 1. ed&nbsp;..."
+      }
+    }
+  ]
+}

@@ -1,0 +1,526 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 7,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "t7wtAAAAYAAJ",
+      "etag": "OvgsolqKD04",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/t7wtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Os vendilhões do templo",
+        "authors": [
+          "Moacyr Scliar"
+        ],
+        "publishedDate": "2006",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173022552720"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 306,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "3.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=t7wtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=t7wtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=t7wtAAAAYAAJ&q=intitle:Os+vendilh%C3%B5es+do+templo+inauthor:Moacyr+Scliar&dq=intitle:Os+vendilh%C3%B5es+do+templo+inauthor:Moacyr+Scliar&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=t7wtAAAAYAAJ&dq=intitle:Os+vendilh%C3%B5es+do+templo+inauthor:Moacyr+Scliar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Os_vendilh%C3%B5es_do_templo.html?hl=&id=t7wtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=t7wtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "tv6nBAAAQBAJ",
+      "etag": "BTTnI1Kh22g",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/tv6nBAAAQBAJ",
+      "volumeInfo": {
+        "title": "Manual da paixão solitária",
+        "authors": [
+          "Moacyr Scliar"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2008-11-24",
+        "description": "Inspirado num pequeno e enigmático relato do Livro do Gênesis \"História de Judá e de Tamar\", o autor de A mulher que escreveu a Bíblia e Os vendilhões do Templo fala dos sentimentos e emoções básicos do ser humano. O capítulo 38 do Livro do Gênesis conta a estranha história do patriarca Judá, de seus três filhos Er, Onan e Shelá, e da jovem e bela Tamar, que se envolveu com todos eles. É sobre essa história que se debruça um grupo de especialistas em estudos bíblicos, em seu congresso anual, para tratar de entender um pouco melhor aqueles tempos e costumes que fundaram os nossos. Um historiador consagrado e uma antiga aluna, antagonistas desde sempre, são os principais oradores. Seus relatos darão vida a uma história de paixões e desejo que acabará por envolvê-los, também, em sua trama. Depois de A mulher que escreveu a Bíblia e Os vendilhões do Templo, Moacyr Scliar retoma um relato bíblico para contá-lo a partir de um ponto de vista surpreendente, engraçado e provocador. Uma história narrada com imaginação, compaixão e humor, explorando os aspectos tragicômicos dessa trama insólita, associando-a inclusive à conjuntura do mundo em que vivemos e mostrando a permanência dos grandes temas da condição humana.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580865721"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580865727"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 187,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.12.12.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=tv6nBAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=tv6nBAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=tv6nBAAAQBAJ&dq=intitle:Os+vendilh%C3%B5es+do+templo+inauthor:Moacyr+Scliar&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=tv6nBAAAQBAJ&dq=intitle:Os+vendilh%C3%B5es+do+templo+inauthor:Moacyr+Scliar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Manual_da_paix%C3%A3o_solit%C3%A1ria.html?hl=&id=tv6nBAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=tv6nBAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Depois de A mulher que escreveu a Bíblia e Os vendilhões do Templo, Moacyr Scliar retoma um relato bíblico para contá-lo a partir de um ponto de vista surpreendente, engraçado e provocador."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Wh9iGYIEXRAC",
+      "etag": "YdViKhJGetU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Wh9iGYIEXRAC",
+      "volumeInfo": {
+        "title": "Os deuses de Raquel",
+        "authors": [
+          "Moacyr Scliar"
+        ],
+        "publisher": "L&PM Editores",
+        "publishedDate": "2003-04-01",
+        "description": "Ferenc Snezes é um judeu húngaro, professor de latim e oriundo de uma família rica. Apesar de a sua mulher preferir a Europa, Ferenc vem para o Brasil recomeçar a vida em Porto Alegre. Tenta o ensino latinista, mas acaba dono de uma ferragem. Assim começa a existência de Raquel, a trágica filha de Ferenc, suas premonições, amores e tragédias. Numa atmosfera onírica, esta história se desenvolve entre a realidade e o sonho, entre demônios e deuses.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525421531"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525421537"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 92,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.22.22.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Wh9iGYIEXRAC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Wh9iGYIEXRAC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Wh9iGYIEXRAC&printsec=frontcover&dq=intitle:Os+vendilh%C3%B5es+do+templo+inauthor:Moacyr+Scliar&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Wh9iGYIEXRAC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Wh9iGYIEXRAC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Wh9iGYIEXRAC&rdid=book-Wh9iGYIEXRAC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_deuses_de_Raquel-sample-epub.acsm?id=Wh9iGYIEXRAC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_deuses_de_Raquel-sample-pdf.acsm?id=Wh9iGYIEXRAC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Wh9iGYIEXRAC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Ferenc Snezes é um judeu húngaro, professor de latim e oriundo de uma família rica."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "iboCse0GiHEC",
+      "etag": "pOOBoF/atW4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/iboCse0GiHEC",
+      "volumeInfo": {
+        "title": "Entre Moisés e Macunaíma",
+        "subtitle": "os judeus que descobriram o Brasil",
+        "authors": [
+          "Moacyr Scliar",
+          "Márcio Souza"
+        ],
+        "publisher": "Editora Garamond",
+        "publishedDate": "2000",
+        "description": "Uma crônica da presença judaica no país que é fruto da colaboração de dois dos nossos maiores escritores: Márcio Souza, descendente dos antigos Bentes de Manaus, e Moacyr Scliar, filho da onda migratória que se instalou em Porto Alegre nos primeiros anos do século XX. Combinação perfeita: de Norte a Sul do Brasil, ashkenazis e sefaradis dos quatro cantos do planeta aportaram ao longo dos séculos e aqui se instalaram, produziram, cresceram e se multiplicaram.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8586435392"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788586435393"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 140,
+        "printType": "BOOK",
+        "categories": [
+          "History"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.6.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=iboCse0GiHEC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=iboCse0GiHEC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=iboCse0GiHEC&printsec=frontcover&dq=intitle:Os+vendilh%C3%B5es+do+templo+inauthor:Moacyr+Scliar&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=iboCse0GiHEC&dq=intitle:Os+vendilh%C3%B5es+do+templo+inauthor:Moacyr+Scliar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Entre_Mois%C3%A9s_e_Macuna%C3%ADma.html?hl=&id=iboCse0GiHEC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Entre_Mois%C3%A9s_e_Macuna%C3%ADma-sample-pdf.acsm?id=iboCse0GiHEC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=iboCse0GiHEC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Uma crônica da presença judaica no país que é fruto da colaboração de dois dos nossos maiores escritores: Márcio Souza, descendente dos antigos Bentes de Manaus, e Moacyr Scliar, filho da onda migratória que se instalou em Porto ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "XF-jtYQoPHMC",
+      "etag": "hTFp2ah4NFM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/XF-jtYQoPHMC",
+      "volumeInfo": {
+        "title": "O ciclo das águas",
+        "authors": [
+          "Moacyr Scliar"
+        ],
+        "publisher": "L&PM Editores",
+        "publishedDate": "2002-02-25",
+        "description": "Na saga de Esther, a prostituta, perpassam as tragédias e as pequenas alegrias das mulheres que eram trazidas da Europa sob vários pretextos para, na verdade, se prostituírem nos cabarés da América. Acompanhe as aventuras e desventuras de Esther, de seu pai mohel (homem que faz a circuncisão entre os judeus), do enigmático Mêndele, do famigerado Leiser, do apaixonado Rafael, da fiel Morena e do larápio Gatinho. Vidas de judeus errantes que convergem, ao final, com sua fé, sua história e mais nada.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525421364"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525421367"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 107,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.18.22.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=XF-jtYQoPHMC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=XF-jtYQoPHMC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=XF-jtYQoPHMC&printsec=frontcover&dq=intitle:Os+vendilh%C3%B5es+do+templo+inauthor:Moacyr+Scliar&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=XF-jtYQoPHMC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=XF-jtYQoPHMC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=XF-jtYQoPHMC&rdid=book-XF-jtYQoPHMC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_ciclo_das_%C3%A1guas-sample-epub.acsm?id=XF-jtYQoPHMC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_ciclo_das_%C3%A1guas-sample-pdf.acsm?id=XF-jtYQoPHMC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=XF-jtYQoPHMC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Na saga de Esther, a prostituta, perpassam as tragédias e as pequenas alegrias das mulheres que eram trazidas da Europa sob vários pretextos para, na verdade, se prostituírem nos cabarés da América."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "zwFN0QEACAAJ",
+      "etag": "xjO5cDjgUNg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zwFN0QEACAAJ",
+      "volumeInfo": {
+        "title": "Cavalos e obeliscos",
+        "authors": [
+          "Moacyr Scliar"
+        ],
+        "publishedDate": "2001",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:62770874"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=zwFN0QEACAAJ&dq=intitle:Os+vendilh%C3%B5es+do+templo+inauthor:Moacyr+Scliar&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=zwFN0QEACAAJ&dq=intitle:Os+vendilh%C3%B5es+do+templo+inauthor:Moacyr+Scliar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Cavalos_e_obeliscos.html?hl=&id=zwFN0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zwFN0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8AbvHAAACAAJ",
+      "etag": "r+K5z+S1OwA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8AbvHAAACAAJ",
+      "volumeInfo": {
+        "title": "Um seder para os nossos dias",
+        "authors": [
+          "Moacyr Scliar",
+          "Carlos Scliar"
+        ],
+        "publishedDate": "1988*",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:233981503"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 21,
+        "printType": "BOOK",
+        "categories": [
+          "Seder"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=8AbvHAAACAAJ&dq=intitle:Os+vendilh%C3%B5es+do+templo+inauthor:Moacyr+Scliar&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=8AbvHAAACAAJ&dq=intitle:Os+vendilh%C3%B5es+do+templo+inauthor:Moacyr+Scliar&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Um_seder_para_os_nossos_dias.html?hl=&id=8AbvHAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8AbvHAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

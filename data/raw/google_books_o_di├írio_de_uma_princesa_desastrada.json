@@ -1,0 +1,532 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 7,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "KxxtEAAAQBAJ",
+      "etag": "7sDKTjypPlg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/KxxtEAAAQBAJ",
+      "volumeInfo": {
+        "title": "O diário de uma princesa desastrada",
+        "authors": [
+          "Maidy Lacerda"
+        ],
+        "publisher": "Outro Planeta",
+        "publishedDate": "2022-06-06",
+        "description": "Princesas são sempre graciosas, né? Mas a princesa Amora Maria Florentina de Florentia não. Na verdade, ninguém pode saber que ela é uma princesa e tem que fingir que é apenas a Florentina: a menina desastrada da escola que ninguém gosta! E, para piorar, ela é um poço de derrotas. Basta sair da cama que os desastres começam a acontecer. Filha da fada mais poderosa, mas sem poderes, tem uma irmã nada boazinha e um arqui-inimigo supermalvado... As coisas não são nadinha fáceis. Este diário estar em suas mãos é mais uma coisa para a longa lista de derrotas da Amora e não a deixaria nada feliz. Mas já que ele está com você agora se prepare para conhecer o reino de Florentia, a vida desastrada de Amora e se apaixonar por tudo que ela ama. Uma certeza que você pode ter é: nada vai acabar bem!",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555357387"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "655535738X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 321,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 4,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.7.7.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=KxxtEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=KxxtEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=KxxtEAAAQBAJ&dq=intitle:O+di%C3%A1rio+de+uma+princesa+desastrada+inauthor:Maidy+Lacerda&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=KxxtEAAAQBAJ&dq=intitle:O+di%C3%A1rio+de+uma+princesa+desastrada+inauthor:Maidy+Lacerda&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_di%C3%A1rio_de_uma_princesa_desastrada.html?hl=&id=KxxtEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=KxxtEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Princesas são sempre graciosas, né?"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "GAjWEQAAQBAJ",
+      "etag": "HEunFMft+JM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/GAjWEQAAQBAJ",
+      "volumeInfo": {
+        "title": "O diário de uma princesa desastrada 4",
+        "subtitle": "O mistério do rei",
+        "authors": [
+          "Maidy Lacerda"
+        ],
+        "publisher": "Outro Planeta",
+        "publishedDate": "2026-05-22",
+        "description": "Princesas são sempre coroadas, né? Mas a Princesa Amora Maria Florentina de Florentia, não. Na verdade, agora que a vilã do reino foi derrotada e todos conhecem o rosto da Princesa Amora, a coroação está prestes a acontecer. Com direito a uma baita celebração, onde ela será finalmente apresentada como a futura rainha de Florentia. O problema é que uma nova descoberta não sai da cabeça de Amora: a existência do pai dela foi apagada, e a princesa não vai sossegar até resolver esse mistério. Tudo piora quando a vida de Amora e Olivia vira de cabeça para baixo e, no meio desse novo caos, as duas acreditam que a única forma de salvar tudo é encontrando o pai delas. Assim, as irmãs partem nessa aventura para procurar alguém que ninguém sequer lembra que existe. Afinal, onde está o pai delas? Por que ele foi apagado? De uma coisa você pode ter certeza: este não é o único grande mistério no reino.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788542241471"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8542241479"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 323,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.12.10.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=GAjWEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=GAjWEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=GAjWEQAAQBAJ&printsec=frontcover&dq=intitle:O+di%C3%A1rio+de+uma+princesa+desastrada+inauthor:Maidy+Lacerda&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=GAjWEQAAQBAJ&dq=intitle:O+di%C3%A1rio+de+uma+princesa+desastrada+inauthor:Maidy+Lacerda&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_di%C3%A1rio_de_uma_princesa_desastrada_4.html?hl=&id=GAjWEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_di%C3%A1rio_de_uma_princesa_desastrada_4-sample-epub.acsm?id=GAjWEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_di%C3%A1rio_de_uma_princesa_desastrada_4-sample-pdf.acsm?id=GAjWEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=GAjWEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Princesas são sempre coroadas, né?"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "TYfPEAAAQBAJ",
+      "etag": "I6HaILc/e9U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/TYfPEAAAQBAJ",
+      "volumeInfo": {
+        "title": "O diário de uma princesa desastrada 2",
+        "subtitle": "O segredo das flores",
+        "authors": [
+          "Maidy Lacerda"
+        ],
+        "publisher": "Outro Planeta",
+        "publishedDate": "2023-08-25",
+        "description": "Princesas são sempre poderosas, né? Mas a Princesa Amora Maria Florentina de Florentia, não. Na verdade, ela é poderosa, mas seus novos poderes são tão desastrosos que sempre dá tudo errado, como criar criaturas que não param de chorar ou fazer um chifre de unicórnio brotar bem na testa. Com poderes tão estranhos e com a ameaça do retorno da terrível vilã do reino, ela ainda precisa se esconder e fi ngir que é a comum Florentina, porém os segredos ao redor dela não têm fim. Tudo parece melhorar quando a Escola Floripondios de Novos Poderes se inicia, e Amora pode finalmente aprender a controlar seus poderes. Mas como este é o diário da princesa mais desastrada de todas, você já deve imaginar: nada acabou como o planejado.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788542222937"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8542222938"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 381,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=TYfPEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=TYfPEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=TYfPEAAAQBAJ&printsec=frontcover&dq=intitle:O+di%C3%A1rio+de+uma+princesa+desastrada+inauthor:Maidy+Lacerda&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=TYfPEAAAQBAJ&dq=intitle:O+di%C3%A1rio+de+uma+princesa+desastrada+inauthor:Maidy+Lacerda&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_di%C3%A1rio_de_uma_princesa_desastrada_2.html?hl=&id=TYfPEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_di%C3%A1rio_de_uma_princesa_desastrada_2-sample-epub.acsm?id=TYfPEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=TYfPEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Princesas são sempre poderosas, né?"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "0Df9EAAAQBAJ",
+      "etag": "WtIgaB6YdXQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0Df9EAAAQBAJ",
+      "volumeInfo": {
+        "title": "O caderno de maldades do Scorpio",
+        "authors": [
+          "Maidy Lacerda"
+        ],
+        "publisher": "Outro Planeta",
+        "publishedDate": "2024-04-29",
+        "description": "Vilões são sempre cheios de maldade, né? Do mesmo universo de Princesa Desastrada conheça o caderno do nosso vilão favorito: Scorpio. Mas o Scorpio, não. Brincadeira, ele é um pouco malvado, sim. Tudo o que ele quer é ser o garoto mais popular de todos, superar sua arqui-inimiga Florentina na escola e desmascarar a misteriosa Princesa Amora. E, para piorar, ele é filho de uma vilã poderosa, o que aumenta ainda mais as cobranças, então Scorpio tenta sempre ser um vilão a altura. Mas e se esse não for quem ele é de verdade? Este caderno estar nas suas mãos é mais uma obra do melhor amigo do Scorpio, o Floreante Viajante, que parece ter mais segredos do que Scorpio poderia imaginar, assim como todos à sua volta. Se prepare para ver o outro lado da história, descobrir todos os planos vilanescos do Scorpio e vê-lo descobrindo que tudo que ele sabia, na verdade,era mentira.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788542226522"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8542226526"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 347,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=0Df9EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=0Df9EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=0Df9EAAAQBAJ&pg=PT341&dq=intitle:O+di%C3%A1rio+de+uma+princesa+desastrada+inauthor:Maidy+Lacerda&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=0Df9EAAAQBAJ&dq=intitle:O+di%C3%A1rio+de+uma+princesa+desastrada+inauthor:Maidy+Lacerda&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_caderno_de_maldades_do_Scorpio.html?hl=&id=0Df9EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_caderno_de_maldades_do_Scorpio-sample-epub.acsm?id=0Df9EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_caderno_de_maldades_do_Scorpio-sample-pdf.acsm?id=0Df9EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0Df9EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Maidy \u003cb\u003eLacerda\u003c/b\u003e. O \u003cb\u003eDIÁRIO\u003c/b\u003e DE UMA Princesap \u003cb\u003eDesastrada\u003c/b\u003e MAÏDY \u003cb\u003eLACERDA\u003c/b\u003e ILUSTRADO POR RENATA DE SOUZA Planeta MALOMOKS O \u003cb\u003ediário de uma princesa desastrada Lacerda\u003c/b\u003e , Maidy 9786555357387 256 páginas Compre agora e leia ( Publicidade ) . \u003cb\u003ePrincesas\u003c/b\u003e&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "YoGAEQAAQBAJ",
+      "etag": "P8R883UHKyE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/YoGAEQAAQBAJ",
+      "volumeInfo": {
+        "title": "O caderno de maldades do Scorpio 2 - o segredo do Floreante",
+        "authors": [
+          "Maidy Lacerda"
+        ],
+        "publisher": "Outro Planeta",
+        "publishedDate": "2025-08-25",
+        "description": "VILÕES SÃO SEMPRE CHEIOS DE PODERES, NÉ? O Scorpio também e preciso dizer que as coisas continuam uma bagunça. Com a Rainha Noturna declarada inimiga do reino, tudo o que ele quer é se vingar da misteriosa princesa Amora e da terrível Grã-Rainha Edwina, enquanto tenta entender os próprios poderes. Mas tudo muda quando algo inesperado brota bem no quintal: um garoto estranho que ele nunca viu na vida! Pelo menos era o que Scorpio imaginava, porque aquele garoto na verdade era a versão adolescente do próprio Floreante Viajante, precisando de ajuda com algo que pode mudar tudo. Prepare-se para descobrir todos os segredos nunca revelados: de onde veio a carroça mágica? Por que ela tem vida própria? De onde veio o chapéu do Floreante? O Scorpio vai descobrir que o passado guarda mistérios que ele nunca ousou imaginar.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788542234091"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "854223409X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 361,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=YoGAEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=YoGAEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=YoGAEQAAQBAJ&pg=PT355&dq=intitle:O+di%C3%A1rio+de+uma+princesa+desastrada+inauthor:Maidy+Lacerda&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=YoGAEQAAQBAJ&dq=intitle:O+di%C3%A1rio+de+uma+princesa+desastrada+inauthor:Maidy+Lacerda&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_caderno_de_maldades_do_Scorpio_2_o_seg.html?hl=&id=YoGAEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_caderno_de_maldades_do_Scorpio_2_o_seg-sample-epub.acsm?id=YoGAEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_caderno_de_maldades_do_Scorpio_2_o_seg-sample-pdf.acsm?id=YoGAEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=YoGAEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Maidy \u003cb\u003eLacerda\u003c/b\u003e. O \u003cb\u003eDIÁRIO\u003c/b\u003e DE UMA Princesap \u003cb\u003eDesastrada\u003c/b\u003e MAÏDY \u003cb\u003eLACERDA\u003c/b\u003e ILUSTRADO POR RENATA DE SOUZA Planeta MALOMOKS O \u003cb\u003ediário de uma princesa desastrada Lacerda\u003c/b\u003e , Maidy 9786555357387 256 Compre agora e leia ( Publicidade ) \u003cb\u003ePrincesas\u003c/b\u003e são&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "0Df9EAAAQBAJ",
+      "etag": "GYfKMxlwcA0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0Df9EAAAQBAJ",
+      "volumeInfo": {
+        "title": "O caderno de maldades do Scorpio",
+        "authors": [
+          "Maidy Lacerda"
+        ],
+        "publisher": "Outro Planeta",
+        "publishedDate": "2024-04-29",
+        "description": "Vilões são sempre cheios de maldade, né? Do mesmo universo de Princesa Desastrada conheça o caderno do nosso vilão favorito: Scorpio. Mas o Scorpio, não. Brincadeira, ele é um pouco malvado, sim. Tudo o que ele quer é ser o garoto mais popular de todos, superar sua arqui-inimiga Florentina na escola e desmascarar a misteriosa Princesa Amora. E, para piorar, ele é filho de uma vilã poderosa, o que aumenta ainda mais as cobranças, então Scorpio tenta sempre ser um vilão a altura. Mas e se esse não for quem ele é de verdade? Este caderno estar nas suas mãos é mais uma obra do melhor amigo do Scorpio, o Floreante Viajante, que parece ter mais segredos do que Scorpio poderia imaginar, assim como todos à sua volta. Se prepare para ver o outro lado da história, descobrir todos os planos vilanescos do Scorpio e vê-lo descobrindo que tudo que ele sabia, na verdade,era mentira.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788542226522"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8542226526"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 347,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=0Df9EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=0Df9EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=0Df9EAAAQBAJ&printsec=frontcover&dq=intitle:O+di%C3%A1rio+de+uma+princesa+desastrada+inauthor:Maidy+Lacerda&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=0Df9EAAAQBAJ&dq=intitle:O+di%C3%A1rio+de+uma+princesa+desastrada+inauthor:Maidy+Lacerda&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_caderno_de_maldades_do_Scorpio.html?hl=&id=0Df9EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_caderno_de_maldades_do_Scorpio-sample-epub.acsm?id=0Df9EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_caderno_de_maldades_do_Scorpio-sample-pdf.acsm?id=0Df9EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0Df9EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Vilões são sempre cheios de maldade, né?"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "YoGAEQAAQBAJ",
+      "etag": "CwQuz11ByNo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/YoGAEQAAQBAJ",
+      "volumeInfo": {
+        "title": "O caderno de maldades do Scorpio 2 - o segredo do Floreante",
+        "authors": [
+          "Maidy Lacerda"
+        ],
+        "publisher": "Outro Planeta",
+        "publishedDate": "2025-08-25",
+        "description": "VILÕES SÃO SEMPRE CHEIOS DE PODERES, NÉ? O Scorpio também e preciso dizer que as coisas continuam uma bagunça. Com a Rainha Noturna declarada inimiga do reino, tudo o que ele quer é se vingar da misteriosa princesa Amora e da terrível Grã-Rainha Edwina, enquanto tenta entender os próprios poderes. Mas tudo muda quando algo inesperado brota bem no quintal: um garoto estranho que ele nunca viu na vida! Pelo menos era o que Scorpio imaginava, porque aquele garoto na verdade era a versão adolescente do próprio Floreante Viajante, precisando de ajuda com algo que pode mudar tudo. Prepare-se para descobrir todos os segredos nunca revelados: de onde veio a carroça mágica? Por que ela tem vida própria? De onde veio o chapéu do Floreante? O Scorpio vai descobrir que o passado guarda mistérios que ele nunca ousou imaginar.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788542234091"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "854223409X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 361,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=YoGAEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=YoGAEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=YoGAEQAAQBAJ&printsec=frontcover&dq=intitle:O+di%C3%A1rio+de+uma+princesa+desastrada+inauthor:Maidy+Lacerda&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=YoGAEQAAQBAJ&dq=intitle:O+di%C3%A1rio+de+uma+princesa+desastrada+inauthor:Maidy+Lacerda&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_caderno_de_maldades_do_Scorpio_2_o_seg.html?hl=&id=YoGAEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_caderno_de_maldades_do_Scorpio_2_o_seg-sample-epub.acsm?id=YoGAEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_caderno_de_maldades_do_Scorpio_2_o_seg-sample-pdf.acsm?id=YoGAEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=YoGAEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "VILÕES SÃO SEMPRE CHEIOS DE PODERES, NÉ?"
+      }
+    }
+  ]
+}

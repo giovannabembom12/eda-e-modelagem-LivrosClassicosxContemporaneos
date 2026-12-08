@@ -1,0 +1,494 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 7,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "PTkSAAAAQBAJ",
+      "etag": "klUVyJt6HLg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/PTkSAAAAQBAJ",
+      "volumeInfo": {
+        "title": "Los enamoramientos / The Infatuations",
+        "authors": [
+          "Javier Marías"
+        ],
+        "publisher": "Vintage Espanol",
+        "publishedDate": "2013-08-13",
+        "description": "Un libro sobre el estado de enamoramiento, que parece justificar todas las cosas. Mejor libro del año 2011 según Babelia. Cada mañana María Dolz contempla en una cafetería a una pareja a la que no conoce de nada, cuya felicidad intuye y acaso envidia. Este ritual la ayuda a empezar la jornada, hasta que un día se entera de la muerte del hombre a manos de un enajenado. Más tarde, una relación imprevista, quizá imprudente, acerca a María a los pormenores del suceso. El embriagador estado de enamoramiento y las acciones que desencadena, positivas o viles, generosas o egoístas, la impunidad, la presencia casi permanente de los muertos en nuestras vidas, la memoria, la imposibilidad de conocer cabalmente la verdad son algunos de los temas por los que discurre, firme y sinuosa, una de las mejores novelas de su autor.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780804169417"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0804169411"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 370,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.0.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=PTkSAAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=PTkSAAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=PTkSAAAAQBAJ&printsec=frontcover&dq=intitle:Os+enamoramentos+inauthor:Javier+Mar%C3%ADas&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=PTkSAAAAQBAJ&dq=intitle:Os+enamoramentos+inauthor:Javier+Mar%C3%ADas&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Los_enamoramientos_The_Infatuations.html?hl=&id=PTkSAAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=PTkSAAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Un libro sobre el estado de enamoramiento, que parece justificar todas las cosas."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "AWHVzgEACAAJ",
+      "etag": "dMAd/Rs/pFo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/AWHVzgEACAAJ",
+      "volumeInfo": {
+        "title": "Los enamoramientos",
+        "authors": [
+          "Javier Marías"
+        ],
+        "publishedDate": "2021",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8420460834"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788420460833"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 401,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=AWHVzgEACAAJ&dq=intitle:Os+enamoramentos+inauthor:Javier+Mar%C3%ADas&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=AWHVzgEACAAJ&dq=intitle:Os+enamoramentos+inauthor:Javier+Mar%C3%ADas&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Los_enamoramientos.html?hl=&id=AWHVzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=AWHVzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Los enamoramientos es también un libro sobre la impunidad y sobre la horrible fuerza de los hechos; sobre la inconveniencia de que los muertos pudieran volver, por mucho que se los haya llorado y que en apariencia nada se deseara tanto ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "prPZf8kM8hwC",
+      "etag": "AERPmrlZVz8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/prPZf8kM8hwC",
+      "volumeInfo": {
+        "title": "Os enamoramentos",
+        "authors": [
+          "Javier Marías"
+        ],
+        "publisher": "Editora Companhia das Letras",
+        "publishedDate": "2012-09-11",
+        "description": "O assassinato de um empresário madrilenho é o ponto de partida do romance de Javier Marías, que traz uma reflexão literária sobre o estado de enamoramento. María Dolz, uma solitária editora de livros, admira à distância, todas as manhãs, aquele que lhe parece ser o \"casal perfeito\": o empresário Miguel Desvern e sua bela esposa Luisa. Esse ritual cotidiano lhe permite acreditar na existência do amor e enfrentar seu dia de trabalho. Mas um dia Desvern é morto por um flanelinha mentalmente perturbado e María se aproxima da viúva para conhecer melhor a história. Passa então de espectadora a personagem, vendo-se cada vez mais envolvida numa trama em que nada é o que parecia ser, e em que cada afeto pode se converter em seu contrário: o amor em ódio, a amizade em traição, a compaixão em egoísmo. A história, narrada em primeira pessoa por María, sofre as oscilações de seus estados de espírito, de seus \"enamoramentos\", evidenciando que todo relato é tingido pela subjetividade de quem conta. Ao mesmo tempo, a presença incômoda dos mortos na vida dos que ficam é o tema que perpassa este romance, à maneira de um motivo musical com suas variações. Para desdobrar e reverberar esse mote, Javier Marías entrelaça a seu enredo referências a obras clássicas da literatura, como Os três mosqueteiros, de Dumas, Macbeth, de Shakespeare, e, sobretudo, o romance O coronel Chabert, de Honoré de Balzac. Sustentando com maestria uma voz narrativa feminina, o autor eleva aqui a um novo patamar sua habilidade em nos envolver no mundo interior de seus personagens. Com Os enamoramentos, obra de plena maturidade literária, Javier Marías se reafirma como um dos maiores ficcionistas de nossa época.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580864328"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580864321"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 352,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.17.18.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=prPZf8kM8hwC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=prPZf8kM8hwC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=prPZf8kM8hwC&printsec=frontcover&dq=intitle:Os+enamoramentos+inauthor:Javier+Mar%C3%ADas&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=prPZf8kM8hwC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=prPZf8kM8hwC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=prPZf8kM8hwC&rdid=book-prPZf8kM8hwC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_enamoramentos-sample-epub.acsm?id=prPZf8kM8hwC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Os_enamoramentos-sample-pdf.acsm?id=prPZf8kM8hwC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=prPZf8kM8hwC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Com Os enamoramentos, obra de plena maturidade literária, Javier Marías se reafirma como um dos maiores ficcionistas de nossa época."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "JqjRjwEACAAJ",
+      "etag": "wyTpcs5HkPw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/JqjRjwEACAAJ",
+      "volumeInfo": {
+        "title": "Los enamoramientos",
+        "publishedDate": "2013",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9588773857"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789588773858"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 368,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=JqjRjwEACAAJ&dq=intitle:Os+enamoramentos+inauthor:Javier+Mar%C3%ADas&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=JqjRjwEACAAJ&dq=intitle:Os+enamoramentos+inauthor:Javier+Mar%C3%ADas&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Los_enamoramientos.html?hl=&id=JqjRjwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=JqjRjwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "iX-gfLiYrtcC",
+      "etag": "eLDNaoTVMhc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/iX-gfLiYrtcC",
+      "volumeInfo": {
+        "title": "Corazon tan blanco / A Heart So White",
+        "authors": [
+          "Javier Marías"
+        ],
+        "publisher": "Vintage Espanol",
+        "publishedDate": "2012-10-02",
+        "description": "Previously published as: A Heart So White.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780307951380"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0307951383"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 322,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=iX-gfLiYrtcC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=iX-gfLiYrtcC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=iX-gfLiYrtcC&printsec=frontcover&dq=intitle:Os+enamoramentos+inauthor:Javier+Mar%C3%ADas&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=iX-gfLiYrtcC&dq=intitle:Os+enamoramentos+inauthor:Javier+Mar%C3%ADas&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Corazon_tan_blanco_A_Heart_So_White.html?hl=&id=iX-gfLiYrtcC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=iX-gfLiYrtcC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Previously published as: A Heart So White."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "opbONAEACAAJ",
+      "etag": "R3SlMCKkDQc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/opbONAEACAAJ",
+      "volumeInfo": {
+        "title": "OS ENAMORAMENTOS",
+        "authors": [
+          "JAVIER MARIAS",
+          "EDUARDO BRANDAO"
+        ],
+        "description": "María Dolz, uma solitária editora de livros, admira à distância, todas as manhãs, aquele que lhe parece ser o 'casal perfeito' - o empresário Miguel Desvern e sua bela esposa Luisa. Esse ritual cotidiano lhe permite acreditar na existência do amor e enfrentar seu dia de trabalho. Mas um dia Desvern é morto por um flanelinha mentalmente perturbado e María se aproxima da viúva para conhecer melhor a história. Passa então de espectadora a personagem, vendo-se cada vez mais envolvida numa trama em que nada é o que parecia ser, e em que cada afeto pode se converter em seu contrário - o amor em ódio, a amizade em traição, a compaixão em egoísmo. A história, narrada em primeira pessoa por María, sofre as oscilações de seus estados de espírito, de seus 'enamoramentos', evidenciando que todo relato é tingido pela subjetividade de quem conta. Ao mesmo tempo, a presença incômoda dos mortos na vida dos que ficam é o tema que perpassa este romance, à maneira de um motivo musical com suas variações.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8535921532"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535921533"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 344,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=opbONAEACAAJ&dq=intitle:Os+enamoramentos+inauthor:Javier+Mar%C3%ADas&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=opbONAEACAAJ&dq=intitle:Os+enamoramentos+inauthor:Javier+Mar%C3%ADas&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/OS_ENAMORAMENTOS.html?hl=&id=opbONAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=opbONAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "oTpfAAAAMAAJ",
+      "etag": "juHzH9IoyPg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/oTpfAAAAMAAJ",
+      "volumeInfo": {
+        "title": "El hombre que parecía no querer nada",
+        "authors": [
+          "Javier Marías"
+        ],
+        "publishedDate": "1996",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015038591320"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 472,
+        "printType": "BOOK",
+        "categories": [
+          "Spanish literature"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.5.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=oTpfAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=oTpfAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=oTpfAAAAMAAJ&q=intitle:Os+enamoramentos+inauthor:Javier+Mar%C3%ADas&dq=intitle:Os+enamoramentos+inauthor:Javier+Mar%C3%ADas&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=oTpfAAAAMAAJ&dq=intitle:Os+enamoramentos+inauthor:Javier+Mar%C3%ADas&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/El_hombre_que_parec%C3%ADa_no_querer_nada.html?hl=&id=oTpfAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=oTpfAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

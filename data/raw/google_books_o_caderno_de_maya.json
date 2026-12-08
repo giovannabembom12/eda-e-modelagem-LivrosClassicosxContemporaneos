@@ -1,0 +1,1481 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "qf0GEQAAQBAJ",
+      "etag": "bQKitXmYcD4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qf0GEQAAQBAJ",
+      "volumeInfo": {
+        "title": "O caderno de Maya",
+        "authors": [
+          "Isabel Allende"
+        ],
+        "publisher": "Bertrand",
+        "publishedDate": "2024-05-08",
+        "description": "Direto e emocionante, O caderno de Maya nos apresenta a uma jovem forte e singular em sua jornada através da própria alma enquanto se encontra escondida em uma ilha remota na costa do Chile. Diferentemente dos classicos romances de Isabel Allende, O caderno de Maya, é passado nos dias atuais. A protagonista, uma rebelde garota americana de 19 anos, encontra refúgio em uma ilha remota da costa do Chile, depois de cair em uma vida de drogas, crime e prostituição. Ao refletir sobre sua nova vida de exilada, a garota relata a perseguição sofrida de assassinos, da polícia, do FBI e da Interpol nos Estados Unidos. Já em processo de calmaria de seu novo lar, Maya faz amizade com personagens inesquecíveis, entre eles, um sobrevivente de tortura e um cachorro muito especial. E acaba descobrindo um importante segredo familiar, capaz de mudar sua perspectiva sobre os eventos de sua vida. Além de compreender o verdadeiro significado do amor e da lealdade. Segundo Allende, a inspiração para escrever O caderno de Maya veio de eventos reais: o problema com drogas enfrentado pelos filhos de seu marido. O mais velho enfrentou problemas com heroína durante anos, entrando e saindo de diversas clínicas de reabilitação. A filha morreu de overdose, tendo até se prostituído. \"Sou Maya Vidal, dezenove anos, sexo feminino, solteira, sem namorado — por falta de oportunidade, e não por frescura —, nascida em Berkeley, Califórnia, passaporte norte-americano, temporariamente refugiada numa ilha ao sul do mundo. Me chamaram de Maya porque minha Nini é fascinada pela Índia e não ocorreu outro nome a meus pais, mesmo tendo tido nove meses para pensar. Em hindi, maya significa \"feitiço, ilusão, sonho\". Nada a ver com o meu temperamento. Átila me cairia melhor, porque onde boto os pés não nasce mais pasto.\"",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786558383277"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6558383276"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 367,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=qf0GEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=qf0GEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=qf0GEQAAQBAJ&printsec=frontcover&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=qf0GEQAAQBAJ&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_caderno_de_Maya.html?hl=&id=qf0GEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_caderno_de_Maya-sample-epub.acsm?id=qf0GEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_caderno_de_Maya-sample-pdf.acsm?id=qf0GEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qf0GEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Direto e emocionante, O caderno de Maya nos apresenta a uma jovem forte e singular em sua jornada através da própria alma enquanto se encontra escondida em uma ilha remota na costa do Chile."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "TTrjMQEACAAJ",
+      "etag": "f4xJMpc4XLI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/TTrjMQEACAAJ",
+      "volumeInfo": {
+        "title": "Maya's Notebook",
+        "authors": [
+          "Isabel Allende"
+        ],
+        "publishedDate": "2013-04-15",
+        "description": "To escape a life of drugs, crime and prostitution, nineteen-year-old Maya Vidal flees California to a remote island off the west coast of Chile. There, in the company of a torture survivor, a lame dog and other unforgettable characters, Maya writes her story, which includes pursuit by a gang of assassins, the police, the FBI and Interpol. In the process, she unveils a terrible family secret, she comes to understand the meaning of love and loyalty, and she initiates the greatest adventure of her life: the journey into her own soul.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1443413305"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781443413305"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 400,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=TTrjMQEACAAJ&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=TTrjMQEACAAJ&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Maya_s_Notebook.html?hl=&id=TTrjMQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=TTrjMQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "To escape a life of drugs, crime and prostitution, nineteen-year-old Maya Vidal flees California to a remote island off the west coast of Chile."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Kho0aEjAB9sC",
+      "etag": "AdOHzHvUJSM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Kho0aEjAB9sC",
+      "volumeInfo": {
+        "title": "Maya's Notebook",
+        "subtitle": "A Novel",
+        "authors": [
+          "Isabel Allende"
+        ],
+        "publisher": "Harper Collins",
+        "publishedDate": "2013-04-23",
+        "description": "Maya’s Notebook is a startling novel of suspense from New York Times bestselling author Isabel Allende. This contemporary coming-of-age story centers upon Maya Vidal, a remarkable teenager abandoned by her parents. Maya grew up in a rambling old house in Berkeley with her grandmother Nini, whose formidable strength helped her build a new life after emigrating from Chile in 1973 with a young son, and her grandfather Popo, a gentle African-American astronomer. When Popo dies, Maya goes off the rails. Along with a circle of girlfriends known as \"the vampires,\" she turns to drugs, alcohol, and petty crime--a downward spiral that eventually leads to Las Vegas and a dangerous underworld, with Maya caught between warring forces: a gang of assassins, the police, the FBI, and Interpol. Her one chance for survival is Nini, who helps her escape to a remote island off the coast of Chile. In the care of her grandmother’s old friend, Manuel Arias, and surrounded by strange new acquaintances, Maya begins to record her story in her notebook, as she tries to make sense of her past and unravel the mysteries of her family and her own life.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780062105646"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0062105647"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 295,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.10.11.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Kho0aEjAB9sC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Kho0aEjAB9sC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=Kho0aEjAB9sC&printsec=frontcover&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Kho0aEjAB9sC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Kho0aEjAB9sC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Kho0aEjAB9sC&rdid=book-Kho0aEjAB9sC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Maya_s_Notebook-sample-epub.acsm?id=Kho0aEjAB9sC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Kho0aEjAB9sC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Maya’s Notebook is a startling novel of suspense from New York Times bestselling author Isabel Allende."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "AkUDE4wgbgUC",
+      "etag": "liWUz0Cq0E8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/AkUDE4wgbgUC",
+      "volumeInfo": {
+        "title": "El cuaderno de Maya",
+        "authors": [
+          "Isabel Allende"
+        ],
+        "publisher": "PLAZA & JANÉS",
+        "publishedDate": "2012-08-06",
+        "description": "Un pasado persiguiéndola. Un futuro aún por construir. Y un cuaderno para escribir toda una vida. «Soy Maya Vidal, diecinueve años, sexo femenino, soltera, sin un enamorado, por falta de oportunidades y no por quisquillosa, nacida en Berkeley, California, pasaporte estadounidense, temporalmente refugiada en una isla al sur del mundo. Me pusieron Maya porque a mi Nini le atrae la India y a mis padres no se les ocurrió otro nombre, aunque tuvieron nueve meses para pensarlo. En hindi, maya significa \"hechizo, ilusión, sueño\". Nada que ver con mi carácter. Atila me calzaría mejor, porque donde pongo el pie no sale más pasto.» «Esta Maya me ha hecho sufrir más que ningún otro de mis personajes. En algunas escenas le habría dado unas cachetadas para hacerla entrar en razón, y en otras la habría envuelto en un apretado abrazo para protegerla del mundo y de su propio corazón atolondrado.» Isabel Allende",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788401353055"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "840135305X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 334,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 8,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.42.35.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=AkUDE4wgbgUC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=AkUDE4wgbgUC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=AkUDE4wgbgUC&printsec=frontcover&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=AkUDE4wgbgUC&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/El_cuaderno_de_Maya.html?hl=&id=AkUDE4wgbgUC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/El_cuaderno_de_Maya-sample-epub.acsm?id=AkUDE4wgbgUC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/El_cuaderno_de_Maya-sample-pdf.acsm?id=AkUDE4wgbgUC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=AkUDE4wgbgUC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "En algunas escenas le habría dado unas cachetadas para hacerla entrar en razón, y en otras la habría envuelto en un apretado abrazo para protegerla del mundo y de su propio corazón atolondrado.» Isabel Allende"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Jw2AvRG793gC",
+      "etag": "BAYUWQiHrb0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Jw2AvRG793gC",
+      "volumeInfo": {
+        "title": "Eva Luna",
+        "subtitle": "Spanish Language Edition",
+        "authors": [
+          "Isabel Allende"
+        ],
+        "publisher": "Harper Collins",
+        "publishedDate": "1995-03-17",
+        "description": "Las aventuras picarescas de una Sherezade latinoamericana, relatando su nacimiento ilegÍtimo, su orfandad, su adolescencia sin rumbo, sus actividades contra el gobierno, y su romance con un problemÁtico director de pelÍculas documentales. Por medio de su don narrativo, Eva Luna inventa una realidad personal determinada por la magia y el destino.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780060951283"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0060951281"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 290,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Jw2AvRG793gC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Jw2AvRG793gC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=Jw2AvRG793gC&printsec=frontcover&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Jw2AvRG793gC&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Eva_Luna.html?hl=&id=Jw2AvRG793gC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Jw2AvRG793gC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Por medio de su don narrativo, Eva Luna inventa una realidad personal determinada por la magia y el destino."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "zq0NHeE_ykQC",
+      "etag": "I2JaYJLqBXo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zq0NHeE_ykQC",
+      "volumeInfo": {
+        "title": "Paula",
+        "authors": [
+          "Isabel Allende"
+        ],
+        "publisher": "Harper Collins",
+        "publishedDate": "1996-03-15",
+        "description": "An autobiography of the life and family of Chilean author, Isabel Allende.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780060927219"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0060927216"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 340,
+        "printType": "BOOK",
+        "categories": [
+          "Biography & Autobiography"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=zq0NHeE_ykQC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=zq0NHeE_ykQC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=zq0NHeE_ykQC&printsec=frontcover&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=zq0NHeE_ykQC&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Paula.html?hl=&id=zq0NHeE_ykQC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zq0NHeE_ykQC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "An autobiography of the life and family of Chilean author, Isabel Allende."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "gWO0DgAAQBAJ",
+      "etag": "cXcSzkZPbUw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/gWO0DgAAQBAJ",
+      "volumeInfo": {
+        "title": "El plan infinito / The Infinite Plan",
+        "subtitle": "Spanish-language edition of The Infinite Plan",
+        "authors": [
+          "Isabel Allende"
+        ],
+        "publisher": "Vintage Espanol",
+        "publishedDate": "2017-05-02",
+        "description": "sta es la historia de Gregory Reeves, un hombre que sobrevive en el dif cil mundo de los hispanos de California. Gregory quiere llevar a la pr ctica el peculiar \"plan infinito\" que se traz a s mismo en su infancia. Sin embargo, para conseguirlo debe recorrer un duro camino lleno de obst culos: la marginaci n social, el racismo, el brutal contraste entre pobreza y riqueza o la guerra de Vietnam.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780525433583"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0525433589"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 466,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=gWO0DgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=gWO0DgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=gWO0DgAAQBAJ&printsec=frontcover&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=gWO0DgAAQBAJ&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/El_plan_infinito_The_Infinite_Plan.html?hl=&id=gWO0DgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=gWO0DgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Allende traza la pobreza y abandono de la niñez de su protagonista, la persecuzión de las pandillas de un barrio de Los Angeles, el horror de sus experiencias en Vietnam, su vida como abogado en San Francisco--una serie de frustraciones ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "__icjwEACAAJ",
+      "etag": "SpCuWZJNW7o",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/__icjwEACAAJ",
+      "volumeInfo": {
+        "title": "De amor y de sombra",
+        "authors": [
+          "Isabel Allende"
+        ],
+        "publishedDate": "1991",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8401381673"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788401381676"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 281,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=__icjwEACAAJ&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=__icjwEACAAJ&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/De_amor_y_de_sombra.html?hl=&id=__icjwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=__icjwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "HEQC8zO2euoC",
+      "etag": "59Pj9jVCI1E",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/HEQC8zO2euoC",
+      "volumeInfo": {
+        "title": "Inés of my soul",
+        "authors": [
+          "Isabel Allende"
+        ],
+        "publisher": "Harper Collins",
+        "publishedDate": "2006-11-07",
+        "description": "This magisterial work of historical fiction recounts the astonishing life of Inés Suárez, a daring Spanish conquistadora who toiled to build the nation of Chile—and whose vital role has too often been neglected by history. It is the beginning of the Spanish conquest of the Americas, and when Inés’s shiftless husband disappears to the New World, she uses the opportunity to search for him as an excuse to flee her stifling homeland and seek adventure. After a treacherous journey to Peru, she learns of his death in battle. She meets and begins a passionate love affair with a man who seeks only honor and glory: Pedro Valdivia, war hero and field marshal to the famed Francisco Pizarro. Together, Inés and Valdivia will build the new city of Santiago and wage a ruthless war against the indigenous Chileans. The horrific struggle will change them forever, pulling each toward their separate destinies. Inés of My Soul is a work of breathtaking scope, written with the narrative brilliance and passion readers have come to expect from Isabel Allende.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780061243226"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0061243221"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 339,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=HEQC8zO2euoC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=HEQC8zO2euoC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=HEQC8zO2euoC&printsec=frontcover&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=HEQC8zO2euoC&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/In%C3%A9s_of_my_soul.html?hl=&id=HEQC8zO2euoC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=HEQC8zO2euoC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This magisterial work of historical fiction recounts the astonishing life of Inés Suárez, a daring Spanish conquistadora who toiled to build the nation of Chile—and whose vital role has too often been neglected by history."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FmALAAAACAAJ",
+      "etag": "NdMX5a3OLyk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FmALAAAACAAJ",
+      "volumeInfo": {
+        "title": "De Amor y de Sombra",
+        "authors": [
+          "Isabel Allende"
+        ],
+        "publishedDate": "1994-01",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "950072040X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789500720403"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 268,
+        "printType": "BOOK",
+        "categories": [
+          "Authors, Chilean"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=FmALAAAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=FmALAAAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=FmALAAAACAAJ&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=FmALAAAACAAJ&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/De_Amor_y_de_Sombra.html?hl=&id=FmALAAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FmALAAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "pOz3DwAAQBAJ",
+      "etag": "WlZwPSDR/Bk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/pOz3DwAAQBAJ",
+      "volumeInfo": {
+        "title": "Portrait in Sepia",
+        "subtitle": "A Novel",
+        "authors": [
+          "Isabel Allende"
+        ],
+        "publisher": "HarperCollins",
+        "publishedDate": "2020-06-30",
+        "description": "Completing the trilogy that includes her bestselling novels Daughter of Fortune and The House of the Spirits, Portrait in Sepia is a stunning novel about memory and family secrets Set at the end of the nineteenth century, Portrait in Sepia is a richly imagined historical novel featuring the colorful and intrepid del Valle family. The protagonist, Aurora del Valle, suffers a brutal trauma that shapes her character and erases from her mind all recollections of the first five years of her life. Raised by her ambitious grandmother, the regal and commanding Paulina del Valle, she grows up in a privileged environment, free of the limitations that circumscribe the lives of women at that time, but tormented by horrible nightmares. When she is forced to recognize her betrayal by the man she loves, and to cope with the resulting solitude, she decides to explore the mystery of her past.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780063049659"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0063049651"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 345,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.1.1.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=pOz3DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=pOz3DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=pOz3DwAAQBAJ&printsec=frontcover&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&cd=11&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=pOz3DwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=pOz3DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 14.49,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 14.49,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=pOz3DwAAQBAJ&rdid=book-pOz3DwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 14490000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 14490000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Portrait_in_Sepia-sample-epub.acsm?id=pOz3DwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=pOz3DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "An epic story rich with historical detail, infused with atmosphere, and intimate in its probing of human character, Portrait in Sepia is vintage Isabel Allende: a story that illuminates the complexity of family ties and the heart of a ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "OHF5PwAACAAJ",
+      "etag": "BELgyIFy8Ng",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/OHF5PwAACAAJ",
+      "volumeInfo": {
+        "title": "Portrait in Sepia",
+        "authors": [
+          "Isabel Allende"
+        ],
+        "publishedDate": "2001",
+        "description": "In nineteenth-century Chile, Aurora del Valle suffers a brutal trauma that erases all recollections of the first five years of her life. Raised by her regal and ambitious grandmother Paulina del Valle, Aurora grows up in a privileged environment but is tormented by horrible nightmares. When she is forced to recognize her betrayal at the hands of the man she loves, and to cope with the resulting solitude, she explores the mystery of her past.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "000712158X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780007121588"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 304,
+        "printType": "BOOK",
+        "categories": [
+          "Chile"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=OHF5PwAACAAJ&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=OHF5PwAACAAJ&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Portrait_in_Sepia.html?hl=&id=OHF5PwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=OHF5PwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "In nineteenth-century Chile, Aurora del Valle suffers a brutal trauma that erases all recollections of the first five years of her life."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "SVQRo4yH_bYC",
+      "etag": "SNgAK5Q8QcE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/SVQRo4yH_bYC",
+      "volumeInfo": {
+        "title": "Daughter of Fortune",
+        "subtitle": "A Novel",
+        "authors": [
+          "Isabel Allende"
+        ],
+        "publisher": "Harper Collins",
+        "publishedDate": "2006-05-02",
+        "description": "An orphan raised in Valparaíso, Chile, by a Victorian spinster and her rigid brother, young, vivacious Eliza Sommers follows her lover to California during the Gold Rush of 1849. She enters a rough-and-tumble world whose newly arrived inhabitants are driven mad by gold fever. With the help of her good friend and savior, the Chinese doctor Tao Chi'en, Eliza moves freely in a society of single men and prostitutes, creating an unconventional but independent life for herself. The young Chilean's search for her elusive lover gradually turns into another kind of journey, and by the time she finally hears news of him, Eliza must decide who her true love really is.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780061120251"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0061120251"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 436,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.0.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=SVQRo4yH_bYC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=SVQRo4yH_bYC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=SVQRo4yH_bYC&printsec=frontcover&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=SVQRo4yH_bYC&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Daughter_of_Fortune.html?hl=&id=SVQRo4yH_bYC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=SVQRo4yH_bYC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "An orphan raised in Valparaíso, Chile, by a Victorian spinster and her rigid brother, young, vivacious Eliza Sommers follows her lover to California during the Gold Rush of 1849."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ccbJQgAACAAJ",
+      "etag": "68r2hoGnLN8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ccbJQgAACAAJ",
+      "volumeInfo": {
+        "title": "Cuentos de Eva Luna",
+        "authors": [
+          "Isabel Allende"
+        ],
+        "publishedDate": "2004-04",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9871138849"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789871138845"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 277,
+        "printType": "BOOK",
+        "categories": [
+          "Argentina"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ccbJQgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ccbJQgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=ccbJQgAACAAJ&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ccbJQgAACAAJ&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Cuentos_de_Eva_Luna.html?hl=&id=ccbJQgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ccbJQgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ZCEgnQEACAAJ",
+      "etag": "91EkWcXKiyQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZCEgnQEACAAJ",
+      "volumeInfo": {
+        "title": "Le cahier de Maya",
+        "subtitle": "roman",
+        "authors": [
+          "Isabel Allende"
+        ],
+        "publishedDate": "2013-05-29",
+        "description": "Maya Vidal n'a que 19 ans, mais elle a déjà connu l'enfer et traîne un lourd passé dont elle peine à se défaire. Toxicomane tout juste sevrée, poursuivie par les dealers de Las Vegas avec lesquels elle a trempé dans les affaires les plus louches mais aussi par les agents du FBI, elle trouve refuge sur une île paradisiaque et loin du monde.Ce petit archipel de Chiloé, au sud du Chili, est la terre d'origine de sa grand-mère paternelle, Nini, une femme forte qui a vite fait de trouver la solution à tous les problèmes pour remettre sa petite-fille dans le droit chemin. Dans ce lieu primordial où la nature se fait son alliée, passage obligé pour regarder vers l'avenir, Maya va apprendre à se connaître, découvrir des vérités cachées, retrouver ses racines et reprendre goût à la vie.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "2246791332"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9782246791331"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 458,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=ZCEgnQEACAAJ&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ZCEgnQEACAAJ&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Le_cahier_de_Maya.html?hl=&id=ZCEgnQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZCEgnQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Roman de société. Roman psychologique (formation)"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "mR2WPwAACAAJ",
+      "etag": "ijl6LQfC+Bs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mR2WPwAACAAJ",
+      "volumeInfo": {
+        "title": "Hija de la Fortuna",
+        "authors": [
+          "Isabel Allende"
+        ],
+        "publishedDate": "2004-04",
+        "description": "Eliza Sommers es una joven chilena que vive en Valparaiso en 1849, el año en que se descubre oro en California. Su amante, Joaquín Andieta, parte hacia el norte dispuesto a encontrar fortuna, y ella decide seguirlo. El viaje infernal, escondida en la cala de un velero, y la búsqueda de su amante en una tierra de hombres solos y prostitutas atraídos por la fiebre del oro, transforman a la joven inocente en una mujer fuera de lo común. Eliza recibe ayuda y efecto de Tao Chi`en, un medico chino, quien la conducirá en un itinerario memorable por los misterios y contradicciones de la condición humana.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9871138830"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789871138838"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 438,
+        "printType": "BOOK",
+        "categories": [
+          "California"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=mR2WPwAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=mR2WPwAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=mR2WPwAACAAJ&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=mR2WPwAACAAJ&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Hija_de_la_Fortuna.html?hl=&id=mR2WPwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mR2WPwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "M7upCgAAQBAJ",
+      "etag": "vwSO+qkrAIs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/M7upCgAAQBAJ",
+      "volumeInfo": {
+        "title": "Of Love and Shadows",
+        "subtitle": "A Novel",
+        "authors": [
+          "Isabel Allende"
+        ],
+        "publisher": "Simon and Schuster",
+        "publishedDate": "2015-10-27",
+        "description": "This profoundly moving tale of love, bravery, and tragedy by New York Times bestselling author Isabel Allende brings to life a country ruled with an iron fist—and the men and women who dare to challenge it. Irene Beltrán is a force to be reckoned with. As a magazine journalist, an unusual profession for a woman with her privileged upbringing, she is constantly challenging the oppressive regime. Her investigative partner is photographer Francisco Leal, the son of impoverished Spanish Marxist émigrés. Together, they are an inseparable team and—despite Irene’s engagement to an army captain—form a passionate connection. When an assignment leads them to uncover an unspeakable crime, they are determined to reveal the truth in a nation overrun by terror and violence. Together, they will risk everything for justice—and, ultimately, to embrace the passion that binds them.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781501117060"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1501117068"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 336,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.28.19.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=M7upCgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=M7upCgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=M7upCgAAQBAJ&printsec=frontcover&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&cd=17&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=M7upCgAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=M7upCgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 13.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=M7upCgAAQBAJ&rdid=book-M7upCgAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 13990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Of_Love_and_Shadows-sample-epub.acsm?id=M7upCgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=M7upCgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This profoundly moving tale of love, bravery, and tragedy by New York Times bestselling author Isabel Allende brings to life a country ruled with an iron fist—and the men and women who dare to challenge it."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "f-5fAAAAMAAJ",
+      "etag": "cjUI2PYIAO4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/f-5fAAAAMAAJ",
+      "volumeInfo": {
+        "title": "The Stories of Eva Luna",
+        "authors": [
+          "Isabel Allende"
+        ],
+        "publisher": "Atheneum Books for Young Readers",
+        "publishedDate": "1991",
+        "description": "In 1988, Isabel Allende published Eva Luna, a novel which recounted the adventurous life of a poor young Latin American woman who finds happiness and some degree of worldly success through her ability as a storyteller. In this new book, we are presented with a treasure trove of stories, showing us once more why Eva Luna--and Isabel Allende--has won such a large and devoted audience.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015046435007"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 358,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 3.5,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.6.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=f-5fAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=f-5fAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=f-5fAAAAMAAJ&q=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=f-5fAAAAMAAJ&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Stories_of_Eva_Luna.html?hl=&id=f-5fAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=f-5fAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "In this new book, we are presented with a treasure trove of stories, showing us once more why Eva Luna--and Isabel Allende--has won such a large and devoted audience."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "0Mz-CAAAQBAJ",
+      "etag": "WevoHgqk7A4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0Mz-CAAAQBAJ",
+      "volumeInfo": {
+        "title": "Het negende schrift van Maya",
+        "authors": [
+          "Isabel Allende"
+        ],
+        "publisher": "Wereldbibliotheek",
+        "publishedDate": "2011-12-20",
+        "description": "'Vertel me wat je wilt, met dit woeste leven, met dit kostbare leven, want je leeft maar een keer.' De negentienjarige Maya is op weg naar Chiloé, een eiland in het zuiden van Chili. De ogenschijnlijke rust van deze geïsoleerde plek steekt schril af tegen het harde straatleven van Las Vegas met zijn drugs en geweld, dat Maya gewend is. Haar oma heeft haar naar Chiloé gestuurd en Maya een schrift meegegeven waarin ze haar dagboek kan bijhouden. Zo kan ze erachter komen wat zij nu echt met haar leven wil. Op Chiloé woont Maya bij Manuel Arias, een oudere, stugge antropoloog die bezig is een boek te schrijven over de mythologie van het Chileense eiland. Ook hij worstelt met zijn verleden. Isabel Allende heeft een aangrijpend verhaal geschreven over een jonge vrouw die de waarde van het leven opnieuw ontdekt. Met een groot inlevingsvermogen beschrijft ze de mensen om Maya heen: haar liefdevolle grootouders, haar verslaafde Las Vegas-maatje Freddy, haar geliefde Daniël, de norse Manuel Arias en de bewoners van het eiland, die haar leren luisteren naar de stem van de natuur. Het negende schrift van Maya is een roman over een jonge vrouw met een sterke overlevingsdrang, een onmiskenbaar Allende-verhaal: ontroerend, spannend en met warme humor. 'Maya heeft mij meer doen lijden dan enig ander van mijn personages. In sommige scènes had ik haar het liefst een draai om de oren willen geven, in andere had ik haar wel in mijn armen willen nemen om haar te beschermen tegen de wereld en haar eigen verwarde hart.' - Isabel Allende",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789028440050"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9028440054"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 396,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.7.9.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=0Mz-CAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=0Mz-CAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "nl",
+        "previewLink": "http://books.google.com/books?id=0Mz-CAAAQBAJ&printsec=frontcover&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=0Mz-CAAAQBAJ&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Het_negende_schrift_van_Maya.html?hl=&id=0Mz-CAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Het_negende_schrift_van_Maya-sample-epub.acsm?id=0Mz-CAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Het_negende_schrift_van_Maya-sample-pdf.acsm?id=0Mz-CAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0Mz-CAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Het negende schrift van Maya is een roman over een jonge vrouw met een sterke overlevingsdrang, een onmiskenbaar Allende-verhaal: ontroerend, spannend en met warme humor. &#39;Maya heeft mij meer doen lijden dan enig ander van mijn personages."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "VUM7DwAAQBAJ",
+      "etag": "knWTalLVPaU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/VUM7DwAAQBAJ",
+      "volumeInfo": {
+        "title": "In the Midst of Winter",
+        "subtitle": "A Novel",
+        "authors": [
+          "Isabel Allende"
+        ],
+        "publisher": "Simon and Schuster",
+        "publishedDate": "2017-10-31",
+        "description": "New York Times and worldwide bestselling author Isabel Allende returns with a sweeping novel that journeys from present-day Brooklyn to Guatemala in the recent past to 1970s Chile and Brazil that offers “a timely message about immigration and the meaning of home” (People). During the biggest Brooklyn snowstorm in living memory, Richard Bowmaster, a lonely university professor in his sixties, hits the car of Evelyn Ortega, a young undocumented immigrant from Guatemala, and what at first seems an inconvenience takes a more serious turn when Evelyn comes to his house, seeking help. At a loss, the professor asks his tenant, Lucia Maraz, a fellow academic from Chile, for her advice. As these three lives intertwine, each will discover truths about how they have been shaped by the tragedies they witnessed, and Richard and Lucia will find unexpected, long overdue love. Allende returns here to themes that have propelled some of her finest work: political injustice, the art of survival, and the essential nature of—and our need for—love.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781501183263"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1501183265"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 352,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=VUM7DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=VUM7DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=VUM7DwAAQBAJ&printsec=frontcover&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=VUM7DwAAQBAJ&dq=intitle:O+caderno+de+Maya+inauthor:Isabel+Allende&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/In_the_Midst_of_Winter.html?hl=&id=VUM7DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=VUM7DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "New York Times and worldwide bestselling author Isabel Allende returns with a sweeping novel that journeys from present-day Brooklyn to Guatemala in the recent past to 1970s Chile and Brazil that offers “a timely message about immigration ..."
+      }
+    }
+  ]
+}

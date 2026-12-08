@@ -1,0 +1,422 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 5,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "0Ce7HDOnNFMC",
+      "etag": "iZnqP14SPLY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0Ce7HDOnNFMC",
+      "volumeInfo": {
+        "title": "A Culpa é das Estrelas",
+        "authors": [
+          "John Green"
+        ],
+        "publisher": "ASA",
+        "publishedDate": "2012-08-01",
+        "description": "Apesar do milagre da medicina que fez diminuir o tumor que a atacara há alguns anos, Hazel nunca tinha conhecido outra situação que não a de doente terminal, sendo o capítulo final da sua vida parte integrante do seu diagnóstico. Mas com a chegada repentina ao Grupo de Apoio dos Miúdos com Cancro de uma atraente reviravolta de seu nome Augustus Waters, a história de Hazel vê-se agora prestes a ser completamente rescrita. Perspicaz, arrojado, irreverente e cru, A Culpa é das Estrelas é a obra mais ambiciosa e comovente que o premiado autor John Green nos apresentou até hoje, explorando de maneira brilhante a aventura divertida, empolgante e trágica que é estar-se vivo e apaixonado. John Green é autor de vários bestsellers do The New York Times. Recebeu o Michael L. Printz Award e o Edgar Award. Foi por duas vezes finalista do L. A. Times Book Prize. Os seus livros foram traduzidos em mais de vinte línguas. John é também o co-criador, com o seu irmão Hank, do vlogbrothers, uma série de vídeos on-line que já foram visionados mais de 200 milhões de vezes. \"John Green não é apenas um autor. É uma vedeta da multimédia que se apresenta perante auditórios de mil lugares de fãs aos gritos.\" Los Angeles Times",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789892320953"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9892320956"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 237,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4.5,
+        "ratingsCount": 34,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.8.7.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=0Ce7HDOnNFMC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=0Ce7HDOnNFMC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=0Ce7HDOnNFMC&printsec=frontcover&dq=intitle:A+culpa+%C3%A9+das+estrelas+inauthor:John+Green&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=0Ce7HDOnNFMC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=0Ce7HDOnNFMC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 12.9,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=0Ce7HDOnNFMC&rdid=book-0Ce7HDOnNFMC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 12900000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Culpa_%C3%A9_das_Estrelas-sample-epub.acsm?id=0Ce7HDOnNFMC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Culpa_%C3%A9_das_Estrelas-sample-pdf.acsm?id=0Ce7HDOnNFMC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0Ce7HDOnNFMC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Perspicaz, arrojado, irreverente e cru, A Culpa é das Estrelas é a obra mais ambiciosa e comovente que o premiado autor John Green nos apresentou até hoje, explorando de maneira brilhante a aventura divertida, empolgante e trágica que ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "bBsnB8ecpzAC",
+      "etag": "tNPK2C6iOQw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/bBsnB8ecpzAC",
+      "volumeInfo": {
+        "title": "A culpa é das estrelas",
+        "authors": [
+          "John Green"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2012-11-13",
+        "description": "Hazel é uma paciente terminal. Ainda que, por um milagre da medicina, seu tumor tenha encolhido bastante — o que lhe dá a promessa de viver mais alguns anos —, o último capítulo de sua história foi escrito no momento do diagnóstico. Mas em todo bom enredo há uma reviravolta, e a de Hazel se chama Augustus Waters, um garoto bonito que certo dia aparece no Grupo de Apoio a Crianças com Câncer. Juntos, os dois vão preencher o pequeno infinito das páginas em branco de suas vidas. Inspirador, corajoso, irreverente e brutal, A culpa é das estrelas é a obra mais ambiciosa e emocionante de John Green, sobre a alegria e a tragédia que é viver e amar. Best-seller da Veja",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580572254"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580572258"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 266,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 9,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.19.18.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=bBsnB8ecpzAC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=bBsnB8ecpzAC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=bBsnB8ecpzAC&pg=PT1&dq=intitle:A+culpa+%C3%A9+das+estrelas+inauthor:John+Green&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=bBsnB8ecpzAC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=bBsnB8ecpzAC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=bBsnB8ecpzAC&rdid=book-bBsnB8ecpzAC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_culpa_%C3%A9_das_estrelas-sample-epub.acsm?id=bBsnB8ecpzAC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_culpa_%C3%A9_das_estrelas-sample-pdf.acsm?id=bBsnB8ecpzAC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=bBsnB8ecpzAC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... bom tempo martelando na cabeça de quem é e de quem já foi jovem . - USA TODAY O MELHOR E MAIS AMBICIOSO ROMANCE de \u003cb\u003eGREEN\u003c/b\u003e até agora . BOOKLIST UMA HISTÓRIA DOLOROSAMENTE BELA . - SCHOOL LIBRARY JOURNAL A \u003cb\u003eCULPA É DAS ESTRELAS\u003c/b\u003e JOHN \u003cb\u003eGREEN\u003c/b\u003e."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ZSO_swEACAAJ",
+      "etag": "LCng9KnD0kE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZSO_swEACAAJ",
+      "volumeInfo": {
+        "title": "A culpa é das estrelas",
+        "authors": [
+          "John Green"
+        ],
+        "publishedDate": "2014",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9892328728"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789892328720"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 255,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ZSO_swEACAAJ&dq=intitle:A+culpa+%C3%A9+das+estrelas+inauthor:John+Green&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ZSO_swEACAAJ&dq=intitle:A+culpa+%C3%A9+das+estrelas+inauthor:John+Green&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_culpa_%C3%A9_das_estrelas.html?hl=&id=ZSO_swEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZSO_swEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "m4najwEACAAJ",
+      "etag": "6bPxOVfzaAA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/m4najwEACAAJ",
+      "volumeInfo": {
+        "title": "Student Riot",
+        "publishedDate": "1824",
+        "description": "Collection of papers, chiefly abstracts of students' testimony, relating to a disturbance at Dartmouth College.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:237352106"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "categories": [
+          "Student movements"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=m4najwEACAAJ&dq=intitle:A+culpa+%C3%A9+das+estrelas+inauthor:John+Green&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=m4najwEACAAJ&dq=intitle:A+culpa+%C3%A9+das+estrelas+inauthor:John+Green&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Student_Riot.html?hl=&id=m4najwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=m4najwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Sixteen-year-old Hazel, a stage IV thyroid cancer patient, has accepted her terminal diagnosis until a chance meeting with a boy at cancer support group forces her to reexamine her perspective on love, loss, and life."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "obs8EAAAQBAJ",
+      "etag": "Nlgc6uY0Ye8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/obs8EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Antropoceno",
+        "subtitle": "Notas Sobre a Vida na Terra",
+        "authors": [
+          "John Green"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2021-08-24",
+        "description": "Em seu primeiro livro de não ficção, o premiado autor de A culpa é das estrelas analisa as contradições e as maravilhas da humanidade Que John Green é um dos autores contemporâneos mais queridos não é novidade. Sua sensibilidade e seu talento para traçar histórias inesquecíveis tornaram seus romances sucessos mundiais, e agora o celebrado escritor nos oferece uma necessária dose de esperança em sua estreia na não ficção. Refletindo sobre temas que vão de Super Mario Kart e o pôr do sol a pinturas rupestres e o hábito de procurar estranhos no Google, os ensaios perspicazes e bem-humorados reunidos nesta coletânea são uma celebração genuína da capacidade humana de se apaixonar pelo mundo. O termo “Antropoceno” foi proposto para designar a era geológica atual, em que os seres humanos remodelaram o planeta e sua biodiversidade de maneira profunda, para o bem e para o mal. A humanidade é cheia de facetas contraditórias e invenções intrigantes, e John Green se propõe a avaliá-las de forma nada imparcial. Afinal, no Antropoceno, não há observadores desinteressados, apenas participantes. Como o próprio autor reconhece, esses ensaios também são, de certa forma, uma autobiografia. Escrito em parte durante o turbulento período de pandemia global e baseado em seu podcast de sucesso,Antropoceno: notas sobre a vida na Terra nos guia pelas sutilezas dessa nova realidade e nos dá a segurança de que podemos até desconhecer o caminho que estamos seguindo, mas com certeza estamos em boa companhia.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555602739"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555602732"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 351,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Nonfiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.8.7.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=obs8EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=obs8EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=obs8EAAAQBAJ&printsec=frontcover&dq=intitle:A+culpa+%C3%A9+das+estrelas+inauthor:John+Green&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=obs8EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=obs8EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=obs8EAAAQBAJ&rdid=book-obs8EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Antropoceno-sample-epub.acsm?id=obs8EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Antropoceno-sample-pdf.acsm?id=obs8EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=obs8EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A humanidade é cheia de facetas contraditórias e invenções intrigantes, e John Green se propõe a avaliá-las de forma nada imparcial. Afinal, no Antropoceno, não há observadores desinteressados, apenas participantes."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1304 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 15,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "s79IEAAAQBAJ",
+      "etag": "GSF6JwD4+K8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/s79IEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Memórias do subsolo",
+        "authors": [
+          "Fiódor Dostoiévski"
+        ],
+        "publisher": "Penguin-Companhia",
+        "publishedDate": "2021-12-01",
+        "description": "Novela que traz vários temas que aparecem em obras maduras de Dostoiévski, como Crime e castigo e Os irmãos Karamázov, Memórias do subsolo é considerado por muitos como o ponto de virada na carreira do autor. Lançado originalmente em 1864, enquanto Dostoiévski morava em Moscou e sua esposa estava nas últimas semanas de vida, Memórias do subsolo é considerado por muitos o ponto inicial da segunda fase do autor — na qual publicaria suas mais aclamadas obras. Alienado da sociedade e paralisado pelo peso da própria insignificância, o narrador deste livro conta a história de sua conturbada vida. Com fina ironia, ele relata sua recusa em se tornar mais um trabalhador e seu gradual exílio da sociedade que o cerca. Escrita em poucas semanas, esta novela arrebatadora explora, com a maestria única de Dostoiévski, as profundezas do desespero humano. Tradução do russo, apresentação e notas de Rubens Figueiredo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557825280"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557825283"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 199,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=s79IEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=s79IEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=s79IEAAAQBAJ&printsec=frontcover&dq=intitle:Mem%C3%B3rias+do+Subsolo+inauthor:Fi%C3%B3dor+Dostoi%C3%A9vski&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=s79IEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=s79IEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.61,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=s79IEAAAQBAJ&rdid=book-s79IEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4610000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Mem%C3%B3rias_do_subsolo-sample-epub.acsm?id=s79IEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Mem%C3%B3rias_do_subsolo-sample-pdf.acsm?id=s79IEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=s79IEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Novela que traz vários temas que aparecem em obras maduras de Dostoiévski, como Crime e castigo e Os irmãos Karamázov, Memórias do subsolo é considerado por muitos como o ponto de virada na carreira do autor."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "odj0EQAAQBAJ",
+      "etag": "PG3YKLpQPDc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/odj0EQAAQBAJ",
+      "volumeInfo": {
+        "title": "Memórias do Subsolo",
+        "subtitle": "Versão Original",
+        "authors": [
+          "Fiódor Dostoiévski"
+        ],
+        "publisher": "16 Tons",
+        "publishedDate": "2026-07-14",
+        "description": "Mergulhe na mente de um homem em conflito consigo mesmo. Em Memórias do Subsolo, Fiódor Dostoiévski apresenta um dos protagonistas mais marcantes da literatura: um narrador amargo, inteligente e profundamente contraditório, que desafia a lógica, a socieda",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786558908432"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6558908433"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 82,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Criticism"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=odj0EQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=odj0EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=odj0EQAAQBAJ&printsec=frontcover&dq=intitle:Mem%C3%B3rias+do+Subsolo+inauthor:Fi%C3%B3dor+Dostoi%C3%A9vski&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=odj0EQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=odj0EQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=odj0EQAAQBAJ&rdid=book-odj0EQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 99000000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 99000000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Mem%C3%B3rias_do_Subsolo-sample-epub.acsm?id=odj0EQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Mem%C3%B3rias_do_Subsolo-sample-pdf.acsm?id=odj0EQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=odj0EQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em Memórias do Subsolo, Fiódor Dostoiévski apresenta um dos protagonistas mais marcantes da literatura: um narrador amargo, inteligente e profundamente contraditório, que desafia a lógica, a socieda"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "SGwUEQAAQBAJ",
+      "etag": "vHxr32a6Rwo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/SGwUEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Memórias do Subsolo",
+        "subtitle": "Tradução de Murilo Coelho",
+        "authors": [
+          "Fiódor Dostoiévski"
+        ],
+        "publisher": "Camelot Editora",
+        "publishedDate": "2024-07-16",
+        "description": "Escrito por um protagonista anti-herói que vive a pensar em questões fundamentais da existência humana, sempre em busca de encontrar um sentido para a própria vida e também para as vidas das outras pessoas, Memórias do Subsolo leva os leitores a analisar temas essenciais para a conquista da felicidade. Ao refletir sobre angústia, monotonia, ansiedade e sofrimento, Dostoiévski encanta seu público ao mesmo tempo que ensina a reagir emocionalmente aos problemas cotidianos que atingem todo e qualquer ser humano.",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 162,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=SGwUEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=SGwUEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=SGwUEQAAQBAJ&printsec=frontcover&dq=intitle:Mem%C3%B3rias+do+Subsolo+inauthor:Fi%C3%B3dor+Dostoi%C3%A9vski&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=SGwUEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=SGwUEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=SGwUEQAAQBAJ&rdid=book-SGwUEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Mem%C3%B3rias_do_Subsolo-sample-epub.acsm?id=SGwUEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Mem%C3%B3rias_do_Subsolo-sample-pdf.acsm?id=SGwUEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=SGwUEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Escrito por um protagonista anti-herói que vive a pensar em questões fundamentais da existência humana, sempre em busca de encontrar um sentido para a própria vida e também para as vidas das outras pessoas, Memórias do Subsolo leva os ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xAuCEAAAQBAJ",
+      "etag": "nbHtMVnsQz8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xAuCEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Memórias do subsolo",
+        "authors": [
+          "Fiódor Dostoiévski"
+        ],
+        "publisher": "Hedra",
+        "publishedDate": "2022-06-13",
+        "description": "\"Memórias do subsolo\" é um pequeno romance publicado em 1864. Considerada uma obra precursora do existencialismo e da psicanálise, traz na primeira parte o monólogo de um homem amargurado e amargo, um homem subterrâneo, sem nome ou relações sociais, um empregado aposentado, em cuja própria existência não vê nenhum sentido, e que se dirige diretamente ao leitor. Tenta envolvê-lo, convencê-lo e comovê-lo com hipóteses sobre si mesmo e sua possível redenção, talvez via a ação, nem que seja fazer o mal — para afinal concluir que o melhor é não fazer nada. Na segunda parte, numa espécie de fluxo de consciência (técnica narrativa que seria mais tarde levada ao limite por Joyce), surgem as duras lembranças de situações e discursos que, numa sociedade hierarquizada, submetem e emparedam os humilhados e ofendidos.Todo homem tem algumas lembranças que ele não conta a todo mundo, mas apenas a seus amigos. Ele tem outras lembranças que ele não revelaria nem mesmo para seus amigos, mas apenas para ele mesmo, e faz isso em segredo. Mas ainda há outras lembranças em que o homem tem medo de contar até a ele mesmo, e todo homem decente tem um considerável numero dessas coisas guardadas bem no fundo. Alguém até poderia dizer que, quanto mais decente é o homem, maior o número dessas coisas em sua mente.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788577156894"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8577156893"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 179,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xAuCEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xAuCEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=xAuCEAAAQBAJ&pg=PT11&dq=intitle:Mem%C3%B3rias+do+Subsolo+inauthor:Fi%C3%B3dor+Dostoi%C3%A9vski&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=xAuCEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=xAuCEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=xAuCEAAAQBAJ&rdid=book-xAuCEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Mem%C3%B3rias_do_subsolo-sample-epub.acsm?id=xAuCEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Mem%C3%B3rias_do_subsolo-sample-pdf.acsm?id=xAuCEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xAuCEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Fiódor \u003cb\u003eDostoiévski\u003c/b\u003e. veio a público , ainda em 1864 , para defendê - lo , elogiando a tessitura da novela e sua profundidade . Mas foi somente à luz de seus romances tardios que as Memórias do \u003cb\u003esubsolo\u003c/b\u003e chamariam novamente a atenção do&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "bR-YEQAAQBAJ",
+      "etag": "TGl/lDgTDVU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/bR-YEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Notas do subsolo",
+        "authors": [
+          "Fiódor Dostoiévski"
+        ],
+        "publisher": "Sétimo Selo",
+        "publishedDate": "2025-11-10",
+        "description": "Um homem anônimo e isolado em meio ao sofrimento resgata suas memórias, refletindo sobre a vida e as relações com aqueles que perpassaram seu caminho. Ao despejar suas angústias no papel, ele alimenta as inquietações sobre a existência humana e suas escolhas, revelando uma natureza contraditória, perturbada pelo senso de insignificância. Esta novela, publicada pela primeira vez em 1864, foi classificada por Thomas Mann como uma obra que inspira tanto admiração quanto terror, aproximando-se dos grandes e mais característicos trabalhos de Dostoiévski.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786552271273"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6552271271"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 144,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=bR-YEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=bR-YEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=bR-YEQAAQBAJ&printsec=frontcover&dq=intitle:Mem%C3%B3rias+do+Subsolo+inauthor:Fi%C3%B3dor+Dostoi%C3%A9vski&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=bR-YEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=bR-YEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 5.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=bR-YEQAAQBAJ&rdid=book-bR-YEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 5990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Notas_do_subsolo-sample-epub.acsm?id=bR-YEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Notas_do_subsolo-sample-pdf.acsm?id=bR-YEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=bR-YEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Esta novela, publicada pela primeira vez em 1864, foi classificada por Thomas Mann como uma obra que inspira tanto admiração quanto terror, aproximando-se dos grandes e mais característicos trabalhos de Dostoiévski."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "AhTaZDYEdNkC",
+      "etag": "fuQ0eyVb/00",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/AhTaZDYEdNkC",
+      "volumeInfo": {
+        "title": "Notas do Subsolo",
+        "authors": [
+          "Fiódor Dostoiévski"
+        ],
+        "publisher": "L&PM Editores",
+        "publishedDate": "2008-02-20",
+        "description": "Notas do subsolo é um marco no grandioso conjunto de obras que Dostoiévski legou ŕ humanidade. Dotado de um humor mordaz, provocativo e desafiador, este livro introduz as idéias de moral e política que o escritor mais tarde abordaria nas obras-primas Crime e castigo e Os irmăos Karamazóv. Sua idéia de \"homem subterrâneo\" legou ŕ ficçăo européia moderna um dos seus principais arquétipos, encontrado também em Kafka, Hesse, Camus e Sartre: o anti-herói morbidamente obcecado com a sua própria impotęncia de lidar com a realidade que o cerca. Esta obra, publicada inicialmente na revista Epokha, editada por Dostoiévski e por seu irmăo Mikhail, traz em si várias discussőes filosóficas. Dividida em duas partes, é um autoflagelante monólogo no qual o narrador, um rebelde contrário ao materialismo e ao conformismo, discute sua visăo negativa do mundo e aborda as principais questőes do seu tempo, constituindo uma narrativa de uma intensidade incomum.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525421265"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "852542126X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 98,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.31.33.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=AhTaZDYEdNkC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=AhTaZDYEdNkC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=AhTaZDYEdNkC&printsec=frontcover&dq=intitle:Mem%C3%B3rias+do+Subsolo+inauthor:Fi%C3%B3dor+Dostoi%C3%A9vski&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=AhTaZDYEdNkC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=AhTaZDYEdNkC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=AhTaZDYEdNkC&rdid=book-AhTaZDYEdNkC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Notas_do_Subsolo-sample-epub.acsm?id=AhTaZDYEdNkC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Notas_do_Subsolo-sample-pdf.acsm?id=AhTaZDYEdNkC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=AhTaZDYEdNkC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Notas do subsolo é um marco no grandioso conjunto de obras que Dostoiévski legou ŕ humanidade."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "4yBzDwAAQBAJ",
+      "etag": "xpbfXqLebaA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/4yBzDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Box - Fiódor Dostoiévski - Memórias da casa dos mortos e O idiota",
+        "authors": [
+          "Fiódor Dostoiévski"
+        ],
+        "publisher": "Nova Fronteira",
+        "publishedDate": "2018-10-19",
+        "description": "Este box reúne dois grandes romances de Fiódor Dostoiévski: Memórias da Casa dos Mortos, romance autobiográfico inspirado no período em que Dostoiésvki passou na prisão de Omsk, narra a rotina de Alieksandr Pietróvitch, assassino confesso da própria mulher, em uma prisão de trabalhos forçados na Sibéria do século XIX. Fundamental na trajetória literária do autor, a obra expõe,com o realismo crasso, típico de sua poética, os dilemas vividos pelos presos: a privação do direito de ir e vir, a fome, o frio, o trabalho pesado e inútil, os maus-tratos e a solidão O idiota, escrito em 1868, é considerado um dos grandes romances da chamada segunda fase da obra de Fiódor Dostoiévski. A história começa com príncipe Míchkin de volta à Rússia depois de vários anos na Suíça. Epilético como o autor, Míchkin é um homem de compaixão sem limites cuja boa índole é uma mescla de Cristo com Quixote, um dos personagens mais complexos e impressionantes de toda a literatura mundial. Na trama, os acontecimentos acabam por mostrar como este homem puro se torna um idiota, um inadaptado em uma sociedade de valores corrompidos.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788520943434"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8520943438"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 1537,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.10.10.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=4yBzDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=4yBzDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=4yBzDwAAQBAJ&dq=intitle:Mem%C3%B3rias+do+Subsolo+inauthor:Fi%C3%B3dor+Dostoi%C3%A9vski&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=4yBzDwAAQBAJ&dq=intitle:Mem%C3%B3rias+do+Subsolo+inauthor:Fi%C3%B3dor+Dostoi%C3%A9vski&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Box_Fi%C3%B3dor_Dostoi%C3%A9vski_Mem%C3%B3rias_da_ca.html?hl=&id=4yBzDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=4yBzDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Este box reúne dois grandes romances de Fiódor Dostoiévski: Memórias da Casa dos Mortos, romance autobiográfico inspirado no período em que Dostoiésvki passou na prisão de Omsk, narra a rotina de Alieksandr Pietróvitch, assassino ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "pU37zwEACAAJ",
+      "etag": "5J8HENhAX3M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/pU37zwEACAAJ",
+      "volumeInfo": {
+        "title": "Notas do subsolo - Clássico Para Todos",
+        "authors": [
+          "Fiódor Dostoiévski"
+        ],
+        "publishedDate": "2022-09-20",
+        "description": "Considerado o livro precursor do existencialismo, Notas do subsolo traz o relato de um anti-herói que, diante das utopias do mundo, reflete sobre sua própria liberdade. Na narrativa, dividida em duas partes, o personagem corrobora seu discurso a partir da experiência, visitando seus abismos mais profundos e explorando, assim, a essência do ser humano. “O Grande Inquisidor”, uma das passagens mais memoráveis de Os irmãos Karamázov, complementa esta temática, trazendo um questionamento sobre a relação que se estabelece entre fé, verdade, felicidade e liberdade. As duas obras aqui reunidas são um exemplo contundente do projeto literário de Fiódor Dostoiévski.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6556405906"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556405902"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=pU37zwEACAAJ&dq=intitle:Mem%C3%B3rias+do+Subsolo+inauthor:Fi%C3%B3dor+Dostoi%C3%A9vski&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=pU37zwEACAAJ&dq=intitle:Mem%C3%B3rias+do+Subsolo+inauthor:Fi%C3%B3dor+Dostoi%C3%A9vski&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Notas_do_subsolo_Cl%C3%A1ssico_Para_Todos.html?hl=&id=pU37zwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=pU37zwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em Notas do Subsolo , somos convidados a confrontar nossas próprias crenças e mergulhar em uma reflexão profunda sobre a condição humana."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Ylk6DwAAQBAJ",
+      "etag": "vlS7HIRnEh0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Ylk6DwAAQBAJ",
+      "volumeInfo": {
+        "title": "O jogador",
+        "subtitle": "Das memórias de um jovem",
+        "authors": [
+          "Fiódor Dostoiévski"
+        ],
+        "publisher": "Editora Schwarcz - Companhia das Letras",
+        "publishedDate": "2017-11-17",
+        "description": "De um dos grandes mestres da literatura russa, um romance perturbador sobre o vício destrutivo do jogo. Impressionante retrato psicológico do vício destrutivo do jogo, compulsão que o próprio Dostoiévski conhecia intimamente, O jogador retrata com perfeição a busca incessante por uma lógica que norteie o acaso e a necessidade de controle que acometem todo jogador inveterado. Numa estação de águas na sugestiva cidade alemã de Roletemburgo, Aleksei Ivánovitch, jovem professor de origens humildes, vivencia a emoção do jogo e o infortúnio amoroso enquanto tenta entender as confabulações que definirão o seu destino e o de seus próximos. Num ambiente em que fortunas se dilapidam e o futuro se decide ao sabor da sorte, a tentação do risco e a necessidade imperiosa de experimentar o abismo são o motor deste que continua sendo um dos romances mais perturbadores que o século XIX viu nascer.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788554510329"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8554510321"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 150,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.6.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Ylk6DwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Ylk6DwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Ylk6DwAAQBAJ&dq=intitle:Mem%C3%B3rias+do+Subsolo+inauthor:Fi%C3%B3dor+Dostoi%C3%A9vski&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Ylk6DwAAQBAJ&dq=intitle:Mem%C3%B3rias+do+Subsolo+inauthor:Fi%C3%B3dor+Dostoi%C3%A9vski&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_jogador.html?hl=&id=Ylk6DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Ylk6DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Impressionante retrato psicológico do vício destrutivo do jogo, compulsão que o próprio Dostoiévski conhecia intimamente, O jogador retrata com perfeição a busca incessante por uma lógica que norteie o acaso e a necessidade de ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "VdfkDwAAQBAJ",
+      "etag": "0rv94g8NVsU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/VdfkDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Memórias da Casa dos Mortos",
+        "authors": [
+          "Fiódor Dostoiévski"
+        ],
+        "publisher": "Nova Fronteira",
+        "publishedDate": "2020-05-14",
+        "description": "Inspirado no período em que Dostoiésvki passou na prisão de Omsk, Memórias da Casa dos Mortos narra a rotina de Alieksandr Pietróvitch, assassino confesso da própria mulher, em uma prisão de trabalhos forçados na Sibéria do século XIX. Fundamental na trajetória literária do autor, a obra expõe, com o realismo crasso, típico de sua poética, os dilemas vividos pelos presos: a privação do direito de ir e vir, a fome, o frio, o trabalho pesado e inútil, os maus-tratos e a solidão. Além disso, é base para a elaboração da mente de vários célebres criminosos nos livros posteriores do autor. Neste romance, Dostoiévski faz do presídio a metáfora de uma sociedade brutal e opressora, levando o leitor a refletir sobre as suas próprias questões na sociedade contemporânea.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788520945667"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "852094566X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 492,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.7.7.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=VdfkDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=VdfkDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=VdfkDwAAQBAJ&dq=intitle:Mem%C3%B3rias+do+Subsolo+inauthor:Fi%C3%B3dor+Dostoi%C3%A9vski&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=VdfkDwAAQBAJ&dq=intitle:Mem%C3%B3rias+do+Subsolo+inauthor:Fi%C3%B3dor+Dostoi%C3%A9vski&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Mem%C3%B3rias_da_Casa_dos_Mortos.html?hl=&id=VdfkDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=VdfkDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Inspirado no período em que Dostoiésvki passou na prisão de Omsk, Memórias da Casa dos Mortos narra a rotina de Alieksandr Pietróvitch, assassino confesso da própria mulher, em uma prisão de trabalhos forçados na Sibéria do século ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "jvn0zwEACAAJ",
+      "etag": "gR+TewG/2uc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/jvn0zwEACAAJ",
+      "volumeInfo": {
+        "title": "Diário do subsolo",
+        "authors": [
+          "Fiódor Dostoiévski"
+        ],
+        "publishedDate": "2012-07-15",
+        "description": "É difícil ler o Diário do subsolo; é doloroso aceitá-lo. Com uma precisão quase clínica, Dostoiévski traça neste livro o perfil de uma pessoa que, marginalizada social e moralmente, procura vingar-se do mundo inteiro ao qual atribui a culpa de sua humilhação. “Sou um sujeito maldoso!” – reconhece o “homem do subsolo”, antecessor dos misantropos por opção do século XX, e sua maldade se volta, desenfreada, contra os inocentes e, muitas vezes, contra ele próprio. A rebelião existencial do indivíduo reduzido à condição de uma “reles mosca” dá início à minuciosa análise das questões cruciais de poder, justiça e liberdade, cujo frágil equilíbrio se reveste de especial importância em nossa época de revisão e contestação dos valores eternos. Abordando-as de modo lúcido e cortante, o gênio das letras russas deixa à humanidade seu aviso atemporal – Cuidado com o subsolo da alma, que suas portas estão sempre abertas!",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "857232870X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788572328708"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=jvn0zwEACAAJ&dq=intitle:Mem%C3%B3rias+do+Subsolo+inauthor:Fi%C3%B3dor+Dostoi%C3%A9vski&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=jvn0zwEACAAJ&dq=intitle:Mem%C3%B3rias+do+Subsolo+inauthor:Fi%C3%B3dor+Dostoi%C3%A9vski&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Di%C3%A1rio_do_subsolo.html?hl=&id=jvn0zwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=jvn0zwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "É difícil ler o Diário do subsolo; é doloroso aceitá-lo."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "WXvMEQAAQBAJ",
+      "etag": "AxfvftePkuY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WXvMEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Coração Fraco",
+        "authors": [
+          "Fiódor Dostoiévski"
+        ],
+        "publisher": "Editora Fradique",
+        "publishedDate": "2026-03-29",
+        "description": "\"A obra curta que consagrou a genialidade de Dostoiévski\" - Vasily Rozanov Em Coração Fraco, Dostoiévski parece antecipar, de forma quase intuitiva, temas que hoje reconhecemos como centrais na psicologia, como a sobrecarga emocional, a ansiedade e o colapso diante das próprias expectativas. Se você se emocionou com a delicadeza e a melancolia de Noites Brancas, prepare-se para mergulhar em uma narrativa ainda mais intensa e profundamente humana. O gênio russo nos apresenta Vássia, um jovem sensível, gentil e absolutamente incapaz de lidar com a dureza do mundo. Prestes a se casar com a mulher que ama, ele deveria viver o auge da felicidade. Mas há um problema: ele não estava feliz. Diante das esmagadoras obrigações, sua mente começa a se fragmentar. O que deveria ser um sonho se transforma em um pesadelo silencioso, onde a ansiedade, o medo de decepcionar e a fragilidade emocional o conduzem a um limite perigoso. A mesma atmosfera íntima e confessional que consagrou Noites Brancas, Dostoiévski constrói aqui uma história curta, porém brutal, sobre o colapso de um homem comum diante das exigências da vida. Não há vilões, não há grandes acontecimentos, apenas o drama universal de quem sente mais do que consegue suportar. Um retrato cruel e poético da alma humana.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786583317735"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6583317737"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 73,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.6.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=WXvMEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=WXvMEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=WXvMEQAAQBAJ&printsec=frontcover&dq=intitle:Mem%C3%B3rias+do+Subsolo+inauthor:Fi%C3%B3dor+Dostoi%C3%A9vski&hl=&cd=12&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=WXvMEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=WXvMEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=WXvMEQAAQBAJ&rdid=book-WXvMEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Cora%C3%A7%C3%A3o_Fraco-sample-epub.acsm?id=WXvMEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Cora%C3%A7%C3%A3o_Fraco-sample-pdf.acsm?id=WXvMEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WXvMEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;A obra curta que consagrou a genialidade de Dostoiévski&quot; - Vasily Rozanov Em Coração Fraco, Dostoiévski parece antecipar, de forma quase intuitiva, temas que hoje reconhecemos como centrais na psicologia, como a sobrecarga emocional, a ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "eziCEQAAQBAJ",
+      "etag": "e+VA7ZecRkA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/eziCEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Noites brancas",
+        "authors": [
+          "Fiódor Dostoiévski"
+        ],
+        "publisher": "Editora 34",
+        "publishedDate": "2025-08-29",
+        "description": "Durante uma das singulares \"noites brancas\" do verão de São Petersburgo, em que o sol praticamente não se põe, dois jovens se encontram numa ponte sobre o rio Nievá e dão início a uma história repleta de fantasia e lirismo. Publicado em 1848, na contracorrente de sua época, que privilegiava o Realismo, este livro é, na obra de Dostoiévski, aquele que mais se aproxima da escola romântica. Não apenas pelo tipo do Sonhador, figura central da novela, mas também pela atmosfera delicada e fantasmagórica, que envolve a trama, o cenário e os protagonistas. Aqui, a própria cidade de São Petersburgo - com seus palácios e pontes, seus espaços monumentais - revela-se como personagem. Não por acaso, Noites brancas atraiu a atenção de diretores de cinema como Luchino Visconti e Robert Bresson, que procuraram traduzir para a tela todo o encanto desta que se tornou uma das obras mais famosas de Dostoiévski - agora pela primeira vez no Brasil em tradução direta do russo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555252484"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555252480"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 106,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=eziCEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=eziCEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=eziCEQAAQBAJ&printsec=frontcover&dq=intitle:Mem%C3%B3rias+do+Subsolo+inauthor:Fi%C3%B3dor+Dostoi%C3%A9vski&hl=&cd=13&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=eziCEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=eziCEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=eziCEQAAQBAJ&rdid=book-eziCEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Noites_brancas-sample-epub.acsm?id=eziCEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Noites_brancas-sample-pdf.acsm?id=eziCEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=eziCEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Não por acaso, Noites brancas atraiu a atenção de diretores de cinema como Luchino Visconti e Robert Bresson, que procuraram traduzir para a tela todo o encanto desta que se tornou uma das obras mais famosas de Dostoiévski - agora pela ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "csXDEAAAQBAJ",
+      "etag": "Nfa/wMvJVYg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/csXDEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Fiódor Dostoiévski - Volume 3",
+        "authors": [
+          "Fiódor Dostoiévski"
+        ],
+        "publisher": "Nova Aguilar",
+        "publishedDate": "2019-05-01",
+        "description": "Ao lado de Cervantes e Shakespeare, Dostoiévski é considerado um dos maiores escritores da literatura mundial. Nascido em Moscou em 1821, ficou órfão de mãe e, em seguida, de pai, ainda adolescente. Teve uma vida atribulada, que incluiu luta em engajamento político, prisão com trabalhos forçados na Sibéria, suas frequentes dívidas com jogos. Faleceu em São Petersburgo em 1881. Fiódor Dostoiévski – Obra Completa, em 4 volumes, é composta de 31 livros, entre os quais suas grandes obras-primas: Crime e castigo, O idiota e Irmãos Karamázovi. Todos os livros foram traduzidos por Natália Nunes e Oscar Mendes, que tiveram a supervisão de Vassili Glukhovski e Vera Neverova, com orientação do Instituto de Linguística da Academia de Ciências da então URSS. Os textos são acompanhados de inúmeras notas explicativas de rodapé e uma centena de desenhos do artista Luis de Ben.Os 4 volumes apresentam um grande painel da obra de Dostoiévski, que trabalhou sempre com temas, circunstâncias e personagens que vivem seus conflitos de toda natureza: pessoais, sentimentais, psicológicos, éticos, políticos, financeiros, sociais, religiosos e metafísicos. Por essa abrangente temática, ele permanece até hoje como uma das referências literárias.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786589645252"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6589645256"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 2446,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=csXDEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=csXDEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=csXDEAAAQBAJ&printsec=frontcover&dq=intitle:Mem%C3%B3rias+do+Subsolo+inauthor:Fi%C3%B3dor+Dostoi%C3%A9vski&hl=&cd=14&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=csXDEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=csXDEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 16.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 16.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=csXDEAAAQBAJ&rdid=book-csXDEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 16990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 16990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Fi%C3%B3dor_Dostoi%C3%A9vski_Volume_3-sample-epub.acsm?id=csXDEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Fi%C3%B3dor_Dostoi%C3%A9vski_Volume_3-sample-pdf.acsm?id=csXDEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=csXDEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Faleceu em São Petersburgo em 1881. Fiódor Dostoiévski – Obra Completa, em 4 volumes, é composta de 31 livros, entre os quais suas grandes obras-primas: Crime e castigo, O idiota e Irmãos Karamázovi."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "gekz5XWmo84C",
+      "etag": "zJAOhjkIv5Q",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/gekz5XWmo84C",
+      "volumeInfo": {
+        "title": "Fiodor Mijailovich Dostoievsky",
+        "authors": [
+          "Fiódor M. Dostoievski"
+        ],
+        "publishedDate": "2003-12",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9583010278"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789583010279"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 236,
+        "printType": "BOOK",
+        "categories": [
+          "Education"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=gekz5XWmo84C&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=gekz5XWmo84C&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=gekz5XWmo84C&q=intitle:Mem%C3%B3rias+do+Subsolo+inauthor:Fi%C3%B3dor+Dostoi%C3%A9vski&dq=intitle:Mem%C3%B3rias+do+Subsolo+inauthor:Fi%C3%B3dor+Dostoi%C3%A9vski&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=gekz5XWmo84C&dq=intitle:Mem%C3%B3rias+do+Subsolo+inauthor:Fi%C3%B3dor+Dostoi%C3%A9vski&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fiodor_Mijailovich_Dostoievsky.html?hl=&id=gekz5XWmo84C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=gekz5XWmo84C&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

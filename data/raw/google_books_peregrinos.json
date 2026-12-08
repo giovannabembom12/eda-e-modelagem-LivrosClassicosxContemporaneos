@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "i_XXWlfok7cC",
+      "etag": "l4cF7MFmFGI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/i_XXWlfok7cC",
+      "volumeInfo": {
+        "title": "Peregrinos",
+        "authors": [
+          "Elizabeth Gilbert"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2011-06-01",
+        "description": "A antologia de contos de Elizabeth Gilbert, Peregrinos, chama a atenção pela riqueza de lugares e dos tipos humanos descritos. Todos, em comum, se encontram em situações de transitoriedade em meio à busca acirrada por suas descobertas individuais. Em seu debut literário de 1997, a autora do best-seller Comer, rezar, amar (Objetiva) apresenta uma narrativa direta, que introduz o leitor de imediato no cerne das tramas e deixa em aberto os desfechos. As doze breves histórias que compõem o livro são marcadas por diálogos curtos e os personagens se apresentam em recortes instantâneos. As narrativas ambientam-se nos mais diferentes cenários dos Estados Unidos e mesclam situações que vão do corriqueiro ao bizarro, pautadas por uma pitada de humor e redenção. Na história que dá título ao livro, uma garota durona da costa leste desafia um caubói do oeste a fugir com ela. Em \"O famoso truque do cigarro aceso e cortado que reaparece inteiro\", uma família de imigrantes húngaros luta por redenção em Pittsburgh. Já em \"No Mercado Central de Hortaliças do Bronx\", um trabalhador ingênuo dedica-se a uma questão de honra trágica e impossível: acredita que pode concorrer à presidência de um sindicato controlado por uma quadrilha de criminosos. O livro foi escolhido pelo New York Times como um dos títulos notáveis de 1997 e finalista do prêmio PEN/Hemingway. O conto Peregrinos chegou inclusive a ser publicado na prestigiada revista literária Esquire, em 1993, sendo Gilbert apresentada na ocasião com o subtítulo: \"A estreia de uma escritora norte-americana\".",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788579620867"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8579620864"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 182,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.18.20.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=i_XXWlfok7cC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=i_XXWlfok7cC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=i_XXWlfok7cC&dq=intitle:Peregrinos+inauthor:Elizabeth+Gilbert%3B+Daniel+Estill&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=i_XXWlfok7cC&dq=intitle:Peregrinos+inauthor:Elizabeth+Gilbert%3B+Daniel+Estill&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Peregrinos.html?hl=&id=i_XXWlfok7cC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=i_XXWlfok7cC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A antologia de contos de Elizabeth Gilbert, Peregrinos, chama a atenção pela riqueza de lugares e dos tipos humanos descritos."
+      }
+    }
+  ]
+}

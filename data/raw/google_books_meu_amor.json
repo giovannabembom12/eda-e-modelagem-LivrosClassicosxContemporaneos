@@ -1,0 +1,323 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 4,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "r4suEQAAQBAJ",
+      "etag": "icSsWN3yBV0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/r4suEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Meu amor",
+        "authors": [
+          "Beatriz Bracher"
+        ],
+        "publisher": "Editora 34",
+        "publishedDate": "2016-06-09",
+        "description": "Meu amor, primeiro livro de contos de Beatriz Bracher, reúne dezoito narrativas breves da autora, mais um poema, \"My Love\", que encerra o volume e lhe empresta o título. Escritos e reescritos entre 2004 e 2008, esses textos, à primeira vista muito díspares, são intimamente ligados por um olhar crítico e ao mesmo tempo amoroso sobre a fragilidade da vida no Brasil contemporâneo. Ora é uma subjetividade dolorida e sutil que aflora e nos toca; ora é a violência urbana que explode sem disfarces na cara do leitor; ora são personagens do sertão mineiro que se mostram com suas contradições, sem concessões ao pitoresco. É justamente essa variedade um dos pontos fortes do livro, que prova o arrojo com que Beatriz experimenta e questiona os limites que separam não apenas os gêneros literários, mas também os territórios do urbano e do rural no imaginário literário brasileiro. Isto sem resvalar num regionalismo anacrônico nem no realismo jornalístico, deixando sempre a porta aberta para o inesperado, a sugestiva poesia do cotidiano, por vezes crua, por vezes diáfana. Se o romance vence por pontos e o conto por nocaute, como queria o argentino Julio Cortázar, Meu amor vence das duas maneiras ao mesmo tempo. É que no jogo de encaixe e desencaixe desses contos se entremostra uma outra história: a do Brasil de hoje.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788569841067"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "856984106X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 92,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=r4suEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=r4suEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=r4suEQAAQBAJ&printsec=frontcover&dq=intitle:Meu+amor+inauthor:Beatriz+Bracher&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=r4suEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=r4suEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=r4suEQAAQBAJ&rdid=book-r4suEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Meu_amor-sample-epub.acsm?id=r4suEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Meu_amor-sample-pdf.acsm?id=r4suEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=r4suEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Meu amor, primeiro livro de contos de Beatriz Bracher, reúne dezoito narrativas breves da autora, mais um poema, &quot;My Love&quot;, que encerra o volume e lhe empresta o título."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "r4suEQAAQBAJ",
+      "etag": "+4kdRHF/SfU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/r4suEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Meu amor",
+        "authors": [
+          "Beatriz Bracher"
+        ],
+        "publisher": "Editora 34",
+        "publishedDate": "2016-06-09",
+        "description": "Meu amor, primeiro livro de contos de Beatriz Bracher, reúne dezoito narrativas breves da autora, mais um poema, \"My Love\", que encerra o volume e lhe empresta o título. Escritos e reescritos entre 2004 e 2008, esses textos, à primeira vista muito díspares, são intimamente ligados por um olhar crítico e ao mesmo tempo amoroso sobre a fragilidade da vida no Brasil contemporâneo. Ora é uma subjetividade dolorida e sutil que aflora e nos toca; ora é a violência urbana que explode sem disfarces na cara do leitor; ora são personagens do sertão mineiro que se mostram com suas contradições, sem concessões ao pitoresco. É justamente essa variedade um dos pontos fortes do livro, que prova o arrojo com que Beatriz experimenta e questiona os limites que separam não apenas os gêneros literários, mas também os territórios do urbano e do rural no imaginário literário brasileiro. Isto sem resvalar num regionalismo anacrônico nem no realismo jornalístico, deixando sempre a porta aberta para o inesperado, a sugestiva poesia do cotidiano, por vezes crua, por vezes diáfana. Se o romance vence por pontos e o conto por nocaute, como queria o argentino Julio Cortázar, Meu amor vence das duas maneiras ao mesmo tempo. É que no jogo de encaixe e desencaixe desses contos se entremostra uma outra história: a do Brasil de hoje.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788569841067"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "856984106X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 92,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=r4suEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=r4suEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=r4suEQAAQBAJ&pg=PT10&dq=intitle:Meu+amor+inauthor:Beatriz+Bracher&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=r4suEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=r4suEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=r4suEQAAQBAJ&rdid=book-r4suEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Meu_amor-sample-epub.acsm?id=r4suEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Meu_amor-sample-pdf.acsm?id=r4suEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=r4suEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Beatriz \u003cb\u003eBracher\u003c/b\u003e. FICAMOS POR AQUI, PARA DIZER A VERDADE. para Luis Claudio Figueiredo Um entrou na casa do outro. Ele era ele e ela era ela; isso, evidentemente, fez diferença no tipo de bagunça que cada um fez e sofreu. Serem homem e&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "tN0EaAEACAAJ",
+      "etag": "3aA8vjA3Rbs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/tN0EaAEACAAJ",
+      "volumeInfo": {
+        "title": "O meu amor no teu coração",
+        "authors": [
+          "Beatriz Reina"
+        ],
+        "publishedDate": "1999",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9729808813"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789729808814"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 45,
+        "printType": "BOOK",
+        "categories": [
+          "Portuguese literature"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=tN0EaAEACAAJ&dq=intitle:Meu+amor+inauthor:Beatriz+Bracher&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=tN0EaAEACAAJ&dq=intitle:Meu+amor+inauthor:Beatriz+Bracher&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_meu_amor_no_teu_cora%C3%A7%C3%A3o.html?hl=&id=tN0EaAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=tN0EaAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "L0f6zQEACAAJ",
+      "etag": "36ffsiL2CT4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/L0f6zQEACAAJ",
+      "volumeInfo": {
+        "title": "Amor Existe Aqui",
+        "authors": [
+          "Beatriz CAIRES PEGO"
+        ],
+        "publishedDate": "2020-10-17",
+        "description": "A cabeça de Dandara Barcelos funciona apenas pelos núcleos: filho, trabalho e... fim. É sério. Seu sistema operacional interno só sabe atuar, pensar, fazer acontecer, respirar, sonhar e viver por essas duas coisas. Acompanhada de pessoas, rotinas, circunstâncias e acontecimentos nem tão surpreendentes assim, Dara acredita que já tem a vida ganha. Afinal, o que mais de grandioso poderia acontecer com uma pessoa em seus 44 anos que já parece ter a receita da felicidade? No máximo receber uma fortuna aleatória e virar da noite para o dia a mais nova brasileira milionária. Mas já que a probabilidade disso acontecer é tão mínima quanto a de nevar em pleno Rio de Janeiro, sobra para Dara apenas uma coisa: o surgimento inusitado de um novo núcleo em potencial. E quanto este bate à porta, ela se vê diante da opção de ir contra sua programação e suas certezas incertas, ou correr para tão tão distante com seu filho e a roupa do corpo. Ou, sei lá. Se a vida te dá um limão, deixe os bonequinhos da divertidamente decidirem o que fazer.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798698888017"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 481,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=L0f6zQEACAAJ&dq=intitle:Meu+amor+inauthor:Beatriz+Bracher&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=L0f6zQEACAAJ&dq=intitle:Meu+amor+inauthor:Beatriz+Bracher&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Amor_Existe_Aqui.html?hl=&id=L0f6zQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=L0f6zQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A cabeça de Dandara Barcelos funciona apenas pelos núcleos: filho, trabalho e... fim. É sério."
+      }
+    }
+  ]
+}

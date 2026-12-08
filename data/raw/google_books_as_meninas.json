@@ -1,0 +1,975 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 16,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "SKMqAQAAIAAJ",
+      "etag": "bDoLCdToTDk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/SKMqAQAAIAAJ",
+      "volumeInfo": {
+        "title": "As meninas",
+        "subtitle": "romance",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "2009",
+        "description": "\"São Paulo, 1973, auge da ditadura militar. Num pensionato para moças, as universitárias Lorena, Lia e Ana Clara iniciam a vida adulta num mundo conturbado por rápidas transformações. Lygia Fagundes Telles entrelaça de modo sutil e complexo as trajetórias dessas meninas às voltas com o sexo, as drogas e a repressão política.\"--publisher's website.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105132874053"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 316,
+        "printType": "BOOK",
+        "categories": [
+          "Boardinghouses"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=SKMqAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=SKMqAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=SKMqAQAAIAAJ&q=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=SKMqAQAAIAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/As_meninas.html?hl=&id=SKMqAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=SKMqAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Lygia Fagundes Telles entrelaça de modo sutil e complexo as trajetórias dessas meninas às voltas com o sexo, as drogas e a repressão política.&quot;--publisher&#39;s website."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ML0tAAAAYAAJ",
+      "etag": "aVaIbdOb6Lg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ML0tAAAAYAAJ",
+      "volumeInfo": {
+        "title": "As meninas",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1998",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8532508278"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788532508270"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 306,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ML0tAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ML0tAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ML0tAAAAYAAJ&q=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ML0tAAAAYAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/As_meninas.html?hl=&id=ML0tAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ML0tAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "fmJfAAAAMAAJ",
+      "etag": "aDGMBtz3hcI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/fmJfAAAAMAAJ",
+      "volumeInfo": {
+        "title": "As meninas",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1984",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015032307566"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 272,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=fmJfAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=fmJfAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=fmJfAAAAMAAJ&q=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=fmJfAAAAMAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/As_meninas.html?hl=&id=fmJfAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=fmJfAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Lygia \u003cb\u003eFagundes Telles\u003c/b\u003e. GRAD 869.8 T274me As \u003cb\u003eMeninas\u003c/b\u003e Lygia \u003cb\u003eFagundes Telles\u003c/b\u003e Ac Moninx Lygia \u003cb\u003eFagundes Telles\u003c/b\u003e AS \u003cb\u003eMENINAS\u003c/b\u003e Lygia \u003cb\u003eFagundes Telles\u003c/b\u003e As \u003cb\u003eMeninas\u003c/b\u003e Prêmio Coelho Neto. EDITORA NOVA FRONTEIRA 23a ED 84-0544. Front Cover."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "tRcm0QEACAAJ",
+      "etag": "u+eMwNUkyuk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/tRcm0QEACAAJ",
+      "volumeInfo": {
+        "title": "Lygia Fagundes Telles",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1980",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:816812208"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=tRcm0QEACAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=tRcm0QEACAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Lygia_Fagundes_Telles.html?hl=&id=tRcm0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=tRcm0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "PMnZmgEACAAJ",
+      "etag": "3hGg75tJLsM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/PMnZmgEACAAJ",
+      "volumeInfo": {
+        "title": "Lygia Fagundes Telles",
+        "authors": [
+          "Lygia Fagundes Telles",
+          "Eduardo Portella"
+        ],
+        "publishedDate": "1988",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:27092901"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 183,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=PMnZmgEACAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=PMnZmgEACAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Lygia_Fagundes_Telles.html?hl=&id=PMnZmgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=PMnZmgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "GJp1pwAACAAJ",
+      "etag": "rFxbgFYWjt0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/GJp1pwAACAAJ",
+      "volumeInfo": {
+        "title": "Lygia Fagundes Telles",
+        "authors": [
+          "Lygia Fagundes Telles",
+          "Eduardo Portella"
+        ],
+        "publishedDate": "1985",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:721355426"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 183,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=GJp1pwAACAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=GJp1pwAACAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Lygia_Fagundes_Telles.html?hl=&id=GJp1pwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=GJp1pwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "0jdbQwAACAAJ",
+      "etag": "xWEdJ4/x83E",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0jdbQwAACAAJ",
+      "volumeInfo": {
+        "title": "Lygia Fagundes Telles. O Jardim selvagem",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1965",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:460486241"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 189,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=0jdbQwAACAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=0jdbQwAACAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Lygia_Fagundes_Telles_O_Jardim_selvagem.html?hl=&id=0jdbQwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0jdbQwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vMgtAAAAYAAJ",
+      "etag": "eBxZVYTnqsU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vMgtAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Lygia Fagundes Telles",
+        "subtitle": "seleção de textos, notas, estudos biográfico, histórico e crítico e exercícios",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1980",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173027897831"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 116,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=vMgtAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=vMgtAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=vMgtAAAAYAAJ&q=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=vMgtAAAAYAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Lygia_Fagundes_Telles.html?hl=&id=vMgtAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vMgtAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "W9SywgEACAAJ",
+      "etag": "pTQcQ0Fuw0w",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/W9SywgEACAAJ",
+      "volumeInfo": {
+        "title": "A caçada",
+        "subtitle": "e outros contos de Lygia Fagundes Telles",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "2016",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "LCCN:2018344607"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 162,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=W9SywgEACAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=W9SywgEACAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_ca%C3%A7ada.html?hl=&id=W9SywgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=W9SywgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7DRsmgEACAAJ",
+      "etag": "ETJKUSnKUMI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7DRsmgEACAAJ",
+      "volumeInfo": {
+        "title": "Antes do baile verde",
+        "subtitle": "contos de Lygia Fagundes Telles",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1970",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:15111389"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 141,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=7DRsmgEACAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=7DRsmgEACAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Antes_do_baile_verde.html?hl=&id=7DRsmgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7DRsmgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "r4ugzwEACAAJ",
+      "etag": "pT4fDO7Aei4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/r4ugzwEACAAJ",
+      "volumeInfo": {
+        "title": "Discurso de posse de Lygia Fagundes Telles cadeira no 16, 12 de maio de 1987",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1988",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1367340493"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=r4ugzwEACAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=r4ugzwEACAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Discurso_de_posse_de_Lygia_Fagundes_Tell.html?hl=&id=r4ugzwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=r4ugzwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Bi8A0QEACAAJ",
+      "etag": "4o+bbcxdO4w",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Bi8A0QEACAAJ",
+      "volumeInfo": {
+        "title": "As meninas",
+        "subtitle": "edição critica comemorativa 50 anos",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "2023",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6560610039"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786560610033"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Bi8A0QEACAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Bi8A0QEACAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/As_meninas.html?hl=&id=Bi8A0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Bi8A0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "QnoUnQEACAAJ",
+      "etag": "n+nXzEJ4Kpo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/QnoUnQEACAAJ",
+      "volumeInfo": {
+        "title": "Las meninas",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1978",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:48295510"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 346,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=QnoUnQEACAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=QnoUnQEACAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Las_meninas.html?hl=&id=QnoUnQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=QnoUnQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "nI8tAAAAYAAJ",
+      "etag": "hXfi/e8Kv3Y",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nI8tAAAAYAAJ",
+      "volumeInfo": {
+        "title": "As horas nuas",
+        "subtitle": "romance",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1989",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UTEXAS:059173022886758"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 238,
+        "printType": "BOOK",
+        "categories": [
+          "Brazilian fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=nI8tAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=nI8tAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=nI8tAAAAYAAJ&q=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=nI8tAAAAYAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/As_horas_nuas.html?hl=&id=nI8tAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nI8tAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "romance Lygia \u003cb\u003eFagundes Telles\u003c/b\u003e. Os filhos pródigos ( contos ) . São Paulo ... \u003cb\u003eFagundes Telles\u003c/b\u003e , seleção e prefácio de Eduardo Portella . São Paulo , Editora ... \u003cb\u003emeninas\u003c/b\u003e , romance , 19a ed . Seminário dos ratos , contos , 5a ed . A&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-AQ-PwAACAAJ",
+      "etag": "ZW+za4H934A",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-AQ-PwAACAAJ",
+      "volumeInfo": {
+        "title": "Meninas",
+        "authors": [
+          "Lygia Fagundes Telles"
+        ],
+        "publishedDate": "1973",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:37347465"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 260,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=-AQ-PwAACAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=-AQ-PwAACAAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Meninas.html?hl=&id=-AQ-PwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-AQ-PwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vmolDwAAQBAJ",
+      "etag": "Ho7qfHT2hdE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vmolDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Elas por elas",
+        "authors": [
+          "Clarice Lispector",
+          "Rachel de Queiroz",
+          "Nélida Piñon",
+          "Adriana Falcão",
+          "Lygia Fagundes Telles",
+          "Ana Cristina Cesar",
+          "MARIA VALÉRIA REZENDE",
+          "Adélia Prado",
+          "Cíntia Moscovich",
+          "Pagu",
+          "Livia Garcia-Roza"
+        ],
+        "publisher": "Nova Fronteira",
+        "publishedDate": "2016-05-01",
+        "description": "Elas por elas é uma compilação de textos de escritoras brasileiras, uma reunião de vozes femininas, das mais jovens às mais velhas, um retrato de várias mulheres possíveis, em prosa, verso e aforismos. Organizada pela escritora Rosa Amanda Strausz, a antologia transita pelos múltiplos gostos, sensibilidades e formas de ver o mundo de grandes autoras como Lygia Fagundes Telles, Rachel de Queiroz, Clarice Lispector, Ana Cristina Cesar, Adriana Falcão, entre outras.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788520941164"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8520941168"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 165,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=vmolDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=vmolDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=vmolDwAAQBAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=vmolDwAAQBAJ&dq=intitle:As+meninas+inauthor:Lygia+Fagundes+Telles&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Elas_por_elas.html?hl=&id=vmolDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vmolDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Elas por elas é uma compilação de textos de escritoras brasileiras, uma reunião de vozes femininas, das mais jovens às mais velhas, um retrato de várias mulheres possíveis, em prosa, verso e aforismos."
+      }
+    }
+  ]
+}

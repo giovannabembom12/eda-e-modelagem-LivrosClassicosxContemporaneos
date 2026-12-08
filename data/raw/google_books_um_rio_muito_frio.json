@@ -1,0 +1,156 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "ExkXFfhhNb8C",
+      "etag": "2U+Hy6F0VFA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ExkXFfhhNb8C",
+      "volumeInfo": {
+        "title": "Um rio muito frio",
+        "authors": [
+          "Michael Koryta"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2012-10-16",
+        "description": "Alyssa Bradford decide presentear o marido com um documentário sobre o pai dele, Campbell Bradford, que, aos 95 anos, está à beira da morte. Para tanto, ela contrata Eric Shaw, ex-diretor de Hollywood, e fornece a ele apenas duas informações: o nome da cidade natal do sogro e o fato de ele ter guardado uma garrafa d'água por toda a vida. Ao chegar à pequena localidade em Indiana, Shaw descobre a existência de fontes minerais que prometem a cura para vários males. Mas, após beber da água considerada divina, Shaw tem terríveis alucinações e é arrastado para a sombria história local. O cineasta descobre que um antigo mal ressurgiu com total vigor, e que a água milagrosa pode ter uma origem bastante sinistra.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501401601"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501401609"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 436,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.27.27.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ExkXFfhhNb8C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ExkXFfhhNb8C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ExkXFfhhNb8C&printsec=frontcover&dq=intitle:Um+rio+muito+frio+inauthor:Michael+Koryta&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ExkXFfhhNb8C&dq=intitle:Um+rio+muito+frio+inauthor:Michael+Koryta&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Um_rio_muito_frio.html?hl=&id=ExkXFfhhNb8C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_rio_muito_frio-sample-epub.acsm?id=ExkXFfhhNb8C&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_rio_muito_frio-sample-pdf.acsm?id=ExkXFfhhNb8C&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ExkXFfhhNb8C&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Alyssa Bradford decide presentear o marido com um documentário sobre o pai dele, Campbell Bradford, que, aos 95 anos, está à beira da morte."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ExkXFfhhNb8C",
+      "etag": "Yz6gDKjmDic",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ExkXFfhhNb8C",
+      "volumeInfo": {
+        "title": "Um rio muito frio",
+        "authors": [
+          "Michael Koryta"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2012-10-16",
+        "description": "Alyssa Bradford decide presentear o marido com um documentário sobre o pai dele, Campbell Bradford, que, aos 95 anos, está à beira da morte. Para tanto, ela contrata Eric Shaw, ex-diretor de Hollywood, e fornece a ele apenas duas informações: o nome da cidade natal do sogro e o fato de ele ter guardado uma garrafa d'água por toda a vida. Ao chegar à pequena localidade em Indiana, Shaw descobre a existência de fontes minerais que prometem a cura para vários males. Mas, após beber da água considerada divina, Shaw tem terríveis alucinações e é arrastado para a sombria história local. O cineasta descobre que um antigo mal ressurgiu com total vigor, e que a água milagrosa pode ter uma origem bastante sinistra.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501401601"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501401609"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 436,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.27.27.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ExkXFfhhNb8C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ExkXFfhhNb8C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ExkXFfhhNb8C&pg=PT100&dq=intitle:Um+rio+muito+frio+inauthor:Michael+Koryta&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ExkXFfhhNb8C&dq=intitle:Um+rio+muito+frio+inauthor:Michael+Koryta&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Um_rio_muito_frio.html?hl=&id=ExkXFfhhNb8C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_rio_muito_frio-sample-epub.acsm?id=ExkXFfhhNb8C&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_rio_muito_frio-sample-pdf.acsm?id=ExkXFfhhNb8C&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ExkXFfhhNb8C&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Michael \u003cb\u003eKoryta\u003c/b\u003e. Josiah disse se lembrar que a linha de Monon não estava em uso há \u003cb\u003emais\u003c/b\u003e de quarenta anos. O homem sorriu enquanto colocava o chapéu de volta na cabeça e o apito soava. — Pode até ser eu não conheço. — respondeu. — Mas, se&nbsp;..."
+      }
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "gyMvDwAAQBAJ",
+      "etag": "Ui+k8HyO9eI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/gyMvDwAAQBAJ",
+      "volumeInfo": {
+        "title": "O vendido",
+        "authors": [
+          "Paul Beatty"
+        ],
+        "publisher": "Editora Todavia S.A",
+        "publishedDate": "2017-07-12",
+        "description": "LIVRO VENCEDOR DO MAN BOOKER PRIZE 2016. É um romance urgente, que aborda com humor corrosivo questões de raça e identidade que estão na ordem do dia, e nos força a enxergar de forma crua a sociedade em que vivemos. Nascido em Dickens, no subúrbio de Los Angeles, Eu, o narrador de O vendido, passou a maior parte da juventude como cobaia para estudos raciais realizados por seu pai, um polêmico sociólogo. Quando o pai é subitamente morto em um tiroteio com a polícia e é anunciado que Dickens será varrida do mapa da Califórnia por motivos políticos e econômi cos, Eu tenta salvar a cidade através de um controverso experimento social: instalar uma segregação racial às avessas. Vencedor do Man Booker Prize de 2016, O vendido é uma critica mordaz a respeito de questões raciais ainda tão presentes – nos Estados Unidos, mas também no Brasil de nossos dias. O que estão falando sobre o livro \"As primeiras cem páginas são as mais cáusticas e fortes que li em um romance americano em pelo menos dez anos.\" Dwight Garner, The New York Times \"Uma obra-prima do humor e, além isso, uma das reflexões mais inteligentes e honestas sobre raça e identidade nos Estados Unidos em muito, muito tempo.\" Michael Schaub, NPR \"Chocante, hilário e profundo.\" Simon Schama \"Existem várias formas de discutir o racismo. O humor abusado, audacioso e malcriado é uma delas.\" Helio de la Peña, Quatro Cinco Um \"Bastante pessoal para funcionar literariamente e bastante realista para funcionar como crítica social. Tal qual Chacrinha (e também Will Self e Michel Houellebecq), Beatty talvez não esteja aqui para explicar e sim para confundir.\" Arthur Dapieve, Quatro Cinco Um \"A prosa ágil de Beatty, em que cada frase é carregada de citações, alusões, referências a fatos históricos, clássicos literários ou itens obscuros da cultura pop, torna esse enredo doidivanas ainda mais explosivo e, sobretudo, cômico.\" Jerônimo Teixeira, Veja \"Há um sorrisinho endiabrado em cada página e o leitor vai rir, às vezes por diversão, outras de nervoso.\" Maurício Meireles, Ilustrada \"O romance de Beatty desafia o leitor a encarar o outro que se manifesta apesar das representações que tentam dar conta dele (e que, nesse sentido, tem a ver com o real, com o imprevisível, com o inadequado e também com a morte).\" Bernardo Carvalho, Folha de S. Paulo",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788593828058"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8593828051"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 314,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.11.13.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=gyMvDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=gyMvDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=gyMvDwAAQBAJ&dq=intitle:O+vendido+inauthor:Paul+Beatty&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=gyMvDwAAQBAJ&dq=intitle:O+vendido+inauthor:Paul+Beatty&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_vendido.html?hl=&id=gyMvDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=gyMvDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Nascido em Dickens, no subúrbio de Los Angeles, Eu, o narrador de O vendido, passou a maior parte da juventude como cobaia para estudos raciais realizados por seu pai, um polêmico sociólogo."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vlMIMQAACAAJ",
+      "etag": "N6wJ2CdqeqE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vlMIMQAACAAJ",
+      "volumeInfo": {
+        "title": "Dialogues",
+        "subtitle": "Paul Beatty",
+        "publishedDate": "1999",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:901084533"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=vlMIMQAACAAJ&dq=intitle:O+vendido+inauthor:Paul+Beatty&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=vlMIMQAACAAJ&dq=intitle:O+vendido+inauthor:Paul+Beatty&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Dialogues.html?hl=&id=vlMIMQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vlMIMQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "71t1rgEACAAJ",
+      "etag": "kka/NaToQpc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/71t1rgEACAAJ",
+      "volumeInfo": {
+        "title": "Dialogues",
+        "subtitle": "Paul Beatty, Wing Young Huie : Walker Art Center, March 7 - June 20, 1999",
+        "authors": [
+          "Paul Beatty",
+          "Wing Young Huie",
+          "Douglas Fogle",
+          "Walker Art Center Minneapolis, Minn"
+        ],
+        "publishedDate": "1999",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:906895283"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=71t1rgEACAAJ&dq=intitle:O+vendido+inauthor:Paul+Beatty&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=71t1rgEACAAJ&dq=intitle:O+vendido+inauthor:Paul+Beatty&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Dialogues.html?hl=&id=71t1rgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=71t1rgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

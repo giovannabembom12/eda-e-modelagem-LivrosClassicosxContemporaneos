@@ -1,0 +1,1370 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "wuLvAAAAMAAJ",
+      "etag": "kSlwuSZhXes",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wuLvAAAAMAAJ",
+      "volumeInfo": {
+        "title": "O estrangeiro",
+        "subtitle": "romance",
+        "authors": [
+          "Albert Camus"
+        ],
+        "publishedDate": "1960",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "WISC:89089970115"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 248,
+        "printType": "BOOK",
+        "averageRating": 4.5,
+        "ratingsCount": 3,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=wuLvAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=wuLvAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=wuLvAAAAMAAJ&q=intitle:O+estrangeiro+inauthor:Albert+Camus&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=wuLvAAAAMAAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_estrangeiro.html?hl=&id=wuLvAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wuLvAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "KSwKjwEACAAJ",
+      "etag": "YI2G7mo1nkY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/KSwKjwEACAAJ",
+      "volumeInfo": {
+        "title": "O Estrangeiro",
+        "authors": [
+          "Albert Camus",
+          "Jean-Paul Sartre"
+        ],
+        "publishedDate": "2013",
+        "description": "\"O Estrangeiro revelou e consagrou definitivamente Camus como um verdadeiro \"clássico\" da literatura contemporânea. Romance estranho, desconcertante sob uma aparente singeleza estilística, nele se joga o destino de um homem que viveu a vida de acordo com a sua sensibilidade e a evidencia do absurdo de existir. Enriquecida por uma penetrante introdução de Jean-Paul Satre esta obra-prima de Albert Camus é de pleno direito incluída na presente colecção que reúne as mais importantes obras deste autor. 'O Estrangeiro' revelou e consagrou definitivamente Camus como um verdadeiro \"clássico\" da literatura contemporânea. Romance estranho, desconcertante sob uma aparente singeleza estilística, nele se joga o destino de um homem que viveu a vida de acordo com a sua sensibilidade e a evidência do absurdo de existir.\" -- goodreads.com",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9897110380"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789897110382"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 118,
+        "printType": "BOOK",
+        "categories": [
+          "French fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=KSwKjwEACAAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=KSwKjwEACAAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_Estrangeiro.html?hl=&id=KSwKjwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=KSwKjwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "When the bell rang again and the door to the stall opened, the silence in the room rose up to me, the silence, and that strange feeling I had when I noticed that the young reporter had looked away."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "EeX6EAAAQBAJ",
+      "etag": "B5qtQGRRbvQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/EeX6EAAAQBAJ",
+      "volumeInfo": {
+        "title": "O estrangeiro (Mangá)",
+        "authors": [
+          "Albert Camus",
+          "Ryota Kurumado"
+        ],
+        "publisher": "Record",
+        "publishedDate": "2024-04-15",
+        "description": "Mais conhecida e importante obra de ficção de Albert Camus, vencedor do Prêmio Nobel de Literatura. Com a emoção de um thriller perfeitamente executado e a força de uma parábola, O estrangeiro encontra nova vida nessa adaptação para o mangá por Ryota Kurumado. O estrangeiro narra a história de um homem comum que se depara com o absurdo da condição humana depois que comete um crime quase inconscientemente. Meursault, que vivia sua liberdade de ir e vir sem ter consciência dela, subitamente perde-a envolvido pelas circunstâncias e acaba descobrindo uma liberdade maior e mais assustadora na própria capacidade de se autodeterminar. Uma reflexão sobre liberdade e condição humana que deixou marcas profundas no pensamento ocidental. Uma das mais belas narrativas deste século. Escrito em 1957, O estrangeiro é o mais pop(ular) dos livros do francês nascido na Argélia Albert Camus. Tão pop que rendeu até música do grupo de rock inglês The Cure (\"Killing an Arab\"). Tão popular porque, à parte ser a seca narrativa das desventuras de Mersault, é também a narrativa das desventuras do homem do século XX. Uma espécie de autobiografia de todo mundo. Seu drama pode ser lido como o drama de qualquer homem do século, o homem que se depara com o absurdo, ponto central do pensamento camusiano. Quando Mersault descobre que absurdo e liberdade são faces da mesma moeda e que uma implica na outra, afinal encontra a paz. É a história dessa compreensão, desse encontro, que Camus nos propõe nesta obra que se apresenta como uma espécie um tanto perversa de livro de autoajuda. A adaptação para mangá de Ryota Kurumado reinventa um dos livros mais importantes e influentes do século XX, perpassando toda a obra do autor franco-argelino com primor gráfico. O estrangeiro é uma verdadeira investigação da natureza humana.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501921734"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501921734"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 323,
+        "printType": "BOOK",
+        "categories": [
+          "Comics & Graphic Novels"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": true,
+          "containsImageBubbles": true,
+          "epubBubbleVersion": "dacb5e826dfa61d4_A",
+          "imageBubbleVersion": "dacb5e826dfa61d4_A"
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=EeX6EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=EeX6EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=EeX6EAAAQBAJ&printsec=frontcover&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=EeX6EAAAQBAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_estrangeiro_Mang%C3%A1.html?hl=&id=EeX6EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_estrangeiro_Mang%C3%A1-sample-epub.acsm?id=EeX6EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_estrangeiro_Mang%C3%A1-sample-pdf.acsm?id=EeX6EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=EeX6EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Mais conhecida e importante obra de ficção de Albert Camus, vencedor do Prêmio Nobel de Literatura."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "TsYTDAEACAAJ",
+      "etag": "C9Gn3/hrxdA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/TsYTDAEACAAJ",
+      "volumeInfo": {
+        "title": "Estado de sitio",
+        "subtitle": "O estrangeiro",
+        "publishedDate": "1979",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:940037370"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 298,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=TsYTDAEACAAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=TsYTDAEACAAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Estado_de_sitio.html?hl=&id=TsYTDAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=TsYTDAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "WK-tDwAAQBAJ",
+      "etag": "GXM3aZ3L+Vk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WK-tDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Camus, o viajante",
+        "authors": [
+          "Albert Camus"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2019-09-13",
+        "description": "Editora Record celebra os setenta anos da visita de Albert Camus ao Brasil. Albert Camus ainda não era Prêmio Nobel mas já era um escritor conhecido internacionalmente, autor de O estrangeiro e A peste quando desembarcou na América do Sul em 1949. Impactado por essa experiência, o autor escreveu importantes textos, que estão reunidos nesta edição comemorativa dos setenta anos de sua visita ao Brasil: \"O mar muito de perto – Diário de bordo\" (do livro O verão), a parte dedicada à América do Sul de seu Diário de viagem e o conto \"A pedra que cresce\" (do livro O exílio e o reino), que se passa em Iguape, no litoral de São Paulo. O volume inclui ainda a conferência \"O tempo dos assassinos\", que o escritor preparou para apresentar em diferentes cidades brasileiras e na qual faz menção explícita ao país, contrapondo-o aos dilaceramentos políticos que assolavam a Europa à época. Organizada pelo jornalista Manuel da Costa Pinto, esta antologia conta também com um encarte de fotos da viagem que Camus fez a Iguape, na companhia do poeta modernista Oswald de Andrade.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501118110"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501118117"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 171,
+        "printType": "BOOK",
+        "categories": [
+          "Philosophy"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=WK-tDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=WK-tDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=WK-tDwAAQBAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=WK-tDwAAQBAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Camus_o_viajante.html?hl=&id=WK-tDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WK-tDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Albert Camus ainda não era Prêmio Nobel mas já era um escritor conhecido internacionalmente, autor de O estrangeiro e A peste quando desembarcou na América do Sul em 1949."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "l7clDgAAQBAJ",
+      "etag": "oiA3rRDlXcw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/l7clDgAAQBAJ",
+      "volumeInfo": {
+        "title": "O homem revoltado",
+        "authors": [
+          "Albert Camus"
+        ],
+        "publisher": "Editora Best Seller",
+        "publishedDate": "2017-02-16",
+        "description": "As obras de Albert Camus (1913-1960) em geral destacam dois conceitos: o absurdo e a revolta. Em O homem revoltado, o autor faz vários questionamentos de ordem filosófica. Coloca-se a favor da liberdade humana e da dignidade do indivíduo, e contrário ao comunismo, aos regimes totalitários e ao terrorismo, pois incitam a revolta humana, os assassinatos e a opressão. Segundo o autor, não há crime que possa ser justificado em nome da História. A obra tem como objetivo a superação e a procura de um caminho, já que foi publicada alguns anos após o fim da Segunda Guerra Mundial. Apesar da morte precoce, Camus deixou um legado para a sociedade e para cada indivíduo, iluminando os problemas da consciência humana.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788577995509"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "857799550X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 365,
+        "printType": "BOOK",
+        "categories": [
+          "Philosophy"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.24.24.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=l7clDgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=l7clDgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=l7clDgAAQBAJ&pg=PT148&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=l7clDgAAQBAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_homem_revoltado.html?hl=&id=l7clDgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_homem_revoltado-sample-epub.acsm?id=l7clDgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_homem_revoltado-sample-pdf.acsm?id=l7clDgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=l7clDgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Albert \u003cb\u003eCamus\u003c/b\u003e. –, para oferecer-lhes, como um gracioso exemplo de filantropia, a degola de nossos aristocratas. Não ... \u003cb\u003eestrangeiro\u003c/b\u003e, a lei do dia 22 do mês revolucionário Prairial, o discurso de 15 de abril de 1794 sobre a&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "LkiMEAAAQBAJ",
+      "etag": "E64w/Owv+sg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/LkiMEAAAQBAJ",
+      "volumeInfo": {
+        "title": "O primeiro homem",
+        "authors": [
+          "Albert Camus"
+        ],
+        "publisher": "Record",
+        "publishedDate": "2022-10-24",
+        "description": "Romance inacabado do vencedor do Prêmio Nobel de Literatura Albert Camus, O primeiro homem é um retrato da infância do autor e um resgate da história de sua terra natal, a Argélia. \"Em suma, vou falar daqueles que eu amava\", escreve Albert Camus numa anotação para O primeiro homem. O projeto deste romance, um manuscrito encontrado nos destroços do acidente de carro em que morreu, em Villeblevin, França, no dia 4 de janeiro de 1960, era ambicioso. Ele disse certa vez que os escritores \"têm a esperança de descobrir os segredos de uma arte universal que, escorada na humildade e na perícia, afinal ressuscitaria os personagens em sua carne e em sua duração\". Embora tenha levado mais de trinta anos até ser publicado, foi um estrondoso sucesso ao chegar às livrarias francesas, em 1994. Ele havia lançado as bases do que seria o relato da infância do seu \"primeiro homem\". O \"primeiro homem\" é Jacques Cormery, que suporta sua existência miserável com o amor pela mãe silenciosa e analfabeta e pelo professor que transforma sua visão de mundo. Essa redação inicial tem um caráter extremamente autobiográfico que sem dúvida teria desaparecido na versão final do romance. Mas é justamente esse aspecto autobiográfico que é tão precioso hoje. O primeiro homem nos fornece uma profunda compreensão da vida de Camus e dos poderosos temas subjacentes à sua obra. Lendo estas páginas, vemos surgir as raízes do que constituiria sua personalidade, sua sensibilidade, a gênese do seu pensamento, os motivos do seu engajamento. Porque a vida inteira ele quis falar em nome daqueles aos quais a voz era recusada.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555876284"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "655587628X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 270,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=LkiMEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=LkiMEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=LkiMEAAAQBAJ&printsec=frontcover&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=LkiMEAAAQBAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_primeiro_homem.html?hl=&id=LkiMEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_primeiro_homem-sample-epub.acsm?id=LkiMEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_primeiro_homem-sample-pdf.acsm?id=LkiMEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=LkiMEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Romance inacabado do vencedor do Prêmio Nobel de Literatura Albert Camus, O primeiro homem é um retrato da infância do autor e um resgate da história de sua terra natal, a Argélia."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "s0gGGwAACAAJ",
+      "etag": "62LkCDocsUw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/s0gGGwAACAAJ",
+      "volumeInfo": {
+        "title": "Estado de sítio",
+        "subtitle": "o estrangeiro",
+        "authors": [
+          "Albert Camus",
+          "Maria Jacintha Quadros",
+          "Antonio Quadros"
+        ],
+        "publishedDate": "1982",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:43167037"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 298,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=s0gGGwAACAAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=s0gGGwAACAAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Estado_de_s%C3%ADtio.html?hl=&id=s0gGGwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=s0gGGwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vY2tyAEACAAJ",
+      "etag": "1Xk01fDomgQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vY2tyAEACAAJ",
+      "volumeInfo": {
+        "title": "Camus, O Viajante",
+        "authors": [
+          "Camus Albert",
+          "Valerie Rumjanek",
+          "Sergio Milliet",
+          "Clovis Marques"
+        ],
+        "publishedDate": "2019-09-09",
+        "description": "Editora Record celebra os setenta anos da visita de Albert Camus ao Brasil. Albert Camus ainda não era Prêmio Nobel mas já era um escritor conhecido internacionalmente, autor de O estrangeiro e A peste quando desembarcou na América do Sul em 1949. Impactado por essa experiência, o autor escreveu importantes textos, que estão reunidos nesta edição comemorativa dos setenta anos de sua visita ao Brasil: “O mar muito de perto – Diário de bordo” (do livro O verão), a parte dedicada à América do Sul de seu Diário de viagem e o conto “A pedra que cresce” (do livro O exílio e o reino), que se passa em Iguape, no litoral de São Paulo. O volume inclui ainda a conferência “O tempo dos assassinos”, que o escritor preparou para apresentar em diferentes cidades brasileiras e na qual faz menção explícita ao país, contrapondo-o aos dilaceramentos políticos que assolavam a Europa à época. Organizada pelo jornalista Manuel da Costa Pinto, esta antologia conta também com um encarte de fotos da viagem que Camus fez a Iguape, na companhia do poeta modernista Oswald de Andrade.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8501112887"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501112880"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 192,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=vY2tyAEACAAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=vY2tyAEACAAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Camus_O_Viajante.html?hl=&id=vY2tyAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vY2tyAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "kOHvAAAAMAAJ",
+      "etag": "MTKkwLQbLZo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kOHvAAAAMAAJ",
+      "volumeInfo": {
+        "title": "O Avesso e o Direito",
+        "subtitle": "seguido de Discurso da Suécia",
+        "authors": [
+          "Albert Camus"
+        ],
+        "publishedDate": "1960",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "WISC:89104842406"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 192,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=kOHvAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=kOHvAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=kOHvAAAAMAAJ&q=intitle:O+estrangeiro+inauthor:Albert+Camus&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=kOHvAAAAMAAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_Avesso_e_o_Direito.html?hl=&id=kOHvAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kOHvAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "seguido de Discurso da Suécia Albert \u003cb\u003eCamus\u003c/b\u003e. apoio . Ficava na cama até tão tarde quanto possível e os meus dias ... \u003cb\u003eestrangeiro\u003c/b\u003e . Uma vez , contudo , em um claustro barroco , no extremo da cidade , a doçura da hora , os sinos que&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "qH6TEAAAQBAJ",
+      "etag": "cr3DeiWDQLs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qH6TEAAAQBAJ",
+      "volumeInfo": {
+        "title": "The Stranger",
+        "subtitle": "Introduction by Keith Gore",
+        "authors": [
+          "Albert Camus"
+        ],
+        "publisher": "Everyman's Library",
+        "publishedDate": "1993-02-23",
+        "description": "With the excitement of a perfectly executed thriller and the force of a parable, The Stranger is the ultimate masterpiece from Nobel Prize Winner Albert Camus—one of the most engaged and intellectually alert writers of the past century. Albert Camus's spare, laconic masterpiece about a murder in Algeria is famous for having diagnosed, with an almost scientific clarity, that condition of reckless alienation and spiritual exhaustion that characterized so much of twentieth-century life.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780679420262"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0679420266"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 153,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=qH6TEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=qH6TEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=qH6TEAAAQBAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=qH6TEAAAQBAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Stranger.html?hl=&id=qH6TEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qH6TEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Through this story of an ordinary man who unwittingly gets drawn into a senseless murder on a sundrenched Algerian beach, Camus explored what he termed “the nakedness of man faced with the absurd.” Now, in this illuminating translation, ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "T-04zwEACAAJ",
+      "etag": "LJZfcLaT+jI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/T-04zwEACAAJ",
+      "volumeInfo": {
+        "title": "The Stranger by Albert Camus",
+        "subtitle": "Translated by Matthew Ward Hardcover Book",
+        "authors": [
+          "Albert Camus"
+        ],
+        "publishedDate": "1942",
+        "description": "The Stranger (French: L'Étranger), also published in English as The Outsider, is a 1942 novella by French author Albert Camus. Its theme and outlook are often cited as examples of Camus' philosophy, absurdism, coupled with existentialism; though Camus personally rejected the latter label. The title character is Meursault, an indifferent French settler in Algeria described as \"a citizen of France domiciled in North Africa, a man of the Mediterranean, an homme du midi yet one who hardly partakes of the traditional Mediterranean culture.\"Weeks after his mother's funeral, he kills an Arab man in French Algiers, who was involved in a conflict with one of Meursault's neighbors. Meursault is tried and sentenced to death. The story is divided into two parts, presenting Meursault's first-person narrative view before and after the murder, respectively. Meursault learns of the death of his mother, who has been living in an old age home in the country. He takes time off from work to attend her funeral, but he shows no signs of grief or mourning that the people around him expect from someone in his situation. When asked if he wishes to view her body, he declines, and he smokes and drinks regular (white) coffee - not the obligatory black coffee - at the vigil held by his mother's coffin the night before the burial. Most of his comments to the reader at this time are about his observations of the aged attendees at the vigil and funeral, which takes place on an unbearably hot day. Back in Algiers, Meursault encounters Marie, a former secretary of his firm. The two become re-acquainted, swim together, watch a comedy film, and begin to have an intimate relationship. All of this happens on the day after his mother's funeral. Over the next few days, Meursault helps Raymond Sintès, a neighbor and friend who is rumored to be a pimp, but says he works in a warehouse, to get revenge on a Moorish girlfriend he suspects has been accepting gifts and money from another man. Raymond asks Meursault to write a letter inviting the girl over to Raymond's apartment solely so that he can have sex with her and then spit in her face and throw her out. While he listens to Raymond, Meursault is characteristically unfazed by any feelings of empathy, so he does not express concern that Raymond's girlfriend would be emotionally hurt by this plan and agrees to write the letter. In general, Meursault considers other people either interesting or annoying, or feels nothing for them at all. Raymond's girlfriend visits him on a Sunday morning, and the police get involved when he beats her for slapping him after he tries to kick her out. He asks Meursault to testify that the girlfriend had been unfaithful when he is called to the police station, to which Meursault agrees. Ultimately, Raymond is let off with a warning.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "2382264055"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9782382264058"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 108,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=T-04zwEACAAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=T-04zwEACAAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Stranger_by_Albert_Camus.html?hl=&id=T-04zwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=T-04zwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Meursault is tried and sentenced to death. The story is divided into two parts, presenting Meursault&#39;s first-person narrative view before and after the murder, respectively."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "B0-QDwAAQBAJ",
+      "etag": "rJq48dx51Ks",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/B0-QDwAAQBAJ",
+      "volumeInfo": {
+        "title": "O exílio e o reino",
+        "authors": [
+          "Albert Camus"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2019-04-05",
+        "description": "Uma coletânea de contos que têm em comum o tema universal da fraternidade humana e suas dificuldades. De um dos mais importantes e representativos autores do século XX e Prêmio Nobel de Literatura Tanto por sua diversidade quanto pelo caráter universal das indagações, O exílio e o reino é possivelmente a obra que melhor retrata as questões que acompanharam Albert Camus durante sua vida. Este livro traz seis contos ambientados em diferentes partes do mundo, nas quais são abordadas as mais variadas formas de exílio: o do próprio corpo, o gerado por conflitos entre os homens, o que se constitui na fé, entre outros.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501116963"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501116963"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 147,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.5.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=B0-QDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=B0-QDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=B0-QDwAAQBAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=B0-QDwAAQBAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_ex%C3%ADlio_e_o_reino.html?hl=&id=B0-QDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=B0-QDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "De um dos mais importantes e representativos autores do século XX e Prêmio Nobel de Literatura Tanto por sua diversidade quanto pelo caráter universal das indagações, O exílio e o reino é possivelmente a obra que melhor retrata as ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "B-EiMwEACAAJ",
+      "etag": "WP6X10XDNbw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/B-EiMwEACAAJ",
+      "volumeInfo": {
+        "title": "Albert Camus; Translated by John Cumming and J. Hargreaves",
+        "authors": [
+          "Robert de Luppé",
+          "Albert Camus",
+          "John CUMMING (Translator.)",
+          "J. HARGREAVES (Translator.)"
+        ],
+        "publishedDate": "1967",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:561211594"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 101,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=B-EiMwEACAAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=B-EiMwEACAAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Albert_Camus_Translated_by_John_Cumming.html?hl=&id=B-EiMwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=B-EiMwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "c440DgAAQBAJ",
+      "etag": "EYg+UVVxGIY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/c440DgAAQBAJ",
+      "volumeInfo": {
+        "title": "A morte feliz",
+        "authors": [
+          "Albert Camus"
+        ],
+        "publisher": "Editora Best Seller",
+        "publishedDate": "2017-02-23",
+        "description": "Romance precursor da obra mais importante de Albert Camus, O estrangeiro. Em A morte feliz, o protagonista, Patrice Mersault, funciona como um ensaio para a composição do complexo Meursault, de O estrangeiro. O autor retrata, por meio da inquietação do personagem principal, a busca pela felicidade, assim como a aceitação, o entendimento e a consciência da morte. O autor acredita que, para se obter a felicidade, é necessário ser independente, livre, mas também ter dinheiro; a pobreza é a condição que impede a vida feliz.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788577995516"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8577995518"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 190,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.23.23.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=c440DgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=c440DgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=c440DgAAQBAJ&printsec=frontcover&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=c440DgAAQBAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_morte_feliz.html?hl=&id=c440DgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_morte_feliz-sample-epub.acsm?id=c440DgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_morte_feliz-sample-pdf.acsm?id=c440DgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=c440DgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Romance precursor da obra mais importante de Albert Camus, O estrangeiro. Em A morte feliz, o protagonista, Patrice Mersault, funciona como um ensaio para a composição do complexo Meursault, de O estrangeiro."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "43IkdmtA68MC",
+      "etag": "9OGJHnQSsqs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/43IkdmtA68MC",
+      "volumeInfo": {
+        "title": "Exile and the Kingdom",
+        "authors": [
+          "Albert Camus"
+        ],
+        "publisher": "Vintage",
+        "publishedDate": "2012-09-19",
+        "description": "Set in North Africa, Paris, and Brazil, the six stories in this masterful collection reveal probing portraits of spiritual exile, and man’s perpetual search for an inner kingdom in which to be reborn. From a variety of masterfully rendered perspectives, these six stories depict people at painful odds with the world around them. A wife can only surrender to a desert night by betraying her husband. An artist struggles to honor his own aspirations as well as society's expectations of him. A missionary brutally converted to the worship of a tribal fetish is left with but an echo of his identity. They display Camus at the height of his powers. Now, on the 50th anniversary of the book’s publication, Carol Cosman’s new translation recovers a literary treasure for our time. Albert Camus won the Nobel Prize for Literature in 1957.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780307827760"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0307827763"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 193,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=43IkdmtA68MC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=43IkdmtA68MC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=43IkdmtA68MC&printsec=frontcover&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&cd=16&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=43IkdmtA68MC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=43IkdmtA68MC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=43IkdmtA68MC&rdid=book-43IkdmtA68MC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Exile_and_the_Kingdom-sample-epub.acsm?id=43IkdmtA68MC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=43IkdmtA68MC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Set in North Africa, Paris, and Brazil, the six stories in this masterful collection reveal probing portraits of spiritual exile, and man’s perpetual search for an inner kingdom in which to be reborn."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "fc8orgEACAAJ",
+      "etag": "9ohi6IPKMgg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/fc8orgEACAAJ",
+      "volumeInfo": {
+        "title": "The Stranger by Albert Camus",
+        "subtitle": "Translated from the French by Sturat Gilbert",
+        "authors": [
+          "Albert Camus",
+          "Stuart Gilbert"
+        ],
+        "publishedDate": "1969",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:897123355"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 154,
+        "printType": "BOOK",
+        "categories": [
+          "French literature"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=fc8orgEACAAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=fc8orgEACAAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Stranger_by_Albert_Camus.html?hl=&id=fc8orgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=fc8orgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "B_gk0QEACAAJ",
+      "etag": "TCo9ekAYtvY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/B_gk0QEACAAJ",
+      "volumeInfo": {
+        "title": "Outsider",
+        "subtitle": "By Albert Camus. Translated from the French by Stuart Gilbert",
+        "authors": [
+          "Albert Camus"
+        ],
+        "publishedDate": "1946",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1499145483"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=B_gk0QEACAAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=B_gk0QEACAAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Outsider.html?hl=&id=B_gk0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=B_gk0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ojQzjgEACAAJ",
+      "etag": "N0BZucxYfJs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ojQzjgEACAAJ",
+      "volumeInfo": {
+        "title": "The Stranger",
+        "authors": [
+          "Albert Camus"
+        ],
+        "publishedDate": "2015-08-13",
+        "description": "The main character is Meursault, an indifferent French Algeria ( \" a citizen of France established in North Africa , a man of the Mediterranean, a homme du midi however, just one part of traditional Mediterranean culture \"), which , after attending the funeral of his mother, apathy kills an Arab man he recognized in French Algiers. The story is divided into two parts: Meursault first-person narrative view before and after the murder, respectively.In January 1955, Camus said , \" I summarized Foreign long , with a comment admit was highly paradoxical .\" In our society any man who does not cry at the funeral of his mother runs the risk of being sentenced to death ' Only I meant that the hero of my book is condemned because he does not play the game. \"",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "151687806X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781516878062"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 76,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=ojQzjgEACAAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ojQzjgEACAAJ&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Stranger.html?hl=&id=ojQzjgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ojQzjgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The story is divided into two parts: Meursault first-person narrative view before and after the murder, respectively.In January 1955, Camus said , &quot; I summarized Foreign long , with a comment admit was highly paradoxical ."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "3taB-blSz7IC",
+      "etag": "bcCuxyFj/nM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3taB-blSz7IC",
+      "volumeInfo": {
+        "title": "The First Man",
+        "authors": [
+          "Albert Camus"
+        ],
+        "publisher": "Vintage",
+        "publishedDate": "1996-08-06",
+        "description": "From the Nobel Prize-winning author comes the story of Jacques Cormery, a boy who lived a life much like his own, with the sights, sounds and textures of a childhood steeped in poverty and a father's death yet redeemed by the beauty of Algeria and the boy's attachment to his mother. \"A work of genius.\" —The New Yorker Published thirty-five years after its discovery amid the wreckage of the car accident that killed Camus, The First Man is the brilliant consummation of the life and work of one of the 20th century's greatest novelists. Translated from the French by David Hapgood. \"The First Man is perhaps the most honest book Camus ever wrote, and the most sensual...Camus is...writing at the depth of his powers...It is \"Fascinating...The First Man helps put all of Camus's work into a clearer perspective and brings into relief what separates him from the more militant literary personalities of his day...Camus's voice has never been more personal.\" —The New York Times Book Review",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780679768166"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0679768165"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 337,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=3taB-blSz7IC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=3taB-blSz7IC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=3taB-blSz7IC&printsec=frontcover&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=3taB-blSz7IC&dq=intitle:O+estrangeiro+inauthor:Albert+Camus&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_First_Man.html?hl=&id=3taB-blSz7IC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3taB-blSz7IC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Translated from the French by David Hapgood. &quot;The First Man is perhaps the most honest book Camus ever wrote, and the most sensual...Camus is...writing at the depth of his powers...It is &quot;Fascinating."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1364 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 16,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "qLptEAAAQBAJ",
+      "etag": "E9ffPBhbBBE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qLptEAAAQBAJ",
+      "volumeInfo": {
+        "title": "A hipótese do amor",
+        "subtitle": "Sucesso do TikTok",
+        "authors": [
+          "Ali Hazelwood"
+        ],
+        "publisher": "Arqueiro",
+        "publishedDate": "2022-06-26",
+        "description": "Quando um namoro de mentira entre cientistas encontra a irresistível força da atração, todas as teorias cuidadosamente calculadas sobre o amor são postas à prova. Com personagens cativantes e diálogos afiados, este livro engraçado, sexy e inteligente se tornou uma das grandes sensações do TikTok. Olive Smith, aluna do doutorado em Biologia da Universidade Stanford, acredita na ciência – não em algo incontrolável como o amor. Depois de sair algumas vezes com Jeremy, ela percebe que sua melhor amiga gosta dele e decide juntá-los. Para mostrar que está feliz com essa escolha, Olive precisa ser convincente: afinal, cientistas exigem provas. Sem muitas opções, ela resolve inventar um namoro de mentira e, num momento de pânico, beija o primeiro homem que vê pela frente. O problema é que esse homem é Adam Carlsen, um jovem professor de prestígio – conhecido por levar os alunos às lágrimas. Por isso, Olive fica chocada quando o tirano dos laboratórios concorda em levar adiante a farsa e fingir ser seu namorado. De repente, seu pequeno experimento parece perigosamente próximo da combustão e aquela pequena possibilidade científica, que era apenas uma hipótese sobre o amor, transforma-se em algo totalmente inesperado.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555653311"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555653310"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 400,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 2,
+        "maturityRating": "MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.26.26.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=qLptEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=qLptEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=qLptEAAAQBAJ&printsec=frontcover&dq=intitle:A+hip%C3%B3tese+do+amor+(Sucesso+do+TikTok)+inauthor:Ali+Hazelwood&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=qLptEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=qLptEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=qLptEAAAQBAJ&rdid=book-qLptEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_hip%C3%B3tese_do_amor-sample-epub.acsm?id=qLptEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qLptEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "De repente, seu pequeno experimento parece perigosamente próximo da combustão e aquela pequena possibilidade científica, que era apenas uma hipótese sobre o amor, transforma-se em algo totalmente inesperado."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "0rOEEAAAQBAJ",
+      "etag": "FstP9fL8v/I",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0rOEEAAAQBAJ",
+      "volumeInfo": {
+        "title": "A razão do amor (Sucesso do TikTok)",
+        "authors": [
+          "Ali Hazelwood"
+        ],
+        "publisher": "Arqueiro",
+        "publishedDate": "2022-11-01",
+        "description": "No novo livro da autora best-seller de A hipótese de amor, uma cientista será obrigada a colaborar com seu rival em um projeto de proporções interestelares, e os resultados prometem ser explosivos. “Seu mundo está prestes a ser abalado.” – Elena Armas, autora de Uma farsa de amor na Espanha A carreira de Bee Königswasser está indo de mal a pior. Quando surge um processo seletivo para liderar um projeto de neuroengenharia da Nasa, ela se faz a pergunta que sempre guiou sua vida: o que Marie Curie faria? Participaria, é claro. Depois de conquistar a vaga, Bee descobre que precisará trabalhar com Levi Ward – um desafio que a mãe da física moderna nunca precisou enfrentar. Tudo bem, Levi é alto e lindo, com olhos verdes incríveis. E, aparentemente, está sempre pronto para salvá-la quando ela mais precisa. Mas ele também deixou bastante claro o que pensa de Bee quando os dois estavam no doutorado: rivais trabalham melhor quando estão cada um em sua própria galáxia, muito, muito distantes. Quando o projeto começa a ficar conturbado, Bee não sabe se é seu córtex cerebral lhe pregando peças, mas pode jurar que Levi está apoiando suas decisões, endossando suas ideias... e devorando-a com aqueles olhos. Só de pensar nas possibilidades, ela já fica com os neurônios em polvorosa. Quando chega a hora de se decidir e arriscar seu coração, só há uma pergunta que realmente importa: o que Bee Königswasser fará?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555654004"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555654007"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 377,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.26.23.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=0rOEEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=0rOEEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=0rOEEAAAQBAJ&printsec=frontcover&dq=intitle:A+hip%C3%B3tese+do+amor+(Sucesso+do+TikTok)+inauthor:Ali+Hazelwood&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=0rOEEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=0rOEEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=0rOEEAAAQBAJ&rdid=book-0rOEEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_raz%C3%A3o_do_amor_Sucesso_do_TikTok-sample-epub.acsm?id=0rOEEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0rOEEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "No novo livro da autora best-seller de A hipótese de amor, uma cientista será obrigada a colaborar com seu rival em um projeto de proporções interestelares, e os resultados prometem ser explosivos. “Seu mundo está prestes a ser ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "OCfMEQAAQBAJ",
+      "etag": "XrDWKJFUO5g",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/OCfMEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Jogar a Dois",
+        "authors": [
+          "Ali Hazelwood"
+        ],
+        "publisher": "Editorial Presença",
+        "publishedDate": "2026-03-18",
+        "description": "Inimigos no trabalho. Uma química irresistível. Quando o amor está em jogo, tudo pode acontecer. Viola Bowen tem a oportunidade da sua vida: liderar a criação de um videojogo baseado na sua série de livros favorita. O único problema? O seu parceiro de projeto é Jesse Andrews, o seu arqui-inimigo. Ao longo dos anos, Jesse deixou bem claro que não quer ter nada que ver com ela, e Viola não faz ideia da razão. Quando os seus chefes insistem que um retiro de inverno será a oportunidade perfeita para fortalecer a equipa, Viola não consegue imaginar nada pior: passar frio num refúgio isolado nas montanhas… e ainda saber que Jesse está no quarto ao lado. Entre desa\u00adfios pro\u00adfissionais, provocações constantes e uma química impossível de ignorar, Viola e Jesse descobrem que, no mundo dos videojogos - e do amor -, os rivais podem ser os aliados mais perigosos… e também os mais sedutores. Jogar a Dois é um romance contemporâneo cheio de humor, tensão romântica e o charme irresistível de Ali Hazelwood, autora bestseller mundial e fenómeno no TikTok.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789722379090"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9722379097"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 161,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=OCfMEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=OCfMEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=OCfMEQAAQBAJ&printsec=frontcover&dq=intitle:A+hip%C3%B3tese+do+amor+(Sucesso+do+TikTok)+inauthor:Ali+Hazelwood&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=OCfMEQAAQBAJ&dq=intitle:A+hip%C3%B3tese+do+amor+(Sucesso+do+TikTok)+inauthor:Ali+Hazelwood&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Jogar_a_Dois.html?hl=&id=OCfMEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Jogar_a_Dois-sample-epub.acsm?id=OCfMEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Jogar_a_Dois-sample-pdf.acsm?id=OCfMEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=OCfMEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Jogar a Dois é um romance contemporâneo cheio de humor, tensão romântica e o charme irresistível de Ali Hazelwood, autora bestseller mundial e fenómeno no TikTok."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "jfLUzwEACAAJ",
+      "etag": "wt9zmYr9KLs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/jfLUzwEACAAJ",
+      "volumeInfo": {
+        "title": "A hipótese do amor",
+        "authors": [
+          "Ali Hazelwood"
+        ],
+        "publishedDate": "2022",
+        "description": "Olive Smith, aluna do doutorado em Biologia da Universidade Stanford, acredita na ciência, não em algo incontrolável como o amor. Depois de sair algumas vezes com Jeremy, ela percebe que sua melhor amiga gosta dele e decide juntár os dois. Para mostrar que está feliz com essa escolha, Olive precisa ser convincente: afinal, cientistas exigem provas. Sem muitas opções, ela resolve inventar um namoro de mentira e, num momento de pânico, beija o primeiro homem que vê pela frente.O problema é que esse homem é Adam Carlsen, um jovem professor de prestígio – conhecido por levar os alunos às lágrimas. Por isso, Olive fica chocada quando o tirano dos laboratórios concorda em levar adiante a farsa e fingir ser seu namorado.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6555653302"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555653304"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Biologists"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=jfLUzwEACAAJ&dq=intitle:A+hip%C3%B3tese+do+amor+(Sucesso+do+TikTok)+inauthor:Ali+Hazelwood&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=jfLUzwEACAAJ&dq=intitle:A+hip%C3%B3tese+do+amor+(Sucesso+do+TikTok)+inauthor:Ali+Hazelwood&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_hip%C3%B3tese_do_amor.html?hl=&id=jfLUzwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=jfLUzwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Olive Smith, aluna do doutorado em Biologia da Universidade Stanford, acredita na ciência, não em algo incontrolável como o amor."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "6KSxEAAAQBAJ",
+      "etag": "DbsqZwUDfig",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6KSxEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Odeio te amar",
+        "subtitle": "(Sucesso do TikTok)",
+        "authors": [
+          "Ali Hazelwood"
+        ],
+        "publisher": "Arqueiro",
+        "publishedDate": "2023-04-11",
+        "description": "Inclui as histórias Sob o mesmo teto, Presa com você e Abaixo de zero. E um capítulo extra! Nesta coleção de três histórias românticas, Ali Hazelwood faz o leitor suspirar e gargalhar, brindando-o ainda com um capítulo especial com o ponto de vista de Liam, Erik e Ian. Mara, Sadie e Hannah são três grandes amigas e cientistas tentando equilibrar razão e emoção. Embora seus campos de estudo as tenham levado para diferentes partes do mundo, todas elas concordam com uma verdade universal: quando se trata de amor e ciência, os opostos se atraem e algumas misturas podem ser perigosas... Engenheira ambiental, Mara descobre que a casa que recebeu de herança é um presente de grego quando se vê obrigada a compartilhar o mesmo teto com o outro herdeiro – Liam, um detestável advogado de uma empresa petroleira que faz de tudo para atormentá-la. Sadie é uma engenheira civil que se interessa por Erik depois de um encontro inesperado, mas ele acaba traindo sua confiança e os dois se afastam. Um dia, eles ficam presos juntos em um elevador de Nova York, e a rivalidade e o amor vão alcançar um novo patamar. Hannah está trabalhando em uma remota estação de pesquisa do Ártico quando sofre um acidente. A engenheira aeroespacial da Nasa precisa ser resgatada antes que morra de frio... só não esperava que a única pessoa disposta a realizar a perigosa missão seja Ian, o sujeito que tentou arruinar sua carreira.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555654790"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555654791"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 376,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.20.16.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=6KSxEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=6KSxEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=6KSxEAAAQBAJ&printsec=frontcover&dq=intitle:A+hip%C3%B3tese+do+amor+(Sucesso+do+TikTok)+inauthor:Ali+Hazelwood&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=6KSxEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=6KSxEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=6KSxEAAAQBAJ&rdid=book-6KSxEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Odeio_te_amar-sample-epub.acsm?id=6KSxEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6KSxEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "E um capítulo extra! Nesta coleção de três histórias românticas, Ali Hazelwood faz o leitor suspirar e gargalhar, brindando-o ainda com um capítulo especial com o ponto de vista de Liam, Erik e Ian."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "4hGIEAAAQBAJ",
+      "etag": "pLn62n5HxC0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/4hGIEAAAQBAJ",
+      "volumeInfo": {
+        "title": "A hipótese do amor: Capítulo Extra",
+        "authors": [
+          "Ali Hazelwood"
+        ],
+        "publisher": "Arqueiro",
+        "publishedDate": "2022-09-08",
+        "description": "Em A hipótese do amor, o leitor acompanhou a história pelos olhos de Olive, rindo e se emocionando com todos os personagens. Agora chegou a hora de ler uma parte da história pelo ponto de vista de Adam: nada mais, nada menos que uma cena bem sexy entre os dois. Prepare-se para se divertir e se arrepiar com este capítulo extra!",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555654127"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555654120"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 35,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.14.15.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=4hGIEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=4hGIEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=4hGIEAAAQBAJ&printsec=frontcover&dq=intitle:A+hip%C3%B3tese+do+amor+(Sucesso+do+TikTok)+inauthor:Ali+Hazelwood&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=4hGIEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=4hGIEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=4hGIEAAAQBAJ&rdid=book-4hGIEAAAQBAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_hip%C3%B3tese_do_amor_Cap%C3%ADtulo_Extra-sample-epub.acsm?id=4hGIEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=4hGIEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em A hipótese do amor, o leitor acompanhou a história pelos olhos de Olive, rindo e se emocionando com todos os personagens."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "uVvNEQAAQBAJ",
+      "etag": "dlLDM+TElGA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/uVvNEQAAQBAJ",
+      "volumeInfo": {
+        "title": "The Love Hypothesis",
+        "authors": [
+          "Ali Hazelwood"
+        ],
+        "publisher": "Penguin Group",
+        "publishedDate": "2026-06-30",
+        "description": "The Instant New York Times Bestseller and TikTok Sensation! An Indie Next and LibraryReads Pick! When a fake relationship between scientists meets the irresistible force of attraction, it throws one woman's carefully calculated theories on love into chaos. As a third-year Ph.D. candidate, Olive Smith doesn't believe in lasting romantic relationships—but her best friend does, and that's what got her into this situation. Convincing Anh that Olive is dating and well on her way to a happily ever after was always going to take more than hand-wavy Jedi mind tricks: Scientists require proof. So, like any self-respecting biologist, Olive panics and kisses the first man she sees. That man is none other than Adam Carlsen, a young hotshot professor—and well-known ass. Which is why Olive is positively floored when Stanford's reigning lab tyrant agrees to keep her charade a secret and be her fake boyfriend. But when a big science conference goes haywire, putting Olive's career on the Bunsen burner, Adam surprises her again with his unyielding support and even more unyielding...six-pack abs. Suddenly their little experiment feels dangerously close to combustion. And Olive discovers that the only thing more complicated than a hypothesis on love is putting her own heart under the microscope.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798217196128"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 385,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=uVvNEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=uVvNEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=uVvNEQAAQBAJ&printsec=frontcover&dq=intitle:A+hip%C3%B3tese+do+amor+(Sucesso+do+TikTok)+inauthor:Ali+Hazelwood&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=uVvNEQAAQBAJ&dq=intitle:A+hip%C3%B3tese+do+amor+(Sucesso+do+TikTok)+inauthor:Ali+Hazelwood&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Love_Hypothesis.html?hl=&id=uVvNEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/The_Love_Hypothesis-sample-pdf.acsm?id=uVvNEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=uVvNEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Suddenly their little experiment feels dangerously close to combustion. And Olive discovers that the only thing more complicated than a hypothesis on love is putting her own heart under the microscope."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "JKnMEQAAQBAJ",
+      "etag": "cijmHyc5MjQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/JKnMEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Check &amp; Mate - Xeque-mate ao Amor",
+        "authors": [
+          "Ali Hazelwood"
+        ],
+        "publisher": "Editorial Presença",
+        "publishedDate": "2023-11-29",
+        "description": "Querem assistir ao melhor jogo das vossas vidas? Então, preparem-se para risos, algumas lágrimas e muitas surpresas no xeque-mate que Ali Hazelwood fez ao adversário mais difícil do mundo: O amor. Para Mallory, o xadrez acabou: foi a causa da destruição da família, há quarto anos, e, agora, as únicas coisas que importam são a mãe, as irmãs e o trabalho, que ela não adora mas que paga as contas. Até ao dia em que aceita participar, pela última vez e ainda que relutantemente, num torneio de xadrez em que, quase sem querer, derrota brutal e eficazmente o Assassino do Rei - Nolan Sawyer, o bad boy e campeão mundial da modalidade. Todos, sem exceção, ficam perplexos por uma novata triunfar sobre o suprassumo do xadrez. A estranheza é ainda maior quando Nolan quer voltar a defrontá-la. Que jogada tem ele na manga? Se fosse inteligente, Mallory partiria e seria simplesmente game over. Mas os prémios são apetecíveis, importantes para o futuro da família, e, dentro de si, há uma atração por aquele estratega enigmático, uma atração que cresce rapidamente… À medida que Mallory sobe no ranking e tenta manter a família longe do que a desfez, o jogo passa do tabuleiro para a vida real, onde a concorrência é ainda mais feroz, mais inteligente, mais irritante, mais desejável… e tem um nome com cinco letras. Xeque-mate?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789722373111"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9722373110"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 295,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=JKnMEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=JKnMEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=JKnMEQAAQBAJ&printsec=frontcover&dq=intitle:A+hip%C3%B3tese+do+amor+(Sucesso+do+TikTok)+inauthor:Ali+Hazelwood&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=JKnMEQAAQBAJ&dq=intitle:A+hip%C3%B3tese+do+amor+(Sucesso+do+TikTok)+inauthor:Ali+Hazelwood&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Check_amp_Mate_Xeque_mate_ao_Amor.html?hl=&id=JKnMEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Check_amp_Mate_Xeque_mate_ao_Amor-sample-epub.acsm?id=JKnMEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Check_amp_Mate_Xeque_mate_ao_Amor-sample-pdf.acsm?id=JKnMEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=JKnMEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Querem assistir ao melhor jogo das vossas vidas? Então, preparem-se para risos, algumas lágrimas e muitas surpresas no xeque-mate que Ali Hazelwood fez ao adversário mais difícil do mundo: O amor."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "zA7-0QEACAAJ",
+      "etag": "91S09AZ0mpQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zA7-0QEACAAJ",
+      "volumeInfo": {
+        "title": "The Love Hypothesis",
+        "subtitle": "A TikTok Sensation and Must-Read STEM Romance",
+        "authors": [
+          "Ali Hazelwood"
+        ],
+        "publisher": "Sphere",
+        "publishedDate": "2026-09-08",
+        "description": "The global phenomenon and debut novel from TikTok sensation, Ali Hazelwood - now in a beautiful movie tie-in collector's edition featuring exclusive artwork from the Amazon movie starring Lili Reinhart and Tom Bateman, plus two bonus chapters from Adam's pov. As a third-year Ph.D. candidate, Olive Smith doesn't believe in lasting romantic relationships but her best friend does, and that's what got her into this situation. Convincing Anh that Olive is on her way to a happily ever after was always going to be tough, scientists require proof. So, like any self-respecting woman, Olive panics and kisses the first man she sees. That man is none other than Adam Carlsen, a young hotshot professor and well-known ass. Which is why Olive is positively floored when he agrees to keep her charade a secret and be her fake boyfriend. But when a big science conference goes haywire and Adam surprises her again with his unyielding support (and his unyielding abs), their little experiment feels dangerously close to combustion. Olive soon discovers that the only thing more complicated than a hypothesis on love is putting her own heart under the microscope.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1408738473"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781408738474"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=zA7-0QEACAAJ&dq=intitle:A+hip%C3%B3tese+do+amor+(Sucesso+do+TikTok)+inauthor:Ali+Hazelwood&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=zA7-0QEACAAJ&dq=intitle:A+hip%C3%B3tese+do+amor+(Sucesso+do+TikTok)+inauthor:Ali+Hazelwood&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Love_Hypothesis.html?hl=&id=zA7-0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zA7-0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The global phenomenon and debut novel from TikTok sensation, Ali Hazelwood - now in a beautiful movie tie-in collector&#39;s edition featuring exclusive artwork from the Amazon movie starring Lili Reinhart and Tom Bateman, plus two bonus ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "at5cEQAAQBAJ",
+      "etag": "1kSwgh2tkt8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/at5cEQAAQBAJ",
+      "volumeInfo": {
+        "title": "A hipótese do amor: Novo Capítulo Extra",
+        "authors": [
+          "Ali Hazelwood"
+        ],
+        "publisher": "Arqueiro",
+        "publishedDate": "2025-06-02",
+        "description": "Ali Hazelwood presenteia o leitor com mais um capítulo pelo ponto de vista de Adam. Agora você terá a oportunidade de saber tudo que passou pela cabeça dele na cena inicial de A hipótese do amor e conhecer mais sobre sua vida. Prepare-se para se divertir e suspirar!",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555658255"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555658258"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 31,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.1.1.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=at5cEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=at5cEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=at5cEQAAQBAJ&printsec=frontcover&dq=intitle:A+hip%C3%B3tese+do+amor+(Sucesso+do+TikTok)+inauthor:Ali+Hazelwood&hl=&cd=10&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=at5cEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=at5cEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=at5cEQAAQBAJ&rdid=book-at5cEQAAQBAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_hip%C3%B3tese_do_amor_Novo_Cap%C3%ADtulo_Extra-sample-epub.acsm?id=at5cEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=at5cEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Ali Hazelwood presenteia o leitor com mais um capítulo pelo ponto de vista de Adam."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-c0zEQAAQBAJ",
+      "etag": "mjcce0HnI0A",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-c0zEQAAQBAJ",
+      "volumeInfo": {
+        "title": "The Love Hypothesis",
+        "subtitle": "Collector's Edition",
+        "authors": [
+          "Ali Hazelwood"
+        ],
+        "publisher": "Penguin Group",
+        "publishedDate": "2025-06-10",
+        "description": "A stunning hardcover collector’s edition of Ali Hazelwood’s instant New York Times bestseller and TikTok sensation featuring: • A shimmering, revamped cover • Endpapers with all new art from Lilith Saur featuring Olive and Adam • STEM stenciled spredges • A sunny, foil stamped case • Fun additional chapter heading doodles throughout, and... • A brand new bonus chapter featuring THAT KISS from Adam’s point of view When a fake relationship between scientists meets the irresistible force of attraction, it throws one woman's carefully calculated theories on love into chaos. As a third-year Ph.D. candidate, Olive Smith doesn't believe in lasting romantic relationships—but her best friend does, and that's what got her into this situation. Convincing Anh that Olive is dating and well on her way to a happily ever after was always going to take more than hand-wavy Jedi mind tricks: Scientists require proof. So, like any self-respecting biologist, Olive panics and kisses the first man she sees. That man is none other than Adam Carlsen, a young hotshot professor—and well-known ass. Which is why Olive is positively floored when Stanford's reigning lab tyrant agrees to keep her charade a secret and be her fake boyfriend. But when a big science conference goes haywire, putting Olive's career on the Bunsen burner, Adam surprises her again with his unyielding support and even more unyielding...six-pack abs. Suddenly their little experiment feels dangerously close to combustion. And Olive discovers that the only thing more complicated than a hypothesis on love is putting her own heart under the microscope.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780593953815"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0593953819"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 417,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-c0zEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-c0zEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=-c0zEQAAQBAJ&printsec=frontcover&dq=intitle:A+hip%C3%B3tese+do+amor+(Sucesso+do+TikTok)+inauthor:Ali+Hazelwood&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=-c0zEQAAQBAJ&dq=intitle:A+hip%C3%B3tese+do+amor+(Sucesso+do+TikTok)+inauthor:Ali+Hazelwood&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Love_Hypothesis.html?hl=&id=-c0zEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/The_Love_Hypothesis-sample-pdf.acsm?id=-c0zEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-c0zEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Suddenly their little experiment feels dangerously close to combustion. And Olive discovers that the only thing more complicated than a hypothesis on love is putting her own heart under the microscope."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "BerIEAAAQBAJ",
+      "etag": "mRGNUPiN5sM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/BerIEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Amor, teoricamente",
+        "authors": [
+          "Ali Hazelwood"
+        ],
+        "publisher": "Arqueiro",
+        "publishedDate": "2023-07-31",
+        "description": "Dois físicos rivais colidem em meio a um turbilhão de disputas acadêmicas e caóticos namoros de mentira nesta nova comédia romântica da autora de A hipótese do amor. \"Ali Hazelwood é uma verdadeira potência dos romances.\" – Christina Lauren, autora de Imperfeitos Elsie Hannaway é uma física teórica que passou anos de sua vida moldando diferentes versões de si mesma. Em alguns dias, ela trabalha como professora adjunta, na esperança de conseguir um emprego melhor. Em outros, compensa seu ridículo salário oferecendo serviços de namorada de mentira, aproveitando sua habilidade de se adaptar exatamente ao que os outros querem dela. Apesar das dificuldades, ela consegue equilibrar bem seu cuidadoso “Elsie-verso”... até que ele começa a desabar. E o culpado é Jack Smith, o irritante e atraente irmão mais velho de seu cliente favorito, que acaba se revelando um importante físico experimental e um possível obstáculo para o emprego dos sonhos de Elsie. Ela está pronta para uma guerra declarada de sabotagens acadêmicas, mas não está nem um pouco preparada para aqueles olhares demorados e penetrantes. E logo ela percebe que não precisa fingir ser outra pessoa quando está com Jack. Será que ser atraída pela órbita de um cientista vai enfim fazê-la colocar em prática suas mais secretas teorias sobre o amor?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555655261"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555655267"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 409,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.12.11.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=BerIEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=BerIEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=BerIEAAAQBAJ&printsec=frontcover&dq=intitle:A+hip%C3%B3tese+do+amor+(Sucesso+do+TikTok)+inauthor:Ali+Hazelwood&hl=&cd=12&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=BerIEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=BerIEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.55,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=BerIEAAAQBAJ&rdid=book-BerIEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7550000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Amor_teoricamente-sample-epub.acsm?id=BerIEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=BerIEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Ali Hazelwood é uma verdadeira potência dos romances.&quot; – Christina Lauren, autora de Imperfeitos Elsie Hannaway é uma física teórica que passou anos de sua vida moldando diferentes versões de si mesma."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "WB2jEAAAQBAJ",
+      "etag": "JY5v1OlJ84s",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WB2jEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Sob o mesmo teto",
+        "authors": [
+          "Ali Hazelwood"
+        ],
+        "publisher": "Arqueiro",
+        "publishedDate": "2023-01-16",
+        "description": "Da mesma autora de A hipótese do amor. Uma cientista e seu inimigo inconvenientemente irresistível nunca devem viver sob o mesmo teto – o risco de combustão é grande demais. Mara, Sadie e Hannah são três grandes amigas e cientistas tentando equilibrar razão e emoção. Embora seus campos de estudo as tenham levado para diferentes partes do mundo, todas elas concordam com uma verdade universal: quando se trata de amor e ciência, os opostos se atraem e algumas misturas podem ser perigosas... Na primeira história da série Odeio Te Amar, a engenheira ambiental Mara acaba de conseguir seu emprego dos sonhos na agência de proteção ambiental americana em Washington. Porém, como nem tudo é perfeito, Helena, sua referência mais próxima de família, além de sua orientadora no doutorado e grande mentora, acaba de falecer. Para sua surpresa, Mara descobre que ela lhe deixou uma casa de herança. O problema é que Liam, o detestável sobrinho de Helena, já mora lá e também tem direito à propriedade. Obrigada a compartilhar a casa com um estranho que não respeita regras e ainda por cima trabalha para uma petroleira, Mara esquece que todo ecossistema necessita de equilíbrio e declara guerra. Ela não quer desistir de algo que é seu por direito e, conforme conhece melhor Liam, com todos aqueles músculos e uma boca irresistível, vai precisar se esforçar para não se entregar ao lado não sustentável da força...",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555654356"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "655565435X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 132,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.23.21.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=WB2jEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=WB2jEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=WB2jEAAAQBAJ&printsec=frontcover&dq=intitle:A+hip%C3%B3tese+do+amor+(Sucesso+do+TikTok)+inauthor:Ali+Hazelwood&hl=&cd=13&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=WB2jEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=WB2jEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 2.51,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=WB2jEAAAQBAJ&rdid=book-WB2jEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 2510000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Sob_o_mesmo_teto-sample-epub.acsm?id=WB2jEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WB2jEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Da mesma autora de A hipótese do amor. Uma cientista e seu inimigo inconvenientemente irresistível nunca devem viver sob o mesmo teto – o risco de combustão é grande demais."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "IGewEAAAQBAJ",
+      "etag": "8NKpHABft/Q",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/IGewEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Abaixo de zero",
+        "authors": [
+          "Ali Hazelwood"
+        ],
+        "publisher": "Arqueiro",
+        "publishedDate": "2023-03-16",
+        "description": "Da mesma autora de A hipótese do amor. As temperaturas congelantes do Ártico vão mostrar para estes dois cientistas rivais como a química entre eles é quente. Mara, Sadie e Hannah são três grandes amigas e cientistas tentando equilibrar razão e emoção. Embora seus campos de estudo as tenham levado para diferentes partes do mundo, todas elas concordam com uma verdade universal: quando se trata de amor e ciência, os opostos se atraem e algumas misturas podem ser perigosas... Na terceira história da série Odeio Te Amar, Hannah tem um mau pressentimento. Engenheira da Nasa, ela não só está machucada e perdida em uma remota estação de pesquisa no Ártico, como o único ser humano disposto a realizar a perigosa missão de resgatá-la é justamente aquele que ela não queria ver nem pintado de ouro. Ian tem desempenhado muitos papéis na vida de Hannah: o de vilão que tentou vetar sua expedição e arruinar sua carreira, o de protagonista dos seus sonhos mais ardentes... mas como herói ele jamais havia atuado. Então por que ele está arriscando a própria vida para chegar até ela? E por que a presença dele parece tão perigosa para o coração de Hannah quanto a tempestade de neve que se aproxima? Talvez seu pressentimento não esteja tão errado afinal de contas... No próximo lançamento da série Odeio Te Amar, teremos as três histórias em um único livro físico, além de um capítulo extra exclusivo!",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555654585"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555654589"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 131,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.14.14.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=IGewEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=IGewEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=IGewEAAAQBAJ&printsec=frontcover&dq=intitle:A+hip%C3%B3tese+do+amor+(Sucesso+do+TikTok)+inauthor:Ali+Hazelwood&hl=&cd=14&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=IGewEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=IGewEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 2.51,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=IGewEAAAQBAJ&rdid=book-IGewEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 2510000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Abaixo_de_zero-sample-epub.acsm?id=IGewEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=IGewEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Da mesma autora de A hipótese do amor."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ooSjEAAAQBAJ",
+      "etag": "wfstu9lakJ4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ooSjEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Presa com você",
+        "authors": [
+          "Ali Hazelwood"
+        ],
+        "publisher": "Arqueiro",
+        "publishedDate": "2023-02-16",
+        "description": "Da mesma autora de A hipótese do amor. Nada como um pouco de rivalidade entre cientistas para levar o amor ao próximo nível. Mara, Sadie e Hannah são três grandes amigas e cientistas tentando equilibrar razão e emoção. Embora seus campos de estudo as tenham levado para diferentes partes do mundo, todas elas concordam com uma verdade universal: quando se trata de amor e ciência, os opostos se atraem e algumas misturas podem ser perigosas... Na segunda história da série Odeio Te Amar, Sadie sabe que todo mundo espera que uma engenheira civil como ela consiga construir pontes. No entanto, ela também entende que variáveis podem mudar e, se uma pessoa fica presa por horas em um pequeno elevador em Nova York com o dinamarquês que partiu seu coração, ela ganha o direito de reduzir a cinzas aquela ponte loira e musculosa. Erik pode se desculpar quanto quiser, mas foram as ações dele que condenaram as estruturas. Enquanto se esforça para se manter firme diante de Erik e da preocupação que ele demonstra com ela, Sadie se pergunta se esse viking de coração gelado teria mais camadas do que ela imaginava. E se, talvez, até mesmo pontes queimadas podem ser cruzadas...",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555654448"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555654449"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 122,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.19.20.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ooSjEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ooSjEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ooSjEAAAQBAJ&printsec=frontcover&dq=intitle:A+hip%C3%B3tese+do+amor+(Sucesso+do+TikTok)+inauthor:Ali+Hazelwood&hl=&cd=15&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=ooSjEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ooSjEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 2.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 2.51,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=ooSjEAAAQBAJ&rdid=book-ooSjEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 2990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 2510000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Presa_com_voc%C3%AA-sample-epub.acsm?id=ooSjEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ooSjEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Da mesma autora de A hipótese do amor."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "296yzgEACAAJ",
+      "etag": "zDf/AgPFMYs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/296yzgEACAAJ",
+      "volumeInfo": {
+        "title": "Love Theoretically",
+        "subtitle": "From the Bestselling Author of the Love Hypothesis",
+        "authors": [
+          "Ali Hazelwood"
+        ],
+        "publisher": "Sphere",
+        "publishedDate": "2023-06-13",
+        "description": "PRE-ORDER THE NEW ALI HAZELWOOD NOVEL NOW! From the author of tiktok sensations and global bestsellers The Love Hypothesis and Love on the Brain Rival physicists collide in a vortex of academic feuds and fake dating shenanigans in this delightfully STEMinist romcom. The many lives of theoretical physicist Elsie Hannaway have finally caught up with her. By day, she's an adjunct professor, toiling away at grading labs and teaching thermodynamics in the hopes of landing tenure. By other day, Elsie makes up for her non-existent paycheck by offering her services as a fake girlfriend, tapping into her expertly honed people-pleasing skills to embody whichever version of herself the client needs. Honestly, it's a pretty sweet gig - until her carefully constructed Elsie-verse comes crashing down. Because Jack Smith, the annoyingly attractive and arrogant older brother of her favourite client, turns out to be the cold-hearted experimental physicist who ruined her mentor's career and undermined the reputation of theorists everywhere. And he's the same Jack Smith who rules over the physics department at MIT, standing right between Elsie and her dream job. Elsie is prepared for an all-out war of scholarly sabotage but... those long, penetrating looks? Not having to be anything other than her true self when she's with him? Will falling into an experimentalist's orbit finally tempt her to put her most guarded theories on love into practice? Praise for Ali Hazelwood and her novels: 'Ali Hazelwood proves that science is sexy as hell, and that love can 'STEM' from the most unlikely places. She's my newest must-buy author.' Jodi Picoult 'I cannot get enough of her brand of brainy romance! Writing with an emotionally brilliant and witty pen, Hazelwood is an absolute romance powerhouse.' Christina Lauren, author of The Unhoneymooners 'Gloriously nerdy and sexy, with on-point commentary about women in STEM.' Helen Hoang, author of The Heart Principle 'Proves that STEM can be sexy!' Red Readers love The Love Hypothesis: 'Did I read this in 24 hours? Yes.' 'Funny. Snarky. Intelligent. Real.' 'If you're even slightly thinking about getting this book to read, just go a head and do it' 'Ali Hazelwood has made herself an auto-buy author' 'It was just... perfect.' 'A heroine you will instantly fall in love with' The Love Hypothesis was on the Sunday Times and New York Times bestseller lists in January 2022, Love on the Brain was also on the Sunday Times and New York Times bestseller list in August 2022.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1408725797"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781408725795"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=296yzgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=296yzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=296yzgEACAAJ&dq=intitle:A+hip%C3%B3tese+do+amor+(Sucesso+do+TikTok)+inauthor:Ali+Hazelwood&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=296yzgEACAAJ&dq=intitle:A+hip%C3%B3tese+do+amor+(Sucesso+do+TikTok)+inauthor:Ali+Hazelwood&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Love_Theoretically.html?hl=&id=296yzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=296yzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Yes.&#39; &#39;Funny. Snarky. Intelligent. Real.&#39; &#39;If you&#39;re even slightly thinking about getting this book to read, just go a head and do it&#39; &#39;Ali Hazelwood has made herself an auto-buy author&#39; &#39;It was just... perfect."
+      }
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "32SOEQAAQBAJ",
+      "etag": "vnysYR4FDz8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/32SOEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Patinando no amor",
+        "authors": [
+          "Lynn Painter"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2026-02-02",
+        "description": "Nova comédia romântica de Lynn Painter, autora do fenômeno Melhor do que nos filmes, Patinando no amor se aventura no mundo dos romances esportivos com o reencontro inesperado de dois melhores amigos de infância Dani e Alec eram melhores amigos. Desde a infância, Dani não largava o filho da melhor amiga de sua mãe. Engraçado, sensível e nerd, Alec estava sempre disposto a se divertir com a garota. Até que Dani se mudou de cidade. Alec prometeu que os dois continuariam amigos e manteriam contato, mas isso não aconteceu. Anos depois, ela retorna para o último ano do ensino médio. E, em meio ao caos do divórcio dos pais, Dani não se importaria em passar um tempinho com Alec. Mas o novo Alec não tem nada a ver com o garoto gentil do passado. Agora, ele é uma estrela do hóquei em uma cidade onde jogadores do esporte são venerados como deuses. Dani foi trocada por um bando de fãs que babam por ele... que não poderia estar mais feliz. Ela decide dar um gelo no melhor amigo de infância, até que acontecimentos inesperados os reaproximam — e eles vão precisar fingir ser um casal. Com essa reviravolta, os dois começam a se reconectar, desenterram segredos de família complicados e vão ter que enfrentar o que realmente sentem um pelo outro... incluindo o verdadeiro motivo pelo qual Alec escolheu se afastar de Dani por todos esses anos. Em Minnesota, o hóquei pode até ser a grande estrela, mas o romance está prestes a tomar seu lugar.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551016435"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8551016431"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 392,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=32SOEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=32SOEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=32SOEQAAQBAJ&printsec=frontcover&dq=intitle:Patinando+no+amor+inauthor:Lynn+Painter&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=32SOEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=32SOEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=32SOEQAAQBAJ&rdid=book-32SOEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Patinando_no_amor-sample-epub.acsm?id=32SOEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Patinando_no_amor-sample-pdf.acsm?id=32SOEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=32SOEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Nova comédia romântica de Lynn Painter, autora do fenômeno Melhor do que nos filmes, Patinando no amor se aventura no mundo dos romances esportivos com o reencontro inesperado de dois melhores amigos de infância Dani e Alec eram ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "32SOEQAAQBAJ",
+      "etag": "cLq+uqKb+bk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/32SOEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Patinando no amor",
+        "authors": [
+          "Lynn Painter"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2026-02-02",
+        "description": "Nova comédia romântica de Lynn Painter, autora do fenômeno Melhor do que nos filmes, Patinando no amor se aventura no mundo dos romances esportivos com o reencontro inesperado de dois melhores amigos de infância Dani e Alec eram melhores amigos. Desde a infância, Dani não largava o filho da melhor amiga de sua mãe. Engraçado, sensível e nerd, Alec estava sempre disposto a se divertir com a garota. Até que Dani se mudou de cidade. Alec prometeu que os dois continuariam amigos e manteriam contato, mas isso não aconteceu. Anos depois, ela retorna para o último ano do ensino médio. E, em meio ao caos do divórcio dos pais, Dani não se importaria em passar um tempinho com Alec. Mas o novo Alec não tem nada a ver com o garoto gentil do passado. Agora, ele é uma estrela do hóquei em uma cidade onde jogadores do esporte são venerados como deuses. Dani foi trocada por um bando de fãs que babam por ele... que não poderia estar mais feliz. Ela decide dar um gelo no melhor amigo de infância, até que acontecimentos inesperados os reaproximam — e eles vão precisar fingir ser um casal. Com essa reviravolta, os dois começam a se reconectar, desenterram segredos de família complicados e vão ter que enfrentar o que realmente sentem um pelo outro... incluindo o verdadeiro motivo pelo qual Alec escolheu se afastar de Dani por todos esses anos. Em Minnesota, o hóquei pode até ser a grande estrela, mas o romance está prestes a tomar seu lugar.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551016435"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8551016431"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 392,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=32SOEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=32SOEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=32SOEQAAQBAJ&pg=PT1&dq=intitle:Patinando+no+amor+inauthor:Lynn+Painter&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=32SOEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=32SOEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=32SOEQAAQBAJ&rdid=book-32SOEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Patinando_no_amor-sample-epub.acsm?id=32SOEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Patinando_no_amor-sample-pdf.acsm?id=32SOEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=32SOEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Lynn \u003cb\u003ePainter\u003c/b\u003e. PATINANDO \u003cb\u003eNO AMOR\u003c/b\u003e LYNN \u003cb\u003ePAINTER\u003c/b\u003e Copyright © 2025 by Lynn \u003cb\u003ePainter\u003c/b\u003e Copyright da tradução 2026. Tradução de Alessandra Esteche intrínseca Rio de Janeiro - RJ Tel./Fax : ( 21 )"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "iZ_PEQAAQBAJ",
+      "etag": "ZRHW/hG6qF8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/iZ_PEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Halloween",
+        "subtitle": "Conto Extra de Patinando no Amor",
+        "authors": [
+          "Lynn Painter"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2026-04-09",
+        "description": "Neste conto extra imperdível, os protagonistas de Patinando do amorpassam um Halloween inusitado ao lado de um dos casais mais adorados do universo literário de Lynn Painter Alec e Dani estão ansiosos para passar o primeiro Halloween juntos. Mas uma aposta perdida e um encontro com a prima de Alec e o namorado dela — que por acaso também formam um dos casais mais adorados do universo de Lynn Painter, Liz Buxbaum e Wes Bennett — acabam mudando os planos do casal. Neste conto extra que confirma que Alec e Liz são primos, os protagonistas de Patinando no amor e Melhor do que nos filmes se reúnem para ajudar Dani a sair de uma enrascada e aproveitar a noite de Halloween",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788551015193"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8551015192"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 35,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=iZ_PEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=iZ_PEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=iZ_PEQAAQBAJ&printsec=frontcover&dq=intitle:Patinando+no+amor+inauthor:Lynn+Painter&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=iZ_PEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=iZ_PEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 0,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=iZ_PEQAAQBAJ&rdid=book-iZ_PEQAAQBAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Halloween-sample-epub.acsm?id=iZ_PEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Halloween-sample-pdf.acsm?id=iZ_PEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=iZ_PEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Neste conto extra imperdível, os protagonistas de Patinando do amorpassam um Halloween inusitado ao lado de um dos casais mais adorados do universo literário de Lynn Painter Alec e Dani estão ansiosos para passar o primeiro Halloween ..."
+      }
+    }
+  ]
+}

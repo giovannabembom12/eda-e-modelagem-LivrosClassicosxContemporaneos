@@ -1,0 +1,156 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "uVKeDAAAQBAJ",
+      "etag": "H9lkcYQmkz8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/uVKeDAAAQBAJ",
+      "volumeInfo": {
+        "title": "Welcome to Copacabana & outras histórias",
+        "authors": [
+          "Edney Silvestre"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2016-07-01",
+        "description": "Escritor premiado e de sólida carreira literária, Edney Silvestre estreia no gênero conto com uma mistura envolvente de narrativas curtas com personagens marcantes e cheios de subjetividade. O livro começa no mais turístico bairro da cidade, passando pelo subúrbio, por suas misérias, por países como França e Itália, até chegar a outra galáxia – e então retornar a Copacabana, onde tudo parece mesmo se misturar, do começo ao fim. Quase como um fotógrafo, Edney deixa a impressão de que seus personagens existem. Sem esconder sua proximidade em relação às criaturas, é como se cada história reinaugurasse a cumplicidade estabelecida entre o autor e os personagens, de forma tão original, sincera e envolvente que passamos a ser cúmplices também.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501091734"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501091731"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 264,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.7.8.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=uVKeDAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=uVKeDAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=uVKeDAAAQBAJ&printsec=frontcover&dq=intitle:Welcome+to+Copacabana+inauthor:Edney+Silvestre&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=uVKeDAAAQBAJ&dq=intitle:Welcome+to+Copacabana+inauthor:Edney+Silvestre&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Welcome_to_Copacabana_outras_hist%C3%B3rias.html?hl=&id=uVKeDAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Welcome_to_Copacabana_outras_hist%C3%B3rias-sample-epub.acsm?id=uVKeDAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Welcome_to_Copacabana_outras_hist%C3%B3rias-sample-pdf.acsm?id=uVKeDAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=uVKeDAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Escritor premiado e de sólida carreira literária, Edney Silvestre estreia no gênero conto com uma mistura envolvente de narrativas curtas com personagens marcantes e cheios de subjetividade."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "uVKeDAAAQBAJ",
+      "etag": "FFqnyanOfPo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/uVKeDAAAQBAJ",
+      "volumeInfo": {
+        "title": "Welcome to Copacabana & outras histórias",
+        "authors": [
+          "Edney Silvestre"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2016-07-01",
+        "description": "Escritor premiado e de sólida carreira literária, Edney Silvestre estreia no gênero conto com uma mistura envolvente de narrativas curtas com personagens marcantes e cheios de subjetividade. O livro começa no mais turístico bairro da cidade, passando pelo subúrbio, por suas misérias, por países como França e Itália, até chegar a outra galáxia – e então retornar a Copacabana, onde tudo parece mesmo se misturar, do começo ao fim. Quase como um fotógrafo, Edney deixa a impressão de que seus personagens existem. Sem esconder sua proximidade em relação às criaturas, é como se cada história reinaugurasse a cumplicidade estabelecida entre o autor e os personagens, de forma tão original, sincera e envolvente que passamos a ser cúmplices também.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501091734"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501091731"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 264,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.7.8.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=uVKeDAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=uVKeDAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=uVKeDAAAQBAJ&pg=PT35&dq=intitle:Welcome+to+Copacabana+inauthor:Edney+Silvestre&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=uVKeDAAAQBAJ&dq=intitle:Welcome+to+Copacabana+inauthor:Edney+Silvestre&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Welcome_to_Copacabana_outras_hist%C3%B3rias.html?hl=&id=uVKeDAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Welcome_to_Copacabana_outras_hist%C3%B3rias-sample-epub.acsm?id=uVKeDAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Welcome_to_Copacabana_outras_hist%C3%B3rias-sample-pdf.acsm?id=uVKeDAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=uVKeDAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Edney \u003cb\u003eSilvestre\u003c/b\u003e. filha decente , nora decente , uma cidadá decente , enfim . Sempre . Isso é o que deveria ter dito para ela . Para a ex - garota de programa , a esposa adúltera , a madrasta incestuosa . Toda a minha vida , minha vida&nbsp;..."
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "mjcu4t_PReYC",
+      "etag": "qpqsrkdxdJs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mjcu4t_PReYC",
+      "volumeInfo": {
+        "title": "O mundo é bárbaro",
+        "authors": [
+          "Luis Fernando Verissimo"
+        ],
+        "publisher": "Objetiva",
+        "publishedDate": "2008-08-08",
+        "description": "Passados 508 anos, o ser-humano parece inviável, segue ateando fogo à Terra e nada indica que um superbombeiro se aproxima para a apagar o incêndio. Do meio ambiente à política, passando pela economia e pelo comportamento bárbaro das pessoas no dia-a-dia, sobram argumentos para os pessimistas. Mas nem tudo está perdido. O planeta é habitado pelo humor de Luis Fernando Verisimo e sua salvação está nas crônicas reunidas no livro \"O mundo é bárbaro\". Escolhidas num universo de 500 textos, entre os melhores que o autor escreveu nos últimos oito anos, elas discutem a ascensão chinesa, a guerra contra o terror, a candidatura de Barack Obama à presidência dos Estados Unidos e o passado e o futuro do Brasil e da América Latina. Simultaneamente, fazem um raio x acurado do comportamento do homem contemporâneo. Em \"O mundo é bárbaro\", destaca-se o talento único de Veríssimo para casar assuntos que dizem respeito a toda a humanidade com outros tirados da banalidade cotidiana, sempre com os textos curtos e o olhar crítico aguçado que o tornou referência tanto para o leitor comum quanto para escritores e jornalistas de renome.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788539001514"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8539001519"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 122,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.9.11.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=mjcu4t_PReYC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=mjcu4t_PReYC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=mjcu4t_PReYC&dq=intitle:O+mundo+%C3%A9+b%C3%A1rbaro+inauthor:Luis+Fernando+Verissimo&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=mjcu4t_PReYC&dq=intitle:O+mundo+%C3%A9+b%C3%A1rbaro+inauthor:Luis+Fernando+Verissimo&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_mundo_%C3%A9_b%C3%A1rbaro.html?hl=&id=mjcu4t_PReYC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mjcu4t_PReYC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em &quot;O mundo é bárbaro&quot;, destaca-se o talento único de Veríssimo para casar assuntos que dizem respeito a toda a humanidade com outros tirados da banalidade cotidiana, sempre com os textos curtos e o olhar crítico aguçado que o tornou ..."
+      }
+    }
+  ]
+}

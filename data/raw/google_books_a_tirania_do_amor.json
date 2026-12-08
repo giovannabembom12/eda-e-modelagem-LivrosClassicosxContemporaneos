@@ -1,0 +1,546 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 6,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "fIFSDwAAQBAJ",
+      "etag": "YS95Tqp0zZU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/fIFSDwAAQBAJ",
+      "volumeInfo": {
+        "title": "A tirania do amor",
+        "authors": [
+          "Cristovão Tezza"
+        ],
+        "publisher": "Editora Todavia S.A",
+        "publishedDate": "2018-04-17",
+        "description": "Através da crise pessoal e profssional de um economista, Cristovão Tezza constrói um panorama atualíssimo do Brasil em tempos de Lava-Jato. Sozinho no carro, o economista Otavio Espinhosa toma uma decisão radical: abdicar do sexo. O que parece piada se revela uma profunda crise pessoal: um casamento falido, problemas com o filho militante político, o fim humilhante de sua carreira acadêmica e a experiência sui generis de ter tentado enriquecer como guru de autoajuda. Também a carreira de Otavio parece estar em perigo: tudo indica que ele será demitido da empresa de investimentos onde trabalha. O leitor vai aos poucos destrinchando a investigação de um esquema no qual Otavio pode ou não estar envolvido, desenhando o panorama de um país em ruína econômica, cultural e moral. No lugar da literatura ou filosofa que pautavam as obras anteriores de Tezza, é a matemática – esta \"arte sem afetação\", que promete uma forma lógica de pensar o mundo – que impulsiona as digressões de A tirania do amor. Otávio, porém, logo perceberá que nem a racionalidade serve para domar a vida, nem ele mesmo é tão racional quanto gostaria de acreditar.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788593828690"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8593828698"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 190,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.7.8.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=fIFSDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=fIFSDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=fIFSDwAAQBAJ&printsec=frontcover&dq=intitle:A+tirania+do+amor+inauthor:Cristov%C3%A3o+Tezza&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=fIFSDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=fIFSDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=fIFSDwAAQBAJ&rdid=book-fIFSDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_tirania_do_amor-sample-epub.acsm?id=fIFSDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_tirania_do_amor-sample-pdf.acsm?id=fIFSDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=fIFSDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "No lugar da literatura ou filosofa que pautavam as obras anteriores de Tezza, é a matemática – esta &quot;arte sem afetação&quot;, que promete uma forma lógica de pensar o mundo – que impulsiona as digressões de A tirania do amor."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "fIFSDwAAQBAJ",
+      "etag": "pdCo2OUMhc4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/fIFSDwAAQBAJ",
+      "volumeInfo": {
+        "title": "A tirania do amor",
+        "authors": [
+          "Cristovão Tezza"
+        ],
+        "publisher": "Editora Todavia S.A",
+        "publishedDate": "2018-04-17",
+        "description": "Através da crise pessoal e profssional de um economista, Cristovão Tezza constrói um panorama atualíssimo do Brasil em tempos de Lava-Jato. Sozinho no carro, o economista Otavio Espinhosa toma uma decisão radical: abdicar do sexo. O que parece piada se revela uma profunda crise pessoal: um casamento falido, problemas com o filho militante político, o fim humilhante de sua carreira acadêmica e a experiência sui generis de ter tentado enriquecer como guru de autoajuda. Também a carreira de Otavio parece estar em perigo: tudo indica que ele será demitido da empresa de investimentos onde trabalha. O leitor vai aos poucos destrinchando a investigação de um esquema no qual Otavio pode ou não estar envolvido, desenhando o panorama de um país em ruína econômica, cultural e moral. No lugar da literatura ou filosofa que pautavam as obras anteriores de Tezza, é a matemática – esta \"arte sem afetação\", que promete uma forma lógica de pensar o mundo – que impulsiona as digressões de A tirania do amor. Otávio, porém, logo perceberá que nem a racionalidade serve para domar a vida, nem ele mesmo é tão racional quanto gostaria de acreditar.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788593828690"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8593828698"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 190,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.7.8.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=fIFSDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=fIFSDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=fIFSDwAAQBAJ&pg=PT183&dq=intitle:A+tirania+do+amor+inauthor:Cristov%C3%A3o+Tezza&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=fIFSDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=fIFSDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=fIFSDwAAQBAJ&rdid=book-fIFSDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_tirania_do_amor-sample-epub.acsm?id=fIFSDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_tirania_do_amor-sample-pdf.acsm?id=fIFSDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=fIFSDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Cristovão \u003cb\u003eTezza\u003c/b\u003e. Livro que trata de forma envolvente das cicatrizes políticas e emocionais deixadas pela ditadura. No início dos anos 1960, um jovem repórter vê seu chefe, respeitado intelectual, com uma arma escondida na cintura. Antes&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "RwPtDwAAQBAJ",
+      "etag": "FdteJ8Fpi+M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/RwPtDwAAQBAJ",
+      "volumeInfo": {
+        "title": "A tensão superficial do tempo",
+        "authors": [
+          "Cristovão Tezza"
+        ],
+        "publisher": "Todavia",
+        "publishedDate": "2020-07-06",
+        "description": "O novo e urgente romance de um dos maiores escritores contemporâneos brasileiros. -- Cândido é especialista em piratear filmes na internet. Conhece os formatos dos arquivos, os fóruns onde encontrá-los e os grupos amadores que os legendam. Só de bater o olho, já sabe se é uma cópia mal gravada num cinema ou um tesouro em alta resolução. Sua coleção de milhares de filmes é meticulosamente organizada, num sistema infalível de pastas e HDs e nomes. A ocupação de pirateiro, no entanto, é quase acidental, e os filmes servem para alimentar sua mãe, com quem o químico de quase quarenta anos mora desde que se separou. É para a mãe que ele entrega os pen drives com dramas asiáticos, comédias francesas, mistérios, romances. E é com ele que a mãe comenta cada um dos filmes no apartamento que dividem em Curitiba. A atividade oficial de Cândido é dar aulas de química em um cursinho, onde ele tem uma participação societária. Curitiba ainda vive sob os efeitos das operações policiais e do judiciário que colocaram a cidade no centro da crise política que assola o país, efeitos que Cândido sente no seu dia a dia. É a professora bolsonarista com quem toma café num intervalo entre as aulas, são as constantes discussões que dividem amigos, famílias e colegas de trabalho. É o procurador federal, enfiado até o pescoço nas investigações, e a mulher dele, Antônia, com quem Cândido tem um caso. Sentado em um banco de parque, sem dar notícias há dias, Cândido vê todas essas pontas se encontrarem e se desenrolarem: o fim amargo do antigo casamento, as pretensões profissionais esmagadas, o novo afeto negado, a vida que se dissolve num caldo de guerra política e social. Em A tensão superficial do tempo, Cristovão Tezza — no auge de sua forma como ficcionista — usa o momento recente do país para investigar os pontos de contato entre público e privado, entre política e intimidade, entre desejo e solidão.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556920498"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556920495"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 268,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=RwPtDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=RwPtDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=RwPtDwAAQBAJ&pg=PT257&dq=intitle:A+tirania+do+amor+inauthor:Cristov%C3%A3o+Tezza&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=RwPtDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=RwPtDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=RwPtDwAAQBAJ&rdid=book-RwPtDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_tens%C3%A3o_superficial_do_tempo-sample-epub.acsm?id=RwPtDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_tens%C3%A3o_superficial_do_tempo-sample-pdf.acsm?id=RwPtDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=RwPtDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Cristovão \u003cb\u003eTezza\u003c/b\u003e. A \u003cb\u003etirania do amor\u003c/b\u003e Através da crise pessoal e profssional de um economista, Cristovão. A \u003cb\u003eTIRANIA DO AMOR\u003c/b\u003e CRISTOVÃO \u003cb\u003eTEZZA Tezza\u003c/b\u003e , Cristovão 9788593828690 176 poginas Compre agora e leia."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "RwPtDwAAQBAJ",
+      "etag": "oWdnE09CxgY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/RwPtDwAAQBAJ",
+      "volumeInfo": {
+        "title": "A tensão superficial do tempo",
+        "authors": [
+          "Cristovão Tezza"
+        ],
+        "publisher": "Todavia",
+        "publishedDate": "2020-07-06",
+        "description": "O novo e urgente romance de um dos maiores escritores contemporâneos brasileiros. -- Cândido é especialista em piratear filmes na internet. Conhece os formatos dos arquivos, os fóruns onde encontrá-los e os grupos amadores que os legendam. Só de bater o olho, já sabe se é uma cópia mal gravada num cinema ou um tesouro em alta resolução. Sua coleção de milhares de filmes é meticulosamente organizada, num sistema infalível de pastas e HDs e nomes. A ocupação de pirateiro, no entanto, é quase acidental, e os filmes servem para alimentar sua mãe, com quem o químico de quase quarenta anos mora desde que se separou. É para a mãe que ele entrega os pen drives com dramas asiáticos, comédias francesas, mistérios, romances. E é com ele que a mãe comenta cada um dos filmes no apartamento que dividem em Curitiba. A atividade oficial de Cândido é dar aulas de química em um cursinho, onde ele tem uma participação societária. Curitiba ainda vive sob os efeitos das operações policiais e do judiciário que colocaram a cidade no centro da crise política que assola o país, efeitos que Cândido sente no seu dia a dia. É a professora bolsonarista com quem toma café num intervalo entre as aulas, são as constantes discussões que dividem amigos, famílias e colegas de trabalho. É o procurador federal, enfiado até o pescoço nas investigações, e a mulher dele, Antônia, com quem Cândido tem um caso. Sentado em um banco de parque, sem dar notícias há dias, Cândido vê todas essas pontas se encontrarem e se desenrolarem: o fim amargo do antigo casamento, as pretensões profissionais esmagadas, o novo afeto negado, a vida que se dissolve num caldo de guerra política e social. Em A tensão superficial do tempo, Cristovão Tezza — no auge de sua forma como ficcionista — usa o momento recente do país para investigar os pontos de contato entre público e privado, entre política e intimidade, entre desejo e solidão.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556920498"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6556920495"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 268,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=RwPtDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=RwPtDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=RwPtDwAAQBAJ&printsec=frontcover&dq=intitle:A+tirania+do+amor+inauthor:Cristov%C3%A3o+Tezza&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=RwPtDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=RwPtDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=RwPtDwAAQBAJ&rdid=book-RwPtDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_tens%C3%A3o_superficial_do_tempo-sample-epub.acsm?id=RwPtDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_tens%C3%A3o_superficial_do_tempo-sample-pdf.acsm?id=RwPtDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=RwPtDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em A tensão superficial do tempo, Cristovão Tezza — no auge de sua forma como ficcionista — usa o momento recente do país para investigar os pontos de contato entre público e privado, entre política e intimidade, entre desejo e ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "eCj0RwYn0z8C",
+      "etag": "fyOLCSvsZG8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/eCj0RwYn0z8C",
+      "volumeInfo": {
+        "title": "Um erro emocional",
+        "authors": [
+          "Cristovão Tezza"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2013-06-28",
+        "description": "Cristóvão Tezza apresenta aos leitores Um erro emocional. Nele Tezza narra uma belíssima história de amor entre um homem e uma mulher. A trama se passa em uma única noite, em que os dois, tateando pela falta de intimidade, criam uma intensa relação por meio de reflexões e poucos diálogos. Um livro delicado e original, no qual os personagens devassam suas almas inspirados pelo amor. Paulo e Beatriz. Um escritor e sua leitora. Tudo começa com uma declaração, uma frase truncada que diz: \"cometi um erro emocional\". O diálogo travado a partir dessa confissão insinua, mais do que de fato revela, um mergulho pelas lembranças – sejam as frágeis situações familiares, sejam os fracassados relacionamentos amorosos – que habitam a mente dos personagens. Nas poucas palavras trocadas entre cálices de vinho e goles de chá, sente-se a presença do não dito e daquilo que ficou por dizer. Aos 42 anos mal vividos, o escritor sonha ter encontrado enfim uma mulher disposta a conduzi-lo. E Beatriz, uma desconhecida, agora tem diante de si o próprio autor que aprendera a amar pelos livros, num misto de admiração, idealização e, sobretudo, falta de intimidade. Por meio da dicção precisa e arrebatadora de Tezza, somos convidados a assistir à conversa dos personagens de um ponto de vista privilegiado. Movidos pelo desejo, mas paralisados diante do medo, Paulo e Beatriz se tornam cúmplices. Nos intervalos de silêncio, a esgrima dos sentimentos tateia em busca da palavra que redime: \"O amor é um sentimento necessariamente povoado de sombras. Ou será a paixão que é sombria?\"",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501404077"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501404071"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 200,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.10.11.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=eCj0RwYn0z8C&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=eCj0RwYn0z8C&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=eCj0RwYn0z8C&dq=intitle:A+tirania+do+amor+inauthor:Cristov%C3%A3o+Tezza&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=eCj0RwYn0z8C&dq=intitle:A+tirania+do+amor+inauthor:Cristov%C3%A3o+Tezza&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Um_erro_emocional.html?hl=&id=eCj0RwYn0z8C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=eCj0RwYn0z8C&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Cristóvão Tezza apresenta aos leitores Um erro emocional. Nele Tezza narra uma belíssima história de amor entre um homem e uma mulher."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8RjtAwAAQBAJ",
+      "etag": "TxFlj0wGKMQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8RjtAwAAQBAJ",
+      "volumeInfo": {
+        "title": "Uma noite em Curitiba",
+        "authors": [
+          "Cristovão Tezza"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2014-06-30",
+        "description": "Quando desapareceu de Curitiba, abandonando a bem-sucedida carreira de professor universitário e um casamento aparentemente feliz, Frederico Rennon deixou como pista apenas algumas cartas escritas no computador, endereçadas à atriz Sara Donovan. As primeiras mensagens são quase protocolares, e aos poucos as trocas vão ganhando novos contornos, à medida que o professor e a atriz se envolvem em uma paixão improvável. Porém, a progressiva derrocada da face virtuosa do professor é comentada, contestada e ridicularizada por seu filho, que, após o sumiço definitivo do pai, decide transformar o caso em um livro. Cristovão Tezza enreda o leito no embate entre essas duas versões conflitantes. Em que relato confiar, nas cartas do respeitável professor que tem a vida virada pelo avesso após se apaixonar, ou na narrativa do filho, ovelha negra da família?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501050793"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501050792"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 220,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.25.24.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=8RjtAwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=8RjtAwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=8RjtAwAAQBAJ&printsec=frontcover&dq=intitle:A+tirania+do+amor+inauthor:Cristov%C3%A3o+Tezza&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=8RjtAwAAQBAJ&dq=intitle:A+tirania+do+amor+inauthor:Cristov%C3%A3o+Tezza&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Uma_noite_em_Curitiba.html?hl=&id=8RjtAwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Uma_noite_em_Curitiba-sample-epub.acsm?id=8RjtAwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Uma_noite_em_Curitiba-sample-pdf.acsm?id=8RjtAwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8RjtAwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Cristovão Tezza enreda o leito no embate entre essas duas versões conflitantes."
+      }
+    }
+  ]
+}

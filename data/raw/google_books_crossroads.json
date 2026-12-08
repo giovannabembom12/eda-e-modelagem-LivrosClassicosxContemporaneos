@@ -1,0 +1,64 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "1zaRpwAACAAJ",
+      "etag": "bc+OrwBFPy0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1zaRpwAACAAJ",
+      "volumeInfo": {
+        "title": "Crossroads",
+        "authors": [
+          "Furio Lonza"
+        ],
+        "publishedDate": "2011-01-01",
+        "description": "'Crossroads' joga com as pautas do jornalismo gonzo e da autoficção. Com pinceladas autobiográficas, a narrativa acompanha quarenta anos da vida de um escritor e seus desencontros afetivos e profissionais, da áurea década de 60 até o pós-tudo dos anos 2000. Como o mestre do blues Robert Johnson, o protagonista teria vendido a alma ao diabo em alguma encruzilhada do passado, mas agora, decididamente, não se lembra o que deu em troca nessa transação.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8573264780"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788573264784"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 287,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=1zaRpwAACAAJ&dq=intitle:Crossroads+inauthor:furio+lonza&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=1zaRpwAACAAJ&dq=intitle:Crossroads+inauthor:furio+lonza&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Crossroads.html?hl=&id=1zaRpwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1zaRpwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

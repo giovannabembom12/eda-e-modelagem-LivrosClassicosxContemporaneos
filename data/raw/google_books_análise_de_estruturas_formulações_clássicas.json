@@ -1,0 +1,366 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 6,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "ZQrMIb0Q9gYC",
+      "etag": "wDJDZmaRrKk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZQrMIb0Q9gYC",
+      "volumeInfo": {
+        "title": "Método de Elementos Finitos em Análise de Estruturas Vol. 48",
+        "authors": [
+          "Humberto Lima Soriano"
+        ],
+        "publisher": "EdUSP",
+        "publishedDate": "2003",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8531407303"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788531407307"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 620,
+        "printType": "BOOK",
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.9.9.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ZQrMIb0Q9gYC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ZQrMIb0Q9gYC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ZQrMIb0Q9gYC&pg=PA281&dq=intitle:An%C3%A1lise+de+Estruturas:+Formula%C3%A7%C3%B5es+Cl%C3%A1ssicas+inauthor:Soriano,+Humberto+Lima&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ZQrMIb0Q9gYC&dq=intitle:An%C3%A1lise+de+Estruturas:+Formula%C3%A7%C3%B5es+Cl%C3%A1ssicas+inauthor:Soriano,+Humberto+Lima&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/M%C3%A9todo_de_Elementos_Finitos_em_An%C3%A1lise.html?hl=&id=ZQrMIb0Q9gYC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/M%C3%A9todo_de_Elementos_Finitos_em_An%C3%A1lise-sample-pdf.acsm?id=ZQrMIb0Q9gYC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZQrMIb0Q9gYC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "\u003cb\u003eHumberto Lima\u003c/b\u003e Soriano. Em análise de um único elemento bilinear não distorcido , com integração reduzida seletiva ... \u003cb\u003eformulação clássica\u003c/b\u003e de Mindlin foram apresentados por Pugh e co - autores ( 1978 ) . Na interpolação da solução&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "c9TWAAAACAAJ",
+      "etag": "zAUFBx8pasM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/c9TWAAAACAAJ",
+      "volumeInfo": {
+        "title": "Análise de estruturas",
+        "subtitle": "método das forças e método dos deslocamentos",
+        "authors": [
+          "Humberto Lima Soriano",
+          "Silvio de Souza Lima"
+        ],
+        "publishedDate": "2004",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8573933186"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788573933185"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=c9TWAAAACAAJ&dq=intitle:An%C3%A1lise+de+Estruturas:+Formula%C3%A7%C3%B5es+Cl%C3%A1ssicas+inauthor:Soriano,+Humberto+Lima&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=c9TWAAAACAAJ&dq=intitle:An%C3%A1lise+de+Estruturas:+Formula%C3%A7%C3%B5es+Cl%C3%A1ssicas+inauthor:Soriano,+Humberto+Lima&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/An%C3%A1lise_de_estruturas.html?hl=&id=c9TWAAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=c9TWAAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "46coLgEACAAJ",
+      "etag": "xr+IKrIvchM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/46coLgEACAAJ",
+      "volumeInfo": {
+        "title": "Análise de estruturas",
+        "subtitle": "formulação matricial e implementação computacional",
+        "authors": [
+          "Humberto Lima Soriano"
+        ],
+        "publishedDate": "2005",
+        "description": "'Neste volume da série 'Análise de Estruturas' é apresentada a formulação matricial da análise de estruturas formadas por elementos lineares, escrita pelo especialista em teoria dos elementos finitos Humberto Lima Soriano. Essas estruturas podem constituir vigas contínuas, grelhas, treliças, quadros planos, quadros espaciais, arcos planos e espaciais etc. Neste livro são apresentas formulações para estruturas com elementos de eixos retos e curvos. A análise matricial de estruturas formadas por peças lineares deveria ser matéria obrigatória em todos os cursos de engenharia civil, aeronáutica, naval, mecânica e petrolífera, pois representa o passo inicial para o estudo da teoria dos elementos finitos que está sendo empregada de forma maciça nestas engenharias, incluindo na hidráulica, na meteorologia, na engenharia do meio ambiente em estudos de dispersão de poluentes etc. A obra é orientada ao ensino de técnicas efetivamente usadas em programas comerciais de análise de estruturas, apresentando o estudo inicial de um dos campos mais férteis da engenharia moderna a dos elementos finitos. Pode ser usado tanto em cursos de graduação como de pós-graduação.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8573934522"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788573934526"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 346,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=46coLgEACAAJ&dq=intitle:An%C3%A1lise+de+Estruturas:+Formula%C3%A7%C3%B5es+Cl%C3%A1ssicas+inauthor:Soriano,+Humberto+Lima&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=46coLgEACAAJ&dq=intitle:An%C3%A1lise+de+Estruturas:+Formula%C3%A7%C3%B5es+Cl%C3%A1ssicas+inauthor:Soriano,+Humberto+Lima&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/An%C3%A1lise_de_estruturas.html?hl=&id=46coLgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=46coLgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "waUEQgAACAAJ",
+      "etag": "5K6+++7vpt0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/waUEQgAACAAJ",
+      "volumeInfo": {
+        "title": "Elementos finitos",
+        "subtitle": "formulação e aplicação na estática e dinâmica das estruturas",
+        "authors": [
+          "Humberto Lima Soriano"
+        ],
+        "publishedDate": "2009",
+        "description": "Este livro visa dar condições ao leitor de compreender o Método dos Elementos Finitos. São apresentados os seus fundamentos e formulações em análise estática e dinâmica de estruturas, assim como são relatados os desenvolvimentos dos elementos básicos, e fornecidas informações de como utilizá-los.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8573938803"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788573938807"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 411,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=waUEQgAACAAJ&dq=intitle:An%C3%A1lise+de+Estruturas:+Formula%C3%A7%C3%B5es+Cl%C3%A1ssicas+inauthor:Soriano,+Humberto+Lima&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=waUEQgAACAAJ&dq=intitle:An%C3%A1lise+de+Estruturas:+Formula%C3%A7%C3%B5es+Cl%C3%A1ssicas+inauthor:Soriano,+Humberto+Lima&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Elementos_finitos.html?hl=&id=waUEQgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=waUEQgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "yW4RQgAACAAJ",
+      "etag": "u3wSRi7w2mo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/yW4RQgAACAAJ",
+      "volumeInfo": {
+        "title": "Estática das estruturas",
+        "authors": [
+          "Humberto Lima Soriano"
+        ],
+        "publishedDate": "2007",
+        "description": "'Estática das estruturas' é uma abordagem que busca preparar o leitor para o cálculo das reações de apoio e dos esforços seccionais nas estruturas isostáticas. Começa com uma introdução à mecânica dos corpos rígidos, para em seguida analisar os modelos de vigas, pórticos, grelhas e treliças, além de estudar o comportamento dos cabos suspensos e o efeito das cargas móveis em estruturas de transposição. Apresenta os fundamentos, hipóteses, métodos e processos de análise, mostra diversos exemplos reais de estruturas, ressalta os aspectos físicos dos modelos em análise, desenvolve muitos exemplos numéricos e propõe um grande número de exercícios e de questões para reflexão. Utiliza o Sistema Internacional de Unidades e dá ênfase a aplicações numéricas simples que requeiram interpretação do fenômeno físico em estudo, entendimento e raciocínio do porquê do método ou processo de análise em questão. Sumário - Capítulo 1 - Fundamentos; Capítulo 2 - Noções preliminares de estruturas em barras; Capítulo 3 - Vigas; Capítulo 4 - Pórticos; Capítulo 5 - Grelhas; Capítulo 6 - Treliças; Capítulo 7 - Fios e cabos; Capítulo 8 - Cargas móveis.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8573935960"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788573935967"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 388,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=yW4RQgAACAAJ&dq=intitle:An%C3%A1lise+de+Estruturas:+Formula%C3%A7%C3%B5es+Cl%C3%A1ssicas+inauthor:Soriano,+Humberto+Lima&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=yW4RQgAACAAJ&dq=intitle:An%C3%A1lise+de+Estruturas:+Formula%C3%A7%C3%B5es+Cl%C3%A1ssicas+inauthor:Soriano,+Humberto+Lima&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Est%C3%A1tica_das_estruturas.html?hl=&id=yW4RQgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=yW4RQgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "0P0MHAAACAAJ",
+      "etag": "DBUTYIuIm7s",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0P0MHAAACAAJ",
+      "volumeInfo": {
+        "title": "Análise incremental construtiva de edificações",
+        "authors": [
+          "Moacir Kripka",
+          "Humberto Lima Soriano"
+        ],
+        "publishedDate": "1990",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:46753576"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 135,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=0P0MHAAACAAJ&dq=intitle:An%C3%A1lise+de+Estruturas:+Formula%C3%A7%C3%B5es+Cl%C3%A1ssicas+inauthor:Soriano,+Humberto+Lima&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=0P0MHAAACAAJ&dq=intitle:An%C3%A1lise+de+Estruturas:+Formula%C3%A7%C3%B5es+Cl%C3%A1ssicas+inauthor:Soriano,+Humberto+Lima&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/An%C3%A1lise_incremental_construtiva_de_edif.html?hl=&id=0P0MHAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0P0MHAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "JnR_HFUflhUC",
+      "etag": "nYeuAum2yjI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/JnR_HFUflhUC",
+      "volumeInfo": {
+        "title": "60 anos depois",
+        "authors": [
+          "Fredrik Colting"
+        ],
+        "publisher": "Verus Editora",
+        "publishedDate": "2011-06-15",
+        "description": "60 anos depois é a impressionante continuação de O apanhador no campo de centeio, um dos maiores clássicos da literatura contemporânea. Fredrik Colting mescla aqui criador e criatura, em uma experimentação literária que põe J. D. Salinger e seu mais famoso personagem, Holden Caulfield, contracenando juntos. Em um dia aparentemente normal, o sr. C. acorda em um lar de idosos e sente a compulsão irresistível de fugir. Assim ele embarca em uma jornada curiosa pelas ruas de Nova York – e pelas memórias comoventes de sua vida. Impotente para resistir aos novos e estranhos impulsos que o invadem, ele se vê em meio a aventuras bizarras. É a senilidade chegando, ou alguma força superior que controla o caos? Enredada nessa trama absolutamente inusitada está a consciência de seu criador, que, ao tentar compreender sua criação, luta ferozmente para acompanhar o sr. C. e controlar seus passos. Sessenta anos após sua estreia como o icônico anti-herói americano, Holden Caulfield é tragado de volta para as páginas da ficção sem ter a menor ideia do motivo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788576861102"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8576861100"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 232,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.28.29.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=JnR_HFUflhUC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=JnR_HFUflhUC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=JnR_HFUflhUC&pg=PP1&dq=intitle:60+anos+depois:+do+outro+lado+do+campo+de+centeio+inauthor:Fredrik+Colting&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=JnR_HFUflhUC&dq=intitle:60+anos+depois:+do+outro+lado+do+campo+de+centeio+inauthor:Fredrik+Colting&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/60_anos_depois.html?hl=&id=JnR_HFUflhUC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/60_anos_depois-sample-epub.acsm?id=JnR_HFUflhUC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/60_anos_depois-sample-pdf.acsm?id=JnR_HFUflhUC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=JnR_HFUflhUC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Fredrik \u003cb\u003eColting\u003c/b\u003e. 60 \u003cb\u003eanos depois Do outro lado do campo de centeio\u003c/b\u003e Fredrik \u003cb\u003eColting\u003c/b\u003e VERUS Continuação não autorizada de O APANHADOR NO \u003cb\u003eCAMPO DE CENTEIO\u003c/b\u003e Fredrik \u003cb\u003eColting\u003c/b\u003e 60 \u003cb\u003eanos depois Do outro lado do\u003c/b\u003e campo. Front Cover."
+      }
+    }
+  ]
+}

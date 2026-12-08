@@ -1,0 +1,80 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "05n6DwAAQBAJ",
+      "etag": "xHq5EUEGSlM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/05n6DwAAQBAJ",
+      "volumeInfo": {
+        "title": "Inferno astral",
+        "subtitle": "Os signos estão de deboche comigo!",
+        "authors": [
+          "Vítor diCastro"
+        ],
+        "publisher": "Planeta Estratégia",
+        "publishedDate": "2020-09-14",
+        "description": "Lucas é ariano. Bom, isso já diz muita coisa, né? Mas vamos lá, um pouco mais de informação. Lucas é apresentador de um programa de TV de muito sucesso. Nele, recebe convidados e adora falar de assuntos polêmicos. O público enlouquece quando ele começa a debochar dos entrevistados (que nem sempre ficam muito felizes com isso...). Em um dos programas, Lucas resolve debochar de uma astróloga, Dandara. Acontece que ela não é uma astróloga comum e, como punição, joga uma maldição no apresentador: pelos próximos doze dias, daquele até o dia do aniversário de Lucas, ele despertará com as piores características de cada um dos signos. Se não conseguir se tornar uma pessoa empática até lá, o ciclo da maldição se repetirá para sempre. Como se não bastasse, Lucas é um cara superconsumista e agora tem uma dívida milionária pra pagar a um agiota misterioso. O prazo máximo para o pagamento, adivinhem: dali a doze dias.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555351675"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555351675"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 214,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.8.9.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=05n6DwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=05n6DwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=05n6DwAAQBAJ&dq=intitle:Inferno+astral+inauthor:V%C3%ADtor+Dicastro&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=05n6DwAAQBAJ&dq=intitle:Inferno+astral+inauthor:V%C3%ADtor+Dicastro&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Inferno_astral.html?hl=&id=05n6DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=05n6DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Lucas é ariano."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1644 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "kOUzYzwJJ9gC",
+      "etag": "rLhpWVk9PrU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kOUzYzwJJ9gC",
+      "volumeInfo": {
+        "title": "Em busca de sentido",
+        "subtitle": "um psicólogo no campo de concentração",
+        "authors": [
+          "Viktor E. Frankl"
+        ],
+        "publisher": "Editora Sinodal",
+        "publishedDate": "2013",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8523308865"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788523308865"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 196,
+        "printType": "BOOK",
+        "averageRating": 4.5,
+        "ratingsCount": 3,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "3.4.5.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=kOUzYzwJJ9gC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=kOUzYzwJJ9gC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=kOUzYzwJJ9gC&pg=PA70&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=kOUzYzwJJ9gC&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Em_busca_de_sentido.html?hl=&id=kOUzYzwJJ9gC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Em_busca_de_sentido-sample-pdf.acsm?id=kOUzYzwJJ9gC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kOUzYzwJJ9gC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "um psicólogo no campo de concentração Viktor E. \u003cb\u003eFrankl\u003c/b\u003e. concentração e não resistir a essa sugestão com um im- pulso último do sentimento de valor próprio acaba per- dendo a sensação de ser ainda um sujeito , ou sequer um ente espiritual&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "QnaFEQAAQBAJ",
+      "etag": "X9tLbGUBuPw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/QnaFEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Em busca de sentido",
+        "authors": [
+          "Viktor E. Frankl"
+        ],
+        "publisher": "Auster",
+        "publishedDate": "2025-09-03",
+        "description": "Em nova tradução, esta edição para jovens leitores traz na íntegra o relato biográfico de Viktor Frankl sobre o Holocausto, seguido de um resumo dos principais conceitos da logoterapia, dois discursos inéditos e uma carta do autor, além de um glossário e uma cronologia da vida de Frankl e do Holocausto. Conta ainda com prefácios de Victor Sales Pinheiro e John Boyne e um epílogo de William J. Winslade. Os materiais suplementares dão ainda mais vida à inesquecível e impactante história do autor, tanto em termos de conteúdo quanto de contexto histórico, enriquecendo assim uma obra clássica que nos ensina a viver, nos liberta do derrotismo moral e nos convoca a uma existência mais responsável.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786580136674"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6580136677"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 194,
+        "printType": "BOOK",
+        "categories": [
+          "Biography & Autobiography"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=QnaFEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=QnaFEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=QnaFEQAAQBAJ&printsec=frontcover&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=QnaFEQAAQBAJ&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Em_busca_de_sentido.html?hl=&id=QnaFEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Em_busca_de_sentido-sample-epub.acsm?id=QnaFEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Em_busca_de_sentido-sample-pdf.acsm?id=QnaFEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=QnaFEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Em nova tradução, esta edição para jovens leitores traz na íntegra o relato biográfico de Viktor Frankl sobre o Holocausto, seguido de um resumo dos principais conceitos da logoterapia, dois discursos inéditos e uma carta do autor, ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "LIkf_cT3KxMC",
+      "etag": "4yrRa+7DXDA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/LIkf_cT3KxMC",
+      "volumeInfo": {
+        "title": "O Homem em busca de un sentido",
+        "subtitle": "Man's search for meaning",
+        "authors": [
+          "Viktor Emil Frankl"
+        ],
+        "publisher": "Leya",
+        "publishedDate": "2012",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789892319919"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9892319915"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 160,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=LIkf_cT3KxMC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=LIkf_cT3KxMC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=LIkf_cT3KxMC&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=LIkf_cT3KxMC&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/O_Homem_em_busca_de_un_sentido.html?hl=&id=LIkf_cT3KxMC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=LIkf_cT3KxMC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "kOUzYzwJJ9gC",
+      "etag": "E4yR8TDhucg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kOUzYzwJJ9gC",
+      "volumeInfo": {
+        "title": "Em busca de sentido",
+        "subtitle": "um psicólogo no campo de concentração",
+        "authors": [
+          "Viktor E. Frankl"
+        ],
+        "publisher": "Editora Sinodal",
+        "publishedDate": "2013",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8523308865"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788523308865"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 196,
+        "printType": "BOOK",
+        "averageRating": 4.5,
+        "ratingsCount": 3,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "3.4.5.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=kOUzYzwJJ9gC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=kOUzYzwJJ9gC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=kOUzYzwJJ9gC&printsec=frontcover&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=kOUzYzwJJ9gC&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Em_busca_de_sentido.html?hl=&id=kOUzYzwJJ9gC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Em_busca_de_sentido-sample-pdf.acsm?id=kOUzYzwJJ9gC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kOUzYzwJJ9gC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "bD6EcgAACAAJ",
+      "etag": "4dI8F2IFDgo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/bD6EcgAACAAJ",
+      "volumeInfo": {
+        "title": "Em busca de sentido",
+        "subtitle": "um psicólogo no campo de concentração",
+        "authors": [
+          "Viktor E. Frankl"
+        ],
+        "publishedDate": "1987",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8523300767"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788523300760"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 174,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=bD6EcgAACAAJ&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=bD6EcgAACAAJ&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Em_busca_de_sentido.html?hl=&id=bD6EcgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=bD6EcgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "duSLEQAAQBAJ",
+      "etag": "eJXuzmLGmjw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/duSLEQAAQBAJ",
+      "volumeInfo": {
+        "title": "A vontade de sentido: Conferências escolhidas sobre Logoterapia - 2a Edição",
+        "authors": [
+          "Viktor E. Frankl"
+        ],
+        "publisher": "Auster",
+        "publishedDate": "2025-09-19",
+        "description": "Na busca por sentido, a consciência orienta o homem. Em poucas palavras, ela é um órgão do sentido e pode ser definida como a faculdade de perceber formas de sentido nas situações concretas da vida. A vontade de sentido é um fato, não uma crença. A busca do homem por sentido é a motivação primária em sua vida, não uma \"racionalização secundária\" dos impulsos instintivos. Este sentido é único e específico, na medida em que pode e deve ser cumprido somente pelo próprio indivíduo, adquirindo assim uma importância que satisfará à sua vontade de sentido. Para sobrevivermos em uma sociedade da abundância, tanto de bens materiais quanto de informações, e na qual o sentimento de falta de sentido se difunde rapidamente, precisamos nos conscientizar cada vez mais para distinguir na vida as formas autênticas de sentido, cientes de que possuímos a liberdade de escolher nossa atitude. Será a firmeza nessa atitude que nos permitirá testemunhar a faculdade única do ser humano de remodelar o sofrimento em conquista. Este livro reúne conferências que Frankl proferiu entre 1946 e 1971 sobre o tema central de sua obra: o homem está, em essência, em busca de um sentido e o auxílio prestado ao homem para encontrar esse sentido é a tarefa da Logoterapia. A vontade de sentido, revisada e posfaciada pelo Dr. Ivo Studart Pereira, chega aos leitores e estudiosos da obra de Viktor Frankl após cuidadoso aperfeiçoamento da terminologia técnica (filosófica e psicológica).",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786580136681"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6580136685"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 458,
+        "printType": "BOOK",
+        "categories": [
+          "Psychology"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=duSLEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=duSLEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=duSLEQAAQBAJ&printsec=frontcover&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=duSLEQAAQBAJ&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_vontade_de_sentido_Confer%C3%AAncias_escol.html?hl=&id=duSLEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_vontade_de_sentido_Confer%C3%AAncias_escol-sample-epub.acsm?id=duSLEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_vontade_de_sentido_Confer%C3%AAncias_escol-sample-pdf.acsm?id=duSLEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=duSLEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A vontade de sentido, revisada e posfaciada pelo Dr. Ivo Studart Pereira, chega aos leitores e estudiosos da obra de Viktor Frankl após cuidadoso aperfeiçoamento da terminologia técnica (filosófica e psicológica)."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-25YEAAAQBAJ",
+      "etag": "Lg6d3w/mloU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-25YEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Sobre o sentido da vida",
+        "authors": [
+          "Viktor E. Frankl"
+        ],
+        "publisher": "Editora Vozes",
+        "publishedDate": "2022-01-26",
+        "description": "\"Os textos reproduzidos neste livro, transcrições de três das conferências ministradas por Viktor Frankl no ano de 1946, têm enorme força e incrível atualidade. Eles refletem sucintamente o conjunto das ideias desse grande médico e psicoterapeuta, difundidas, nas décadas seguintes, por meio de inúmeros artigos e livros. A profundidade com que Viktor Frankl ilumina a conditio humana nesses três textos não tem igual. É, portanto, extraordinário o mérito da [...] publicação deste volume do pensamento de Viktor Frankl para o público atual, em especial para os jovens.\" Do Prefácio de Joachim Bauer",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786557134672"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6557134671"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 121,
+        "printType": "BOOK",
+        "categories": [
+          "Psychology"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.3.2.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-25YEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-25YEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=-25YEAAAQBAJ&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=-25YEAAAQBAJ&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sobre_o_sentido_da_vida.html?hl=&id=-25YEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-25YEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Os textos reproduzidos neste livro, transcrições de três das conferências ministradas por Viktor Frankl no ano de 1946, têm enorme força e incrível atualidade."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "83ZLtwAACAAJ",
+      "etag": "/g9xDlzWH1U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/83ZLtwAACAAJ",
+      "volumeInfo": {
+        "title": "El hombre en busca de sentido",
+        "authors": [
+          "Viktor Emil Frankl"
+        ],
+        "publishedDate": "2011-06",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8425426537"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788425426537"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 48,
+        "printType": "BOOK",
+        "categories": [
+          "History"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=83ZLtwAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=83ZLtwAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=83ZLtwAACAAJ&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=83ZLtwAACAAJ&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/El_hombre_en_busca_de_sentido.html?hl=&id=83ZLtwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=83ZLtwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "El hombre en busca de sentido ha sido traducido a más de veinte idiomas y se han vendido millones de ejemplares en todo el mundo. Según la Library of Congress de Washington es uno de los diez libros de mayor influencia en Estados Unidos."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "3j9OEAAAQBAJ",
+      "etag": "6snllwjsEjo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3j9OEAAAQBAJ",
+      "volumeInfo": {
+        "title": "A vontade de sentido",
+        "subtitle": "Fundamentos e aplicações da logoterapia",
+        "authors": [
+          "Viktor Emil Frankl"
+        ],
+        "publisher": "Paulus Editora",
+        "publishedDate": "2021-11-12",
+        "description": "Este livro é o resultado de uma série de palestras que Viktor E. Frankl, um dos mais conhecidos e talentosos psiquiatras de todos os tempos, foi convidado a ministrar durante os cursos de verão da Faculdade de Teologia Perkins, em Dallas, Texas. A tarefa que lhe coube à época foi a de explicar o sistema que caracteriza a logoterapia, uma importante escola de psicoterapia. Os capítulos desta obra desenvolverão os pressupostos básicos e os princípios fundamentais subjacentes à logoterapia em duas partes: a primeira elucida seus fundamentos, ao passo que a segunda, as aplicações. Com bela introdução sobre o lugar que a logoterapia ocupa no quadro das psicoterapias, este trabalho é indispensável nas bibliotecas de educadores, terapeutas, estudantes, psicólogos e todos aqueles que manifestam interesse pelo tema.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555623635"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6555623632"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 243,
+        "printType": "BOOK",
+        "categories": [
+          "Religion"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=3j9OEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=3j9OEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=3j9OEAAAQBAJ&printsec=frontcover&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&cd=9&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=3j9OEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=3j9OEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=3j9OEAAAQBAJ&rdid=book-3j9OEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_vontade_de_sentido-sample-epub.acsm?id=3j9OEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_vontade_de_sentido-sample-pdf.acsm?id=3j9OEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3j9OEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Este livro é o resultado de uma série de palestras que Viktor E. Frankl, um dos mais conhecidos e talentosos psiquiatras de todos os tempos, foi convidado a ministrar durante os cursos de verão da Faculdade de Teologia Perkins, em Dallas ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "rbQ3EAAAQBAJ",
+      "etag": "bAOS01+0qzU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/rbQ3EAAAQBAJ",
+      "volumeInfo": {
+        "title": "A Voz Que Grita Por Um Sentido",
+        "authors": [
+          "Viktor E. Frankl"
+        ],
+        "publisher": "Lua de Papel",
+        "publishedDate": "2021-06-01",
+        "description": "Nos anos 30, com o aumento em massa de suicídios entre os jovens universitários em Viena, um jovem psiquiatra austríaco propôs uma terapia inovadora: ajudar os estudantes a encontrar um sentido para a vida. Nascia assim a Logoterapia, que o autor comprovou de forma terrível no campo de concentração de Auschwitz: os prisioneiros que sobreviviam não eram os mais fortes fisicamente, mas aqueles que vislumbravam um sentido para a existência. Viktor E. Frankl, que relataria a sua experiência no livro O Homem em Busca de um Sentido, assistiu no pós-guerra ao crescimento económico da Europa e previu que, à medida que as pessoas vissem as suas necessidades básicas satisfeitas, começariam a esquecer-se do sentido da vida, e que isso acabaria por levar a um enorme vazio existencial. Neste livro (textos de 1947 a 1977) o autor vem contrariar esse vazio reafirmando os valores humanistas que se foram perdendo. O autor procura (re)encontrar o que temos de mais humano em diferentes expressões da cultura humana. Percorre a filosofia, a moralidade, mas também temas fulcrais para a psicologia , como o sexo ou a literatura, à procura daquilo que faz de nós humanos. A Voz que Grita por um Sentido quer devolver um rosto humano à psiquiatria e evidenciar o que cada um de nós tem de único e individual. E reforça a crença do autor de que num mundo confuso, só em nós próprios encontraremos um farol e um rumo para a vida.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789892350998"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9892350995"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 148,
+        "printType": "BOOK",
+        "categories": [
+          "Self-Help"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=rbQ3EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=rbQ3EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=rbQ3EAAAQBAJ&printsec=frontcover&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&cd=10&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=rbQ3EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=rbQ3EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.74,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.39,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=rbQ3EAAAQBAJ&rdid=book-rbQ3EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11740000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9390000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Voz_Que_Grita_Por_Um_Sentido-sample-epub.acsm?id=rbQ3EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Voz_Que_Grita_Por_Um_Sentido-sample-pdf.acsm?id=rbQ3EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=rbQ3EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A Voz que Grita por um Sentido quer devolver um rosto humano à psiquiatria e evidenciar o que cada um de nós tem de único e individual."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "WPWkDwAAQBAJ",
+      "etag": "elUy1kKASRU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WPWkDwAAQBAJ",
+      "volumeInfo": {
+        "title": "A pesar de todo, decir sí a la vida",
+        "authors": [
+          "Viktor E. Frankl"
+        ],
+        "publisher": "Plataforma",
+        "publishedDate": "2016-09-01",
+        "description": "Toda la obra de Viktor E. Frankl está impregnada del profundo conocimiento del ser humano que tenía su autor, y de una visión humanista que nunca lo abandonó y que lo impelía a buscar a toda costa un sentido a la vida del individuo concreto y de la existencia humana. Así, a pesar de los años terribles marcados por su reclusión en campos de concentración nazis, sus reflexiones sobre el sufrimiento y la libertad esencial del ser humano ponen de relieve en todo momento el valor de la vida y nuestra capacidad para sobreponernos a las peores adversidades. Este libro recoge tres conferencias y un esbozo autobiográfico hasta ahora inéditos en castellano. Liberado en 1945 de su condición de prisionero judío, Frankl regresó a Viena donde se encargaría de dirigir la Policlínica Neurológica y retomaría la actividad académica. En 1946 pronunció tres conferencias que poco después verían la luz en forma de libro y donde empezaba a dejar testimonio de su dolorosa experiencia en los campos. El esbozo autobiográfico que completa este volumen constituye una aproximación valiosa a su trayectoria vital e intelectual.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788416820214"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "841682021X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 142,
+        "printType": "BOOK",
+        "categories": [
+          "Biography & Autobiography"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=WPWkDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=WPWkDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=WPWkDwAAQBAJ&printsec=frontcover&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&cd=11&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=WPWkDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=WPWkDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=WPWkDwAAQBAJ&rdid=book-WPWkDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_pesar_de_todo_decir_s%C3%AD_a_la_vida-sample-epub.acsm?id=WPWkDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_pesar_de_todo_decir_s%C3%AD_a_la_vida-sample-pdf.acsm?id=WPWkDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WPWkDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Toda la obra de Viktor E. Frankl está impregnada del profundo conocimiento del ser humano que tenía su autor, y de una visión humanista que nunca lo abandonó y que lo impelía a buscar a toda costa un sentido a la vida del individuo ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "rpvWEQAAQBAJ",
+      "etag": "AzVjMDTsz5k",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/rpvWEQAAQBAJ",
+      "volumeInfo": {
+        "title": "La presencia ignorada de Dios",
+        "subtitle": "Psicoterapia y religión",
+        "authors": [
+          "Viktor Frankl"
+        ],
+        "publisher": "Herder Editorial",
+        "publishedDate": "2026-05-11",
+        "description": "A partir del modelo de la conciencia y de la interpretación de los sueños, enriquecido con ejemplos de su práctica clínica, Frankl logra persuadir al lector, por medios empíricos, de que subyace en el hombre una religiosidad que implica «la presencia ignorada de Dios».Viktor E. Frankl, conocido mundialmente por su obra El hombre en busca de sentido y como fundador de la Logoterapia, denominada también la Tercera Escuela Vienesa de Psicoterapia, nos muestra en este libro que el hombre no sólo se halla dominado por una impulsividad inconsciente, como pretende Freud, sino que también hay en él una espiritualidad inconsciente.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788425454752"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8425454751"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 117,
+        "printType": "BOOK",
+        "categories": [
+          "Religion"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=rpvWEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=rpvWEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=rpvWEQAAQBAJ&printsec=frontcover&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&cd=12&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=rpvWEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=rpvWEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=rpvWEQAAQBAJ&rdid=book-rpvWEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=rpvWEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A partir del modelo de la conciencia y de la interpretación de los sueños, enriquecido con ejemplos de su práctica clínica, Frankl logra persuadir al lector, por medios empíricos, de que subyace en el hombre una religiosidad que ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "F-Q_xGjWBi8C",
+      "etag": "DZFQnlk1OhM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/F-Q_xGjWBi8C",
+      "volumeInfo": {
+        "title": "Man's Search for Meaning",
+        "authors": [
+          "Viktor E. Frankl"
+        ],
+        "publisher": "Beacon Press",
+        "publishedDate": "2006-06-01",
+        "description": "A book for finding purpose and strength in times of great despair, the international best-seller is still just as relevant today as when it was first published. This seminal book, which has been called “one of the outstanding contributions to psychological thought” by Carl Rogers and “one of the great books of our time” by Harold Kushner, has been translated into more than fifty languages and sold over sixteen million copies. “An enduring work of survival literature,” according to the New York Times, Viktor Frankl’s riveting account of his time in the Nazi concentration camps, and his insightful exploration of the human will to find meaning in spite of the worst adversity, has offered solace and guidance to generations of readers since it was first published in 1946. At the heart of Frankl’s theory of logotherapy (from the Greek word for “meaning”) is a conviction that the primary human drive is not pleasure, as Freud maintained, but rather the discovery and pursuit of what the individual finds meaningful. Today, as new generations face new challenges and an ever more complex and uncertain world, Frankl’s classic work continues to inspire us all to find significance in the very act of living, in spite of all obstacles. A must-read companion to this classic work, a new, never-before-published work by Frankl entitled Yes to Life: In Spite of Everything, is now available in English.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780807014271"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0807014273"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 168,
+        "printType": "BOOK",
+        "categories": [
+          "Psychology"
+        ],
+        "averageRating": 4.5,
+        "ratingsCount": 26,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=F-Q_xGjWBi8C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=F-Q_xGjWBi8C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=F-Q_xGjWBi8C&printsec=frontcover&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=F-Q_xGjWBi8C&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Man_s_Search_for_Meaning.html?hl=&id=F-Q_xGjWBi8C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Man_s_Search_for_Meaning-sample-epub.acsm?id=F-Q_xGjWBi8C&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=F-Q_xGjWBi8C&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This seminal book, which has been called “one of the outstanding contributions to psychological thought” by Carl Rogers and “one of the great books of our time” by Harold Kushner, has been translated into more than 50 languages and ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "5nygEQAAQBAJ",
+      "etag": "f06R2Har0IU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5nygEQAAQBAJ",
+      "volumeInfo": {
+        "title": "A Falta De Sentido: Um Desafio Para A Psicoterapia E A Filosofia",
+        "authors": [
+          "Viktor E. Frankl"
+        ],
+        "publisher": "Auster",
+        "publishedDate": "2021-08-11",
+        "description": "O sentimento difuso de falta de sentido é o problema característico de nossa época, o sintoma mais evidente da neurose coletiva de nosso tempo, acompanhado por uma sensação de vazio. Essa sensação de \"vazio existencial\" aumentou e literalmente se espalhou por todo o mundo. Nossa sociedade industrial busca satisfazer todas as necessidades e nossa sociedade de consumo busca criar as necessidades para satisfazê-las. No entanto, a mais humana de todas as necessidades humanas — a necessidade de ver um sentido na vida — permanece insatisfeita. As pessoas podem ter o suficiente para viver, mas, na maioria das vezes, não têm nada pelo que viver. Ainda inédito no Brasil, A falta de sentido traz uma profunda reflexão sobre a condição humana em nossos tempos. Apesar de vivermos em condições tão confortáveis, nunca negligenciamos tanto as nossas necessidades existenciais mais básicas, e nunca foi tão generalizado entre nós o sentimento de vazio existencial. Essa negligência nos impede de responder adequadamente à vida e de encontrar nela um sentido. Nesta coleção de ensaios e artigos, Viktor Frankl não se limita a explicar os fundamentos da Logoterapia e da Análise Existencial, mas também oferece orientações práticas para superar a falta de sentido em nossas vidas.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786553320697"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6553320691"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 362,
+        "printType": "BOOK",
+        "categories": [
+          "Psychology"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=5nygEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=5nygEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=5nygEQAAQBAJ&printsec=frontcover&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=5nygEQAAQBAJ&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_Falta_De_Sentido_Um_Desafio_Para_A_Psi.html?hl=&id=5nygEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Falta_De_Sentido_Um_Desafio_Para_A_Psi-sample-epub.acsm?id=5nygEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Falta_De_Sentido_Um_Desafio_Para_A_Psi-sample-pdf.acsm?id=5nygEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5nygEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Nesta coleção de ensaios e artigos, Viktor Frankl não se limita a explicar os fundamentos da Logoterapia e da Análise Existencial, mas também oferece orientações práticas para superar a falta de sentido em nossas vidas."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "eAOIDwAAQBAJ",
+      "etag": "aPn5MzHs7tY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/eAOIDwAAQBAJ",
+      "volumeInfo": {
+        "title": "El hombre en busca de sentido",
+        "authors": [
+          "Viktor Frankl"
+        ],
+        "publisher": "Herder Editorial",
+        "publishedDate": "2015-12-16",
+        "description": "*Nueva traducción* \" El hombre en busca de sentido\" es el estremecedor relato en el que Viktor Frankl nos narra su experiencia en los campos de concentración. Durante todos esos años de sufrimiento, sintió en su propio ser lo que significaba una existencia desnuda, absolutamente desprovista de todo, salvo de la existencia misma. Él, que todo lo había perdido, que padeció hambre, frío y brutalidades, que tantas veces estuvo a punto de ser ejecutado, pudo reconocer que, pese a todo, la vida es digna de ser vivida y que la libertad interior y la dignidad humana son indestructibles. En su condición de psiquiatra y prisionero, Frankl reflexiona con palabras de sorprendente esperanza sobre la capacidad humana de trascender las dificultades y descubrir una verdad profunda que nos orienta y da sentido a nuestras vidas. La logoterapia, método psicoterapéutico creado por el propio Frankl, se centra precisamente en el sentido de la existencia y en la búsqueda de ese sentido por parte del hombre, que asume la responsabilidad ante sí mismo, ante los demás y ante la vida. ¿Qué espera la vida de nosotros? El hombre en busca de sentido es mucho más que el testimonio de un psiquiatra sobre los hechos y los acontecimientos vividos en un campo de concentración, es una lección existencial. Traducido a medio centenar de idiomas, se han vendido millones de ejemplares en todo el mundo. Según la Library of Congress de Washington, es uno de los diez libros de mayor influencia en Estados Unidos.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788425432033"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8425432030"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 125,
+        "printType": "BOOK",
+        "categories": [
+          "Psychology"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.9.9.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=eAOIDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=eAOIDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=eAOIDwAAQBAJ&printsec=frontcover&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&cd=15&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=eAOIDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=eAOIDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=eAOIDwAAQBAJ&rdid=book-eAOIDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=eAOIDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "*Nueva traducción* &quot; El hombre en busca de sentido&quot; es el estremecedor relato en el que Viktor Frankl nos narra su experiencia en los campos de concentración."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Ob1yZJGUfmoC",
+      "etag": "oz0uz2+gdlc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Ob1yZJGUfmoC",
+      "volumeInfo": {
+        "title": "El hombre en busca del sentido último",
+        "subtitle": "El análisis existencial y la conciencia espiritual del ser humano",
+        "authors": [
+          "Viktor E. Frankl"
+        ],
+        "publisher": "Grupo Planeta Spain",
+        "publishedDate": "2011-07-05",
+        "description": "Poniendo de manifiesto nuestro deseo inconsciente de descubrirle un sentido definitivo a la vida, tanto si este deriva de una fuente espiritual como si proviene de otro tipo de inspiración o influencia, el doctor Frankl aborda un tema de especial relevancia en un momento en el que la sensación de que nuestra vida carece de un significado auténtico ha penetrado considerablemente en los cimientos de la sociedad contemporánea. Aunque la cultura actual parezca definitivamente sumida en la vulnerabilidad y la desesperación, el doctor Frankl demuestra de una forma brillante que el ser humano aún puede encontrar un sentido cierto a su vida cotidiana. Al tratar del «deseo de significado» como fuerza central motivadora y presentar evidencias específicas de que la vida puede hablarnos de su propio sentido en cualquier momento o situación, Frankl afirma que incluso aquellas personas que deben soportar sobre sus hombros la carga de la culpabilidad o que deben hacer frente a un sufrimiento inevitable disponen, en principio, de oportunidades para convertir sus súplicas en logros o, dicho de otro modo, su tragedia personal en un triunfo de la humanidad.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788449325984"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8449325986"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 254,
+        "printType": "BOOK",
+        "categories": [
+          "Social Science"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.24.22.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Ob1yZJGUfmoC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Ob1yZJGUfmoC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=Ob1yZJGUfmoC&printsec=frontcover&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&cd=16&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Ob1yZJGUfmoC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Ob1yZJGUfmoC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Ob1yZJGUfmoC&rdid=book-Ob1yZJGUfmoC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/El_hombre_en_busca_del_sentido_%C3%BAltimo-sample-epub.acsm?id=Ob1yZJGUfmoC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/El_hombre_en_busca_del_sentido_%C3%BAltimo-sample-pdf.acsm?id=Ob1yZJGUfmoC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Ob1yZJGUfmoC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Poniendo de manifiesto nuestro deseo inconsciente de descubrirle un sentido definitivo a la vida, tanto si este deriva de una fuente espiritual como si proviene de otro tipo de inspiración o influencia, el doctor Frankl aborda un tema de ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "p_wC0gEACAAJ",
+      "etag": "eJ2YLc3Oai8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/p_wC0gEACAAJ",
+      "volumeInfo": {
+        "title": "The Feeling of Meaninglessness",
+        "subtitle": "A Challenge to Psychotherapy and Philosophy",
+        "authors": [
+          "Viktor E. Frankl"
+        ],
+        "publisher": "Beacon Press",
+        "publishedDate": "2027-01-26",
+        "description": "Revealing essays by the bestselling author of Man's Search for Meaning Viktor Frankl on the pervasive feeling of meaninglessness that many experience, and insights for creating a rich and purposeful life “People may have enough to live by; but more often than not, they do not have anything to live for,” writes Viktor Frankl in this compilation of articles and essays compiled by Alexander Batthyány. Known for his bestselling book, Man’s Search for Meaning, that continues to influence and inspire, Dr. Frankl’s body of work spans generations. A groundbreaking psychotherapist who founded the school of logotherapy, his work has been translated into over 50 languages and has impacted millions globally. Now for his devoted fans comes another book that provides a roadmap to some of his earlier writings and give insight into his most renowned theories and practices. Despite having ample material comforts, Frankl believes neglecting our existential needs leads to a feeling of meaninglessness and he offers insights and guidelines to create a “will to meaning” which he postulates is the driving force of human life. Assembled by Alexander Batthyány, who has contributed an introduction and is Director of the Viktor Frankl Institute, this three-part volume offers a chronological selection of key texts and presents a comprehensive explanation of logotherapy. Part 1 begins with a deeper dive into logotherapy as a form of psychoanalysis and explains its foundational concepts. Part 2 discusses the philosophical aspects of logotherapy and existential analysis, touching on themes such as determinism and humanism, time, and what is meant by meaning. Finally, Part 3 examines special aspects of logotherapy, touching on collective neuroses, suffering, religion, and other topics.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0807025216"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780807025215"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Psychology"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=p_wC0gEACAAJ&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=p_wC0gEACAAJ&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Feeling_of_Meaninglessness.html?hl=&id=p_wC0gEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=p_wC0gEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Revealing essays by the bestselling author of Man&#39;s Search for Meaning Viktor Frankl on the pervasive feeling of meaninglessness that many experience, and insights for creating a rich and purposeful life “People may have enough to live by ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "uAKIDwAAQBAJ",
+      "etag": "scHrs9aiJuk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/uAKIDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Fundamentos y aplicaciones de la logoterapia",
+        "authors": [
+          "Viktor Frankl"
+        ],
+        "publisher": "Herder Editorial",
+        "publishedDate": "2012-08-30",
+        "description": "El presente texto surge a partir de una serie de conferencias dictadas por Viktor E. Frankl en 1966, en las que expresamente se le pidió que explicara el sistema que caracteriza a la logoterapia. El autor ubica este tipo de psicoterapia con respecto a otras escuelas, específicamente las psicoterapias existencialistas, desarrolla los fundamentos del sistema -la libertad de la voluntad, la voluntad de sentido y el sentido de la vida- así como sus diversas aplicaciones terapéuticas, y finalmente aborda la relación entre la logoterapia y la teología.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788425430596"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8425430593"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 193,
+        "printType": "BOOK",
+        "categories": [
+          "Psychology"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=uAKIDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=uAKIDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=uAKIDwAAQBAJ&printsec=frontcover&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&cd=18&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=uAKIDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=uAKIDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 10.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=uAKIDwAAQBAJ&rdid=book-uAKIDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 10990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=uAKIDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "El autor ubica este tipo de psicoterapia con respecto a otras escuelas, específicamente las psicoterapias existencialistas, desarrolla los fundamentos del sistema -la libertad de la voluntad, la voluntad de sentido y el sentido de la vida- ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "qgWIDwAAQBAJ",
+      "etag": "eHBUhyZvu4Q",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qgWIDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Llegará un día en el que serás libre",
+        "subtitle": "Cartas, textos y discursos inéditos",
+        "authors": [
+          "Viktor Frankl"
+        ],
+        "publisher": "Herder Editorial",
+        "publishedDate": "2019-02-11",
+        "description": "Viktor Frankl nos dejó una conmocionante lección existencial con su relato testimonial de supervivencia en los campos de concentración. Sin embargo, lo que le ocurrió los meses posteriores tras su liberación permaneció oculto o completamente desconocido para la mayoría de sus lectores. Con el paso de los años, y conforme aumentaba la distancia con los acontecimientos, Frankl cedió, para su examen y publicación, las notas personales y las cartas de su archivo privado con el convencimiento de que sus vivencias durante la etapa del regreso a casa podrían aportar valor y confianza a aquellos a los que la lectura de El hombre en busca de sentido había aportado ya conocimiento y consuelo. Llegará un día en el que serás libre es el fruto de ese trabajo. La presente obra es una selección de los textos y la correspondencia de Frankl al regresar a Viena después de que terminara su vida como prisionero en cuatro campos de concentración. Este libro, complemento y continuación de El Hombre en busca de sentido, revela nuevas informaciones que resultarán sorprendentes tanto para los conocedores de la biografía de Frankl como para el público que quiera saber más sobre la vida y pensamiento del fundador de la logoterapia.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788425441899"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8425441897"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 224,
+        "printType": "BOOK",
+        "categories": [
+          "Psychology"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=qgWIDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=qgWIDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=qgWIDwAAQBAJ&printsec=frontcover&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&cd=19&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=qgWIDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=qgWIDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 12.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 12.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=qgWIDwAAQBAJ&rdid=book-qgWIDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 12990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 12990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qgWIDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Viktor Frankl nos dejó una conmocionante lección existencial con su relato testimonial de supervivencia en los campos de concentración."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "lFAEAAAACAAJ",
+      "etag": "Klvb8rOt30E",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lFAEAAAACAAJ",
+      "volumeInfo": {
+        "title": "El hombre en busca del sentido último",
+        "subtitle": "el análisis existencial y la conciencia espiritual del ser humano",
+        "authors": [
+          "Viktor Emil Frankl"
+        ],
+        "publishedDate": "1999",
+        "description": "Este libro se centra en varios hallazgos cruciales del doctor Frankl que ponen de manifiesto nuestro deseo inconsciente de descubrir un sentido definitivo a la vida, tanto si deriva de una fuente espiritual como si proviene de otro tipo de inspiración o influencia. Se trata de un tema de especial relevancia, sobre todo teniendo en cuenta que la sensación de que nuestra vida carece de un significado auténtico ha penetrado considerablemente en los cimientos de la sociedad contemporánea. Como demuestran tanto el caso del adolescente que sufre ante la inseguridad y la duda como el del anciano que padece aislamiento y rechazo, lo cierto es que la cultura actual parece definitivamente sumida en la vulnerabilidad y la desesperación. A partir de ahí, el doctor Frankl demuestra de una forma brillante que el ser humano aún puede encontrar un cierto sentido a su vida cotidiana. Habla del «deseo de significado» como fuerza central motivadora y presenta evidencias específicas de que la vida puede hablarnos de su propio sentido en cualquier momento o situación. Incluso aquellas personas que deben soportar sobre sus hombros la carga de la culpabilidad, o tienen que hacer frente a un sufrimiento inevitable, disponen, en principio, de oportunidades para convertir sus súplicas en logros o, dicho de otro modo, su tragedia personal en un triunfo de la humanidad. El hombre en busca del sentido último afirma también, no obstante, que esta búsqueda de significado puede conducir igualmente a resultados indeseados, como los celos enfermizos, la fobia racista o la obsesión por la ética y la moral. Y, en este sentido, el doctor Frankl cree que sólo la tolerancia y la persistencia podrán allanarnos el camino para la consecución de una vida plena. Fundador de lo que se ha dado en llamar la tercera escuela vienesa de psicoterapia ?la logoterapia? tras el psicoanálisis de Freud y la psicología individual de Adler, Viktor Frankl es profesor de Neurología y Psiquiatría en la Facultad de Medicina de la Universidad de Viena, así como de Logoterapia en la Universidad Internacional de Estados Unidos en San Diego.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "844930704X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788449307041"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 236,
+        "printType": "BOOK",
+        "categories": [
+          "Psychology"
+        ],
+        "averageRating": 3,
+        "ratingsCount": 3,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=lFAEAAAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=lFAEAAAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=lFAEAAAACAAJ&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=lFAEAAAACAAJ&dq=intitle:Em+busca+de+sentido+inauthor:Viktor+E.+Frankl&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/El_hombre_en_busca_del_sentido_%C3%BAltimo.html?hl=&id=lFAEAAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lFAEAAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "El hombre en busca del sentido último afirma también, no obstante, que esta búsqueda de significado puede conducir igualmente a resultados indeseados, como los celos enfermizos, la fobia racista o la obsesión por la ética y la moral."
+      }
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "6nxQDwAAQBAJ",
+      "etag": "H5fjY8XIPy8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6nxQDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Claridade",
+        "authors": [
+          "Renato Moraes"
+        ],
+        "publisher": "Editora Record",
+        "publishedDate": "2018-04-02",
+        "description": "Neste romance de estreia de Renato Moraes, acompanhamos as trajetórias de Ricardo – a partir da morte prematura da noiva –, e de Catarina – na tentativa de retomar a vida depois do assassinato do pai em um assalto. Dois caminhos que se encontram como se concertados não apenas pelas mãos muito hábeis do autor, mas do próprio destino. Com leveza e suavidade, Moraes conta uma grande história, que, no ordinário de vidas simples e eventos aparentemente corriqueiros, abraça o extraordinário da existência em telas e lições que, apesar das tragédias do mundo, não são de abismos, mas de luz que inunda tudo quando enfim amanhece.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501114693"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501114693"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 538,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.7.8.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=6nxQDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=6nxQDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=6nxQDwAAQBAJ&dq=intitle:Claridade+inauthor:MORAES,+RENATO&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=6nxQDwAAQBAJ&dq=intitle:Claridade+inauthor:MORAES,+RENATO&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Claridade.html?hl=&id=6nxQDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6nxQDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Neste romance de estreia de Renato Moraes, acompanhamos as trajetórias de Ricardo – a partir da morte prematura da noiva –, e de Catarina – na tentativa de retomar a vida depois do assassinato do pai em um assalto."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "DK7otQEACAAJ",
+      "etag": "ss+/GqAlkn4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/DK7otQEACAAJ",
+      "volumeInfo": {
+        "title": "Claridade",
+        "authors": [
+          "Renato Moraes"
+        ],
+        "publishedDate": "2018-04-23",
+        "description": "Renato Moraes conta uma grande história, com leveza, suavidade e precisão cirúrgica. Neste romance de estreia de Renato Moraes, acompanhamos as trajetórias de Ricardo, a partir da morte prematura da noiva, e de Catarina, na tentativa de retomar a vida depois do assassinato do pai num assalto — dois caminhos que se encontram como se concertados não apenas pelas mãos muito hábeis do autor, mas do próprio destino. COm leveza e suavidade, Renato Moraes conta uma grande história, que, no ordinário de vidas simples e eventos aparentemente corriqueiros, abraça o extraordinário da existência em telas e lições que, apesar das tragédias do mundo, não são de abismos, mas de luz que inunda tudo quando enfim amanhece.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "850111295X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501112958"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 546,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=DK7otQEACAAJ&dq=intitle:Claridade+inauthor:MORAES,+RENATO&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=DK7otQEACAAJ&dq=intitle:Claridade+inauthor:MORAES,+RENATO&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Claridade.html?hl=&id=DK7otQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=DK7otQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

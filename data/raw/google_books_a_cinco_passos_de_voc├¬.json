@@ -1,0 +1,542 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 6,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "81ODDwAAQBAJ",
+      "etag": "/KwROFenpzs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/81ODDwAAQBAJ",
+      "volumeInfo": {
+        "title": "A cinco passos de você",
+        "authors": [
+          "Rachael Lippincott"
+        ],
+        "publisher": "Alt",
+        "publishedDate": "2019-01-16",
+        "description": "Agora uma superprodução cinematográfica estrelada por Cole Sprouse, de “Riverdale”. 21 de março nos cinemas. Stella Grant gosta de controle. Ela parece uma adolescente típica, mas em sua rotina há listas de tarefas e inúmeros remédios que deve tomar para controlar a fibrose cística, doença crônica que impede que seus pulmões funcionem como deveriam. Para conseguir um transplante, ela precisa seguir seu tratamento e eliminar qualquer chance de infecção, o que significa ficar a pelo menos seis passos de outros pacientes com a doença – sem exceção. Will Newman não dá a mínima para o novo tratamento experimental para o qual foi selecionado. Prestes a completar dezoito anos, ele mal pode esperar para finalmente se livrar das máquinas e hospitais, usando o pouco de vida que ainda lhe resta para conhecer o mundo. Stella e Will são muito diferentes. Ao mesmo tempo, sua doença não é a única coisa que os une. Eles não podem se aproximar, mas, conforme sua conexão aumenta, os seis passos entre eles passam a ser insuportáveis. E se pudessem quebrar as regras? Cinco passos são tão perigosos quanto perder um grande amor? “E se você se apaixonasse mas não pudesse tocar seu amado? A cinco passos de você estreou na lista de mais vendidos do New York Times apenas uma semana após seu lançamento.” – PUBLISHERS WEEKLY “A cinco passos de você o fará chorar e provocará um forte déjà-vu nos fãs de A culpa é das estrelas. Essa é uma história inspiradora sobre pessoas que fazem cada momento contar – e sobre o poder transcendental do amor.” – COSMOPOLITAN",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525068378"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525068373"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 267,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 6,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.6.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=81ODDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=81ODDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=81ODDwAAQBAJ&printsec=frontcover&dq=intitle:A+cinco+passos+de+voc%C3%AA+inauthor:Rachael+Lippincott&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=81ODDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=81ODDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.67,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.74,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=81ODDwAAQBAJ&rdid=book-81ODDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9670000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7740000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_cinco_passos_de_voc%C3%AA-sample-epub.acsm?id=81ODDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_cinco_passos_de_voc%C3%AA-sample-pdf.acsm?id=81ODDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=81ODDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A cinco passos de você estreou na lista de mais vendidos do New York Times apenas uma semana após seu lançamento.” – PUBLISHERS WEEKLY “A cinco passos de você o fará chorar e provocará um forte déjà-vu nos fãs de A culpa é ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "81ODDwAAQBAJ",
+      "etag": "jUvZTLYkX/s",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/81ODDwAAQBAJ",
+      "volumeInfo": {
+        "title": "A cinco passos de você",
+        "authors": [
+          "Rachael Lippincott"
+        ],
+        "publisher": "Alt",
+        "publishedDate": "2019-01-16",
+        "description": "Agora uma superprodução cinematográfica estrelada por Cole Sprouse, de “Riverdale”. 21 de março nos cinemas. Stella Grant gosta de controle. Ela parece uma adolescente típica, mas em sua rotina há listas de tarefas e inúmeros remédios que deve tomar para controlar a fibrose cística, doença crônica que impede que seus pulmões funcionem como deveriam. Para conseguir um transplante, ela precisa seguir seu tratamento e eliminar qualquer chance de infecção, o que significa ficar a pelo menos seis passos de outros pacientes com a doença – sem exceção. Will Newman não dá a mínima para o novo tratamento experimental para o qual foi selecionado. Prestes a completar dezoito anos, ele mal pode esperar para finalmente se livrar das máquinas e hospitais, usando o pouco de vida que ainda lhe resta para conhecer o mundo. Stella e Will são muito diferentes. Ao mesmo tempo, sua doença não é a única coisa que os une. Eles não podem se aproximar, mas, conforme sua conexão aumenta, os seis passos entre eles passam a ser insuportáveis. E se pudessem quebrar as regras? Cinco passos são tão perigosos quanto perder um grande amor? “E se você se apaixonasse mas não pudesse tocar seu amado? A cinco passos de você estreou na lista de mais vendidos do New York Times apenas uma semana após seu lançamento.” – PUBLISHERS WEEKLY “A cinco passos de você o fará chorar e provocará um forte déjà-vu nos fãs de A culpa é das estrelas. Essa é uma história inspiradora sobre pessoas que fazem cada momento contar – e sobre o poder transcendental do amor.” – COSMOPOLITAN",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525068378"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525068373"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 267,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 6,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.6.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=81ODDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=81ODDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=81ODDwAAQBAJ&pg=PA1&dq=intitle:A+cinco+passos+de+voc%C3%AA+inauthor:Rachael+Lippincott&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=81ODDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=81ODDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.67,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.74,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=81ODDwAAQBAJ&rdid=book-81ODDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9670000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7740000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_cinco_passos_de_voc%C3%AA-sample-epub.acsm?id=81ODDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_cinco_passos_de_voc%C3%AA-sample-pdf.acsm?id=81ODDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=81ODDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Rachael \u003cb\u003eLippincott\u003c/b\u003e. O LIVRO DO FILME ESTRELADO POR HALEY LU RICHARDSON E COLE SPROUSE A \u003cb\u003eCINCO PASSOS DE VOCÊ\u003c/b\u003e Rachael \u003cb\u003eLippincott\u003c/b\u003e , com Mikki Daughtry e Tobias laconis Five Feet Apart É possível amar alguém que \u003cb\u003evocê\u003c/b\u003e nunca poderá tocar&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "sB8vwQEACAAJ",
+      "etag": "tRp0FlMtW3g",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/sB8vwQEACAAJ",
+      "volumeInfo": {
+        "title": "A Cinco Passos De Você",
+        "authors": [
+          "Rachael Lippincott",
+          "Amanda Moura"
+        ],
+        "publishedDate": "2019-02-25",
+        "description": "Stella Grant gosta de estar no controle. Ela parece ser uma adolescente típica, mas em sua rotina há listas de tarefas e inúmeros remédios que ela deve tomar para controlar a fibrose cística, uma doença crônica que impede que seus pulmões funcionem como deveriam. Suas prioridades são manter seus pais felizes e conseguir um transplante – e uma coisa não existe sem a outra. Mas para ganhar pulmões novos, Stella precisa seguir seu tratamento à risca e eliminar qualquer chance de infecção, o que significa que ela não pode ficar a menos que dois metros de distância – ou seis passos – de outros pacientes com a doença. O primeiro item é fácil para ela, mas o segundo pode se provar mais difícil do que ela esperava. O único controle que Will Newman deseja é o de sua própria vida. Ele não dá a mínima para o novo tratamento experimental para o qual foi selecionado e não aguenta mais a pressão de sua mãe para que melhore. Prestes a completar dezoito anos, ele mal pode esperar para finalmente se livrar das máquinas e hospitais, usando o pouco de vida que ainda lhe resta para conhecer o mundo. Stella e Will são muito diferentes. Ao mesmo tempo, a doença que os une não é a única coisa que têm em comum. Eles têm que ficar a seis passos um do outro, mas, conforme a conexão entre os dois aumenta, a vontade de burlar a distância física parece insuportável. Um grande amor vale um passo roubado?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8525067423"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525067425"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 288,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=sB8vwQEACAAJ&dq=intitle:A+cinco+passos+de+voc%C3%AA+inauthor:Rachael+Lippincott&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=sB8vwQEACAAJ&dq=intitle:A+cinco+passos+de+voc%C3%AA+inauthor:Rachael+Lippincott&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_Cinco_Passos_De_Voc%C3%AA.html?hl=&id=sB8vwQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=sB8vwQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Stella Grant gosta de estar no controle."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ZNtCEAAAQBAJ",
+      "etag": "QXYmfTYZih4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZNtCEAAAQBAJ",
+      "volumeInfo": {
+        "title": "A lista da sorte",
+        "authors": [
+          "Rachael Lippincott"
+        ],
+        "publisher": "Globo Livros",
+        "publishedDate": "2021-09-15",
+        "description": "O novo livro de Rachael Lippincott, autora dos best-sellers A cinco passos de você e Todo esse tempo Emily e sua mãe sempre foram sortudas e tinham uma ligação única. Todo mês escolhiam a mesma cartela da sorte na supercompetitiva noite de bingo da cidade. Até que a sorte da mãe de Emily foi embora há três anos, quando ela sucumbiu a um câncer, e nada pareceu dar mais certo para a garota desde então. Agora, nas férias antes do último ano escolar, as coisas estão piorando. Emily destruiu o relacionamento com o namorado, Matt, que sua mãe adorava, e seu pai decidiu vender a casa em que ela cresceu. Como se não bastasse, ele ainda convidou Blake, filha de seu melhor amigo, que Emily mal conhece, para ajudá-la a doar todas as coisas da mãe. Mas, durante a mudança, ela descobre, escondida em uma caixa no fundo do closet, uma lista da sorte, que reúne doze desejos que sua mãe planejava realizar antes de terminar a escola. Quando Emily decide embarcar em uma jornada para realizar cada item emocionante, apavorante e até intimidador da lista, ela finalmente encontra uma conexão com a mãe de novo — e com Blake também. Uma que não esperava. De repente, a garota deve encarar um novo medo: aceitar partes dela que nunca teve chance de dividir com a pessoa que a conhecia melhor do que ninguém.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786588131442"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6588131445"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 265,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ZNtCEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ZNtCEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ZNtCEAAAQBAJ&pg=PT2&dq=intitle:A+cinco+passos+de+voc%C3%AA+inauthor:Rachael+Lippincott&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=ZNtCEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ZNtCEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.67,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.74,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=ZNtCEAAAQBAJ&rdid=book-ZNtCEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9670000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7740000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_lista_da_sorte-sample-epub.acsm?id=ZNtCEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_lista_da_sorte-sample-pdf.acsm?id=ZNtCEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZNtCEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Rachael \u003cb\u003eLippincott\u003c/b\u003e. A LISTA DA SORTE Rachael \u003cb\u003eLippincott\u003c/b\u003e Tradução Isadora Sinay Alt Rachael \u003cb\u003eLippincott\u003c/b\u003e é coautora de A \u003cb\u003ecinco passos de você\u003c/b\u003e."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ZNtCEAAAQBAJ",
+      "etag": "B2rMh0fi15U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZNtCEAAAQBAJ",
+      "volumeInfo": {
+        "title": "A lista da sorte",
+        "authors": [
+          "Rachael Lippincott"
+        ],
+        "publisher": "Globo Livros",
+        "publishedDate": "2021-09-15",
+        "description": "O novo livro de Rachael Lippincott, autora dos best-sellers A cinco passos de você e Todo esse tempo Emily e sua mãe sempre foram sortudas e tinham uma ligação única. Todo mês escolhiam a mesma cartela da sorte na supercompetitiva noite de bingo da cidade. Até que a sorte da mãe de Emily foi embora há três anos, quando ela sucumbiu a um câncer, e nada pareceu dar mais certo para a garota desde então. Agora, nas férias antes do último ano escolar, as coisas estão piorando. Emily destruiu o relacionamento com o namorado, Matt, que sua mãe adorava, e seu pai decidiu vender a casa em que ela cresceu. Como se não bastasse, ele ainda convidou Blake, filha de seu melhor amigo, que Emily mal conhece, para ajudá-la a doar todas as coisas da mãe. Mas, durante a mudança, ela descobre, escondida em uma caixa no fundo do closet, uma lista da sorte, que reúne doze desejos que sua mãe planejava realizar antes de terminar a escola. Quando Emily decide embarcar em uma jornada para realizar cada item emocionante, apavorante e até intimidador da lista, ela finalmente encontra uma conexão com a mãe de novo — e com Blake também. Uma que não esperava. De repente, a garota deve encarar um novo medo: aceitar partes dela que nunca teve chance de dividir com a pessoa que a conhecia melhor do que ninguém.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786588131442"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6588131445"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 265,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ZNtCEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ZNtCEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ZNtCEAAAQBAJ&printsec=frontcover&dq=intitle:A+cinco+passos+de+voc%C3%AA+inauthor:Rachael+Lippincott&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=ZNtCEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ZNtCEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.67,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.74,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=ZNtCEAAAQBAJ&rdid=book-ZNtCEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9670000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7740000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_lista_da_sorte-sample-epub.acsm?id=ZNtCEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_lista_da_sorte-sample-pdf.acsm?id=ZNtCEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZNtCEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O novo livro de Rachael Lippincott, autora dos best-sellers A cinco passos de você e Todo esse tempo Emily e sua mãe sempre foram sortudas e tinham uma ligação única."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "rG13EAAAQBAJ",
+      "etag": "x3o35wi5JJE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/rG13EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Ela fica com a garota",
+        "authors": [
+          "Rachael Lippincott",
+          "Alyson Derrick"
+        ],
+        "publisher": "Alt",
+        "publishedDate": "2022-06-13",
+        "description": "Da mesma autora de A cinco passos de você e Todo esse tempo Um romance leve sobre duas meninas com vidas totalmente diferentes que se conhecem na faculdade e, sem perceber, criam uma relação de respeito e apoio mútuo Alex Blackwood é teimosia com uma pitada de caos e uma boa dose de flerte. Ela sabe como ficar com a garota. Manter, no entanto, é outra história. Molly Parker tem tudo na vida sob controle, exceto a completa falta de tato social perto de qualquer pessoa que não seja sua mãe. Ela sabe que é apaixonada pela incrível Cora Myers. Só nunca chegou a realmente falar com ela na vida. Alex e Molly não parecem fazer parte do mesmo planeta, que dirá do mesmo campus da faculdade. Mas quando Alex, depois de um término péssimo (mas com sorte não permanente), descobre a paixão escondida de Molly, elas percebem que têm um interesse em comum. Talvez, se Alex se voluntariar a ajudar a colega a ficar com a garota de seus sonhos, ela consiga provar para sua ex que não é uma egoísta paqueradora e que está pronta para se comprometer de verdade. Apesar de Alex ser a última pessoa em quem Molly poderia imaginar confiar, não dá para negar que ela sabe o que está fazendo quando o assunto é garotas. Ao embarcarem em um plano de cinco etapas para fazer as garotas de quem são a fim se interessarem por elas, Molly e Alex começarão a perceber que talvez estejam se apaixonando... uma pela outra.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786588131893"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6588131895"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 302,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=rG13EAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=rG13EAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=rG13EAAAQBAJ&dq=intitle:A+cinco+passos+de+voc%C3%AA+inauthor:Rachael+Lippincott&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=rG13EAAAQBAJ&dq=intitle:A+cinco+passos+de+voc%C3%AA+inauthor:Rachael+Lippincott&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ela_fica_com_a_garota.html?hl=&id=rG13EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=rG13EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Da mesma autora de A cinco passos de você e Todo esse tempo Um romance leve sobre duas meninas com vidas totalmente diferentes que se conhecem na faculdade e, sem perceber, criam uma relação de respeito e apoio mútuo Alex Blackwood é ..."
+      }
+    }
+  ]
+}

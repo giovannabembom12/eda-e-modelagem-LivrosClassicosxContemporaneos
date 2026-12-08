@@ -1,0 +1,360 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 5,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "JEPQCUu_JFEC",
+      "etag": "Z9HIikt6/lw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/JEPQCUu_JFEC",
+      "volumeInfo": {
+        "title": "Belle Epoque",
+        "authors": [
+          "Elizabeth Ross"
+        ],
+        "publisher": "Delacorte Press",
+        "publishedDate": "2013-06-11",
+        "description": "When Maude Pichon runs away from provincial Brittany to Paris, her romantic dreams vanish as quickly as her savings. Desperate for work, she answers an unusual ad. The Durandeau Agency provides its clients with a unique service—the beauty foil. Hire a plain friend and become instantly more attractive. Monsieur Durandeau has made a fortune from wealthy socialites, and when the Countess Dubern needs a companion for her headstrong daughter, Isabelle, Maude is deemed the perfect adornment of plainness. Isabelle has no idea her new \"friend\" is the hired help, and Maude's very existence among the aristocracy hinges on her keeping the truth a secret. Yet the more she learns about Isabelle, the more her loyalty is tested. And the longer her deception continues, the more she has to lose. Inspired by a short story written by Emile Zola, Belle Epoque is set at the height of bohemian Paris, when the city was at the peak of decadence, men and women were at their most beautiful, and morality was at its most depraved. A YASLA William C. Morris Award Finalist A Junior Library Guild Selection “Both touching and fun, this is a story about many things—true friendship, real beauty, being caught between two worlds—and it will delight fans of historical fiction.”—Publishers Weekly “A refreshingly relevant and inspiring historical venture.”—Kirkus Reviews “A compelling story about friendship, the complexity of beauty, and self-discovery…full of strong female characters.”—School Library Journal “With resonant period detail, elegant narration, and a layered exploration of class and friendship, this provocative novel is rife with satisfaction.”—Booklist “Much to offer a contemporary YA audience…flirtation and match-making to tantalize romance fans…prime book-club fare.”—The Bulletin \"This delectable Parisian tale left me sighting with sweet satisfaction. J'adore Belle Epoque!\"-Sonya Sones, author of What My Mother Doesn't Know and To Be Perfectly Honest",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780375985270"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0375985271"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 324,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.7.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=JEPQCUu_JFEC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=JEPQCUu_JFEC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=JEPQCUu_JFEC&printsec=frontcover&dq=intitle:Belle+%C3%89poque+inauthor:Elizabeth+Ross&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=JEPQCUu_JFEC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=JEPQCUu_JFEC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=JEPQCUu_JFEC&rdid=book-JEPQCUu_JFEC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Belle_Epoque-sample-epub.acsm?id=JEPQCUu_JFEC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=JEPQCUu_JFEC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A YASLA William C. Morris Award Finalist A Junior Library Guild Selection “Both touching and fun, this is a story about many things—true friendship, real beauty, being caught between two worlds—and it will delight fans of historical ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "fhwWAgAAQBAJ",
+      "etag": "rHCtR1PHEs8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/fhwWAgAAQBAJ",
+      "volumeInfo": {
+        "title": "Belle époque",
+        "authors": [
+          "Elizabeth Ross"
+        ],
+        "publisher": "Robert Laffont",
+        "publishedDate": "2013-11-21",
+        "description": "Paris, 1889. Maude Pichon s'enfuit à 16 ans de sa Bretagne natale pour échapper à un mariage forcé et découvre Paris, ville-lumière en ébullition à la veille de l'Exposition universelle. Hélas, ses illusions romantiques s'y évanouissent aussi vite que ses maigres économies. Elle est désespérément à la recherche d'un emploi quand elle tombe sur une petite annonce inhabituelle : On demande Des jeunes femmes pour faire un ouvrage facile. Bienséance respectée. Présentez-vous en personne à l'agence Durandeau, 27, avenue de l'Opéra, Paris. L'agence Durandeau propose en effet à ses clients un service unique en son genre : le faire-valoir. Étranglée par la misère, Maude postule... Un roman fascinant librement inspiré d'une nouvelle méconnue d'Émile Zola, Les repoussoirs, proposée en fin d'ouvrage. Coup de coeur du blog Mirrorcle World : \"Un livre riche et superbe, une plume fantastique qui décrit avec justesse les personnages et le vieux Paris.\"",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9782221140574"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "2221140575"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 235,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.5.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=fhwWAgAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=fhwWAgAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=fhwWAgAAQBAJ&dq=intitle:Belle+%C3%89poque+inauthor:Elizabeth+Ross&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=fhwWAgAAQBAJ&dq=intitle:Belle+%C3%89poque+inauthor:Elizabeth+Ross&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Belle_%C3%A9poque.html?hl=&id=fhwWAgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=fhwWAgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Paris, 1889."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "pRnvjwEACAAJ",
+      "etag": "kBV1FFGB3Zk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/pRnvjwEACAAJ",
+      "volumeInfo": {
+        "title": "Belle Époque",
+        "subtitle": "roman",
+        "authors": [
+          "Elizabeth Ross (romancière.)"
+        ],
+        "publishedDate": "2015",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "2751105572"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9782751105579"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 417,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=pRnvjwEACAAJ&dq=intitle:Belle+%C3%89poque+inauthor:Elizabeth+Ross&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=pRnvjwEACAAJ&dq=intitle:Belle+%C3%89poque+inauthor:Elizabeth+Ross&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Belle_%C3%89poque.html?hl=&id=pRnvjwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=pRnvjwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "KNUYngEACAAJ",
+      "etag": "a7rsdHXkxEM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/KNUYngEACAAJ",
+      "volumeInfo": {
+        "title": "Belle Epoque",
+        "subtitle": "Suivi de la nouvelle Les Repoussoirs d'Emile Zola",
+        "authors": [
+          "Elizabeth Ross"
+        ],
+        "publishedDate": "2013-11-14",
+        "description": "Paris, 1889. Maude Pichon s'enfuit à 16 ans de sa Bretagne natale pour échapper à un mariage forcé et découvre Paris, ville-lumière en ébullition à la veille de l'Exposition universelle. Hélas, ses illusions romantiques s'y évanouissent aussi vite que ses maigres économies. Elle est désespérément à la recherche d'un emploi quand elle tombe sur une petite annonce inhabituelle. L'agence Durandeau propose en effet à ses clients un service unique en son genre : le faire-valoir. Etranglée par la misère, Maude postule...",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "2221139151"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9782221139158"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 418,
+        "printType": "BOOK",
+        "categories": [
+          "Beauty, Personal"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "fr",
+        "previewLink": "http://books.google.com/books?id=KNUYngEACAAJ&dq=intitle:Belle+%C3%89poque+inauthor:Elizabeth+Ross&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=KNUYngEACAAJ&dq=intitle:Belle+%C3%89poque+inauthor:Elizabeth+Ross&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Belle_Epoque.html?hl=&id=KNUYngEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=KNUYngEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Roman historique"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "GvMfswEACAAJ",
+      "etag": "Ol2Kn3aw7Ck",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/GvMfswEACAAJ",
+      "volumeInfo": {
+        "title": "Belle epoque",
+        "authors": [
+          "Elizabeth Ross"
+        ],
+        "publishedDate": "2015-01",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8377058162"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788377058169"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 336,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pl",
+        "previewLink": "http://books.google.com/books?id=GvMfswEACAAJ&dq=intitle:Belle+%C3%89poque+inauthor:Elizabeth+Ross&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=GvMfswEACAAJ&dq=intitle:Belle+%C3%89poque+inauthor:Elizabeth+Ross&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Belle_epoque.html?hl=&id=GvMfswEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=GvMfswEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

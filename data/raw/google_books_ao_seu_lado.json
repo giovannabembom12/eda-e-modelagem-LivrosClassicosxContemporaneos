@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "DICWDwAAQBAJ",
+      "etag": "NFcOHMYt2Bk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/DICWDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Ao seu lado",
+        "authors": [
+          "Kasie West"
+        ],
+        "publisher": "Verus Editora",
+        "publishedDate": "2019-05-13",
+        "description": "O que fazer quando você se apaixona pela pessoa que menos esperaria? Depois de se ver trancada acidentalmente na biblioteca pelo fim de semana inteiro, Autumn Collins não acha que as coisas podem piorar. Mas ela percebe que não está sozinha. Dax Miller está trancado com ela. Autumn não sabe muito sobre Dax, só que ele é problema. Entre os rumores sobre uma briga em que ele se meteu (e o breve período no reformatório que veio a seguir) e sua fama de antissocial, ele não é exatamente a melhor companhia para um fim de semana. Ainda assim, Autumn tenta manter a calma e lembrar que é apenas uma questão de tempo até Jeff, seu quase namorado, perceber que a deixou na biblioteca e vir resgatá-la. Mas Jeff não aparece. Ninguém aparece. Diante disso, fica claro que Autumn terá que passar o fim de semana se alimentando de barrinhas de cereal e tentando conversar com um garoto que claramente não quer nada com ela. Até ela perceber que há muito mais em Dax do que ele deixa transparecer. Conforme Autumn e Dax vão se abrindo um para o outro, ela fica impressionada com a conexão entre eles. Mas será que os sentimentos vão sobreviver quando o fim de semana acabar e a vida de Autumn voltar ao normal?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788576867722"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8576867729"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 375,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.7.7.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=DICWDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=DICWDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=DICWDwAAQBAJ&dq=intitle:Ao+seu+lado+inauthor:Kasie+West&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=DICWDwAAQBAJ&dq=intitle:Ao+seu+lado+inauthor:Kasie+West&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ao_seu_lado.html?hl=&id=DICWDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=DICWDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "O que fazer quando você se apaixona pela pessoa que menos esperaria?"
+      }
+    }
+  ]
+}

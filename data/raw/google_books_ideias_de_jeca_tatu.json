@@ -1,0 +1,1348 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 300,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "6zu1nQEACAAJ",
+      "etag": "pS1iW/eZ8fI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6zu1nQEACAAJ",
+      "volumeInfo": {
+        "title": "Ideias de Jeca Tatu",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publishedDate": "1951",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:816956736"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 275,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=6zu1nQEACAAJ&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=6zu1nQEACAAJ&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ideias_de_Jeca_Tatu.html?hl=&id=6zu1nQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6zu1nQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-GVQWkucXAsC",
+      "etag": "yEYvoKavGTY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-GVQWkucXAsC",
+      "volumeInfo": {
+        "title": "Ideias de Jéca Tatú",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publisher": "Globo Livros",
+        "publishedDate": "1959-01-01",
+        "description": "Lançado pela primeira vez em 1919, o livro Ideias de Jeca Tatu é uma reunião de 35 artigos de Monteiro Lobato publicados na imprensa paulista da época. Os temas abordados vão das artes plásticas à literatura, da estética à mitologia, sempre com a visão crítica e autêntica do criador da boneca Emília que se questiona “Quando nos virá a esplêndida coragem de sermos nós mesmos?”.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525049988"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525049980"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 156,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.1.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-GVQWkucXAsC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-GVQWkucXAsC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=-GVQWkucXAsC&printsec=frontcover&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=-GVQWkucXAsC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=-GVQWkucXAsC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=-GVQWkucXAsC&rdid=book--GVQWkucXAsC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ideias_de_J%C3%A9ca_Tat%C3%BA-sample-epub.acsm?id=-GVQWkucXAsC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Ideias_de_J%C3%A9ca_Tat%C3%BA-sample-pdf.acsm?id=-GVQWkucXAsC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-GVQWkucXAsC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Lançado pela primeira vez em 1919, o livro Ideias de Jeca Tatu é uma reunião de 35 artigos de Monteiro Lobato publicados na imprensa paulista da época."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "k0A-PwAACAAJ",
+      "etag": "VUZX7byrTvI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/k0A-PwAACAAJ",
+      "volumeInfo": {
+        "title": "Ideias De Jeca Tatu",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1951",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:37050237"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=k0A-PwAACAAJ&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=k0A-PwAACAAJ&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ideias_De_Jeca_Tatu.html?hl=&id=k0A-PwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=k0A-PwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "JYAjQwAACAAJ",
+      "etag": "TElzpHkPaIM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/JYAjQwAACAAJ",
+      "volumeInfo": {
+        "title": "Obras completas de Monteiro Lobato",
+        "subtitle": "Literatura geral. Ideias de Jéca Tatú",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1967",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:315284642"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 275,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=JYAjQwAACAAJ&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=JYAjQwAACAAJ&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_completas_de_Monteiro_Lobato.html?hl=&id=JYAjQwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=JYAjQwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "D83uAAAAMAAJ",
+      "etag": "NKNtRhhD04Q",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/D83uAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Ideias de Jéca Tatú",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1946",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "IND:30000006711935"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 206,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.6.5.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=D83uAAAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=D83uAAAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=D83uAAAAMAAJ&pg=PP11&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=D83uAAAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=D83uAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=D83uAAAAMAAJ&rdid=book-D83uAAAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Ideias_de_J%C3%A9ca_Tat%C3%BA.epub?id=D83uAAAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=D83uAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "José Bento Monteiro \u003cb\u003eLobato\u003c/b\u003e. 4.5-48 INDICE Nota dos Editores Prefacio da la . edição IDEIAS DE \u003cb\u003eJECA TATU\u003c/b\u003e A caricatura no Brasil ..... A criação do estilo ( A proposito do Liceu de Artes e VII XI 3 Oficios ) A questão do estilo Ainda o&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "4qIVpS7CFsgC",
+      "etag": "bbZOWMKirNg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/4qIVpS7CFsgC",
+      "volumeInfo": {
+        "title": "Problema Vital, Jeca tatu e outros textos",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publisher": "Globo Livros",
+        "publishedDate": "2012-07-13",
+        "description": "Tendo como foco central os problemas envolvendo a saúde do brasileiro, a coleção de textos Problema Vital saiu em forma de livro pela primeira vez em 1918. Mais tarde, dividiria o mesmo volume de Mister Slang e o Brasil nas Obras Completasorganizadas pelo próprio Lobato em meados de 1940. Abrindo com “A ação de Oswaldo Cruz”, homenagem ao pioneiro do Instituto de Manguinhos, no Rio de Janeiro, discorre sobre as consequências da malária, do impaludismo e da anemia, entre outras doenças facilmente erradicáveis com medidas profiláticas. Exemplo disso é a figura de Jeca Tatu, que nasce no artigo “Urupês”, em dezembro de 1914 nas páginas O Estado de S.Paulo. Se antes vivia desanimado, agora toma remédios, adota hábitos higiênicos e recupera as forças. Adaptado pelo escritor para promover o Biotônico Fontoura, transforma-se na peça publicitária de maior sucesso e longevidade que se tem notícia no país.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525050052"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525050059"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 100,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=4qIVpS7CFsgC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=4qIVpS7CFsgC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=4qIVpS7CFsgC&printsec=frontcover&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=4qIVpS7CFsgC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=4qIVpS7CFsgC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=4qIVpS7CFsgC&rdid=book-4qIVpS7CFsgC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Problema_Vital_Jeca_tatu_e_outros_textos-sample-epub.acsm?id=4qIVpS7CFsgC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Problema_Vital_Jeca_tatu_e_outros_textos-sample-pdf.acsm?id=4qIVpS7CFsgC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=4qIVpS7CFsgC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Mais tarde, dividiria o mesmo volume de Mister Slang e o Brasil nas Obras Completasorganizadas pelo próprio Lobato em meados de 1940."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Q-ivMEtGxJkC",
+      "etag": "OOptc0wqksk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Q-ivMEtGxJkC",
+      "volumeInfo": {
+        "title": "Urupês",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publisher": "Globo Livros",
+        "publishedDate": "1954-12-01",
+        "description": "Lançado em 1918, este livro apresenta pela primeira vez um dos personagens mais marcantes da literatura lobatiana: o caipira Jeca Tatu, um “sombrio urupê de pau podre a modorrar silencioso no recesso das grotas”. Com ele, Lobato antecipa uma postura ecológica ao defender o meio ambiente, explorando temas como a queimada e o desmatamento no Vale do Paraíba, alertando, com o conto “Velhas Pragas”, sobre as causas do empobrecimento do solo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525049902"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525049905"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 123,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Q-ivMEtGxJkC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Q-ivMEtGxJkC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Q-ivMEtGxJkC&printsec=frontcover&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&cd=7&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Q-ivMEtGxJkC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Q-ivMEtGxJkC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Q-ivMEtGxJkC&rdid=book-Q-ivMEtGxJkC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Urup%C3%AAs-sample-epub.acsm?id=Q-ivMEtGxJkC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Urup%C3%AAs-sample-pdf.acsm?id=Q-ivMEtGxJkC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Q-ivMEtGxJkC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Com ele, Lobato antecipa uma postura ecológica ao defender o meio ambiente, explorando temas como a queimada e o desmatamento no Vale do Paraíba, alertando, com o conto “Velhas Pragas”, sobre as causas do empobrecimento do solo."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "sQkhQwAACAAJ",
+      "etag": "jE0E4vmdHJw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/sQkhQwAACAAJ",
+      "volumeInfo": {
+        "title": "Obras completas de Monteiro Lobato",
+        "subtitle": "Literatura geral. Ideias de Jéca",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1969",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:311837880"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=sQkhQwAACAAJ&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=sQkhQwAACAAJ&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_completas_de_Monteiro_Lobato.html?hl=&id=sQkhQwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=sQkhQwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "glhAyAEACAAJ",
+      "etag": "VRP4L++8mRU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/glhAyAEACAAJ",
+      "volumeInfo": {
+        "title": "Urupês",
+        "subtitle": "(edição ilustrada)",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publishedDate": "2019-07-29",
+        "description": "José Bento Renato Monteiro Lobato (Taubaté, Província de São Paulo, 18 de abril de 1882 - cidade de São Paulo, São Paulo, 4 de julho de 1948) foi um escritor, ativista, diretor e produtor brasileiro.Foi um importante editor de livros inéditos e autor de importantes traduções. Seguido a seu precursor Figueiredo Pimentel (\"Contos da Carochinha\") da literatura infantil brasileira, ficou popularmente conhecido pelo conjunto educativo de sua obra de livros infantis, que constitui aproximadamente a metade da sua produção literária. A outra metade, consistindo de contos (geralmente sobre temas brasileiros), artigos, críticas, crônicas, prefácios, cartas, livros sobre a importância do ferro (Ferro, 1931) e do petróleo (O Escândalo do Petróleo, 1936). Escreveu um único romance, O Presidente Negro, que não alcançou a mesma popularidade que suas obras para crianças, que entre as mais famosas destaca-se Reinações de Narizinho (1931), Caçadas de Pedrinho (1933) e O Picapau Amarelo (1939).\"Urupês\", obra publicada originalmente em 1918, reúne ao todo 14 contos de Monteiro Lobato. Segundo o prefácio da 2a. Edição do livro, esta obra surgiu do artigo \"Velha praga\", publicado originalmente no jornal O Estado de São Paulo no ano de 1914. Na época, Monteiro Lobato dedicava-se ao trabalho na fazenda que recebeu como herança de seu avô e amargava um ano terrível por conta da seca. Além do problema causado pela seca do inverno, Monteiro Lobato estava exausto das constantes queimadas praticadas pelos caboclos. Por conta disso, ele resolveu escrever uma carta de indignação ao jornal, que viu naquele texto algo muito valioso e o publicou fora da seção de cartas dos leitores. \"Velha praga\" causou grande impacto e polêmica, fazendo com que Monteiro Lobato publicasse outros textos que dariam origem ao livro \"Urupês\".Um destes textos, cujo título dá nome ao livro (\"Urupês\"), dá vida ao que seria sua mais famosa personagem: o caboclo Jeca Tatu. Se o índio surgira como modelo ideal do brasileiro para os escritores do Romantismo da fase indianista, a figura do caboclo aparecia como seu substituto moderno - ao que Monteiro Lobato chamou de \"caboclismo\". Porém, o caboclo de Monteiro Lobato não era em nada idealizado, mas ao contrário, trazia suas características negativas enfatizadas e o seu símbolo máximo é a personagem Jeca Tatu.A personagem de Jeca representa toda a miséria e atraso econômico do país de então, e o descaso do governo em relação ao Brasil rural. Jeca Tatu foi caracterizado por Monteiro Lobato como um homem desleixado com sua aparência e higiene pessoal, sempre de pés descalços e que mantinha uma pequena plantação apenas para subsistência. Sem nenhum tipo de educação e cultura, Jeca Tatu era um homem ingênuo e repleto de crendices. Por fim, era visto pelas pessoas como um alcoólatra e preguiçoso. Porém, como afirma Monteiro Lobato, \"Jeca Tatu não é assim, ele está assim\", percebe-se através do texto que Jeca é uma vítima do descaso do governo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "108622177X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781086221770"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 278,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=glhAyAEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=glhAyAEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=glhAyAEACAAJ&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=glhAyAEACAAJ&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Urup%C3%AAs.html?hl=&id=glhAyAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=glhAyAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Urupês&quot;, obra publicada originalmente em 1918, reúne ao todo 14 contos de Monteiro Lobato. Segundo o prefácio da 2a."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Z3cmwQEACAAJ",
+      "etag": "GnXwL9wESBA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Z3cmwQEACAAJ",
+      "volumeInfo": {
+        "title": "Urupès",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publishedDate": "2019-01-14",
+        "description": "Esta singular coletânea de contos e crônicas de Monteiro Lobato foi publicada originalmente em 1918 e lançou o escritor como um dos expoentes da literatura brasileira. Monteiro Lobato, embora tenha se destacado por suas obras voltadas ao público infanto-juvenil, deixou também uma conjunto refinado de obras voltadas ao público adulto. Neste panorama, Urupès destaca-se como livro antológico e merecedor de pronta leitura.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1794083251"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781794083257"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 108,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Z3cmwQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Z3cmwQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Z3cmwQEACAAJ&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Z3cmwQEACAAJ&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Urup%C3%A8s.html?hl=&id=Z3cmwQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Z3cmwQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Neste panorama, Urupès destaca-se como livro antológico e merecedor de pronta leitura."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "O6oOAQAAMAAJ",
+      "etag": "mchU6V7YSqk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/O6oOAQAAMAAJ",
+      "volumeInfo": {
+        "title": "Urupés",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1921",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "WISC:89101175263"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 238,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.13.13.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=O6oOAQAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=O6oOAQAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=O6oOAQAAMAAJ&printsec=frontcover&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&cd=11&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=O6oOAQAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=O6oOAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=O6oOAQAAMAAJ&rdid=book-O6oOAQAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Urup%C3%A9s.epub?id=O6oOAQAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=O6oOAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "6KsyjwEACAAJ",
+      "etag": "ZWfXQOkz3oQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6KsyjwEACAAJ",
+      "volumeInfo": {
+        "title": "Ideas de Jeca Tatu",
+        "publishedDate": "1922",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:933110587"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 239,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=6KsyjwEACAAJ&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=6KsyjwEACAAJ&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ideas_de_Jeca_Tatu.html?hl=&id=6KsyjwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6KsyjwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ZooNMXcqyrwC",
+      "etag": "gdt2Nw2psLQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZooNMXcqyrwC",
+      "volumeInfo": {
+        "title": "Monteiro Lobato e a língua do Jeca",
+        "authors": [
+          "Bento (Nhô.)",
+          "José Bento Monteiro Lobato",
+          "José Bento de Oliveria"
+        ],
+        "publishedDate": "2002",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "CORNELL:31924096785732"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 48,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ZooNMXcqyrwC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ZooNMXcqyrwC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=ZooNMXcqyrwC&q=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=ZooNMXcqyrwC&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Monteiro_Lobato_e_a_l%C3%ADngua_do_Jeca.html?hl=&id=ZooNMXcqyrwC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZooNMXcqyrwC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "qVykEAAAQBAJ",
+      "etag": "MnhdtBOV+uI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qVykEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Urupês – Conto",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publisher": "Biblioteca Azul",
+        "publishedDate": "1918-01-01",
+        "description": "Lançado em 1918, este livro apresenta pela primeira vez um dos personagens mais marcantes da literatura lobatiana: o caipira Jeca Tatu, um “sombrio urupê de pau podre a modorrar silencioso no recesso das grotas”. Com ele, Lobato antecipa uma postura ecológica ao defender o meio ambiente, explorando temas como a queimada e o desmatamento no Vale do Paraíba, alertando, com o conto “Velhas Pragas”, sobre as causas do empobrecimento do solo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525068187"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525068187"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 16,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=qVykEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=qVykEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=qVykEAAAQBAJ&printsec=frontcover&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&cd=14&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=qVykEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=qVykEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=qVykEAAAQBAJ&rdid=book-qVykEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Urup%C3%AAs_Conto-sample-epub.acsm?id=qVykEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Urup%C3%AAs_Conto-sample-pdf.acsm?id=qVykEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qVykEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Com ele, Lobato antecipa uma postura ecológica ao defender o meio ambiente, explorando temas como a queimada e o desmatamento no Vale do Paraíba, alertando, com o conto “Velhas Pragas”, sobre as causas do empobrecimento do solo."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "7qyapwAACAAJ",
+      "etag": "UESrdJLWgUQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7qyapwAACAAJ",
+      "volumeInfo": {
+        "title": "Obras completas de Monteiro Lobato: Urupês. 2. Cidades mortas. 3. Negrinha. 4. Idéias de Jéca Tatu. 5. A Onda verde e o presidente negro. 6. Na Antevéspera. 7. O Escândalo do petróleo e ferro. 8. Mr. Slang e o Brasil e problema vital. 9. América. 10. Mundo da lua e miscelânea. 11, 12. A Barca de Gleyre, tomo 1-2. 13. Prefácios e entrevistas. 14. Literatura do Minarete. 15. Conferências, artigos e crônicas. 16, 17. Cartas escolhidas, tomo 1-2. 18. Cartas de amor",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1964",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:33027530"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=7qyapwAACAAJ&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=7qyapwAACAAJ&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_completas_de_Monteiro_Lobato_Urup.html?hl=&id=7qyapwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7qyapwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "TV9lAAAAMAAJ",
+      "etag": "PztSbikJnO4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/TV9lAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Monteiro Lobato e a língua do Jeca",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publishedDate": "2002",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015060564690"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 48,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=TV9lAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=TV9lAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=TV9lAAAAMAAJ&q=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=TV9lAAAAMAAJ&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Monteiro_Lobato_e_a_l%C3%ADngua_do_Jeca.html?hl=&id=TV9lAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=TV9lAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "BPp2CXQeN8gC",
+      "etag": "Y/WqP+dGQoo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/BPp2CXQeN8gC",
+      "volumeInfo": {
+        "title": "Obras completas de Monteiro Lobato",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1950",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UCBK:C056562980"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 360,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.2.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=BPp2CXQeN8gC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=BPp2CXQeN8gC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=BPp2CXQeN8gC&printsec=frontcover&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&cd=17&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=BPp2CXQeN8gC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=BPp2CXQeN8gC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=BPp2CXQeN8gC&rdid=book-BPp2CXQeN8gC&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Obras_completas_de_Monteiro_Lobato.epub?id=BPp2CXQeN8gC&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=BPp2CXQeN8gC&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "UpodMwEACAAJ",
+      "etag": "sR3mK+Yq7bM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UpodMwEACAAJ",
+      "volumeInfo": {
+        "title": "A Literatura Infantil de Monteiro Lobato, Ou Comunismo Para Crianças. 2.a Edição",
+        "authors": [
+          "Francisco de SALES BRASIL",
+          "José Bento MONTEIRO LOBATO"
+        ],
+        "publishedDate": "1959",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:504513964"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 335,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=UpodMwEACAAJ&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=UpodMwEACAAJ&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_Literatura_Infantil_de_Monteiro_Lobato.html?hl=&id=UpodMwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UpodMwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "TcfuAAAAMAAJ",
+      "etag": "yzqZ63nUVKk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/TcfuAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Obras completas de Monteiro Lobato",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1964",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "IND:32000004744704"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 328,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "3.6.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=TcfuAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=TcfuAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=TcfuAAAAMAAJ&q=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=TcfuAAAAMAAJ&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_completas_de_Monteiro_Lobato.html?hl=&id=TcfuAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=TcfuAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "OloTAQAAMAAJ",
+      "etag": "+7loOONaarI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/OloTAQAAMAAJ",
+      "volumeInfo": {
+        "title": "Obras completas de Monteiro Lobato: O Poço do Visconde",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1968",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "WISC:89105757322"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 264,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.4.6.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=OloTAQAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=OloTAQAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=OloTAQAAMAAJ&printsec=frontcover&dq=intitle:Ideias+de+Jeca+Tatu+inauthor:Monteiro+Lobato&hl=&cd=20&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=OloTAQAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=OloTAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=OloTAQAAMAAJ&rdid=book-OloTAQAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Obras_completas_de_Monteiro_Lobato_O_Po.epub?id=OloTAQAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=OloTAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

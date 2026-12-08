@@ -1,0 +1,217 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "NKjMEQAAQBAJ",
+      "etag": "pOnootXfM2c",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/NKjMEQAAQBAJ",
+      "volumeInfo": {
+        "title": "A Fúria",
+        "authors": [
+          "Alex Michaelides"
+        ],
+        "publisher": "Editorial Presença",
+        "publishedDate": "2024-06-19",
+        "description": "Sete amigos presos numa ilha. Um homicídio. Quem, de entre eles, será o assassino? Um dos thrillers mais viciantes do ano. Estamos numa pequena ilha grega, de acesso exclusivo. Uma das mulheres mais conhecidas do planeta, a ex-estrela de cinema Lana Farrar, convida um grupo de amigos para partilhar umas férias paradisíacas. Dias soalheiros, mar azul a perder de vista e a oportunidade perfeita para relaxar e estar com os amigos de sempre. Este plano tem tudo para correr bem, mas há segredos que teimam em vir à tona. Longe das luzes da ribalta, fora das redes sociais, nada é o que parece. Quem é Lana? E os outros seis amigos? Mais importante: quem é o assassino? Seja quem for, uma coisa é\u00ad certa: está neste grupo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789722374392"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9722374397"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 287,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=NKjMEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=NKjMEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=NKjMEQAAQBAJ&printsec=frontcover&dq=intitle:A+f%C3%BAria+inauthor:Alex+Michaelides&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=NKjMEQAAQBAJ&dq=intitle:A+f%C3%BAria+inauthor:Alex+Michaelides&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_F%C3%BAria.html?hl=&id=NKjMEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_F%C3%BAria-sample-epub.acsm?id=NKjMEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_F%C3%BAria-sample-pdf.acsm?id=NKjMEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=NKjMEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Sete amigos presos numa ilha."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "o6q_EAAAQBAJ",
+      "etag": "kCJSwI99uno",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/o6q_EAAAQBAJ",
+      "volumeInfo": {
+        "title": "The Fury",
+        "authors": [
+          "Alex Michaelides"
+        ],
+        "publishedDate": "2024-01-16",
+        "description": "A masterfully paced thriller about a reclusive ex–movie star and her famous friends whose spontaneous trip to a private Greek island is upended by a murder — from the #1 New York Times bestselling author of The Silent Patient This is a tale of murder. Or maybe that’s not quite true. At its heart, it’s a love story, isn’t it? Lana Farrar is a reclusive ex–movie star and one of the most famous women in the world. Every year, she invites her closest friends to escape the English weather and spend Easter on her idyllic private Greek island. I tell you this because you may think you know this story. You probably read about it at the time ― it caused a real stir in the tabloids, if you remember. It had all the necessary ingredients for a press sensation: a celebrity; a private island cut off by the wind...and a murder. We found ourselves trapped there overnight. Our old friendships concealed hatred and a desire for revenge. What followed was a game of cat and mouse ― a battle of wits, full of twists and turns, building to an unforgettable climax. The night ended in violence and death, as one of us was found murdered. But who am I? My name is Elliot Chase, and I’m going to tell you a story unlike any you’ve ever heard.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781250758989"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "125075898X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=o6q_EAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=o6q_EAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=o6q_EAAAQBAJ&dq=intitle:A+f%C3%BAria+inauthor:Alex+Michaelides&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=o6q_EAAAQBAJ&dq=intitle:A+f%C3%BAria+inauthor:Alex+Michaelides&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Fury.html?hl=&id=o6q_EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=o6q_EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Every year, she invites her closest friends to escape the English weather and spend Easter on her idyllic private Greek island. I tell you this because you may think you know this story."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "EWSy0AEACAAJ",
+      "etag": "7Ilm7r312pg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/EWSy0AEACAAJ",
+      "volumeInfo": {
+        "title": "Furia",
+        "authors": [
+          "Alex Michaelides"
+        ],
+        "publishedDate": "2024",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8383195478"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788383195476"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pl",
+        "previewLink": "http://books.google.com/books?id=EWSy0AEACAAJ&dq=intitle:A+f%C3%BAria+inauthor:Alex+Michaelides&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=EWSy0AEACAAJ&dq=intitle:A+f%C3%BAria+inauthor:Alex+Michaelides&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Furia.html?hl=&id=EWSy0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=EWSy0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Emerytowana gwiazda Hollywood, Lana Farrar najlepsze lata ma już dawno za sobą."
+      }
+    }
+  ]
+}

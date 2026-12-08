@@ -1,0 +1,303 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "-bh2DQAAQBAJ",
+      "etag": "s5nc/CCf0CM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-bh2DQAAQBAJ",
+      "volumeInfo": {
+        "title": "História de quem foge e quem fica",
+        "subtitle": "Tempo intermédio",
+        "authors": [
+          "Elena Ferrante"
+        ],
+        "publisher": "Biblioteca Azul",
+        "publishedDate": "2016-11-03",
+        "description": "Terceiro volume da Tetralogia Napolitana No terceiro volume da série napolitana, sequência de História do novo sobrenome, as amigas Lila Cerullo e Elena Greco chegam à fase adulta. Lila, a menina prodígio que encantava a todos, aquela que assombrou o bairro napolitano com suas ideias modernas e se transformou num modelo de inteligência e beleza num ambiente machista e opressor, é agora uma pessoa castigada pela vida. Com um emprego braçal resultante de uma sucessão de escolhas impulsivas, a garota amarga agora as tragédias de quem exige liberdade, rebelando-se contra a ideia de que o destino das mulheres é “aceitar o rumo que a existência toma sem se agitar demais”. Já Elena Greco rompeu com a família sem instrução e o bairro violento, completou o ensino superior, tornou-se autora de um livro de sucesso e deixou Nápoles na fuga para um lugar condizente com suas conquistas. Casada com um professor universitário vindo de uma família respeita da e rica, torna-se mãe e passa a lidar com o desejo de continuar intelectualmente ativa enquanto tem que se haver com o dia a dia de dona de casa e a expectativa em torno de sua escrita. Apesar da distância física e das trajetórias opostas, as vidas das personagens continuam se chocando, tanto por meio de um pedido de ajuda entre amigas quanto por um amor do passado que insiste em retornar para desestabilizar a ordem aparente. Elena Ferrante apresenta uma história angustiante de relações familiares estremecidas, maternidade, feminismo, máfia, fascismo, avanços tecnológicos do século XX e disparidade social. Tudo isso dentro de um contexto em que o amor só consegue transparecer por meio do combate e da libertação.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525063496"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525063495"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 417,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.6.7.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-bh2DQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-bh2DQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=-bh2DQAAQBAJ&printsec=frontcover&dq=intitle:Hist%C3%B3ria+de+quem+foge+e+quem+fica+inauthor:Elena+Ferrante&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=-bh2DQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=-bh2DQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 10.64,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 8.51,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=-bh2DQAAQBAJ&rdid=book--bh2DQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 10640000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 8510000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Hist%C3%B3ria_de_quem_foge_e_quem_fica-sample-epub.acsm?id=-bh2DQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Hist%C3%B3ria_de_quem_foge_e_quem_fica-sample-pdf.acsm?id=-bh2DQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-bh2DQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Elena Ferrante apresenta uma história angustiante de relações familiares estremecidas, maternidade, feminismo, máfia, fascismo, avanços tecnológicos do século XX e disparidade social."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-bh2DQAAQBAJ",
+      "etag": "siPMd+sHXe8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-bh2DQAAQBAJ",
+      "volumeInfo": {
+        "title": "História de quem foge e quem fica",
+        "subtitle": "Tempo intermédio",
+        "authors": [
+          "Elena Ferrante"
+        ],
+        "publisher": "Biblioteca Azul",
+        "publishedDate": "2016-11-03",
+        "description": "Terceiro volume da Tetralogia Napolitana No terceiro volume da série napolitana, sequência de História do novo sobrenome, as amigas Lila Cerullo e Elena Greco chegam à fase adulta. Lila, a menina prodígio que encantava a todos, aquela que assombrou o bairro napolitano com suas ideias modernas e se transformou num modelo de inteligência e beleza num ambiente machista e opressor, é agora uma pessoa castigada pela vida. Com um emprego braçal resultante de uma sucessão de escolhas impulsivas, a garota amarga agora as tragédias de quem exige liberdade, rebelando-se contra a ideia de que o destino das mulheres é “aceitar o rumo que a existência toma sem se agitar demais”. Já Elena Greco rompeu com a família sem instrução e o bairro violento, completou o ensino superior, tornou-se autora de um livro de sucesso e deixou Nápoles na fuga para um lugar condizente com suas conquistas. Casada com um professor universitário vindo de uma família respeita da e rica, torna-se mãe e passa a lidar com o desejo de continuar intelectualmente ativa enquanto tem que se haver com o dia a dia de dona de casa e a expectativa em torno de sua escrita. Apesar da distância física e das trajetórias opostas, as vidas das personagens continuam se chocando, tanto por meio de um pedido de ajuda entre amigas quanto por um amor do passado que insiste em retornar para desestabilizar a ordem aparente. Elena Ferrante apresenta uma história angustiante de relações familiares estremecidas, maternidade, feminismo, máfia, fascismo, avanços tecnológicos do século XX e disparidade social. Tudo isso dentro de um contexto em que o amor só consegue transparecer por meio do combate e da libertação.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525063496"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525063495"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 417,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.6.7.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-bh2DQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-bh2DQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=-bh2DQAAQBAJ&pg=PT436&dq=intitle:Hist%C3%B3ria+de+quem+foge+e+quem+fica+inauthor:Elena+Ferrante&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=-bh2DQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=-bh2DQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 10.64,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 8.51,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=-bh2DQAAQBAJ&rdid=book--bh2DQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 10640000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 8510000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Hist%C3%B3ria_de_quem_foge_e_quem_fica-sample-epub.acsm?id=-bh2DQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Hist%C3%B3ria_de_quem_foge_e_quem_fica-sample-pdf.acsm?id=-bh2DQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-bh2DQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Tempo intermédio Elena \u003cb\u003eFerrante\u003c/b\u003e. 117. Foi um golpe tão violento quanto inesperado. Queria saber o que havia entre mim e Nino. Bastaram aquela pergunta e aquele nome para que a fonte voltasse a jorrar em minha cabeça. Me senti cega pelas&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "EU21DgAAQBAJ",
+      "etag": "pnuzeTZWY6o",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/EU21DgAAQBAJ",
+      "volumeInfo": {
+        "title": "História da menina perdida",
+        "subtitle": "Maturidade – Velhice",
+        "authors": [
+          "Elena Ferrante"
+        ],
+        "publisher": "Globo Livros",
+        "publishedDate": "2017-04-20",
+        "description": "Quarto e último livro da Tetralogia Napolitana Em História da menina perdida, Lenu retorna ao principal núcleo da série: sua amizade com Lina e o bairro onde cresceu. Ao contar a história da maturidade e da velhice de Lenu e Lina, Elena Ferrante nos faz revisitar os dramas que envolvem a busca incessante pelo amor, a maternidade, o machismo, o envelhecimento físico e mental e a máfia. O embate que as duas protagonistas travaram entre si durante todas as fases da vida segue ainda mais realista. A amizade, ora redentora, ora doentia, torna-se força motriz de todos os passos de Lenu e Lina e de tudo o que as cerca. A dor que permeou os três livros anteriores também continua, e a sensação de que as amigas fizeram os personagens orbitarem ao seu redor atinge também o leitor, que se sente parte desse universo. História da menina perdida é o final que o leitor esperava, com a dureza e a força que aprendemos a identificar nas personagens de Ferrante — sem rodeios. O relato da amizade tóxica de Lenu e Lina, que nos engole como um buraco negro, encerra do modo como prevíamos desde o primeiro livro: uma verdadeira obra de arte do nosso tempo.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525064431"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525064432"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 484,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.6.7.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=EU21DgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=EU21DgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=EU21DgAAQBAJ&pg=PT466&dq=intitle:Hist%C3%B3ria+de+quem+foge+e+quem+fica+inauthor:Elena+Ferrante&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=EU21DgAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=EU21DgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 10.64,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 8.51,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=EU21DgAAQBAJ&rdid=book-EU21DgAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 10640000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 8510000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Hist%C3%B3ria_da_menina_perdida-sample-epub.acsm?id=EU21DgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Hist%C3%B3ria_da_menina_perdida-sample-pdf.acsm?id=EU21DgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=EU21DgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Maturidade – Velhice Elena \u003cb\u003eFerrante\u003c/b\u003e. Azul , 2017. recurso digital ( Napolitana ; 4 ) Tradução de : Storia della bambina perduta Sequência de : História de quem \u003cb\u003efoge\u003c/b\u003e e de quem \u003cb\u003efica\u003c/b\u003e Formato : epub Requisitos do sistema : adobe digital&nbsp;..."
+      }
+    }
+  ]
+}

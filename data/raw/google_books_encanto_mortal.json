@@ -1,0 +1,81 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "aZGHAQAAQBAJ",
+      "etag": "PKhRvStXh3E",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/aZGHAQAAQBAJ",
+      "volumeInfo": {
+        "title": "Encanto mortal",
+        "authors": [
+          "Sarah Cross"
+        ],
+        "publisher": "Verus Editora",
+        "publishedDate": "2013-10-10",
+        "description": "O passado de Mirabelle está envolto em segredos, da morte trágica de seus pais às meias verdades de suas madrinhas sobre porque ela não pode voltar à sua cidade natal, Beau Rivage. Desesperada para conhecer melhor o local, Mira foge uma semana antes de completar dezesseis anos - e descobre um mundo que nunca poderia ter imaginado. Em Beau Rivage, nada é o que parece - nem mesmo a garota estranhamente pálida com um interesse mórbido em maçãs, o detestável playboy que age como uma fera com todos ao seu redor e o garoto gentil que tem um fraco por donzelas em perigo. Ali, histórias antigas são reencenadas, maldições são despertadas e contos de fadas se tornam reais. Mas todo mundo sabe que fábulas nem sempre terminam com 'felizes para sempre'. Mira tem um papel a desempenhar, um destino a aceitar ou ao qual resistir. Enquanto se esforça para assumir o controle de sua vida, ela se sente atraída por dois garotos com suas próprias maldições... irmãos que compartilham um terrível segredo. E ela vai descobrir que o amor - assim como os contos de fadas - nem sempre acaba bem.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788576863113"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8576863111"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 397,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.13.14.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=aZGHAQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=aZGHAQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=aZGHAQAAQBAJ&pg=PT1&dq=intitle:Encanto+mortal+inauthor:Sarah+Cross%3B+Ana+Death+Duarte&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=aZGHAQAAQBAJ&dq=intitle:Encanto+mortal+inauthor:Sarah+Cross%3B+Ana+Death+Duarte&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Encanto_mortal.html?hl=&id=aZGHAQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Encanto_mortal-sample-epub.acsm?id=aZGHAQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Encanto_mortal-sample-pdf.acsm?id=aZGHAQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=aZGHAQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Sarah \u003cb\u003eCross\u003c/b\u003e. SARAH \u003cb\u003eCROSS\u003c/b\u003e Encanto \u003cb\u003emortal\u003c/b\u003e Tradução \u003cb\u003eAna Death Duarte\u003c/b\u003e VERUS Editora : Raïssa Castro Coordenadora Editorial : \u003cb\u003eAna\u003c/b\u003e Paula Gomes. editora murmurou :"
+      }
+    }
+  ]
+}

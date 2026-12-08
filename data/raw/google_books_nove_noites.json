@@ -1,0 +1,131 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "grddAAAAMAAJ",
+      "etag": "kb22nzfRiMI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/grddAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Nove noites",
+        "subtitle": "romance",
+        "authors": [
+          "Bernardo Carvalho"
+        ],
+        "publishedDate": "2002",
+        "description": "\"Ninguém nunca me perguntou. E por isso tam6ém nunca precisei responder. Nâo posso dizer que nunca tivesse ouvido falar nele, mas a verdade é que nâo fazia a menor idéia de quem ele era até ler o nome de Buell Quain pela primeira vez num artigo de jornal, na manhâ de 12 de maio de 2001, um sà6ado, quase sessenta e dois anos depois da sua morte às vésperas da Segunda Guerra. O artigo saiu meses antes de outra guerra ser deflagrada. Hoje as guerras parecem mais pontuais, quando no fundo sâo permanentes. Li vàrias vezes o mesmo parégrafo e repeti o nome em voz alta para me certificar de que nâo estava sonhando, até entender - ou confirmar, jà nâo sei - que o tinha ouvido antes. O artigo tratava das cartas de outro antropôlogo, que tam6ém havia morrido entre os indios do Brasil, em circunstâncias ainda hoje de6atidas pela academia, e citava de passagem, em uma tinica frase, por analogia, o caso de `Buell Quain, que se suicidou entre os indios krahô, em agosto de 1939'.\"",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015056817888"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 180,
+        "printType": "BOOK",
+        "categories": [
+          "Americans"
+        ],
+        "averageRating": 3.5,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=grddAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=grddAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=grddAAAAMAAJ&q=intitle:Nove+noites+inauthor:Bernardo+Carvalho&dq=intitle:Nove+noites+inauthor:Bernardo+Carvalho&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=grddAAAAMAAJ&dq=intitle:Nove+noites+inauthor:Bernardo+Carvalho&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Nove_noites.html?hl=&id=grddAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=grddAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Ninguém nunca me perguntou."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-eHjjgEACAAJ",
+      "etag": "+Tm7lP+cORg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-eHjjgEACAAJ",
+      "volumeInfo": {
+        "title": "Nove noites",
+        "publishedDate": "2004",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8535904999"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788535904994"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 171,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=-eHjjgEACAAJ&dq=intitle:Nove+noites+inauthor:Bernardo+Carvalho&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=-eHjjgEACAAJ&dq=intitle:Nove+noites+inauthor:Bernardo+Carvalho&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Nove_noites.html?hl=&id=-eHjjgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-eHjjgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

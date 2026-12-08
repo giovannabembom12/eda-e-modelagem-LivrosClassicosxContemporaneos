@@ -1,0 +1,206 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "F2MTgBpMt5MC",
+      "etag": "FELoHtzzzzU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/F2MTgBpMt5MC",
+      "volumeInfo": {
+        "title": "O teorema Katherine",
+        "authors": [
+          "John Green"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2013-03-13",
+        "description": "Se o assunto é relacionamento, o tipo de garota de Colin Singleton tem nome: Katherine. E, em se tratando de Colin e Katherines, o desfecho é sempre o mesmo: ele leva o fora. Já aconteceu muito. Dezenove vezes, para ser exato. Após o mais recente e traumático pé na bunda, o Colin que só namora Katherines resolve cair na estrada. Dirigindo o Rabecão de Satã, com seu caderninho de anotações no bolso e o melhor amigo no carona, o ex-garoto prodígio, viciado em anagramas e PhD em levar o fora, descobre sua verdadeira missão: elaborar e comprovar o Teorema Fundamental da Previsibilidade das Katherines, que tornará possível antever, através da linguagem universal da matemática, o desfecho de qualquer relacionamento antes mesmo que as duas pessoas se conheçam. Uma descoberta que vai entrar para a história, vai vingar séculos de injusta vantagem entre Terminantes e Terminados e, enfim, elevará Colin Singleton diretamente ao distinto posto de gênio da humanidade. Também, é claro, vai ajudá-lo a reconquistar sua garota. Ou, pelo menos, é isso o que ele espera. “Bastante divertido, desafiadoramente complexo e extremamente interessante.” Kirkus Reviews “Divertido, espirituoso e fascinante.” School Library Journal “O humor rasgado [dos personagens] oscila entre o deliciosamente pretensioso e o sutilmente intelectualizado.” Booklist “Engraçado, cativante e imprevisível.” The Minneapolis Star Tribune Best-seller da Veja",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580573169"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580573165"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 255,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "averageRating": 4.5,
+        "ratingsCount": 3,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.15.16.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=F2MTgBpMt5MC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=F2MTgBpMt5MC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=F2MTgBpMt5MC&pg=PP3&dq=intitle:O+teorema+Katherine+inauthor:John+Green+Renata+Pettengill&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=F2MTgBpMt5MC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=F2MTgBpMt5MC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=F2MTgBpMt5MC&rdid=book-F2MTgBpMt5MC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_teorema_Katherine-sample-epub.acsm?id=F2MTgBpMt5MC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_teorema_Katherine-sample-pdf.acsm?id=F2MTgBpMt5MC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=F2MTgBpMt5MC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "John \u003cb\u003eGreen\u003c/b\u003e. مله JOHN \u003cb\u003eGREEN\u003c/b\u003e 65 O \u003cb\u003eTEOREMA KATHERINE\u003c/b\u003e Copyright © 2006 by John \u003cb\u003eGreen\u003c/b\u003e Copyright da tradução ©. Tradução de \u003cb\u003eRenata Pettengill\u003c/b\u003e intrínseca * Não ousaríamos reanagramatizar em português tão poética dedicatória. (N.E.)"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "F2MTgBpMt5MC",
+      "etag": "aINqo+1TSvs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/F2MTgBpMt5MC",
+      "volumeInfo": {
+        "title": "O teorema Katherine",
+        "authors": [
+          "John Green"
+        ],
+        "publisher": "Editora Intrinseca",
+        "publishedDate": "2013-03-13",
+        "description": "Se o assunto é relacionamento, o tipo de garota de Colin Singleton tem nome: Katherine. E, em se tratando de Colin e Katherines, o desfecho é sempre o mesmo: ele leva o fora. Já aconteceu muito. Dezenove vezes, para ser exato. Após o mais recente e traumático pé na bunda, o Colin que só namora Katherines resolve cair na estrada. Dirigindo o Rabecão de Satã, com seu caderninho de anotações no bolso e o melhor amigo no carona, o ex-garoto prodígio, viciado em anagramas e PhD em levar o fora, descobre sua verdadeira missão: elaborar e comprovar o Teorema Fundamental da Previsibilidade das Katherines, que tornará possível antever, através da linguagem universal da matemática, o desfecho de qualquer relacionamento antes mesmo que as duas pessoas se conheçam. Uma descoberta que vai entrar para a história, vai vingar séculos de injusta vantagem entre Terminantes e Terminados e, enfim, elevará Colin Singleton diretamente ao distinto posto de gênio da humanidade. Também, é claro, vai ajudá-lo a reconquistar sua garota. Ou, pelo menos, é isso o que ele espera. “Bastante divertido, desafiadoramente complexo e extremamente interessante.” Kirkus Reviews “Divertido, espirituoso e fascinante.” School Library Journal “O humor rasgado [dos personagens] oscila entre o deliciosamente pretensioso e o sutilmente intelectualizado.” Booklist “Engraçado, cativante e imprevisível.” The Minneapolis Star Tribune Best-seller da Veja",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788580573169"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8580573165"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 255,
+        "printType": "BOOK",
+        "categories": [
+          "Young Adult Fiction"
+        ],
+        "averageRating": 4.5,
+        "ratingsCount": 3,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.15.16.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=F2MTgBpMt5MC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=F2MTgBpMt5MC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=F2MTgBpMt5MC&printsec=frontcover&dq=intitle:O+teorema+Katherine+inauthor:John+Green+Renata+Pettengill&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=F2MTgBpMt5MC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=F2MTgBpMt5MC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 7.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=F2MTgBpMt5MC&rdid=book-F2MTgBpMt5MC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 7990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_teorema_Katherine-sample-epub.acsm?id=F2MTgBpMt5MC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/O_teorema_Katherine-sample-pdf.acsm?id=F2MTgBpMt5MC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=F2MTgBpMt5MC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Se o assunto é relacionamento, o tipo de garota de Colin Singleton tem nome: Katherine."
+      }
+    }
+  ]
+}

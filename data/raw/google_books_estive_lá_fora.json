@@ -1,0 +1,134 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "LjkqDwAAQBAJ",
+      "etag": "kEoMSn2Bq4I",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/LjkqDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Estive lá fora",
+        "authors": [
+          "Ronaldo Correia de Brito"
+        ],
+        "publisher": "Alfaguara",
+        "publishedDate": "2012-09-01",
+        "description": "Do alto da ponte da Madalena, no Recife, Cirilo observa as águas lamacentas do Capibaribe. Está pronto para pular; é a segunda vez em quatro anos que vai até lá e, parado na borda, observa os caranguejos das margens. No entanto, algo o faz mudar de ideia. Ao perambular pelas ruas dilapidadas do centro, o leitor aos poucos passa a conhecê-lo. Cenário de pleno regime militar, no final dos anos 1960. Recife é uma cidade violenta. Cirilo está prestes a terminar o curso de medicina, mas a opressão que sofre de colegas e professores não mudou em todos esses anos. Escreve à mãe cartas angustiadas, e seus relacionamentos na cidade são instáveis. Geraldo, o irmão mais velho, é um líder estudantil cheio de certezas e ideais; está desaparecido, e o pai, que acompanha sua trajetória à distância, recolhido na fazenda da família, espera o pior. Cirilo deve encontrar o irmão; quer vê-lo, mas teme não ser compreendido quando se defrontarem. Ao narrar sua história, Ronaldo Correia de Brito retoma o fio de memória de Galileia para compor um romance inovador, tanto no aspecto estilístico quanto no temporal.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788579621567"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8579621569"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 233,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.2.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=LjkqDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=LjkqDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=LjkqDwAAQBAJ&dq=intitle:Estive+l%C3%A1+fora+inauthor:Ronaldo+Correia+de+Brito&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=LjkqDwAAQBAJ&dq=intitle:Estive+l%C3%A1+fora+inauthor:Ronaldo+Correia+de+Brito&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Estive_l%C3%A1_fora.html?hl=&id=LjkqDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=LjkqDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Ao narrar sua história, Ronaldo Correia de Brito retoma o fio de memória de Galileia para compor um romance inovador, tanto no aspecto estilístico quanto no temporal."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "zuegwwEACAAJ",
+      "etag": "+HnQ1iIrupU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zuegwwEACAAJ",
+      "volumeInfo": {
+        "title": "Collection of ephemera on Ronaldo Brito",
+        "authors": [
+          "Ronaldo Brito"
+        ],
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1089318053"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=zuegwwEACAAJ&dq=intitle:Estive+l%C3%A1+fora+inauthor:Ronaldo+Correia+de+Brito&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=zuegwwEACAAJ&dq=intitle:Estive+l%C3%A1+fora+inauthor:Ronaldo+Correia+de+Brito&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Collection_of_ephemera_on_Ronaldo_Brito.html?hl=&id=zuegwwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zuegwwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

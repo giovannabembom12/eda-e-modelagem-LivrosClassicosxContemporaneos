@@ -1,0 +1,1003 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 16,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "gCnN32IWg28C",
+      "etag": "dHkH2okvOJU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/gCnN32IWg28C",
+      "volumeInfo": {
+        "title": "Mister Slang e o Brasil",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publisher": "Biblioteca Azul",
+        "publishedDate": "1927-01-01",
+        "description": "Mister Slang é um inglês radicado no Brasil que, com comentários certeiros, avalia os problemas do país e indica possíveis soluções. Através de conversas com um carioca, o estrangeiro expõe a realidade política, econômica e social de um país que tinha como passado recente, uma herança arcaica e autoritária. De uma maneira ácida e lógica, as opiniões expressas pelo inglês são, no fundo, o ponto de vista do próprio Lobato, que ataca especialmente o governo do presidente Artur Bernardes, cujo mandato estava chegando ao fim.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525050007"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525050008"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 86,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=gCnN32IWg28C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=gCnN32IWg28C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=gCnN32IWg28C&pg=PT28&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=gCnN32IWg28C&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=gCnN32IWg28C"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=gCnN32IWg28C&rdid=book-gCnN32IWg28C&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Mister_Slang_e_o_Brasil-sample-epub.acsm?id=gCnN32IWg28C&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Mister_Slang_e_o_Brasil-sample-pdf.acsm?id=gCnN32IWg28C&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=gCnN32IWg28C&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Monteiro \u003cb\u003eLobato\u003c/b\u003e. CAPÍTULO V Do carpinteiro de Southdown Mister \u003cb\u003eSlang\u003c/b\u003e fez uma jogada de cavalo , que consegui travar com um movimento de bispo . Antes que ele começasse a estudar a nova situação , perguntei - lhe : - – E qual a sua ideia&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "PBD3vFxw2-kC",
+      "etag": "AE58fDLwoTg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/PBD3vFxw2-kC",
+      "volumeInfo": {
+        "title": "Mister Slang e o Brasil",
+        "subtitle": "colloquios com o inglez da Tijuca",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1927",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "CORNELL:31924019955560"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 190,
+        "printType": "BOOK",
+        "categories": [
+          "Brazil"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.0.1.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=PBD3vFxw2-kC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=PBD3vFxw2-kC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=PBD3vFxw2-kC&pg=PA154&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=PBD3vFxw2-kC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=PBD3vFxw2-kC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=PBD3vFxw2-kC&rdid=book-PBD3vFxw2-kC&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com/books/download/Mister_Slang_e_o_Brasil.epub?id=PBD3vFxw2-kC&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=PBD3vFxw2-kC&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "colloquios com o inglez da Tijuca José Bento Monteiro \u003cb\u003eLobato\u003c/b\u003e. Havia aqui na chacara vizinha um montu- ro . Veio um jardineiro inepto \u003cb\u003ee o\u003c/b\u003e revolveu . A consequencia foi adoecer esse homem e ficarmos , eu e a Dolly , com o ar empestado por&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-IPKvwEACAAJ",
+      "etag": "3e2EyU9F/H8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-IPKvwEACAAJ",
+      "volumeInfo": {
+        "title": "Mr. Slang e o Brasil",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1969",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:495192660"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 232,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=-IPKvwEACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=-IPKvwEACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Mr_Slang_e_o_Brasil.html?hl=&id=-IPKvwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-IPKvwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vsLXQgAACAAJ",
+      "etag": "DcW4gU4MeXQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vsLXQgAACAAJ",
+      "volumeInfo": {
+        "title": "Obras completas de Monteiro Lobato",
+        "subtitle": "Literatura geral. Mr. Slang e o Brasil e Problema vital",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1968",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:311838013"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=vsLXQgAACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=vsLXQgAACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_completas_de_Monteiro_Lobato.html?hl=&id=vsLXQgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vsLXQgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "zD4lwgEACAAJ",
+      "etag": "3hApHAkEEFw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zD4lwgEACAAJ",
+      "volumeInfo": {
+        "title": "Mr Slang e o Brasil, e Problema vital",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1959",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:20338442"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 340,
+        "printType": "BOOK",
+        "categories": [
+          "Brazil"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=zD4lwgEACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=zD4lwgEACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Mr_Slang_e_o_Brasil_e_Problema_vital.html?hl=&id=zD4lwgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zD4lwgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "RquntwAACAAJ",
+      "etag": "Zusom3mHnaM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/RquntwAACAAJ",
+      "volumeInfo": {
+        "title": "Mr. Slang e o Brasil e Problema vital",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1948",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:5109568"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 340,
+        "printType": "BOOK",
+        "categories": [
+          "Brazil"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=RquntwAACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=RquntwAACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Mr_Slang_e_o_Brasil_e_Problema_vital.html?hl=&id=RquntwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=RquntwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "W_puHAAACAAJ",
+      "etag": "mPgbAUKAgjI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/W_puHAAACAAJ",
+      "volumeInfo": {
+        "title": "Obras completas",
+        "subtitle": "v.8 - Mr. Slang e o Brasil e Problema vital",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publishedDate": "1946",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:46753855"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=W_puHAAACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=W_puHAAACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_completas.html?hl=&id=W_puHAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=W_puHAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "j_72MAAACAAJ",
+      "etag": "DxUjAmBTqoc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/j_72MAAACAAJ",
+      "volumeInfo": {
+        "title": "Mr. Slang e o Brasil e, Problema vital",
+        "publishedDate": "1948",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:940043089"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 340,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=j_72MAAACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=j_72MAAACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Mr_Slang_e_o_Brasil_e_Problema_vital.html?hl=&id=j_72MAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=j_72MAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "sMtD5Lu0wkIC",
+      "etag": "j/I81mBr5xY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/sMtD5Lu0wkIC",
+      "volumeInfo": {
+        "title": "América",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publisher": "Globo Livros",
+        "publishedDate": "2013-10-08",
+        "description": "Este livro discute o desenvolvimento econômico e tecnológico dos Estados Unidos e foi publicado pela primeira vez em 1932, pouco depois de Monteiro Lobato retornar desse país onde permaneceu por quase quatro anos junto ao consulado brasileiro de Nova York. Os encontros entre o protagonista da narrativa e o inglês culto e erudito que aparece também emMister Slang e o Brasil, rendem diálogos ocorridos em uma série de visitas a diferentes cidades americanas, onde os dois fazem comparações entre a realidade brasileira e a americana. Ao longo dos 36 capítulos, eles buscam possíveis soluções para os problemas enfrentados pelo Brasil na época.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788525050113"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8525050113"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 175,
+        "printType": "BOOK",
+        "categories": [
+          "Literary Collections"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.3.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=sMtD5Lu0wkIC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=sMtD5Lu0wkIC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=sMtD5Lu0wkIC&printsec=frontcover&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&cd=9&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=sMtD5Lu0wkIC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=sMtD5Lu0wkIC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 1.92,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=sMtD5Lu0wkIC&rdid=book-sMtD5Lu0wkIC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 1920000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Am%C3%A9rica-sample-epub.acsm?id=sMtD5Lu0wkIC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Am%C3%A9rica-sample-pdf.acsm?id=sMtD5Lu0wkIC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=sMtD5Lu0wkIC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Este livro discute o desenvolvimento econômico e tecnológico dos Estados Unidos e foi publicado pela primeira vez em 1932, pouco depois de Monteiro Lobato retornar desse país onde permaneceu por quase quatro anos junto ao consulado ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "IYrfNwAACAAJ",
+      "etag": "ehnv3m5hA1Y",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/IYrfNwAACAAJ",
+      "volumeInfo": {
+        "title": "Monteiro Lobato and the Renewal of Children's Literature in Brazil",
+        "authors": [
+          "Maria Dirce do Val Barros"
+        ],
+        "publishedDate": "1982",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:10908921"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 274,
+        "printType": "BOOK",
+        "categories": [
+          "Children's literature"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=IYrfNwAACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=IYrfNwAACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Monteiro_Lobato_and_the_Renewal_of_Child.html?hl=&id=IYrfNwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=IYrfNwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "eY0QzgEACAAJ",
+      "etag": "6BOuXRNhvUY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/eY0QzgEACAAJ",
+      "volumeInfo": {
+        "title": "Contos de Monteiro Lobato",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "2020",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6586253381"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786586253382"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 141,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=eY0QzgEACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=eY0QzgEACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Contos_de_Monteiro_Lobato.html?hl=&id=eY0QzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=eY0QzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "UpodMwEACAAJ",
+      "etag": "sx1cT4W0GH0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UpodMwEACAAJ",
+      "volumeInfo": {
+        "title": "A Literatura Infantil de Monteiro Lobato, Ou Comunismo Para Crianças. 2.a Edição",
+        "authors": [
+          "Francisco de SALES BRASIL",
+          "José Bento MONTEIRO LOBATO"
+        ],
+        "publishedDate": "1959",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:504513964"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 335,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=UpodMwEACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=UpodMwEACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_Literatura_Infantil_de_Monteiro_Lobato.html?hl=&id=UpodMwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UpodMwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "fn35MgEACAAJ",
+      "etag": "WwSm6bCcX70",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/fn35MgEACAAJ",
+      "volumeInfo": {
+        "title": "A Biblioteca Infantil Monteiro Lobato",
+        "authors": [
+          "Biblioteca Infantil Monteiro Lobato"
+        ],
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:556977139"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 10,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=fn35MgEACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=fn35MgEACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_Biblioteca_Infantil_Monteiro_Lobato.html?hl=&id=fn35MgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=fn35MgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "9dkSMwEACAAJ",
+      "etag": "aXJLZaD/tvg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9dkSMwEACAAJ",
+      "volumeInfo": {
+        "title": "Contos Pesados, Etc",
+        "authors": [
+          "José Bento MONTEIRO LOBATO"
+        ],
+        "publishedDate": "1935",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:561811500"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 358,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=9dkSMwEACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=9dkSMwEACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Contos_Pesados_Etc.html?hl=&id=9dkSMwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9dkSMwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "NBtIygEACAAJ",
+      "etag": "N921w+LBk6g",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/NBtIygEACAAJ",
+      "volumeInfo": {
+        "title": "Aventuras de Hans Staden",
+        "authors": [
+          "Monteiro Lobato"
+        ],
+        "publishedDate": "2019-10",
+        "description": "O homem que naufragou na costa do Brasil em 1553 e esteve oito meses prisioneiro dos tupinamb�. Nesse livro Monteiro Lobato, que n�o precisa de apresenta��es, reconta a hist�ria autobiogr�fica do holand�s Hans Staden, um dos primeiros relatos sobre o Brasil.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1695679423"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781695679429"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 108,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=NBtIygEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=NBtIygEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=NBtIygEACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=NBtIygEACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Aventuras_de_Hans_Staden.html?hl=&id=NBtIygEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=NBtIygEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Nesse livro Monteiro Lobato, que n o precisa de apresenta  es, reconta a hist ria autobiogr fica do holand s Hans Staden, um dos primeiros relatos sobre o Brasil."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "KgK6NAEACAAJ",
+      "etag": "xd1opIw+WUQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/KgK6NAEACAAJ",
+      "volumeInfo": {
+        "title": "Obras Completas",
+        "subtitle": "L.a. Serie, Literatura Geral",
+        "authors": [
+          "José Bento Monteiro Lobato"
+        ],
+        "publishedDate": "1966",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:21882280"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=KgK6NAEACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=KgK6NAEACAAJ&dq=intitle:Mister+Slang+e+o+Brasil+inauthor:Monteiro+Lobato&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Obras_Completas.html?hl=&id=KgK6NAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=KgK6NAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

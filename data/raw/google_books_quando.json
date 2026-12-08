@@ -1,0 +1,131 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "WSkCEgAAQBAJ",
+      "etag": "73gaPtG8jOg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WSkCEgAAQBAJ",
+      "volumeInfo": {
+        "title": "Quando",
+        "authors": [
+          "Carla Madeira"
+        ],
+        "publisher": "Record",
+        "publishedDate": "2026-08-14",
+        "description": "Em seu novo romance, Quando, Carla Madeira explora temas como maternidade, culpa, homofobia e violência no Brasil da década de 1980, mostrando, com riqueza de recursos formais, porque se tornou a escritora mais vendida do país. Viridiana é a mãe amorosa e atenta de Margarida, Valquíria e Tito. No calor de um acontecimento trágico, será capaz do ato impensado: denunciar o próprio filho à polícia, o que abre um abismo entre eles. Depois de vinte anos sem se verem, quando o tempo parece ter dissolvido todas as possibilidades, Carla Madeira nos colocará diante da extraordinária força dos afetos. \"Este livro é uma leitura aguçada e potente de um tecido do Brasil e também um convite para outras tramas do nosso tecido social.\" – Rita von Hunty (na orelha de Quando)",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501927439"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501927430"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 216,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=WSkCEgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=WSkCEgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=WSkCEgAAQBAJ&pg=PT50&dq=intitle:Quando+inauthor:Madeira+Carla&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=WSkCEgAAQBAJ&dq=intitle:Quando+inauthor:Madeira+Carla&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Quando.html?hl=&id=WSkCEgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Quando-sample-epub.acsm?id=WSkCEgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Quando-sample-pdf.acsm?id=WSkCEgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WSkCEgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "\u003cb\u003eCarla\u003c/b\u003e Madeira. sentindo , sabia que não deveria reduzir um quadro severo de depressão a um fricote inconsequente , então respirou fundo e se empenhou em convencer Margarida a ir morar com ela e com a mãe . Não foi fácil , até porque nada&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-dCAMwEACAAJ",
+      "etag": "7CP14npdYe4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-dCAMwEACAAJ",
+      "volumeInfo": {
+        "title": "The Island of Madeira. (Extract from \"The Licensed Victuallers' Gazette.\").",
+        "publishedDate": "1882*",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:562451833"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 6,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=-dCAMwEACAAJ&dq=intitle:Quando+inauthor:Madeira+Carla&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=-dCAMwEACAAJ&dq=intitle:Quando+inauthor:Madeira+Carla&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Island_of_Madeira_Extract_from_The_L.html?hl=&id=-dCAMwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-dCAMwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

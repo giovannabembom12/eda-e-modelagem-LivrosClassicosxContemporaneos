@@ -1,0 +1,204 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "KT7NDwAAQBAJ",
+      "etag": "FexXLoEyeUU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/KT7NDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Um diário para recomeçar",
+        "subtitle": "Às vezes a vida pode ser implacável",
+        "authors": [
+          "James Patterson"
+        ],
+        "publisher": "Buzz Editora",
+        "publishedDate": "2020-02-03",
+        "description": "\"\"Talvez este diário explique as coisas melhor do que eu jamais conseguiria. Se puder, leia.\" Depois de um término repentino com Matt Harrison, Katie encontra, na porta de sua casa, um pacote com um diário, deixado por Matt. Ao folhear aquelas páginas, ela descobre coisas que não esperava sobre o passado de seu namorado. Um diário para recomeçar é uma emocionante história de amor que se constrói página a página. Cada revelação é mais uma nuance sobre seus personagens. Cada descoberta é mais um fio a ligar vidas que o destino entrelaçou. E mais um ponto positivo para James Patterson: sua experiência com a escrita de thrillers policiais caiu muito bem aqui. O leitor nunca vai imaginar como a história de Um diário para recomeçar termina. – The New York Times Patterson é um autor incrível (neste livro, sua escrita brilha pela forma como ele cria histórias dentro de histórias e versos). Esse salto de James Patterson para outro gênero literário não prejudica em nada sua reputação como mestre da ficção policial. – Publishers Weekly Dessa vez, James Patterson escreveu uma história de amor tão cheia de reviravoltas quanto qualquer thriller. – Revista People\"",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786580435531"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6580435534"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 228,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=KT7NDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=KT7NDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=KT7NDwAAQBAJ&printsec=frontcover&dq=intitle:Um+di%C3%A1rio+para+recome%C3%A7ar+inauthor:James+Patterson&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=KT7NDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=KT7NDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=KT7NDwAAQBAJ&rdid=book-KT7NDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_di%C3%A1rio_para_recome%C3%A7ar-sample-epub.acsm?id=KT7NDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_di%C3%A1rio_para_recome%C3%A7ar-sample-pdf.acsm?id=KT7NDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=KT7NDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Ao folhear aquelas páginas, ela descobre coisas que não esperava sobre o passado de seu namorado. Um diário para recomeçar é uma emocionante história de amor que se constrói página a página."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "KT7NDwAAQBAJ",
+      "etag": "i+RAUkKlocs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/KT7NDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Um diário para recomeçar",
+        "subtitle": "Às vezes a vida pode ser implacável",
+        "authors": [
+          "James Patterson"
+        ],
+        "publisher": "Buzz Editora",
+        "publishedDate": "2020-02-03",
+        "description": "\"\"Talvez este diário explique as coisas melhor do que eu jamais conseguiria. Se puder, leia.\" Depois de um término repentino com Matt Harrison, Katie encontra, na porta de sua casa, um pacote com um diário, deixado por Matt. Ao folhear aquelas páginas, ela descobre coisas que não esperava sobre o passado de seu namorado. Um diário para recomeçar é uma emocionante história de amor que se constrói página a página. Cada revelação é mais uma nuance sobre seus personagens. Cada descoberta é mais um fio a ligar vidas que o destino entrelaçou. E mais um ponto positivo para James Patterson: sua experiência com a escrita de thrillers policiais caiu muito bem aqui. O leitor nunca vai imaginar como a história de Um diário para recomeçar termina. – The New York Times Patterson é um autor incrível (neste livro, sua escrita brilha pela forma como ele cria histórias dentro de histórias e versos). Esse salto de James Patterson para outro gênero literário não prejudica em nada sua reputação como mestre da ficção policial. – Publishers Weekly Dessa vez, James Patterson escreveu uma história de amor tão cheia de reviravoltas quanto qualquer thriller. – Revista People\"",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786580435531"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6580435534"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 228,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=KT7NDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=KT7NDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=KT7NDwAAQBAJ&pg=PT209&dq=intitle:Um+di%C3%A1rio+para+recome%C3%A7ar+inauthor:James+Patterson&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=KT7NDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=KT7NDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 8.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=KT7NDwAAQBAJ&rdid=book-KT7NDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 8990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_di%C3%A1rio_para_recome%C3%A7ar-sample-epub.acsm?id=KT7NDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Um_di%C3%A1rio_para_recome%C3%A7ar-sample-pdf.acsm?id=KT7NDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=KT7NDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Às vezes a vida pode ser implacável James \u003cb\u003ePatterson\u003c/b\u003e. passou pela pior experiência que qualquer pessoa poderia viver , mas acho que vai se recuperar . Ele é uma pessoa muito boa ... e muito útil em casa também . E , Katie , sei que ele&nbsp;..."
+      }
+    }
+  ]
+}

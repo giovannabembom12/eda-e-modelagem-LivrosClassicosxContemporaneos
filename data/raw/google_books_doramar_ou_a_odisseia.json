@@ -1,0 +1,335 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 4,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "CTJfEAAAQBAJ",
+      "etag": "5LCDe8laUsU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/CTJfEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Doramar ou a Odisseia",
+        "authors": [
+          "Itamar Vieira Junior"
+        ],
+        "publisher": "D. QUIXOTE",
+        "publishedDate": "2022-02-01",
+        "description": "Depois do sucesso conseguido com o romance Torto Arado - que venceu em Portugal o Prémio LeYa e a seguir, no Brasil, os prestigiados prémios Jabuti e Oceanos e está a ser traduzido em mais de uma dúzia de línguas -, Itamar Vieira Junior regressa com uma coletânea de histórias fascinantes que o confirmam como um grande narrador. Com linguagem rica e poética e estrutura variada e inovadora, as narrativas presentes neste volume são herdeiras da tradição literária brasileira, mas ao mesmo tempo profundamente contemporâneas no tratamento de questões como a destruição da floresta, a exploração dos mais fracos, a construção de muros entre países, as lutas pelos direitos humanos. Tal como sucedia em Torto Arado, as heroínas destas histórias são maioritariamente mulheres obrigadas a lutar contra a adversidade, como, de resto, a Doramar que dá nome ao conjunto; mas também não são esquecidos aqueles que regra geral não têm voz, como os escravos levados de África ou os índios empurrados para fora das suas terras. Este é um livro memorável sobre como as raízes sempre ensombram o futuro. Absolutamente imperdível, reúne textos anteriores e posteriores ao romance que celebrizou o autor.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789722074179"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9722074172"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 139,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=CTJfEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=CTJfEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=CTJfEAAAQBAJ&printsec=frontcover&dq=intitle:Doramar+ou+a+odisseia+inauthor:Itamar+Vieira+Junior&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=CTJfEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=CTJfEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 12.92,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=CTJfEAAAQBAJ&rdid=book-CTJfEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 12920000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Doramar_ou_a_Odisseia-sample-epub.acsm?id=CTJfEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Doramar_ou_a_Odisseia-sample-pdf.acsm?id=CTJfEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=CTJfEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Depois do sucesso conseguido com o romance Torto Arado - que venceu em Portugal o Prémio LeYa e a seguir, no Brasil, os prestigiados prémios Jabuti e Oceanos e está a ser traduzido em mais de uma dúzia de línguas -, Itamar Vieira ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "To_1zgEACAAJ",
+      "etag": "pOGkRvJqDtM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/To_1zgEACAAJ",
+      "volumeInfo": {
+        "title": "Doramar ou a Odisseia",
+        "subtitle": "Histórias",
+        "authors": [
+          "Itamar Vieira Junior"
+        ],
+        "publishedDate": "2022",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9722074164"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789722074162"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=To_1zgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=To_1zgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=To_1zgEACAAJ&dq=intitle:Doramar+ou+a+odisseia+inauthor:Itamar+Vieira+Junior&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=To_1zgEACAAJ&dq=intitle:Doramar+ou+a+odisseia+inauthor:Itamar+Vieira+Junior&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Doramar_ou_a_Odisseia.html?hl=&id=To_1zgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=To_1zgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Depois do sucesso conseguido com o romance Torto Arado - que venceu em Portugal o Prémio LeYa e a seguir, no Brasil, os prestigiados prémios Jabuti e Oceanos e está a ser traduzido em mais de uma dúzia de línguas -, Itamar Vieira ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "CTJfEAAAQBAJ",
+      "etag": "kFjLfUr1Cho",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/CTJfEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Doramar ou a Odisseia",
+        "authors": [
+          "Itamar Vieira Junior"
+        ],
+        "publisher": "D. QUIXOTE",
+        "publishedDate": "2022-02-01",
+        "description": "Depois do sucesso conseguido com o romance Torto Arado - que venceu em Portugal o Prémio LeYa e a seguir, no Brasil, os prestigiados prémios Jabuti e Oceanos e está a ser traduzido em mais de uma dúzia de línguas -, Itamar Vieira Junior regressa com uma coletânea de histórias fascinantes que o confirmam como um grande narrador. Com linguagem rica e poética e estrutura variada e inovadora, as narrativas presentes neste volume são herdeiras da tradição literária brasileira, mas ao mesmo tempo profundamente contemporâneas no tratamento de questões como a destruição da floresta, a exploração dos mais fracos, a construção de muros entre países, as lutas pelos direitos humanos. Tal como sucedia em Torto Arado, as heroínas destas histórias são maioritariamente mulheres obrigadas a lutar contra a adversidade, como, de resto, a Doramar que dá nome ao conjunto; mas também não são esquecidos aqueles que regra geral não têm voz, como os escravos levados de África ou os índios empurrados para fora das suas terras. Este é um livro memorável sobre como as raízes sempre ensombram o futuro. Absolutamente imperdível, reúne textos anteriores e posteriores ao romance que celebrizou o autor.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789722074179"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9722074172"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 139,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=CTJfEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=CTJfEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=CTJfEAAAQBAJ&pg=PT1&dq=intitle:Doramar+ou+a+odisseia+inauthor:Itamar+Vieira+Junior&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=CTJfEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=CTJfEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 12.92,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=CTJfEAAAQBAJ&rdid=book-CTJfEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 12920000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Doramar_ou_a_Odisseia-sample-epub.acsm?id=CTJfEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Doramar_ou_a_Odisseia-sample-pdf.acsm?id=CTJfEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=CTJfEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Itamar \u003cb\u003eVieira Junior\u003c/b\u003e. Ficha. Técnica. Título : Doramar \u003cb\u003eou a Odisseia\u003c/b\u003e Autor : Itamar \u003cb\u003eVieira Junior\u003c/b\u003e Editora : Maria do Rosário Pedreira Capa : adaptação de Rui Rosa / LeYa ( a partir da capa da edição brasileira – Editora Todavia , de Elisa&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Qq2bzgEACAAJ",
+      "etag": "XzRrcOJ4XuY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Qq2bzgEACAAJ",
+      "volumeInfo": {
+        "title": "Doramar ou a odisséia",
+        "subtitle": "histórias",
+        "authors": [
+          "Itamar Vieira Junior"
+        ],
+        "publishedDate": "2021",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6556921467"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786556921464"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 155,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=Qq2bzgEACAAJ&dq=intitle:Doramar+ou+a+odisseia+inauthor:Itamar+Vieira+Junior&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Qq2bzgEACAAJ&dq=intitle:Doramar+ou+a+odisseia+inauthor:Itamar+Vieira+Junior&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Doramar_ou_a_odiss%C3%A9ia.html?hl=&id=Qq2bzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Qq2bzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Num diálogo permanente com nossas questões sociais e a tradição literária brasileira, Itamar enfeixa um conjunto de histórias a um só tempo atuais e calcadas na multiplicidade de culturas que formam o país"
+      }
+    }
+  ]
+}

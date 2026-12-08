@@ -1,0 +1,202 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "cZASEAAAQBAJ",
+      "etag": "3igo+y30zHI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/cZASEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Antonio",
+        "authors": [
+          "Beatriz Bracher"
+        ],
+        "publisher": "New Directions Publishing",
+        "publishedDate": "2021-03-09",
+        "description": "A brilliant, magisterial novel of family secrets simmering beneath the surface Benjamin, on the verge of becoming a father, discovers a tragic family secret involving patrimony and determines to get to the root of. Those most immediately involved are all dead, but their three closest confidantes are still alive—Isabel, his grandmother; Haroldo, his grandfather’s friend; and Raul, his father’s friend—and each will tell him a different version of the facts. By collecting these shards of memories, which offer personal glimpses into issues of class and politics in Brazil, Benjamin will piece together the painful puzzle of his family history. Like a Faulkner novel, Beatriz Bracher’s brilliant Antonioshows the expansiveness of past events and the complexity of untangling long-buried secrets.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780811227391"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0811227391"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 178,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=cZASEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=cZASEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=cZASEAAAQBAJ&printsec=frontcover&dq=intitle:Antonio+inauthor:BRACHER,+BEATRIZ&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=cZASEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=cZASEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 15.15,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=cZASEAAAQBAJ&rdid=book-cZASEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 15150000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Antonio-sample-epub.acsm?id=cZASEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Antonio-sample-pdf.acsm?id=cZASEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=cZASEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Like a Faulkner novel, Beatriz Bracher’s brilliant Antonioshows the expansiveness of past events and the complexity of untangling long-buried secrets."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "cZASEAAAQBAJ",
+      "etag": "PU4Tk/7jRKQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/cZASEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Antonio",
+        "authors": [
+          "Beatriz Bracher"
+        ],
+        "publisher": "New Directions Publishing",
+        "publishedDate": "2021-03-09",
+        "description": "A brilliant, magisterial novel of family secrets simmering beneath the surface Benjamin, on the verge of becoming a father, discovers a tragic family secret involving patrimony and determines to get to the root of. Those most immediately involved are all dead, but their three closest confidantes are still alive—Isabel, his grandmother; Haroldo, his grandfather’s friend; and Raul, his father’s friend—and each will tell him a different version of the facts. By collecting these shards of memories, which offer personal glimpses into issues of class and politics in Brazil, Benjamin will piece together the painful puzzle of his family history. Like a Faulkner novel, Beatriz Bracher’s brilliant Antonioshows the expansiveness of past events and the complexity of untangling long-buried secrets.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780811227391"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0811227391"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 178,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=cZASEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=cZASEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=cZASEAAAQBAJ&pg=PT127&dq=intitle:Antonio+inauthor:BRACHER,+BEATRIZ&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=cZASEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=cZASEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 15.15,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=cZASEAAAQBAJ&rdid=book-cZASEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 15150000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Antonio-sample-epub.acsm?id=cZASEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Antonio-sample-pdf.acsm?id=cZASEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=cZASEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "\u003cb\u003eBeatriz\u003c/b\u003e Bracher. Isabel I let them give me morphine . It&#39;s gone now I&#39;m gone . But at least the pain is gone , too . I have to speak very softly so I don&#39;t irritate my throat . They say that it would be better if I didn&#39;t talk - they&#39;re&nbsp;..."
+      }
+    }
+  ]
+}

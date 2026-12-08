@@ -1,0 +1,234 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "kXtxAAAAQBAJ",
+      "etag": "JJLUa6DMHHs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kXtxAAAAQBAJ",
+      "volumeInfo": {
+        "title": "Zumbis x unicórnios",
+        "authors": [
+          "Holly Black",
+          "Justine Larbalestier"
+        ],
+        "publisher": "Galera",
+        "publishedDate": "2013-08-15",
+        "description": "Os maiores autores da literatura juvenil reunidos no embate sobrenatural entre Zumbis x Unicórnios Nesta fantástica antologia, Meg Cabot, Cassandra Clare, Scott Westerfeld, Holly Black, Justine Larbastier e outros craques defendem (ou atacam) as duas criaturas. A antiga disputa entre vampiros e lobisomens está ultrapassada. Nesta incrível antologia, editada pelas escritoras Justine Larbalestier (da série Magia ou loucura) e Holly Black (As crônicas de Spiderwick), alguns dos melhores autores da atualidade para jovens adultos, como Meg Cabot (O diário da princesa), Cassandra Clare (Instrumentos mortais) e Scott Westerfeld (Feios), se reuniram para decidir quem são superiores: zumbis ou unicórnios? Em 12 histórias extraordinárias, os autores, divididos em times, deixam clara sua preferência e expõem seus argumentos, incluindo tanto pontos negativos e positivos de cada lado, em uma discussão calorosa. Liderando o time dos zumbis, Justine costuma dizer que eles são a própria morte, vindo a pé. Divertidos, impiedosos e aterrorizantes, não dá pra fugir deles. Totalmente diferentes dos unicórnios, aqueles bichos brilhantes, bobalhões. Já Holly defende que unicórnios são abençoados com o poder da cura, são mediadores da justiça e, ocasionalmente, assassinos altamente treinados. Zumbis babam, se despedaçam e, muito provavelmente, são portadores de doenças. Ou seja, não dá nem pra comparar. E você, já escolheu seu lado?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501100054"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501100056"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 501,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.11.11.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=kXtxAAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=kXtxAAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=kXtxAAAAQBAJ&printsec=frontcover&dq=intitle:Zumbis+x+unic%C3%B3rnios+inauthor:Holly+Black%3B+Justine+Larbalestier&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=kXtxAAAAQBAJ&dq=intitle:Zumbis+x+unic%C3%B3rnios+inauthor:Holly+Black%3B+Justine+Larbalestier&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Zumbis_x_unic%C3%B3rnios.html?hl=&id=kXtxAAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Zumbis_x_unic%C3%B3rnios-sample-epub.acsm?id=kXtxAAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Zumbis_x_unic%C3%B3rnios-sample-pdf.acsm?id=kXtxAAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kXtxAAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Os maiores autores da literatura juvenil reunidos no embate sobrenatural entre Zumbis x Unicórnios Nesta fantástica antologia, Meg Cabot, Cassandra Clare, Scott Westerfeld, Holly Black, Justine Larbastier e outros craques defendem (ou ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "kXtxAAAAQBAJ",
+      "etag": "MkInO9e28XA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kXtxAAAAQBAJ",
+      "volumeInfo": {
+        "title": "Zumbis x unicórnios",
+        "authors": [
+          "Holly Black",
+          "Justine Larbalestier"
+        ],
+        "publisher": "Galera",
+        "publishedDate": "2013-08-15",
+        "description": "Os maiores autores da literatura juvenil reunidos no embate sobrenatural entre Zumbis x Unicórnios Nesta fantástica antologia, Meg Cabot, Cassandra Clare, Scott Westerfeld, Holly Black, Justine Larbastier e outros craques defendem (ou atacam) as duas criaturas. A antiga disputa entre vampiros e lobisomens está ultrapassada. Nesta incrível antologia, editada pelas escritoras Justine Larbalestier (da série Magia ou loucura) e Holly Black (As crônicas de Spiderwick), alguns dos melhores autores da atualidade para jovens adultos, como Meg Cabot (O diário da princesa), Cassandra Clare (Instrumentos mortais) e Scott Westerfeld (Feios), se reuniram para decidir quem são superiores: zumbis ou unicórnios? Em 12 histórias extraordinárias, os autores, divididos em times, deixam clara sua preferência e expõem seus argumentos, incluindo tanto pontos negativos e positivos de cada lado, em uma discussão calorosa. Liderando o time dos zumbis, Justine costuma dizer que eles são a própria morte, vindo a pé. Divertidos, impiedosos e aterrorizantes, não dá pra fugir deles. Totalmente diferentes dos unicórnios, aqueles bichos brilhantes, bobalhões. Já Holly defende que unicórnios são abençoados com o poder da cura, são mediadores da justiça e, ocasionalmente, assassinos altamente treinados. Zumbis babam, se despedaçam e, muito provavelmente, são portadores de doenças. Ou seja, não dá nem pra comparar. E você, já escolheu seu lado?",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788501100054"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8501100056"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 501,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.11.11.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=kXtxAAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=kXtxAAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=kXtxAAAAQBAJ&pg=PA1&dq=intitle:Zumbis+x+unic%C3%B3rnios+inauthor:Holly+Black%3B+Justine+Larbalestier&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=kXtxAAAAQBAJ&dq=intitle:Zumbis+x+unic%C3%B3rnios+inauthor:Holly+Black%3B+Justine+Larbalestier&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Zumbis_x_unic%C3%B3rnios.html?hl=&id=kXtxAAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Zumbis_x_unic%C3%B3rnios-sample-epub.acsm?id=kXtxAAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Zumbis_x_unic%C3%B3rnios-sample-pdf.acsm?id=kXtxAAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kXtxAAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eJustine Larbalestier\u003c/b\u003e. ORG . HOLLY \u003cb\u003eBLACK\u003c/b\u003e E \u003cb\u003eJUSTINE LARBALESTIER\u003c/b\u003e MGCNOT Scott Westerfeldo Cassandra Clare Diana Peterfreund E OUTROS ZUMBIS \u003cb\u003eX UNICORNIOS\u003c/b\u003e GALERA Organizadoras : HOLLY \u003cb\u003eBLACK\u003c/b\u003e e \u003cb\u003eJUSTINE LARBALESTIER\u003c/b\u003e Autores : MEG. Front Cover."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "3MYYipUT-VUC",
+      "etag": "WILHkz6MBpY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3MYYipUT-VUC",
+      "volumeInfo": {
+        "title": "Zombies Vs Unicorns",
+        "authors": [
+          "Justine Larbalestier",
+          "Holly Black"
+        ],
+        "publisher": "Allen & Unwin",
+        "publishedDate": "2010-12-01",
+        "description": "Twelve short stories by a variety of authors seek to answer the question of whether zombies are better than unicorns.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781742691985"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1742691986"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 421,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.5.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=3MYYipUT-VUC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=3MYYipUT-VUC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=3MYYipUT-VUC&dq=intitle:Zumbis+x+unic%C3%B3rnios+inauthor:Holly+Black%3B+Justine+Larbalestier&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=3MYYipUT-VUC&dq=intitle:Zumbis+x+unic%C3%B3rnios+inauthor:Holly+Black%3B+Justine+Larbalestier&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Zombies_Vs_Unicorns.html?hl=&id=3MYYipUT-VUC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3MYYipUT-VUC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Twelve short stories by a variety of authors seek to answer the question of whether zombies are better than unicorns."
+      }
+    }
+  ]
+}

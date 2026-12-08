@@ -1,0 +1,334 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 5,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "WcHxzwEACAAJ",
+      "etag": "G2z6ct/+yVs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WcHxzwEACAAJ",
+      "volumeInfo": {
+        "title": "Tebas do meu coração",
+        "authors": [
+          "Nélida Piñon"
+        ],
+        "publishedDate": "2022-11-21",
+        "description": "Lançado originalmente em 1974, Tebas do meu coração ganha nova edição com capa e projeto gráfico novos. Em Tebas do meu coração, Nélida Piñon entrecruza sonho e realidade para contar a história dos habitantes de Santíssimo, uma pequena e modesta cidade no interior do Brasil onde se concentra uma grande variedade de tipos humanos — personagens ricos e fantásticos, cujo comportamento acaba por romper com a realidade lógica. No discurso proferido na entrega do Prêmio Juan Rulfo (México, 1995), o renomado escritor Carlos Fuentes disse: “Nélida Piñon tem sido uma figura política imprescindível em seu país, como vice-presidente da União Brasileira de escritores em momentos de repressão autoritária, nos quais escrever era uma tarefa perseguida. A voz de Nélida levantou-se firme contra a censura e, simultaneamente, sua imaginação ergueu-se com um voo ainda mais poderoso para escrever outro grande livro, Tebas do meu coração, no qual a escritora identifica a luta contra a ditadura, mais que contra a opressão, uma luta contra a fatalidade, a rotina, a falta de imaginação, a ignorância e o desígnio incontrolável das coisas.” Resultado de uma intensa carpintaria literária — foram sete manuscritos até a versão definitiva —, Tebas do meu coração se serve, também, do fino humor de Nélida para fazer críticas à sociedade brasileira. Obra de maturidade e qualidades artísticas inquestionáveis, é uma leitura imperdível, graças à inteligência e ao talento de uma das mais brilhantes escritoras do Brasil. “Naquele primeiro de julho, porém, Eucarístico começou a abater as árvores prometidas aos filhos como herança, logo que morresse. Avisada de que a família perdia as pompas mais nobres, e pelas mãos de Eucarístico, Magnólia foi ao seu encontro. Pediu que se desse ao menos três dias para pensar. Não se destruía o patrimônio de uma vida inteira em poucas horas de machado. Eucarístico não conseguia ouvir uma única palavra e Magnólia ajoelhou-se rezando pelas árvores enquanto ele as abatia.”",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "6555875658"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9786555875652"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=WcHxzwEACAAJ&dq=intitle:Tebas+do+meu+cora%C3%A7%C3%A3o+inauthor:N%C3%A9lida+Pi%C3%B1on&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=WcHxzwEACAAJ&dq=intitle:Tebas+do+meu+cora%C3%A7%C3%A3o+inauthor:N%C3%A9lida+Pi%C3%B1on&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Tebas_do_meu_cora%C3%A7%C3%A3o.html?hl=&id=WcHxzwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WcHxzwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "En solapa delantera: &quot;Em Tebas do meu coração, Nélida Piñon entrecruza sonho e realidade para contra a história dos habitantes de Santíssimo."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "PWZfAAAAMAAJ",
+      "etag": "sFX3PrNmQZQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/PWZfAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Tebas do meu coração",
+        "subtitle": "romance",
+        "authors": [
+          "Nélida Piñon"
+        ],
+        "publishedDate": "1997",
+        "description": "Uma cidade modesta, premiada com uma grande variedade de tipos humanos, personagens ricos e fantasticos, cujo comportamento acaba por romper com a realidade logica. Romance de fino humor que serve-se de criticas a sociedade brasileira.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015050290207"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 392,
+        "printType": "BOOK",
+        "categories": [
+          "Portuguese fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.11.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=PWZfAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=PWZfAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=PWZfAAAAMAAJ&q=intitle:Tebas+do+meu+cora%C3%A7%C3%A3o+inauthor:N%C3%A9lida+Pi%C3%B1on&dq=intitle:Tebas+do+meu+cora%C3%A7%C3%A3o+inauthor:N%C3%A9lida+Pi%C3%B1on&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=PWZfAAAAMAAJ&dq=intitle:Tebas+do+meu+cora%C3%A7%C3%A3o+inauthor:N%C3%A9lida+Pi%C3%B1on&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Tebas_do_meu_cora%C3%A7%C3%A3o.html?hl=&id=PWZfAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=PWZfAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Uma cidade modesta, premiada com uma grande variedade de tipos humanos, personagens ricos e fantasticos, cujo comportamento acaba por romper com a realidade logica. Romance de fino humor que serve-se de criticas a sociedade brasileira."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "PWZfAAAAMAAJ",
+      "etag": "82s8qCrTPdw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/PWZfAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Tebas do meu coração",
+        "subtitle": "romance",
+        "authors": [
+          "Nélida Piñon"
+        ],
+        "publishedDate": "1997",
+        "description": "Uma cidade modesta, premiada com uma grande variedade de tipos humanos, personagens ricos e fantasticos, cujo comportamento acaba por romper com a realidade logica. Romance de fino humor que serve-se de criticas a sociedade brasileira.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015050290207"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 392,
+        "printType": "BOOK",
+        "categories": [
+          "Portuguese fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.11.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=PWZfAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=PWZfAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=PWZfAAAAMAAJ&q=intitle:Tebas+do+meu+cora%C3%A7%C3%A3o+inauthor:N%C3%A9lida+Pi%C3%B1on&dq=intitle:Tebas+do+meu+cora%C3%A7%C3%A3o+inauthor:N%C3%A9lida+Pi%C3%B1on&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=PWZfAAAAMAAJ&dq=intitle:Tebas+do+meu+cora%C3%A7%C3%A3o+inauthor:N%C3%A9lida+Pi%C3%B1on&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Tebas_do_meu_cora%C3%A7%C3%A3o.html?hl=&id=PWZfAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=PWZfAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "romance Nélida \u003cb\u003ePiñon\u003c/b\u003e. Percebeu - se que a barriga de Leopoldina , antes plana , começava a crescer , um volume que não cedia . Até que lhe nasceu a criança e vieram todos socorrer . Ofélia enfeitou o cordão umbilical e trabalhava ao&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "zz4TAQAAMAAJ",
+      "etag": "wxB6LOdtFtA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zz4TAQAAMAAJ",
+      "volumeInfo": {
+        "title": "Tebas de mi corazón",
+        "authors": [
+          "Nélida Piñon"
+        ],
+        "publishedDate": "1991",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "WISC:89072149537"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 500,
+        "printType": "BOOK",
+        "categories": [
+          "Novela brasileña"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.7.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=zz4TAQAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=zz4TAQAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=zz4TAQAAMAAJ&q=intitle:Tebas+do+meu+cora%C3%A7%C3%A3o+inauthor:N%C3%A9lida+Pi%C3%B1on&dq=intitle:Tebas+do+meu+cora%C3%A7%C3%A3o+inauthor:N%C3%A9lida+Pi%C3%B1on&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=zz4TAQAAMAAJ&dq=intitle:Tebas+do+meu+cora%C3%A7%C3%A3o+inauthor:N%C3%A9lida+Pi%C3%B1on&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Tebas_de_mi_coraz%C3%B3n.html?hl=&id=zz4TAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zz4TAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Nélida \u003cb\u003ePiñon\u003c/b\u003e. TEBAS DE MI CORAZÓN Título original en portugués : Tebas Do \u003cb\u003eMeu Coração\u003c/b\u003e Traducción : Ángel Crespo Diseño de la maqueta de la colección Fin de Siglo : Carlos Bernal G. Diseño ( Alfaguara ) : proyecto de Enric Satué&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "RQHojgEACAAJ",
+      "etag": "DlYq6GeYigg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/RQHojgEACAAJ",
+      "volumeInfo": {
+        "title": "Melhores contos",
+        "subtitle": "Nélida Piñon",
+        "publishedDate": "2014",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8526020749"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788526020740"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 236,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "pt-BR",
+        "previewLink": "http://books.google.com/books?id=RQHojgEACAAJ&dq=intitle:Tebas+do+meu+cora%C3%A7%C3%A3o+inauthor:N%C3%A9lida+Pi%C3%B1on&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=RQHojgEACAAJ&dq=intitle:Tebas+do+meu+cora%C3%A7%C3%A3o+inauthor:N%C3%A9lida+Pi%C3%B1on&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Melhores_contos.html?hl=&id=RQHojgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=RQHojgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}
