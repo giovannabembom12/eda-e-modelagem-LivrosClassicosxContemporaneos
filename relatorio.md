@@ -9,7 +9,7 @@
   - Maria Flach da Costa (matrícula: 22551143)
 - Tema da base: livros de literatura anunciados na Estante Virtual, com dados do Google Books: o que diferencia os mais vendidos dos demais.
 - Houve ampliação da base? Sim. Sem nova coleta: a correção do cruzamento entre as duas fontes recuperou registros já coletados (de 489 para 596 livros; mais vendidos de 56 para 87). Após o tratamento ficaram 595 livros e 86 mais vendidos.
-- Link do vídeo (não listado): Ainda não publicado - Esse é o relatório parcial.
+- Link do vídeo (não listado): https://youtu.be/7iiC4btfja8.
 
 ## 2. Pergunta, persona e Big Idea
 
