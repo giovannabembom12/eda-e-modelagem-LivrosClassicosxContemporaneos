@@ -1,7 +1,7 @@
 # Dataset Card
 
 Universidade Federal do Amazonas (UFAM) - Instituto de Computação  
-Ciência de Dados (2026/2) - Checkpoint 2: Storytelling com dados
+Ciência de Dados (2026/2) - Trabalho final: Storytelling com dados
 
 ## A.1 Identificação
 
@@ -39,7 +39,7 @@ A ampliação consistiu em recuperar registros já coletados que o pipeline orig
 ### Fonte 2: Google Books API
 
 - **Nome e URL:** Google Books API (https://www.googleapis.com/books/v1/volumes)
-- **Método:** API pública autenticada por chave (parâmetro `key`). Uma consulta por título único identificado no scraping. Entre os 10 primeiros resultados retornados para cada livro pesquisado, selecionou-se o índice que apresentasse o maior número de avaliações para garantir maior volume de dados brutos para a análise. O processo contou com tratamento de erros de rede, códigos HTTP diferentes de 200, ausência de resultados, e retry/backoff exponencial para os códigos 429 (limite de requisições) e 503.
+- **Método:** API pública autenticada por chave (parâmetro `key`). Uma consulta por título único identificado no scraping. Entre os 10 primeiros resultados de cada busca, consideram-se os que contêm o título pesquisado em título + subtítulo e, entre eles, escolhe-se o de maior número de avaliações; se nenhum contiver o título, usa-se o primeiro resultado. O processo contou com tratamento de erros de rede, códigos HTTP diferentes de 200, ausência de resultados, e retry/backoff exponencial para os códigos 429 (limite de requisições) e 503.
 - **Licença/termos:** Regida pelos Termos de Serviço das APIs do Google e pelas condições específicas da Books API, que permitem consulta programática a metadados bibliográficos (título, autores, ano, páginas, categorias, avaliações, identificadores) para fins de consulta e exibição. Os metadados retornados são dados fatuais sobre as obras. A coleta usou uma chave de API própria (não publicada no notebook/repositório), pausas entre requisições e um número finito de consultas (uma por título único), com uso estritamente acadêmico e sem redistribuição dos dados brutos da API fora do escopo da disciplina.
 
 ### Chave de integração
@@ -58,7 +58,7 @@ O ISBN puro foi evitado como única chave porque cada edição possui o seu: lan
 
 ## A.4 Dicionário de variáveis
 
-A tabela abaixo descreve as variáveis da base tratada final (`dados_tratados/df_final_limpo.parquet`), incluindo colunas de apoio ao processo de integração e colunas derivadas na limpeza.
+A tabela abaixo descreve as variáveis da base tratada final (`data/processed/df_tratado.parquet`), incluindo colunas de apoio ao processo de integração e colunas derivadas na limpeza.
 
 | Variável | Tipo | Descrição | Unidade |
 |---|---|---|---|
@@ -72,18 +72,19 @@ A tabela abaixo descreve as variáveis da base tratada final (`dados_tratados/df
 | `ISBN` | texto | ISBN-13 da edição do anúncio na Estante Virtual (só dígitos). É o ISBN da edição anunciada, que pode diferir do `isbn_13` do Google Books. | — |
 | `pagina_origem` | texto | Número da página da lista de onde o anúncio foi raspado (1 a 10). Artefato da coleta, não é característica do livro. | nº da página |
 | `categoria_origem` | categórica | Lista de origem do anúncio: `mais_vendidos`, `literatura_brasileira` ou `literatura_estrangeira`. Define o alvo (`mais_vendidos`). É uma lista da raspagem, não vendas medidas. | — |
-| `ano_estante` | número | Ano de publicação informado na Estante Virtual (mesmo valor de `ano`, numérico). | ano |
+| `grupo` | categórica | Classificação temporal herdada do CSV bruto consolidado da Estante Virtual; não é recalculada no tratamento. Para o corte temporal, as análises usam `pos_2020`. | — |
+| `ano_estante` | número | Ano de publicação informado na Estante Virtual, convertido para número. | ano |
 | `titulo_api` | texto | Título do registro devolvido pelo Google Books. | — |
 | `subtitulo_api` | texto | Subtítulo do registro no Google Books. | — |
 | `autores` | texto | Autor(es) no Google Books, separados por vírgula. Ausente em alguns registros. | — |
 | `ano_google` | número | Ano de publicação no Google Books (extraído de `publishedDate`). | ano |
-| `paginas` | número | Número de páginas segundo o Google Books. Valor 0 significa ausente (tratado); há valores baixos suspeitos. | páginas |
+| `paginas` | número | Número de páginas segundo o Google Books. Valores 0 foram convertidos em ausentes; há valores baixos suspeitos (14 e 28 páginas). | páginas |
 | `categorias` | texto | Categorias do Google Books, separadas por vírgula (ex.: `Fiction`, `Self-Help`). | — |
 | `avaliacao_media` | número | Nota média dos leitores no Google Books, de 1 a 5. Presente em cerca de 20% dos livros. | nota (1 a 5) |
 | `quantidade_avaliacoes` | número | Número de avaliações que geraram a nota média. | contagem |
 | `isbn_13` | texto | ISBN-13 do registro do Google Books (converte ISBN-10 quando necessário). | — |
 | `dominio_publico` | booleana | Se o registro é de domínio público segundo o Google Books. | — |
-| `isbn_chave` | texto | ISBN normalizado (só dígitos e `'X'`, maiúsculo) usado na junção. Vazio/nulo quando não há ISBN. | — |
+| `isbn_chave` | texto | ISBN normalizado (só dígitos e `'X'`, maiúsculo) derivado do `isbn_13` do Google Books, usado na junção. Texto vazio quando não há ISBN. | — |
 | `tit_chave` | texto | Título limpo usado na junção: minúsculas, sem acentos nem pontuação, cortado antes de subtítulo, edição ou parênteses. | — |
 | `metodo_join` | categórica | Critério que casou o anúncio com o registro do Google: `isbn`, `titulo_autor` ou `titulo_sem_autor`. | — |
 | `ano_final` | número | Menor valor entre `ano_google` e `ano_estante` (ano de publicação adotado nas análises). | ano |
@@ -96,36 +97,42 @@ A tabela abaixo descreve as variáveis da base tratada final (`dados_tratados/df
 | `tem_avaliacao` | binária $(0/1)$ | $1$ se o livro tem avaliação no Google Books (`quantidade_avaliacoes` preenchida). | — |
 | `genero_google` | categórica | Primeira categoria do Google Books; categorias com menos de 10 livros agrupadas em `'Outros'`; ausentes como `'Sem categoria'`. | — |
 
-> **Nota sobre colunas auxiliares:** Colunas puramente auxiliares de join (`titulo_chave_google/estante`, `autor_chave_google/estante`, `chave_secundaria_google/estante`) foram mantidas no dataframe de trabalho, mas não carregam informação analítica além do que já é capturado por `metodo_join`, `isbn_google_final` e `isbn_estante_final`. Espera-se descartá-las ou tratá-las como metadado técnico nos próximos trabalhos.
+> **Nota sobre colunas auxiliares:** `isbn_chave`, `tit_chave` e `metodo_join` são metadados técnicos da junção. A coluna `faixa_ano`, usada na modelagem (`até 1999`, `2000–09`, `2010–14`, `2015–19`, `2020–22`, `2023+` e sem ano), é criada em memória e não está salva na base tratada.
 
 ## A.5 Volume e granularidade
 
-- **Número de linhas/colunas:** 31 colunas e 595 linhas na base tratada final (`dados_tratados/df_final_limpo.parquet`).
-- **O que representa uma linha:** Um casamento entre um anúncio de livro coletado na Estante Virtual (uma oferta/edição específica, identificada por `data_code`) e o registro correspondente de metadados bibliográficos retornado pela Google Books API para o mesmo título/ISBN — aproximadamente uma edição ou oferta de uma obra.
+- **Número de linhas/colunas:** 595 linhas e 34 colunas na base tratada final (`data/processed/df_tratado.parquet`), das quais 86 (14,5%) são `mais_vendidos`.
+- **O que representa uma linha:** Uma obra (uma linha por título limpo): um anúncio da Estante Virtual, identificado por `data_code`, casado com um registro de metadados da Google Books API. Quando havia várias edições, manteve-se uma, com prioridade para `mais_vendidos`.
 - **Cobertura:** Livros ofertados nas categorias `"mais vendidos"`, `"literatura brasileira"` e `"literatura estrangeira"` do site Estante Virtual. As obras cobrem publicações desde 1886 até 2026 (incluindo lançamentos futuros já anunciados no catálogo), com concentração maior em títulos contemporâneos e clássicos de grande circulação em língua portuguesa.
 
 ## A.6 Limitações e decisões
 
 ### Dados descartados
 
-- As colunas `paginas_anuncio` e `sku` foram removidas por estarem em maior parte nulas em toda a base integrada.
-- Do lado da Google Books API, 15 duplicatas exatas (mesmo `titulo_api`, `autores` e `isbn_13`) e 2 edições redundantes (mesma chave título+autor, mantendo o registro mais completo) foram removidas antes do join.
+- As colunas `sku` e `paginas_anuncio` (100% vazias), `possivel_combo` (valor único), `ano` (repetia `ano_estante`) e `titulo_buscado` (repetia `titulo`) foram removidas.
+- Após o join, 25 edições repetidas da mesma obra foram removidas (de 672 registros do Google Books carregados, a junção resultou em 596 obras).
+- No tratamento, 1 box que escapou do filtro de ruído (*Box - Amores Improváveis*) foi removido (596 → 595 linhas; 87 → 86 positivos).
 - Da lista de 995 anúncios únicos coletados no scraping, apenas 908 títulos únicos (após remoção de combos/kits e ruído de nomenclatura como `"vol. X"`, `"box"`, `"edição especial"`) foram efetivamente consultados na API.
 
 ### Lacunas conhecidas
 
-- Em relação à API, a escolha do índice com maior número de avaliações entre os 10 primeiros resultados favorece edições mais populares ou consolidadas na plataforma. Isso pode introduzir um leve viés no ano de publicação da edição retornada (`ano_google`), registrando eventualmente reimpressões mais vendidas em detrimento da edição original do lançamento.
+- Em relação à API, a preferência pelo resultado com mais avaliações favorece edições mais populares ou consolidadas. Isso pode introduzir viés no ano da edição retornada (`ano_google`), registrando reimpressões em vez do lançamento original.
 - `avaliacao_media` e `quantidade_avaliacoes` estão ausentes em 473 dos 595 registros ($\approx 80\%$); a cobertura de avaliações da Google Books API é bem mais esparsa que a de e-commerces especializados.
 - `subtitulo_api` está ausente em 479 registros (obras sem subtítulo) e `categorias` em 86.
 - O ISBN-13 do Google Books (`isbn_13`) está ausente em 75 registros, incluindo casos de obras em domínio público (ex.: *Dom Casmurro*), cujas edições digitais/gratuitas frequentemente não têm ISBN formal cadastrado.
-- O ano de publicação diverge entre as duas fontes em dezenas de casos (118 nulos em `ano_estante`, 7 em `ano_google`), o que motivou a criação de `ano_final`.
+- O ano de publicação pode divergir entre as fontes e há ausências (118 em `ano_estante`, 7 em `ano_google`), o que motivou `ano_final`, ausente em apenas 3 registros. Como é o menor dos dois anos, pode misturar edição e obra original.
+- `paginas` está ausente em 23 registros (20 eram zeros e 3 não tinham dado).
+- `mais_vendidos` é uma lista de raspagem, não vendas medidas. A lista tem 124 itens, dos quais 86 estão na base final, e a classe é desbalanceada (14,5%).
+- Cerca de 17 títulos com autor `"Nao cadastrado"` ficaram fora porque a consulta à API falhou.
+- A base não tem variáveis como editora, marketing ou preço de capa.
 
 ### Decisões de limpeza relevantes
 
-- **Seleção na API:** Na etapa de consulta via Google Books API, ao analisar os 10 primeiros resultados retornados para cada termo, selecionou-se a edição com o maior volume de avaliações (`ratingsCount`/`quantidade_avaliacoes`) para contornar a alta dispersão de edições sem dados na API e garantir uma amostra mais representativa da recepção do público.
-- **Preços e valores estruturais:** Os preços foram convertidos do formato de texto (`"R$ X,XX"`) para valores decimais. Valores de páginas iguais a zero, por serem fisicamente impossíveis, foram tratados como nulos, utilizando-se a coluna auxiliar `tem_paginas` para diferenciar a ausência de informação de um zero real. De forma análoga, avaliações ausentes foram preenchidas com zero e acompanhadas pela flag `tem_avaliacao`, prevenindo a confusão entre registros sem avaliação e notas efetivamente nulas.
-- **Padronização textual e identificadores:** Títulos e autores em caixa alta tiveram a capitalização padronizada, corrigindo-se também casos de artigo posposto (como a conversão de `"Lançador de Cães, O"` para `"O Lançador de Cães"`). Os códigos ISBN-10 foram convertidos para o padrão ISBN-13, e corrigiu-se uma falha na função de normalização do ISBN que retornava uma string vazia em vez de valor nulo, garantindo a precisão na comparação de completude entre `isbn_google_final` e `isbn_estante_final`.
-- **Referência temporal:** O campo `ano_final` foi estabelecido como o menor valor entre `ano_google` e `ano_estante` quando ambos estavam presentes. A partir dessa nova referência temporal, a coluna `grupo` (booktok/clássico) foi recalculada, o que reclassificou 28 registros em comparação à fonte Google e 103 registros em relação à Estante Virtual.
+- **Seleção na API:** Entre os 10 primeiros resultados cujo título contém o termo buscado, selecionou-se o de maior `ratingsCount`; sem correspondência, o primeiro resultado.
+- **Preços e valores estruturais:** `preco_a_partir` foi convertido para número (`preco`), e `condicao` foi separada em `qtd_ofertas` e `tem_novos`. Páginas iguais a zero viraram ausentes. Avaliações ausentes permanecem ausentes na base tratada, acompanhadas de `tem_avaliacao`; apenas na modelagem `quantidade_avaliacoes` é preenchida com zero.
+- **Variáveis consequência do alvo:** `preco`, `preco_no_piso`, `qtd_ofertas` e `tem_novos` ficam fora do modelo principal (entram só em um experimento de vazamento). `categoria_origem` e `pagina_origem` também não são usadas como preditoras.
+- **Padronização textual e identificadores:** Títulos e autores em caixa alta tiveram a capitalização padronizada, corrigindo-se também casos de artigo posposto (como a conversão de `"Lançador de Cães, O"` para `"O Lançador de Cães"`). Os códigos ISBN-10 foram convertidos para o padrão ISBN-13.
+- **Referência temporal:** `ano_final` é o menor valor disponível entre `ano_google` e `ano_estante`. A partir dele calcula-se `pos_2020` (1 se `ano_final` ≥ 2020).
 
 ## A.7 Considerações éticas
 
@@ -133,4 +140,4 @@ A tabela abaixo descreve as variáveis da base tratada final (`dados_tratados/df
 - **Restrições de uso/redistribuição:**
   - **Estante Virtual:** Uso restrito a fins acadêmicos, sem redistribuição comercial, sem licença aberta de dados publicada pelo site.
   - **Google Books API:** Uso conforme os Termos de Serviço das APIs do Google, limitado a metadados bibliográficos fatuais, sem redistribuição em massa dos dados brutos da API fora do escopo desta disciplina.
-- **`robots.txt` verificado?:** Sim. O `robots.txt` da Estante Virtual foi obtido via requisição HTTP e processado com `RobotFileParser` antes de qualquer coleta automatizada. Todas as URLs de teste (busca, página de produto e as três listagens usadas na coleta) retornaram `"Permitido: True"`. As regras de `Disallow` encontradas no arquivo referem-se exclusivamente a endpoints internos do sistema, não às páginas de busca e listagem efetivamente utilizadas. O arquivo bruto foi salvo em `dados_brutos/estantevirtual_robots.txt`, com registro de proveniência correspondente.
+- **`robots.txt` verificado?:** Sim. O `robots.txt` da Estante Virtual foi obtido via requisição HTTP e processado com `RobotFileParser` antes de qualquer coleta automatizada. Todas as URLs de teste (busca, página de produto e as três listagens usadas na coleta) retornaram `"Permitido: True"`. As regras de `Disallow` encontradas no arquivo referem-se exclusivamente a endpoints internos do sistema, não às páginas de busca e listagem efetivamente utilizadas. O arquivo bruto foi salvo em `data/raw/estantevirtual_robots.txt`, com registro de proveniência correspondente.
